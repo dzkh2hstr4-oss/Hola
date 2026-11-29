@@ -1,0 +1,108 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:show_your_moves@15",
+ "lines": [
+  {
+   "t": "Raúl Bautista pone a prueba a Jason y Lucía. Y esto es lo que les dice.",
+   "imgs": [
+    "raul_bautista_02"
+   ],
+   "title": [
+    [
+     "LA"
+    ],
+    [
+     "*PRUEBA*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "En mitad de una huida con la policía detrás, Raúl no pierde la calma.",
+   "imgs": [
+    "raul_bautista_04"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Siempre hay algún imprevisto. Un profesional se adapta. ¿Eres una profesional, Lucía? Claro.",
+   "quote": true,
+   "voice": "es-CL-LorenzoNeural",
+   "rate": "-4%",
+   "pitch": "-6Hz",
+   "imgs": [
+    "v:q_profesional"
+   ],
+   "title": [],
+   "sfx": [],
+   "clipFrom": 0
+  },
+  {
+   "t": "Al final, cuando por fin están a salvo, Lucía le pregunta si han pasado la prueba.",
+   "imgs": [
+    "raul_bautista_01"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Hemos pasado la prueba? Lo hicisteis bien. Seguís vivos. Esto podría ser el principio de algo bueno.",
+   "quote": true,
+   "voice": "es-CL-LorenzoNeural",
+   "rate": "-4%",
+   "pitch": "-6Hz",
+   "imgs": [
+    "v:q_prueba"
+   ],
+   "title": [],
+   "sfx": [],
+   "clipFrom": 0
+  },
+  {
+   "t": "¿Te fiarías de Raúl después de esto? ¡Comenta!",
+   "imgs": [
+    "raul_bautista_03"
+   ],
+   "title": [
+    [
+     "¿TE"
+    ],
+    [
+     "*FIARÍAS*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

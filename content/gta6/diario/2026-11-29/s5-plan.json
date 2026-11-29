@@ -1,0 +1,128 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:movement_proposition@2",
+ "lines": [
+  {
+   "t": "Tu trabajo en GTA 6: cuidar de un famoso que no se deja cuidar.",
+   "imgs": [
+    "andres_de_leon"
+   ],
+   "title": [
+    [
+     "CUIDA",
+     "AL"
+    ],
+    [
+     "*FAMOSO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Se llama Andrés de León, y a Jason y Lucía les toca protegerle.",
+   "imgs": [
+    "andres_de_leon"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "El trabajo es Andrés de León. Protegedle, pero que no se desmadre. Subidle el ego.",
+   "quote": true,
+   "voice": "es-ES-ElviraNeural",
+   "rate": "+0%",
+   "pitch": "+0Hz",
+   "imgs": [
+    "v:q_trabajo"
+   ],
+   "title": [],
+   "sfx": [],
+   "clipFrom": 0
+  },
+  {
+   "t": "Abajo va a empezar el discurso y el jefe quiere verle. ¿Su respuesta? Que ni hablar.",
+   "imgs": [
+    "v:d_oficina"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 4
+  },
+  {
+   "t": "Dice que está en racha, que se le están ocurriendo un montón de ideas.",
+   "imgs": [
+    "v:d_oficina"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 16
+  },
+  {
+   "t": "Y mientras él sigue a lo suyo… la fiesta de abajo está a punto de torcerse.",
+   "imgs": [
+    "v:d_ataque"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 3
+  },
+  {
+   "t": "¿Tú le habrías protegido o le dejabas solo? ¡Comenta!",
+   "imgs": [
+    "andres_de_leon"
+   ],
+   "title": [
+    [
+     "¿PROTEGER",
+     "O"
+    ],
+    [
+     "*HUIR*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

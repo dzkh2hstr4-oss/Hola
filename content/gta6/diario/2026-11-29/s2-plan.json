@@ -1,0 +1,131 @@
+{
+ "rate": "+11%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:danger_storm@0",
+ "lines": [
+  {
+   "t": "Un recado fácil para Boobie… que sale fatal.",
+   "imgs": [
+    "v:d_pasillo"
+   ],
+   "title": [
+    [
+     "RECADO"
+    ],
+    [
+     "*FÁCIL*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true,
+   "clipFrom": 0
+  },
+  {
+   "t": "Jason y Lucía llegan a un bloque de pisos para recoger algo para Boobie.",
+   "imgs": [
+    "v:d_grupo"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Les dicen que Boobie no está, que pregunten dentro por un tal Raymond.",
+   "imgs": [
+    "v:d_pasillo"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 6
+  },
+  {
+   "t": "Jason sube con una bolsa roja y entra en un piso lleno de velas.",
+   "imgs": [
+    "v:d_huida"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 3,
+   "speed": 0.8
+  },
+  {
+   "t": "¡Tengo los ladrillos de Boobie! ¡Que le den a Boobie!",
+   "quote": true,
+   "voice": "es-CO-GonzaloNeural",
+   "rate": "+8%",
+   "pitch": "+0Hz",
+   "imgs": [
+    "v:q_ladrillos"
+   ],
+   "title": [],
+   "sfx": [],
+   "clipFrom": 0,
+   "speed": 0.6
+  },
+  {
+   "t": "Y a partir de ahí… toca salir corriendo escaleras abajo.",
+   "imgs": [
+    "v:d_huida"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 22
+  },
+  {
+   "t": "¿Tú habrías hecho el recado? ¡Comenta!",
+   "imgs": [
+    "v:d_huida"
+   ],
+   "title": [
+    [
+     "¿LO"
+    ],
+    [
+     "*HARÍAS*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ],
+   "clipFrom": 12
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "rate": "+11%",
+ "pitch": "+4Hz",
+ "mic": true,
+ "music": "track:hitman@1",
+ "lines": [
+  {
+   "t": "Lucía le manda un mensaje a Jason: hay tíos por todas partes.",
+   "imgs": [
+    "v:d_mensaje"
+   ],
+   "title": [
+    [
+     "HAY",
+     "TÍOS"
+    ],
+    [
+     "*POR TODAS PARTES*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true,
+   "clipFrom": 0
+  },
+  {
+   "t": "Es una fiesta de lujo en lo alto de un edificio. Luces de neón, música y gente importante.",
+   "imgs": [
+    "v:d_mensaje"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 4
+  },
+  {
+   "t": "Y de repente, el ascensor se abre: hombres con monos blancos, mascarillas… y armas.",
+   "imgs": [
+    "v:d_ataque"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "La gente se pone a cubierto. Nadie entiende nada.",
+   "imgs": [
+    "v:d_ataque"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 3.2
+  },
+  {
+   "t": "Y fíjate: los mensajes del móvil aparecen en pantalla en plena acción.",
+   "imgs": [
+    "v:d_mensaje"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 6
+  },
+  {
+   "t": "A partir de aquí, Jason tiene que salir de ahí como sea.",
+   "imgs": [
+    "v:d_ataque"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 11
+  },
+  {
+   "t": "¿Tú qué harías: esconderte o pelear? ¡Comenta!",
+   "imgs": [
+    "v:d_mensaje"
+   ],
+   "title": [
+    [
+     "¿ESCONDERTE",
+     "O"
+    ],
+    [
+     "*PELEAR*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ],
+   "clipFrom": 12
+  }
+ ]
+}

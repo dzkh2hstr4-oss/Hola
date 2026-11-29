@@ -39,6 +39,11 @@
 | 28-nov-2026 | El hombre del jet privado | ¿Quién es? | d_jet |
 | 28-nov-2026 | Brian Heder (casa gratis a cambio de cobros) | Casa gratis… con trampa | img brian_heder_* |
 | 28-nov-2026 | Cal Hampton (cervezas, Guardia Costera) | Todos tenemos un amigo así | img cal_hampton_01, leonida_keys_07 |
+| 29-nov-2026 | Conducir por Vice City de día (POV) | POV: conduces | d_coche |
+| 29-nov-2026 | Recado para Boobie (bloque de pisos, velas) | Un recado fácil… que sale fatal | d_grupo, d_pasillo, d_huida, q_ladrillos |
+| 29-nov-2026 | Ataque a la fiesta / mensaje de Lucía | «Hay tíos por todas partes» | d_mensaje, d_ataque |
+| 29-nov-2026 | La prueba de Raúl (frases dobladas) | ¿Pasan la prueba? | q_profesional, q_prueba, img raul_bautista_* |
+| 29-nov-2026 | Andrés de León (proteger al famoso) | Cuida al famoso | q_trabajo, d_oficina, img andres_de_leon |
 
 ## Vídeos largos
 | Fecha | Tema | Formato |
