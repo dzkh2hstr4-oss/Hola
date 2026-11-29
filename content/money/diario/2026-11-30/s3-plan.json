@@ -1,0 +1,108 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:five_armies@14",
+ "lines": [
+  {
+   "t": "What if you invested five dollars a day… for forty years? The final number is crazy.",
+   "kind": "hook",
+   "title": "$5 A *DAY*",
+   "icon": "☕",
+   "bg": "rays",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "$5 A *DAY*",
+     "icon": "☕"
+    },
+    {
+     "kind": "timer",
+     "title": "EVERY *DAY*",
+     "label": "40 YEARS"
+    }
+   ]
+  },
+  {
+   "t": "Five dollars a day is eighteen hundred and twenty-five dollars a year.",
+   "kind": "stat",
+   "value": 1825,
+   "prefix": "$",
+   "label": "Per year",
+   "title": "$5 × 365",
+   "bg": "grid"
+  },
+  {
+   "t": "In forty years, you'd put in seventy-three thousand dollars. That's it.",
+   "kind": "jar",
+   "title": "WHAT YOU *PUT IN*",
+   "value": 73000,
+   "points": [
+    73000
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "bg": "dots"
+  },
+  {
+   "t": "But invest it at seven percent a year — just an example, not a promise — and it grows to about three hundred sixty-four thousand.",
+   "kind": "line",
+   "title": "COMPOUND *INTEREST*",
+   "points": [
+    0,
+    25,
+    75,
+    172,
+    364
+   ],
+   "prefix": "$",
+   "suffix": "K",
+   "decimals": 0,
+   "items": [
+    {
+     "label": "0"
+    },
+    {
+     "label": "10y"
+    },
+    {
+     "label": "20y"
+    },
+    {
+     "label": "30y"
+    },
+    {
+     "label": "40y"
+    }
+   ],
+   "label": "Example · 7% a year · $5/day",
+   "bg": "blueprint"
+  },
+  {
+   "t": "That's five times what you put in. Most of it is money made by your money.",
+   "kind": "compare",
+   "title": "WHERE IT *CAME FROM*",
+   "items": [
+    {
+     "label": "You put in · $73K",
+     "tag": "good"
+    },
+    {
+     "label": "Growth · ≈$291K",
+     "tag": "good"
+    }
+   ],
+   "bg": "stripes"
+  },
+  {
+   "t": "The secret isn't the five dollars. It's the forty years. Start early. Follow for more money math.",
+   "kind": "outro",
+   "title": "TIME IS *THE SECRET*",
+   "bg": "rays"
+  }
+ ]
+}

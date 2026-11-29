@@ -1,0 +1,181 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "$5 A *DAY*",
+   "icon": "☕",
+   "bg": "rays",
+   "s": 0.0,
+   "e": 2.3
+  },
+  {
+   "kind": "timer",
+   "title": "EVERY *DAY*",
+   "label": "40 YEARS",
+   "bg": "rays",
+   "s": 2.3,
+   "e": 4.61
+  },
+  {
+   "kind": "stat",
+   "value": 1825,
+   "prefix": "$",
+   "label": "Per year",
+   "title": "$5 × 365",
+   "bg": "grid",
+   "s": 4.61,
+   "e": 7.95
+  },
+  {
+   "kind": "jar",
+   "title": "WHAT YOU *PUT IN*",
+   "value": 73000,
+   "points": [
+    73000
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "bg": "dots",
+   "s": 7.95,
+   "e": 11.52
+  },
+  {
+   "kind": "line",
+   "title": "COMPOUND *INTEREST*",
+   "points": [
+    0,
+    25,
+    75,
+    172,
+    364
+   ],
+   "prefix": "$",
+   "suffix": "K",
+   "decimals": 0,
+   "items": [
+    {
+     "label": "0"
+    },
+    {
+     "label": "10y"
+    },
+    {
+     "label": "20y"
+    },
+    {
+     "label": "30y"
+    },
+    {
+     "label": "40y"
+    }
+   ],
+   "label": "Example · 7% a year · $5/day",
+   "bg": "blueprint",
+   "s": 11.52,
+   "e": 14.87
+  },
+  {
+   "kind": "line",
+   "title": "COMPOUND *INTEREST*",
+   "points": [
+    0,
+    25,
+    75,
+    172,
+    364
+   ],
+   "prefix": "$",
+   "suffix": "K",
+   "decimals": 0,
+   "items": [
+    {
+     "label": "0"
+    },
+    {
+     "label": "10y"
+    },
+    {
+     "label": "20y"
+    },
+    {
+     "label": "30y"
+    },
+    {
+     "label": "40y"
+    }
+   ],
+   "label": "Example · 7% a year · $5/day",
+   "bg": "blueprint",
+   "s": 14.87,
+   "e": 18.21,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "WHERE IT *CAME FROM*",
+   "items": [
+    {
+     "label": "You put in · $73K",
+     "tag": "good"
+    },
+    {
+     "label": "Growth · ≈$291K",
+     "tag": "good"
+    }
+   ],
+   "bg": "stripes",
+   "s": 18.21,
+   "e": 21.83
+  },
+  {
+   "kind": "outro",
+   "title": "TIME IS *THE SECRET*",
+   "bg": "rays",
+   "s": 21.83,
+   "e": 28.28
+  }
+ ],
+ "captions": [
+  {
+   "t": "What if you invested five dollars a day… for forty years? The final number is crazy.",
+   "s": 0.05,
+   "e": 4.46
+  },
+  {
+   "t": "Five dollars a day is eighteen hundred and twenty-five dollars a year.",
+   "s": 4.66,
+   "e": 7.8
+  },
+  {
+   "t": "In forty years, you'd put in seventy-three thousand dollars. That's it.",
+   "s": 8.0,
+   "e": 11.37
+  },
+  {
+   "t": "But invest it at seven percent a year — just an example, not a promise — and it grows to about three hundred sixty-four thousand.",
+   "s": 11.57,
+   "e": 18.06
+  },
+  {
+   "t": "That's five times what you put in. Most of it is money made by your money.",
+   "s": 18.26,
+   "e": 21.68
+  },
+  {
+   "t": "The secret isn't the five dollars. It's the forty years. Start early. Follow for more money math.",
+   "s": 21.88,
+   "e": 27.53
+  }
+ ],
+ "voice": "money/audio/m-2026-11-30-s3-voz.wav",
+ "total": 28.28,
+ "brand": "MONEY DECODED"
+}

@@ -1,0 +1,117 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:echoes_of_time@0",
+ "lines": [
+  {
+   "t": "Why does every screen ask for a tip now? Even when you just grabbed a bottle of water?",
+   "kind": "hook",
+   "title": "TIP *20%?*",
+   "icon": "📱",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "TIP *20%?*",
+     "icon": "📱"
+    },
+    {
+     "kind": "phone",
+     "title": "THE *SCREEN*",
+     "items": [
+      {
+       "label": "Add a tip? 20%",
+       "tag": "💳"
+      },
+      {
+       "label": "25%",
+       "tag": "💳"
+      },
+      {
+       "label": "30%",
+       "tag": "💳"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "You're not imagining it. In a Pew survey, seventy-two percent of Americans said tipping is expected in more places than five years ago.",
+   "kind": "people",
+   "title": "TIPPING *EVERYWHERE*",
+   "value": 72,
+   "points": [
+    72
+   ],
+   "icon": "🧑",
+   "source": "Pew Research Center, 2023",
+   "bg": "dots"
+  },
+  {
+   "t": "Only five percent said fewer places.",
+   "kind": "bars",
+   "title": "WHERE TIPS ARE *EXPECTED*",
+   "items": [
+    {
+     "label": "More places",
+     "value": 72,
+     "display": "72%"
+    },
+    {
+     "label": "About the same",
+     "value": 23,
+     "display": "23%"
+    },
+    {
+     "label": "Fewer places",
+     "value": 5,
+     "display": "5%"
+    }
+   ],
+   "pick": 0,
+   "source": "Pew Research Center, 2023",
+   "bg": "grid"
+  },
+  {
+   "t": "And those screens are designed to push you. The first option starts high, so fifteen percent suddenly feels cheap. That's anchoring.",
+   "kind": "big",
+   "title": "IT'S *ANCHORING*",
+   "icon": "⚓",
+   "bg": "stripes",
+   "beats": [
+    {
+     "kind": "big",
+     "title": "IT'S *ANCHORING*",
+     "icon": "⚓"
+    },
+    {
+     "kind": "meter",
+     "title": "SOCIAL *PRESSURE*",
+     "value": 90,
+     "label": "CASHIER WATCHING"
+    }
+   ]
+  },
+  {
+   "t": "Fun fact: at a sit-down restaurant, Pew found most people would tip fifteen percent or less for an average meal. Not twenty.",
+   "kind": "pie",
+   "title": "15% *OR LESS*",
+   "value": 57,
+   "decimals": 0,
+   "label": "of U.S. adults (avg. meal)",
+   "source": "Pew Research Center, 2023",
+   "bg": "waves"
+  },
+  {
+   "t": "Do you tip at the self-checkout screen? Tell me in the comments. Follow for more.",
+   "kind": "outro",
+   "title": "DO YOU *TIP?*",
+   "bg": "neon"
+  }
+ ]
+}

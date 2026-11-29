@@ -1,0 +1,223 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "TIP *20%?*",
+   "icon": "📱",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 1.97
+  },
+  {
+   "kind": "phone",
+   "title": "THE *SCREEN*",
+   "items": [
+    {
+     "label": "Add a tip? 20%",
+     "tag": "💳"
+    },
+    {
+     "label": "25%",
+     "tag": "💳"
+    },
+    {
+     "label": "30%",
+     "tag": "💳"
+    }
+   ],
+   "bg": "neon",
+   "s": 1.97,
+   "e": 3.93
+  },
+  {
+   "kind": "people",
+   "title": "TIPPING *EVERYWHERE*",
+   "value": 72,
+   "points": [
+    72
+   ],
+   "icon": "🧑",
+   "source": "Pew Research Center, 2023",
+   "bg": "dots",
+   "s": 3.93,
+   "e": 6.34
+  },
+  {
+   "kind": "people",
+   "title": "TIPPING *EVERYWHERE*",
+   "value": 72,
+   "points": [
+    72
+   ],
+   "icon": "🧑",
+   "source": "Pew Research Center, 2023",
+   "bg": "dots",
+   "s": 6.34,
+   "e": 8.74,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "people",
+   "title": "TIPPING *EVERYWHERE*",
+   "value": 72,
+   "points": [
+    72
+   ],
+   "icon": "🧑",
+   "source": "Pew Research Center, 2023",
+   "bg": "dots",
+   "s": 8.74,
+   "e": 11.15,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "WHERE TIPS ARE *EXPECTED*",
+   "items": [
+    {
+     "label": "More places",
+     "value": 72,
+     "display": "72%"
+    },
+    {
+     "label": "About the same",
+     "value": 23,
+     "display": "23%"
+    },
+    {
+     "label": "Fewer places",
+     "value": 5,
+     "display": "5%"
+    }
+   ],
+   "pick": 0,
+   "source": "Pew Research Center, 2023",
+   "bg": "grid",
+   "s": 11.15,
+   "e": 13.33
+  },
+  {
+   "kind": "big",
+   "title": "IT'S *ANCHORING*",
+   "icon": "⚓",
+   "bg": "stripes",
+   "s": 13.33,
+   "e": 16.91
+  },
+  {
+   "kind": "meter",
+   "title": "SOCIAL *PRESSURE*",
+   "value": 90,
+   "label": "CASHIER WATCHING",
+   "bg": "stripes",
+   "s": 16.91,
+   "e": 20.49
+  },
+  {
+   "kind": "pie",
+   "title": "15% *OR LESS*",
+   "value": 57,
+   "decimals": 0,
+   "label": "of U.S. adults (avg. meal)",
+   "source": "Pew Research Center, 2023",
+   "bg": "waves",
+   "s": 20.49,
+   "e": 22.82
+  },
+  {
+   "kind": "pie",
+   "title": "15% *OR LESS*",
+   "value": 57,
+   "decimals": 0,
+   "label": "of U.S. adults (avg. meal)",
+   "source": "Pew Research Center, 2023",
+   "bg": "waves",
+   "s": 22.82,
+   "e": 25.15,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "pie",
+   "title": "15% *OR LESS*",
+   "value": 57,
+   "decimals": 0,
+   "label": "of U.S. adults (avg. meal)",
+   "source": "Pew Research Center, 2023",
+   "bg": "waves",
+   "s": 25.15,
+   "e": 27.48,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "DO YOU *TIP?*",
+   "bg": "neon",
+   "s": 27.48,
+   "e": 32.23
+  }
+ ],
+ "captions": [
+  {
+   "t": "Why does every screen ask for a tip now? Even when you just grabbed a bottle of water?",
+   "s": 0.05,
+   "e": 3.78
+  },
+  {
+   "t": "You're not imagining it. In a Pew survey, seventy-two percent of Americans said tipping is expected in more places than five years ago.",
+   "s": 3.98,
+   "e": 11.0
+  },
+  {
+   "t": "Only five percent said fewer places.",
+   "s": 11.2,
+   "e": 13.18
+  },
+  {
+   "t": "And those screens are designed to push you. The first option starts high, so fifteen percent suddenly feels cheap. That's anchoring.",
+   "s": 13.38,
+   "e": 20.34
+  },
+  {
+   "t": "Fun fact: at a sit-down restaurant, Pew found most people would tip fifteen percent or less for an average meal. Not twenty.",
+   "s": 20.54,
+   "e": 27.33
+  },
+  {
+   "t": "Do you tip at the self-checkout screen? Tell me in the comments. Follow for more.",
+   "s": 27.53,
+   "e": 31.48
+  }
+ ],
+ "voice": "money/audio/m-2026-11-30-s2-voz.wav",
+ "total": 32.23,
+ "brand": "MONEY DECODED"
+}

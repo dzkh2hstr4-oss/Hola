@@ -1,0 +1,128 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:crypto@0",
+ "lines": [
+  {
+   "t": "Why does movie popcorn cost eight dollars? It's not just greed. It's how theaters survive.",
+   "kind": "hook",
+   "title": "$8 *POPCORN?*",
+   "icon": "🍿",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "$8 *POPCORN?*",
+     "icon": "🍿"
+    },
+    {
+     "kind": "prices",
+     "items": [
+      {
+       "label": "At the store",
+       "price": "≈$1"
+      },
+      {
+       "label": "At the movies",
+       "price": "$7.99"
+      }
+     ],
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "t": "Here's the secret. A big chunk of your ticket goes to the studio. In some deals, upwards of seventy percent.",
+   "kind": "pie",
+   "title": "YOUR *TICKET*",
+   "value": 70,
+   "decimals": 0,
+   "label": "can go to the studio",
+   "source": "Marketplace",
+   "bg": "grid"
+  },
+  {
+   "t": "But the snacks? The theater keeps one hundred percent.",
+   "kind": "compare",
+   "title": "WHO *KEEPS* IT",
+   "items": [
+    {
+     "label": "Ticket · split with studio",
+     "tag": "bad"
+    },
+    {
+     "label": "Snacks · 100% theater",
+     "tag": "good"
+    }
+   ],
+   "bg": "stripes"
+  },
+  {
+   "t": "One estimate: popcorn costs the theater around ninety cents. Sold for seven ninety-nine, that's a markup of almost eight hundred percent.",
+   "kind": "stat",
+   "value": 788,
+   "suffix": "%",
+   "label": "Popcorn markup (estimate)",
+   "title": "THE *MARKUP*",
+   "source": "Prof. Richard McKenzie",
+   "bg": "rays",
+   "beats": [
+    {
+     "kind": "stat",
+     "value": 788,
+     "suffix": "%",
+     "label": "Popcorn markup (estimate)",
+     "title": "THE *MARKUP*",
+     "source": "Prof. Richard McKenzie"
+    },
+    {
+     "kind": "receipt",
+     "title": "ONE BAG",
+     "items": [
+      {
+       "label": "Cost to theater",
+       "price": "≈$0.90"
+      },
+      {
+       "label": "Price to you",
+       "price": "$7.99",
+       "tag": "bad"
+      }
+     ],
+     "total": "Markup ≈ 788%"
+    }
+   ]
+  },
+  {
+   "t": "That's why snacks can be about twenty percent of a theater's revenue… but around forty percent of its profit.",
+   "kind": "bars",
+   "title": "SNACKS ARE *THE BUSINESS*",
+   "items": [
+    {
+     "label": "Share of revenue",
+     "value": 20,
+     "display": "≈20%"
+    },
+    {
+     "label": "Share of profit",
+     "value": 40,
+     "display": "≈40%"
+    }
+   ],
+   "pick": 1,
+   "source": "Stanford GSB",
+   "bg": "blueprint"
+  },
+  {
+   "t": "So you're not paying for popcorn. You're paying for the theater to exist. Follow for more money secrets.",
+   "kind": "outro",
+   "title": "YOU PAY FOR *THE SEAT*",
+   "bg": "neon"
+  }
+ ]
+}
