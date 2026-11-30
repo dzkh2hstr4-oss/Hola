@@ -44,6 +44,11 @@
 | 29-nov-2026 | Ataque a la fiesta / mensaje de Lucía | «Hay tíos por todas partes» | d_mensaje, d_ataque |
 | 29-nov-2026 | La prueba de Raúl (frases dobladas) | ¿Pasan la prueba? | q_profesional, q_prueba, img raul_bautista_* |
 | 29-nov-2026 | Andrés de León (proteger al famoso) | Cuida al famoso | q_trabajo, d_oficina, img andres_de_leon |
+| 30-nov-2026 | La mirilla / puerta de Raymond + «es la poli» | Te miran por la mirilla | d_puerta, q_redada |
+| 30-nov-2026 | La frase final del gameplay («días de gloria») | La frase final | q_gloria |
+| 30-nov-2026 | Después del jet (salida en coche) | ¿Recuerdas al del jet? | d_cochenoche |
+| 30-nov-2026 | 4 imágenes oficiales (hotel, taller, palafito, deportivo playa) | En las que nadie se fijó | img ue_style, ue_wyman, ue_safehouse, beachcar |
+| 30-nov-2026 | Ernesto y sus amigos en la poli | Amigos en la poli | q_ernesto |
 
 ## Vídeos largos
 | Fecha | Tema | Formato |
@@ -55,6 +60,7 @@
 | nov 2026 | 25 cosas que no sabías (Florida real, Florida Man, récords, filtración 2022) | lista / news |
 | 26-nov-2026 | Todos los golpes (tienda, joyería, discoteca, furgón, huida, ranking) | ranking / análisis |
 | 28-nov-2026 | ¿Cuánto cuesta vivir como en GTA 6 en la vida real? (casa, Testarossa, lancha Cigarette, jet, mesa VIP, total $731.000) | cálculo / precios reales |
+| 30-nov-2026 | GTA 6 vs GTA 5: todas las diferencias (ciudad, protas, móvil, mundo vivo, golpes, actividades, gráficos, hype) | comparativa |
 | 24-nov-2026 | La historia de Vice City: 1997 → 2002 (Tommy, Lance) → VCS 2006 → GTA 6, 5 diferencias | documental cronológico |
 
 ## Ideas pendientes (tachar al usar)

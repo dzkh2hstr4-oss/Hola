@@ -7,7 +7,7 @@
   {
    "t": "¿Recuerdas al hombre del jet privado? Esto es lo que pasa justo después.",
    "imgs": [
-    "v:d_cochenoche"
+    "v:d_cochenoche_l"
    ],
    "title": [
     [
@@ -31,7 +31,7 @@
   {
    "t": "Sigue en la pista, de noche, dando órdenes con la mano.",
    "imgs": [
-    "v:d_cochenoche"
+    "v:d_cochenoche_l"
    ],
    "title": [],
    "sfx": [
@@ -46,7 +46,7 @@
   {
    "t": "Jason abre la puerta del coche… y se pone al volante.",
    "imgs": [
-    "v:d_cochenoche"
+    "v:d_cochenoche_l"
    ],
    "title": [],
    "sfx": [
@@ -61,7 +61,7 @@
   {
    "t": "Dentro van todos juntos. Jason conduce, serio, sin decir nada.",
    "imgs": [
-    "v:d_cochenoche"
+    "v:d_cochenoche_l"
    ],
    "title": [],
    "sfx": [
@@ -77,7 +77,7 @@
   {
    "t": "Y el coche sale de la pista hacia las luces de Vice City.",
    "imgs": [
-    "v:d_cochenoche"
+    "v:d_cochenoche_l"
    ],
    "title": [],
    "sfx": [
@@ -92,7 +92,7 @@
   {
    "t": "¿A dónde crees que van? ¡Comenta!",
    "imgs": [
-    "v:d_cochenoche"
+    "v:d_cochenoche_l"
    ],
    "title": [
     [

@@ -2,7 +2,7 @@
  "scenes": [
   {
    "imgs": [
-    "v:d_puerta"
+    "v:d_puerta_l"
    ],
    "title": [
     [
@@ -27,7 +27,7 @@
   },
   {
    "imgs": [
-    "v:d_puerta"
+    "v:d_puerta_l"
    ],
    "title": [],
    "sfx": [
@@ -44,7 +44,7 @@
   },
   {
    "imgs": [
-    "v:d_puerta"
+    "v:d_puerta_l"
    ],
    "title": [],
    "sfx": [
@@ -61,7 +61,7 @@
   },
   {
    "imgs": [
-    "v:d_puerta"
+    "v:d_puerta_l"
    ],
    "title": [],
    "sfx": [
@@ -89,7 +89,7 @@
   },
   {
    "imgs": [
-    "v:d_puerta"
+    "v:d_puerta_l"
    ],
    "title": [],
    "sfx": [
@@ -106,7 +106,7 @@
   },
   {
    "imgs": [
-    "v:d_puerta"
+    "v:d_puerta_l"
    ],
    "title": [
     [
@@ -201,6 +201,7 @@
   "m_tienda1": 4.0,
   "a_motocross": 4.2,
   "q_prueba": 9.8,
+  "d_puerta_l": 20.0,
   "d_huida": 27.0,
   "d_cama": 15.0,
   "a_jetski": 1.83,
@@ -224,6 +225,7 @@
   "q_trabajo": 12.8,
   "m_golpe3": 7.0,
   "q_ladrillos": 3.4,
+  "d_cochenoche_l": 14.0,
   "d_persecucion": 30.0,
   "d_callejera": 8.0,
   "a_gym": 3.3,

@@ -7,7 +7,7 @@
   {
    "t": "Llamas a una puerta en GTA 6… y alguien te mira por la mirilla.",
    "imgs": [
-    "v:d_puerta"
+    "v:d_puerta_l"
    ],
    "title": [
     [
@@ -30,7 +30,7 @@
   {
    "t": "Jason y Lucía buscan a un tal Raymond en un bloque de pisos.",
    "imgs": [
-    "v:d_puerta"
+    "v:d_puerta_l"
    ],
    "title": [],
    "sfx": [
@@ -45,7 +45,7 @@
   {
    "t": "Llaman. Se abre la mirilla. Unos ojos les miran desde dentro… y nadie abre.",
    "imgs": [
-    "v:d_puerta"
+    "v:d_puerta_l"
    ],
    "title": [],
    "sfx": [
@@ -60,7 +60,7 @@
   {
    "t": "Jason espera. Silencio. La tensión se corta con un cuchillo.",
    "imgs": [
-    "v:d_puerta"
+    "v:d_puerta_l"
    ],
    "title": [],
    "sfx": [
@@ -88,7 +88,7 @@
   {
    "t": "Y en ese momento, el piso entero se vuelve loco.",
    "imgs": [
-    "v:d_puerta"
+    "v:d_puerta_l"
    ],
    "title": [],
    "sfx": [
@@ -103,7 +103,7 @@
   {
    "t": "¿Tú habrías tirado la puerta abajo? ¡Comenta!",
    "imgs": [
-    "v:d_puerta"
+    "v:d_puerta_l"
    ],
    "title": [
     [
