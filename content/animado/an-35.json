@@ -9,7 +9,7 @@
   "musica": "entrada/musica/Carefree.mp3",
   "musicaDesde": 0,
   "publicar": "2026-11-30T00:00",
-  "status": "creado",
+  "status": "no_publicado",
   "escenas": [
     {
       "tipo": "meme",
