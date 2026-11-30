@@ -1,0 +1,267 @@
+1
+00:00:00,050 --> 00:00:05,890
+Right now, money is leaving your account for something you forgot you even signed up for. Maybe more than one thing.
+
+2
+00:00:06,090 --> 00:00:11,580
+And that's not an accident. Subscriptions are designed to be easy to start… and painful to stop.
+
+3
+00:00:11,780 --> 00:00:20,210
+Today I'll show you the tricks companies use, the giant company that paid two and a half billion dollars over it, and the exact playbook to get your money back.
+
+4
+00:00:20,410 --> 00:00:25,260
+And stay until the end, because trick number five is the one almost everyone falls for.
+
+5
+00:00:25,760 --> 00:00:27,650
+Part one. The forgetting machine.
+
+6
+00:00:28,150 --> 00:00:32,990
+Here's a simple test. How much do you spend on subscriptions every month? Take a guess.
+
+7
+00:00:33,190 --> 00:00:42,960
+In a survey by C plus R Research, people were asked exactly that, and given just ten seconds to answer. On average, they guessed about eighty-six dollars a month.
+
+8
+00:00:43,160 --> 00:00:49,200
+Then they added up every subscription, one by one. The real number? Two hundred and nineteen dollars.
+
+9
+00:00:49,400 --> 00:00:54,710
+That's a gap of one hundred and thirty-three dollars a month. Money people didn't even know they were spending.
+
+10
+00:00:54,910 --> 00:00:59,730
+Over a year, that's almost sixteen hundred dollars. Gone. Quietly.
+
+11
+00:00:59,930 --> 00:01:06,250
+Imagine finding that money in an old jacket every single month. That's what cancelling the right subscriptions feels like.
+
+12
+00:01:06,450 --> 00:01:13,390
+Why does this happen? The same survey found that seventy-four percent of people said it's easy to forget about recurring charges.
+
+13
+00:01:13,590 --> 00:01:19,870
+And seventy-two percent put all their subscriptions on autopay. So you never see the bill. You never feel the payment.
+
+14
+00:01:20,070 --> 00:01:28,240
+Psychologists call it the pain of paying. When you hand over cash, it hurts a little. When a card is charged in the background, it doesn't hurt at all.
+
+15
+00:01:28,440 --> 00:01:32,580
+And companies know it. That's trick number one: make the payment invisible.
+
+16
+00:01:32,780 --> 00:01:40,410
+Think about it. When was the last time you looked at what you pay every month, line by line? For most people, the honest answer is never.
+
+17
+00:01:40,910 --> 00:01:42,770
+Part two. The free trial.
+
+18
+00:01:43,270 --> 00:01:49,200
+Free trials sound generous. Try it for free, cancel anytime. But look at what you give them first.
+
+19
+00:01:49,400 --> 00:01:54,140
+Your card number. Because the real business isn't the trial. It's the day it ends.
+
+20
+00:01:54,340 --> 00:02:03,570
+And here's the part nobody tells you. Many trials ask for your card even when the service could easily work without it. Why? Because the card is the whole point.
+
+21
+00:02:03,770 --> 00:02:10,880
+That's trick number two: the trial converts automatically, and you have to remember to stop it. Most companies are betting that you won't.
+
+22
+00:02:11,080 --> 00:02:18,100
+Trick number three is quieter. Price creep. A dollar here, two dollars there. Never big enough to make you cancel.
+
+23
+00:02:18,300 --> 00:02:27,660
+Each step feels tiny. But after a few years, you're paying fifty percent more for the same thing. This is just an example, but you've probably seen it on your own statement.
+
+24
+00:02:27,860 --> 00:02:35,980
+And trick number four: the annual plan. Pay for twelve months now and save a bit. Sounds smart, until you stop using it in month three.
+
+25
+00:02:36,480 --> 00:02:41,850
+Before we get to the worst trick, let's talk about the most famous subscription of all. The gym.
+
+26
+00:02:42,350 --> 00:02:51,260
+In a famous study published in two thousand six, economists Stefano DellaVigna and Ulrike Malmendier tracked thousands of members at three U.S. health clubs.
+
+27
+00:02:51,460 --> 00:02:57,950
+People on monthly contracts paid over seventy dollars a month. And on average, they went about four times a month.
+
+28
+00:02:58,150 --> 00:03:05,150
+That works out to more than seventeen dollars per visit. When a ten-visit pass at the same gyms cost just ten dollars a visit.
+
+29
+00:03:05,350 --> 00:03:14,580
+The researchers estimated a typical monthly member gave up around six hundred dollars over their membership. Paying for the person they planned to be, not the person they were.
+
+30
+00:03:14,780 --> 00:03:20,870
+That's the secret of many subscriptions. You don't pay for what you use. You pay for what you think you'll use.
+
+31
+00:03:21,070 --> 00:03:31,870
+And the same idea works for apps, streaming, meal kits, magazines, cloud storage… Every time, the company is betting on the gap between who you are and who you hope to be.
+
+32
+00:03:32,370 --> 00:03:34,370
+Part three. The roach motel.
+
+33
+00:03:34,870 --> 00:03:41,100
+Designers have a name for this trick. A roach motel. Easy to get in. Almost impossible to get out.
+
+34
+00:03:41,300 --> 00:03:49,860
+This is trick number five, the one almost everyone falls for. Signing up takes one click. But cancelling? Page after page after page.
+
+35
+00:03:50,060 --> 00:03:58,830
+Every page is a new chance for you to give up. A special offer. A guilt trip. A button that says, no, I want to keep my benefits.
+
+36
+00:03:59,030 --> 00:04:06,320
+Some companies even make you call during business hours, or cancel in person. All to add friction. Because friction keeps you paying.
+
+37
+00:04:06,520 --> 00:04:14,980
+Some services hide the cancel button deep in the settings. Account, then membership, then manage, then more options… you get the idea.
+
+38
+00:04:15,180 --> 00:04:21,700
+And one company took this so far… it ended up paying the biggest civil penalty in the history of the Federal Trade Commission.
+
+39
+00:04:22,200 --> 00:04:25,430
+Part four. The two and a half billion dollar case.
+
+40
+00:04:25,930 --> 00:04:35,120
+In twenty twenty-three, the FTC sued Amazon over Prime. The claim: people were signed up without clear consent, and cancelling was made deliberately hard.
+
+41
+00:04:35,320 --> 00:04:39,360
+So what did the case actually say? Here's the part that surprised me most.
+
+42
+00:04:39,560 --> 00:04:46,060
+According to reporting on the case, Amazon's own internal name for its cancellation process was… Iliad.
+
+43
+00:04:46,260 --> 00:04:53,760
+Like the ancient Greek poem about the very long siege of Troy. The flow made customers confirm they wanted to leave on page after page.
+
+44
+00:04:53,960 --> 00:05:02,240
+In September twenty twenty-five, in the middle of the trial, Amazon agreed to settle for two and a half billion dollars. Without admitting wrongdoing.
+
+45
+00:05:02,440 --> 00:05:09,990
+One billion was a civil penalty, the largest in FTC history. And one point five billion went back to customers as refunds.
+
+46
+00:05:10,190 --> 00:05:18,540
+Reports said eligible customers could get up to fifty-one dollars back each. Not a fortune. But proof that these tricks cost real people real money.
+
+47
+00:05:18,740 --> 00:05:27,190
+Think about the size of that. One case, one company, two and a half billion dollars. That's how much money is hiding inside subscriptions.
+
+48
+00:05:27,390 --> 00:05:33,260
+The settlement also says cancelling must not be difficult, costly, confusing or time consuming.
+
+49
+00:05:33,460 --> 00:05:38,810
+In other words, leaving should be as simple as joining. Which tells you a lot about how it worked before.
+
+50
+00:05:39,010 --> 00:05:49,940
+And Amazon isn't alone. In twenty twenty-four, the U.S. government also sued Adobe over early termination fees on its subscription plans that, it said, weren't clearly disclosed.
+
+51
+00:05:50,440 --> 00:05:52,880
+Part five. So isn't this illegal now?
+
+52
+00:05:53,380 --> 00:06:00,670
+Here's the twist. In twenty twenty-four, the FTC created a click-to-cancel rule. Cancelling had to be as easy as signing up.
+
+53
+00:06:00,870 --> 00:06:07,630
+But in July twenty twenty-five, just days before it was supposed to start, a federal appeals court threw it out over how it was made.
+
+54
+00:06:07,830 --> 00:06:15,930
+So there's no single national click-to-cancel rule today. But more than half of U.S. states have their own automatic renewal laws, and some are just as strict.
+
+55
+00:06:16,130 --> 00:06:22,650
+And even where there are laws, companies keep testing the limits. Knowing the tricks is the only way to be truly safe.
+
+56
+00:06:22,850 --> 00:06:25,180
+Which means your best protection… is still you.
+
+57
+00:06:25,680 --> 00:06:28,400
+Part six. The playbook to get your money back.
+
+58
+00:06:28,900 --> 00:06:35,190
+Step one. Open your bank and card statements from the last three months. Highlight every charge that repeats.
+
+59
+00:06:35,390 --> 00:06:45,740
+Step two. For every one, ask a simple question. Did I use this in the last month? If not, cancel it today. And be honest. I might use it someday doesn't count.
+
+60
+00:06:45,940 --> 00:06:52,770
+Step three. When you start a free trial, set a phone reminder for the day before it ends. Right away. Not later.
+
+61
+00:06:52,970 --> 00:07:00,320
+Step four. Rotate your streaming. Keep one service at a time, watch what you want, cancel, and switch to the next one.
+
+62
+00:07:00,520 --> 00:07:10,050
+Bonus step. Some banks and apps let you create a virtual card for a single subscription. If you ever want out, just freeze the card. No maze, no guilt trip.
+
+63
+00:07:10,250 --> 00:07:18,340
+Step five. When you try to cancel and they offer a discount… that's proof the price was never fixed. You can take the deal, or walk away.
+
+64
+00:07:18,540 --> 00:07:32,300
+Do this once, and the result can be big. Remember that one hundred and thirty-three dollar gap? Invested instead, at seven percent a year, for ten years, that's about twenty-two thousand dollars. Just an example, but real math.
+
+65
+00:07:32,500 --> 00:07:43,090
+Let's recap the five tricks. Invisible payments. Free trials that convert. Price creep. Annual plans. And the cancellation maze. Now you know all of them.
+
+66
+00:07:43,290 --> 00:07:50,490
+Subscriptions aren't evil. Some are worth every cent. The problem is the ones you forgot. So go check your statement today.
+
+67
+00:07:50,690 --> 00:07:59,310
+How many subscriptions did you find that you forgot about? Tell me in the comments. And subscribe… the only subscription that's free and easy to cancel.

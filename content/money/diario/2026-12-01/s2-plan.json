@@ -1,0 +1,95 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:investigations@0",
+ "lines": [
+  {
+   "t": "Does checking your own credit score lower it? A lot of people think so. It's a myth.",
+   "kind": "hook",
+   "title": "CHECKING *HURTS?*",
+   "icon": "📉",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "CHECKING *HURTS?*",
+     "icon": "📉"
+    },
+    {
+     "kind": "meter",
+     "title": "YOUR *SCORE*",
+     "value": 70,
+     "label": "CREDIT SCORE"
+    }
+   ]
+  },
+  {
+   "t": "When you check your own score, it's called a soft inquiry. According to the CFPB, it does not affect your credit score.",
+   "kind": "compare",
+   "title": "SOFT *INQUIRY*",
+   "items": [
+    {
+     "label": "You check your own score",
+     "tag": "good"
+    },
+    {
+     "label": "Score impact: none",
+     "tag": "good"
+    }
+   ],
+   "source": "Consumer Financial Protection Bureau",
+   "bg": "grid"
+  },
+  {
+   "t": "The ones that can lower it a little are hard inquiries. That's when a lender checks your credit because you applied for a loan or a card.",
+   "kind": "list",
+   "title": "HARD *INQUIRIES*",
+   "items": [
+    {
+     "label": "New credit card application"
+    },
+    {
+     "label": "Car loan"
+    },
+    {
+     "label": "Mortgage"
+    }
+   ],
+   "bg": "stripes"
+  },
+  {
+   "t": "So checking your own score is free of damage. And it's smart: it's how you catch errors and fraud early.",
+   "kind": "phone",
+   "title": "CHECK IT *OFTEN*",
+   "items": [
+    {
+     "label": "New account opened in your name?",
+     "tag": "🚨"
+    },
+    {
+     "label": "Dispute it now",
+     "tag": "🛡️"
+    }
+   ],
+   "bg": "blueprint"
+  },
+  {
+   "t": "In the U.S., you can get your credit reports for free from each of the three big bureaus at Annual Credit Report dot com.",
+   "kind": "big",
+   "title": "FREE *REPORTS*",
+   "icon": "📄",
+   "bg": "dots"
+  },
+  {
+   "t": "Did you believe this myth? Tell me in the comments. Follow for more.",
+   "kind": "outro",
+   "title": "MYTH *BUSTED*",
+   "bg": "neon"
+  }
+ ]
+}

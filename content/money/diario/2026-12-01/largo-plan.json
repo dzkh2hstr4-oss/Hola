@@ -1,0 +1,1230 @@
+{
+ "vertical": false,
+ "voice": "en-US-AndrewNeural",
+ "rate": "-4%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "lines": [
+  {
+   "t": "Right now, money is leaving your account for something you forgot you even signed up for. Maybe more than one thing.",
+   "kind": "hook",
+   "title": "YOU'RE *STILL PAYING*",
+   "icon": "💸",
+   "bg": "neon",
+   "mus": "track:the_descent@4",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "YOU'RE *STILL PAYING*",
+     "icon": "💸"
+    },
+    {
+     "kind": "phone",
+     "title": "AUTO-RENEWED",
+     "items": [
+      {
+       "label": "Your subscription has renewed",
+       "tag": "🔁"
+      },
+      {
+       "label": "$14.99 charged to your card",
+       "tag": "💳"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "And that's not an accident. Subscriptions are designed to be easy to start… and painful to stop.",
+   "kind": "big",
+   "title": "EASY IN. *HARD OUT.*",
+   "icon": "🪤",
+   "beats": [
+    {
+     "kind": "big",
+     "title": "EASY IN. *HARD OUT.*",
+     "icon": "🪤"
+    },
+    {
+     "kind": "compare",
+     "title": "THE DESIGN",
+     "items": [
+      {
+       "label": "Sign up · 1 click",
+       "tag": "good"
+      },
+      {
+       "label": "Cancel · many pages",
+       "tag": "bad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Today I'll show you the tricks companies use, the giant company that paid two and a half billion dollars over it, and the exact playbook to get your money back.",
+   "kind": "list",
+   "title": "IN THIS VIDEO",
+   "items": [
+    {
+     "label": "The forgetting machine"
+    },
+    {
+     "label": "The roach motel"
+    },
+    {
+     "label": "The $2.5 billion case"
+    },
+    {
+     "label": "Your escape plan"
+    }
+   ]
+  },
+  {
+   "t": "And stay until the end, because trick number five is the one almost everyone falls for.",
+   "kind": "big",
+   "title": "WAIT FOR *TRICK #5*",
+   "icon": "⚠️",
+   "beats": [
+    {
+     "kind": "meter",
+     "title": "MOST PEOPLE *FALL FOR IT*",
+     "value": 85,
+     "label": "TRICK #5"
+    },
+    {
+     "kind": "big",
+     "title": "WAIT FOR *TRICK #5*",
+     "icon": "⚠️"
+    }
+   ]
+  },
+  {
+   "t": "Part one. The forgetting machine.",
+   "kind": "chapter",
+   "label": "PART 1",
+   "title": "THE FORGETTING *MACHINE*",
+   "bg": "grid",
+   "mus": "track:investigations@0",
+   "track": "PART 1 · FORGETTING"
+  },
+  {
+   "t": "Here's a simple test. How much do you spend on subscriptions every month? Take a guess.",
+   "kind": "timer",
+   "title": "TAKE A *GUESS*",
+   "label": "10 SECONDS",
+   "track": "PART 1 · FORGETTING"
+  },
+  {
+   "t": "In a survey by C plus R Research, people were asked exactly that, and given just ten seconds to answer. On average, they guessed about eighty-six dollars a month.",
+   "kind": "stat",
+   "value": 86,
+   "prefix": "$",
+   "label": "What people guessed · per month",
+   "title": "THE *GUESS*",
+   "source": "C+R Research, 2022",
+   "track": "PART 1 · FORGETTING",
+   "beats": [
+    {
+     "kind": "stat",
+     "value": 86,
+     "prefix": "$",
+     "label": "What people guessed · per month",
+     "title": "THE *GUESS*",
+     "source": "C+R Research, 2022"
+    },
+    {
+     "kind": "people",
+     "title": "1,000 *PEOPLE* ASKED",
+     "value": 100,
+     "points": [
+      100
+     ],
+     "icon": "🧑"
+    }
+   ]
+  },
+  {
+   "t": "Then they added up every subscription, one by one. The real number? Two hundred and nineteen dollars.",
+   "kind": "stat",
+   "value": 219,
+   "prefix": "$",
+   "label": "What they actually paid · per month",
+   "title": "THE *REALITY*",
+   "source": "C+R Research, 2022",
+   "track": "PART 1 · FORGETTING",
+   "beats": [
+    {
+     "kind": "stat",
+     "value": 219,
+     "prefix": "$",
+     "label": "What they actually paid · per month",
+     "title": "THE *REALITY*",
+     "source": "C+R Research, 2022"
+    },
+    {
+     "kind": "bars",
+     "title": "GUESS VS *REALITY*",
+     "items": [
+      {
+       "label": "Guessed",
+       "value": 86,
+       "display": "$86"
+      },
+      {
+       "label": "Actually paid",
+       "value": 219,
+       "display": "$219"
+      }
+     ],
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "t": "That's a gap of one hundred and thirty-three dollars a month. Money people didn't even know they were spending.",
+   "kind": "receipt",
+   "title": "THE *GAP*",
+   "items": [
+    {
+     "label": "Actual",
+     "price": "$219"
+    },
+    {
+     "label": "Guess",
+     "price": "−$86"
+    },
+    {
+     "label": "Invisible spending",
+     "price": "$133",
+     "tag": "bad"
+    }
+   ],
+   "total": "$133 / month",
+   "track": "PART 1 · FORGETTING"
+  },
+  {
+   "t": "Over a year, that's almost sixteen hundred dollars. Gone. Quietly.",
+   "kind": "stack",
+   "title": "EVERY *YEAR*",
+   "value": 1596,
+   "prefix": "$",
+   "decimals": 0,
+   "label": "$133 × 12",
+   "track": "PART 1 · FORGETTING"
+  },
+  {
+   "t": "Imagine finding that money in an old jacket every single month. That's what cancelling the right subscriptions feels like.",
+   "kind": "stack",
+   "title": "FOUND *MONEY*",
+   "value": 133,
+   "prefix": "$",
+   "decimals": 0,
+   "label": "Every month",
+   "track": "PART 1 · FORGETTING"
+  },
+  {
+   "t": "Why does this happen? The same survey found that seventy-four percent of people said it's easy to forget about recurring charges.",
+   "kind": "pie",
+   "title": "EASY TO *FORGET*",
+   "value": 74,
+   "decimals": 0,
+   "label": "say recurring charges are easy to forget",
+   "source": "C+R Research, 2022",
+   "track": "PART 1 · FORGETTING"
+  },
+  {
+   "t": "And seventy-two percent put all their subscriptions on autopay. So you never see the bill. You never feel the payment.",
+   "kind": "people",
+   "title": "ON *AUTOPAY*",
+   "value": 72,
+   "points": [
+    72
+   ],
+   "icon": "🔁",
+   "source": "C+R Research, 2022",
+   "track": "PART 1 · FORGETTING",
+   "beats": [
+    {
+     "kind": "people",
+     "title": "ON *AUTOPAY*",
+     "value": 72,
+     "points": [
+      72
+     ],
+     "icon": "🔁"
+    },
+    {
+     "kind": "big",
+     "title": "NO BILL. *NO PAIN.*",
+     "icon": "🙈"
+    }
+   ]
+  },
+  {
+   "t": "Psychologists call it the pain of paying. When you hand over cash, it hurts a little. When a card is charged in the background, it doesn't hurt at all.",
+   "kind": "compare",
+   "title": "THE PAIN OF *PAYING*",
+   "items": [
+    {
+     "label": "Cash in your hand · it hurts",
+     "tag": "good"
+    },
+    {
+     "label": "Silent auto-charge · no pain",
+     "tag": "bad"
+    }
+   ],
+   "track": "PART 1 · FORGETTING"
+  },
+  {
+   "t": "And companies know it. That's trick number one: make the payment invisible.",
+   "kind": "big",
+   "title": "TRICK #1: *INVISIBLE*",
+   "icon": "👻",
+   "track": "PART 1 · FORGETTING",
+   "beats": [
+    {
+     "kind": "big",
+     "title": "TRICK #1: *INVISIBLE*",
+     "icon": "👻"
+    },
+    {
+     "kind": "slot",
+     "title": "TRICK *#1*",
+     "symbols": [
+      "👻",
+      "👻",
+      "👻"
+     ],
+     "label": "MAKE IT INVISIBLE"
+    }
+   ]
+  },
+  {
+   "t": "Think about it. When was the last time you looked at what you pay every month, line by line? For most people, the honest answer is never.",
+   "kind": "big",
+   "title": "WHEN DID YOU *LAST CHECK?*",
+   "icon": "🧐",
+   "track": "PART 1 · FORGETTING"
+  },
+  {
+   "t": "Part two. The free trial.",
+   "kind": "chapter",
+   "label": "PART 2",
+   "title": "THE FREE *TRIAL*",
+   "bg": "stripes",
+   "mus": "track:darkest_child@0",
+   "track": "PART 2 · FREE TRIAL"
+  },
+  {
+   "t": "Free trials sound generous. Try it for free, cancel anytime. But look at what you give them first.",
+   "kind": "phone",
+   "title": "START FREE TRIAL",
+   "items": [
+    {
+     "label": "7 days free!",
+     "tag": "🎁"
+    },
+    {
+     "label": "Enter your card details",
+     "tag": "💳"
+    }
+   ],
+   "track": "PART 2 · FREE TRIAL"
+  },
+  {
+   "t": "Your card number. Because the real business isn't the trial. It's the day it ends.",
+   "kind": "timeline",
+   "title": "THE *REAL* PLAN",
+   "items": [
+    {
+     "label": "Day 1",
+     "display": "free"
+    },
+    {
+     "label": "Day 7",
+     "display": "forgot"
+    },
+    {
+     "label": "Day 8",
+     "display": "charged"
+    },
+    {
+     "label": "Month 6",
+     "display": "still paying"
+    }
+   ],
+   "track": "PART 2 · FREE TRIAL"
+  },
+  {
+   "t": "And here's the part nobody tells you. Many trials ask for your card even when the service could easily work without it. Why? Because the card is the whole point.",
+   "kind": "big",
+   "title": "THE CARD IS *THE POINT*",
+   "icon": "💳",
+   "track": "PART 2 · FREE TRIAL"
+  },
+  {
+   "t": "That's trick number two: the trial converts automatically, and you have to remember to stop it. Most companies are betting that you won't.",
+   "kind": "big",
+   "title": "TRICK #2: *AUTO-CONVERT*",
+   "icon": "⏰",
+   "track": "PART 2 · FREE TRIAL",
+   "beats": [
+    {
+     "kind": "big",
+     "title": "TRICK #2: *AUTO-CONVERT*",
+     "icon": "⏰"
+    },
+    {
+     "kind": "wheel",
+     "title": "THEY BET *YOU FORGET*",
+     "label": "$"
+    }
+   ]
+  },
+  {
+   "t": "Trick number three is quieter. Price creep. A dollar here, two dollars there. Never big enough to make you cancel.",
+   "kind": "line",
+   "title": "PRICE *CREEP*",
+   "points": [
+    9.99,
+    10.99,
+    12.99,
+    13.99,
+    15.49
+   ],
+   "prefix": "$",
+   "decimals": 2,
+   "items": [
+    {
+     "label": "Year 1"
+    },
+    {
+     "label": "2"
+    },
+    {
+     "label": "3"
+    },
+    {
+     "label": "4"
+    },
+    {
+     "label": "5"
+    }
+   ],
+   "label": "Example only · a typical monthly plan",
+   "track": "PART 2 · FREE TRIAL"
+  },
+  {
+   "t": "Each step feels tiny. But after a few years, you're paying fifty percent more for the same thing. This is just an example, but you've probably seen it on your own statement.",
+   "kind": "bars",
+   "title": "SAME SERVICE, *MORE MONEY*",
+   "items": [
+    {
+     "label": "Year 1",
+     "value": 9.99,
+     "display": "$9.99"
+    },
+    {
+     "label": "Year 5",
+     "value": 15.49,
+     "display": "$15.49"
+    }
+   ],
+   "pick": 1,
+   "track": "PART 2 · FREE TRIAL"
+  },
+  {
+   "t": "And trick number four: the annual plan. Pay for twelve months now and save a bit. Sounds smart, until you stop using it in month three.",
+   "kind": "receipt",
+   "title": "TRICK #4: *ANNUAL PLAN*",
+   "items": [
+    {
+     "label": "Paid upfront",
+     "price": "12 months"
+    },
+    {
+     "label": "Actually used",
+     "price": "3 months",
+     "tag": "bad"
+    }
+   ],
+   "total": "9 months wasted (example)",
+   "track": "PART 2 · FREE TRIAL"
+  },
+  {
+   "t": "Before we get to the worst trick, let's talk about the most famous subscription of all. The gym.",
+   "kind": "chapter",
+   "label": "BONUS",
+   "title": "THE *GYM* TRICK",
+   "bg": "waves",
+   "track": "BONUS · THE GYM"
+  },
+  {
+   "t": "In a famous study published in two thousand six, economists Stefano DellaVigna and Ulrike Malmendier tracked thousands of members at three U.S. health clubs.",
+   "kind": "big",
+   "title": "THE GYM *STUDY*",
+   "icon": "🏋️",
+   "source": "DellaVigna & Malmendier, American Economic Review, 2006",
+   "track": "BONUS · THE GYM",
+   "beats": [
+    {
+     "kind": "big",
+     "title": "THE GYM *STUDY*",
+     "icon": "🏋️"
+    },
+    {
+     "kind": "people",
+     "title": "THOUSANDS OF *MEMBERS*",
+     "value": 100,
+     "points": [
+      100
+     ],
+     "icon": "🏃"
+    }
+   ]
+  },
+  {
+   "t": "People on monthly contracts paid over seventy dollars a month. And on average, they went about four times a month.",
+   "kind": "stat",
+   "value": 4.3,
+   "decimals": 1,
+   "label": "Average visits per month",
+   "title": "VISITS A *MONTH*",
+   "source": "AER, 2006",
+   "track": "BONUS · THE GYM"
+  },
+  {
+   "t": "That works out to more than seventeen dollars per visit. When a ten-visit pass at the same gyms cost just ten dollars a visit.",
+   "kind": "prices",
+   "items": [
+    {
+     "label": "Monthly plan · per visit",
+     "price": "$17+"
+    },
+    {
+     "label": "10-visit pass · per visit",
+     "price": "$10"
+    }
+   ],
+   "pick": 1,
+   "source": "AER, 2006",
+   "track": "BONUS · THE GYM",
+   "beats": [
+    {
+     "kind": "prices",
+     "items": [
+      {
+       "label": "Monthly plan · per visit",
+       "price": "$17+"
+      },
+      {
+       "label": "10-visit pass · per visit",
+       "price": "$10"
+      }
+     ],
+     "pick": 1
+    },
+    {
+     "kind": "bars",
+     "title": "COST PER *VISIT*",
+     "items": [
+      {
+       "label": "Monthly plan",
+       "value": 17,
+       "display": "$17+"
+      },
+      {
+       "label": "Pay per visit",
+       "value": 10,
+       "display": "$10"
+      }
+     ],
+     "pick": 0
+    }
+   ]
+  },
+  {
+   "t": "The researchers estimated a typical monthly member gave up around six hundred dollars over their membership. Paying for the person they planned to be, not the person they were.",
+   "kind": "jar",
+   "title": "PAYING NOT *TO GO*",
+   "value": 600,
+   "points": [
+    600
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "source": "AER, 2006",
+   "track": "BONUS · THE GYM"
+  },
+  {
+   "t": "That's the secret of many subscriptions. You don't pay for what you use. You pay for what you think you'll use.",
+   "kind": "big",
+   "title": "YOU PAY FOR *GOOD INTENTIONS*",
+   "icon": "💭",
+   "track": "BONUS · THE GYM"
+  },
+  {
+   "t": "And the same idea works for apps, streaming, meal kits, magazines, cloud storage… Every time, the company is betting on the gap between who you are and who you hope to be.",
+   "kind": "list",
+   "title": "SAME *IDEA* EVERYWHERE",
+   "items": [
+    {
+     "label": "Apps"
+    },
+    {
+     "label": "Streaming"
+    },
+    {
+     "label": "Meal kits"
+    },
+    {
+     "label": "Cloud storage"
+    }
+   ],
+   "track": "BONUS · THE GYM"
+  },
+  {
+   "t": "Part three. The roach motel.",
+   "kind": "chapter",
+   "label": "PART 3",
+   "title": "THE ROACH *MOTEL*",
+   "bg": "neon",
+   "mus": "track:echoes_of_time@20",
+   "track": "PART 3 · ROACH MOTEL"
+  },
+  {
+   "t": "Designers have a name for this trick. A roach motel. Easy to get in. Almost impossible to get out.",
+   "kind": "big",
+   "title": "EASY IN, *NO WAY OUT*",
+   "icon": "🪳",
+   "track": "PART 3 · ROACH MOTEL",
+   "beats": [
+    {
+     "kind": "big",
+     "title": "EASY IN, *NO WAY OUT*",
+     "icon": "🪳"
+    },
+    {
+     "kind": "compare",
+     "title": "ROACH *MOTEL*",
+     "items": [
+      {
+       "label": "Join · one button",
+       "tag": "good"
+      },
+      {
+       "label": "Leave · a maze",
+       "tag": "bad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "This is trick number five, the one almost everyone falls for. Signing up takes one click. But cancelling? Page after page after page.",
+   "kind": "timeline",
+   "title": "TRICK #5: *THE MAZE*",
+   "items": [
+    {
+     "label": "Cancel?",
+     "display": "page 1"
+    },
+    {
+     "label": "Are you sure?",
+     "display": "page 2"
+    },
+    {
+     "label": "Special offer!",
+     "display": "page 3"
+    },
+    {
+     "label": "Last chance…",
+     "display": "page 4"
+    }
+   ],
+   "track": "PART 3 · ROACH MOTEL"
+  },
+  {
+   "t": "Every page is a new chance for you to give up. A special offer. A guilt trip. A button that says, no, I want to keep my benefits.",
+   "kind": "phone",
+   "title": "THE GUILT *TRIP*",
+   "items": [
+    {
+     "label": "Wait! Don't lose your benefits",
+     "tag": "😢"
+    },
+    {
+     "label": "Get 50% off instead",
+     "tag": "🎁"
+    },
+    {
+     "label": "No thanks, I like paying more",
+     "tag": "🙃"
+    }
+   ],
+   "track": "PART 3 · ROACH MOTEL"
+  },
+  {
+   "t": "Some companies even make you call during business hours, or cancel in person. All to add friction. Because friction keeps you paying.",
+   "kind": "meter",
+   "title": "FRICTION = *PROFIT*",
+   "value": 80,
+   "label": "HOW HARD TO LEAVE",
+   "track": "PART 3 · ROACH MOTEL"
+  },
+  {
+   "t": "Some services hide the cancel button deep in the settings. Account, then membership, then manage, then more options… you get the idea.",
+   "kind": "list",
+   "title": "WHERE'S THE *BUTTON?*",
+   "items": [
+    {
+     "label": "Account"
+    },
+    {
+     "label": "Membership"
+    },
+    {
+     "label": "Manage"
+    },
+    {
+     "label": "More options…"
+    }
+   ],
+   "track": "PART 3 · ROACH MOTEL"
+  },
+  {
+   "t": "And one company took this so far… it ended up paying the biggest civil penalty in the history of the Federal Trade Commission.",
+   "kind": "big",
+   "title": "THE *BIGGEST* PENALTY",
+   "icon": "⚖️",
+   "track": "PART 3 · ROACH MOTEL"
+  },
+  {
+   "t": "Part four. The two and a half billion dollar case.",
+   "kind": "chapter",
+   "label": "PART 4",
+   "title": "THE *$2.5 BILLION* CASE",
+   "bg": "blueprint",
+   "mus": "track:mistake_the_getaway@0",
+   "track": "PART 4 · THE CASE"
+  },
+  {
+   "t": "In twenty twenty-three, the FTC sued Amazon over Prime. The claim: people were signed up without clear consent, and cancelling was made deliberately hard.",
+   "kind": "list",
+   "title": "THE *ACCUSATION*",
+   "items": [
+    {
+     "label": "Enrolled without clear consent"
+    },
+    {
+     "label": "Cancelling made hard on purpose"
+    }
+   ],
+   "source": "FTC v. Amazon",
+   "track": "PART 4 · THE CASE"
+  },
+  {
+   "t": "So what did the case actually say? Here's the part that surprised me most.",
+   "kind": "big",
+   "title": "THE *SURPRISE*",
+   "icon": "😮",
+   "track": "PART 4 · THE CASE"
+  },
+  {
+   "t": "According to reporting on the case, Amazon's own internal name for its cancellation process was… Iliad.",
+   "kind": "big",
+   "title": "CODE NAME: *ILIAD*",
+   "icon": "🏛️",
+   "source": "PBS NewsHour / AP, Sept 2025",
+   "track": "PART 4 · THE CASE",
+   "beats": [
+    {
+     "kind": "big",
+     "title": "CODE NAME: *ILIAD*",
+     "icon": "🏛️"
+    },
+    {
+     "kind": "slot",
+     "title": "ILIAD",
+     "symbols": [
+      "🏛️",
+      "⚔️",
+      "🐴"
+     ],
+     "label": "THE SIEGE OF TROY"
+    }
+   ]
+  },
+  {
+   "t": "Like the ancient Greek poem about the very long siege of Troy. The flow made customers confirm they wanted to leave on page after page.",
+   "kind": "timeline",
+   "title": "THE *ILIAD* FLOW",
+   "items": [
+    {
+     "label": "Page 1",
+     "display": "confirm"
+    },
+    {
+     "label": "Page 2",
+     "display": "confirm"
+    },
+    {
+     "label": "Page 3",
+     "display": "confirm"
+    }
+   ],
+   "track": "PART 4 · THE CASE"
+  },
+  {
+   "t": "In September twenty twenty-five, in the middle of the trial, Amazon agreed to settle for two and a half billion dollars. Without admitting wrongdoing.",
+   "kind": "stat",
+   "value": 2.5,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Amazon settlement · Sept 2025",
+   "title": "THE *SETTLEMENT*",
+   "source": "FTC / PBS NewsHour",
+   "track": "PART 4 · THE CASE",
+   "beats": [
+    {
+     "kind": "stat",
+     "value": 2.5,
+     "decimals": 1,
+     "prefix": "$",
+     "suffix": "B",
+     "label": "Amazon settlement · Sept 2025",
+     "title": "THE *SETTLEMENT*",
+     "source": "FTC / PBS NewsHour"
+    },
+    {
+     "kind": "stack",
+     "title": "$2.5 *BILLION*",
+     "value": 2.5,
+     "decimals": 1,
+     "prefix": "$",
+     "suffix": "B",
+     "label": "Settlement"
+    }
+   ]
+  },
+  {
+   "t": "One billion was a civil penalty, the largest in FTC history. And one point five billion went back to customers as refunds.",
+   "kind": "pie",
+   "title": "WHERE IT *WENT*",
+   "value": 60,
+   "decimals": 0,
+   "label": "$1.5B refunds of $2.5B total",
+   "source": "PBS NewsHour",
+   "track": "PART 4 · THE CASE",
+   "beats": [
+    {
+     "kind": "pie",
+     "title": "REFUNDS",
+     "value": 60,
+     "decimals": 0,
+     "label": "$1.5B of $2.5B → customers"
+    },
+    {
+     "kind": "receipt",
+     "title": "THE *SPLIT*",
+     "items": [
+      {
+       "label": "Civil penalty",
+       "price": "$1.0B"
+      },
+      {
+       "label": "Customer refunds",
+       "price": "$1.5B",
+       "tag": "good"
+      }
+     ],
+     "total": "$2.5B"
+    }
+   ]
+  },
+  {
+   "t": "Reports said eligible customers could get up to fifty-one dollars back each. Not a fortune. But proof that these tricks cost real people real money.",
+   "kind": "stat",
+   "value": 51,
+   "prefix": "$",
+   "label": "Max refund per eligible customer",
+   "title": "YOUR *REFUND*",
+   "source": "NBC News, Sept 2025",
+   "track": "PART 4 · THE CASE"
+  },
+  {
+   "t": "Think about the size of that. One case, one company, two and a half billion dollars. That's how much money is hiding inside subscriptions.",
+   "kind": "wheel",
+   "title": "ONE *CASE*",
+   "label": "$2.5B",
+   "track": "PART 4 · THE CASE"
+  },
+  {
+   "t": "The settlement also says cancelling must not be difficult, costly, confusing or time consuming.",
+   "kind": "list",
+   "title": "THE *NEW RULE*",
+   "items": [
+    {
+     "label": "Not difficult"
+    },
+    {
+     "label": "Not costly"
+    },
+    {
+     "label": "Not confusing"
+    },
+    {
+     "label": "Not time consuming"
+    }
+   ],
+   "track": "PART 4 · THE CASE"
+  },
+  {
+   "t": "In other words, leaving should be as simple as joining. Which tells you a lot about how it worked before.",
+   "kind": "compare",
+   "title": "AS EASY AS *JOINING*",
+   "items": [
+    {
+     "label": "Before · the Iliad",
+     "tag": "bad"
+    },
+    {
+     "label": "Now · simple exit",
+     "tag": "good"
+    }
+   ],
+   "track": "PART 4 · THE CASE"
+  },
+  {
+   "t": "And Amazon isn't alone. In twenty twenty-four, the U.S. government also sued Adobe over early termination fees on its subscription plans that, it said, weren't clearly disclosed.",
+   "kind": "big",
+   "title": "ADOBE *TOO*",
+   "icon": "🎨",
+   "source": "U.S. DOJ, on FTC referral",
+   "track": "PART 4 · THE CASE",
+   "beats": [
+    {
+     "kind": "big",
+     "title": "ADOBE *TOO*",
+     "icon": "🎨"
+    },
+    {
+     "kind": "phone",
+     "title": "SURPRISE *FEE*",
+     "items": [
+      {
+       "label": "Cancel your annual plan?",
+       "tag": "❓"
+      },
+      {
+       "label": "Early termination fee applies",
+       "tag": "💸"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Part five. So isn't this illegal now?",
+   "kind": "chapter",
+   "label": "PART 5",
+   "title": "ISN'T THIS *ILLEGAL?*",
+   "bg": "dots",
+   "mus": "track:five_armies@14",
+   "track": "PART 5 · THE LAW"
+  },
+  {
+   "t": "Here's the twist. In twenty twenty-four, the FTC created a click-to-cancel rule. Cancelling had to be as easy as signing up.",
+   "kind": "big",
+   "title": "CLICK TO *CANCEL*",
+   "icon": "🖱️",
+   "track": "PART 5 · THE LAW",
+   "beats": [
+    {
+     "kind": "big",
+     "title": "CLICK TO *CANCEL*",
+     "icon": "🖱️"
+    },
+    {
+     "kind": "compare",
+     "title": "THE RULE",
+     "items": [
+      {
+       "label": "Sign up: 1 click",
+       "tag": "good"
+      },
+      {
+       "label": "Cancel: 1 click",
+       "tag": "good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "But in July twenty twenty-five, just days before it was supposed to start, a federal appeals court threw it out over how it was made.",
+   "kind": "timeline",
+   "title": "WHAT *HAPPENED*",
+   "items": [
+    {
+     "label": "2024",
+     "display": "rule created"
+    },
+    {
+     "label": "July 8, 2025",
+     "display": "vacated"
+    },
+    {
+     "label": "July 14",
+     "display": "was due to start"
+    }
+   ],
+   "source": "U.S. Court of Appeals, 8th Circuit",
+   "track": "PART 5 · THE LAW"
+  },
+  {
+   "t": "So there's no single national click-to-cancel rule today. But more than half of U.S. states have their own automatic renewal laws, and some are just as strict.",
+   "kind": "big",
+   "title": "MORE THAN *HALF* OF STATES",
+   "icon": "🗺️",
+   "source": "WilmerHale analysis, 2025",
+   "track": "PART 5 · THE LAW"
+  },
+  {
+   "t": "And even where there are laws, companies keep testing the limits. Knowing the tricks is the only way to be truly safe.",
+   "kind": "meter",
+   "title": "KNOW THE *TRICKS*",
+   "value": 95,
+   "label": "YOUR DEFENSE",
+   "track": "PART 5 · THE LAW"
+  },
+  {
+   "t": "Which means your best protection… is still you.",
+   "kind": "big",
+   "title": "YOUR BEST PROTECTION: *YOU*",
+   "icon": "🛡️",
+   "track": "PART 5 · THE LAW"
+  },
+  {
+   "t": "Part six. The playbook to get your money back.",
+   "kind": "chapter",
+   "label": "PART 6",
+   "title": "YOUR *ESCAPE PLAN*",
+   "bg": "rays",
+   "mus": "track:hitman@40",
+   "track": "PART 6 · PLAYBOOK"
+  },
+  {
+   "t": "Step one. Open your bank and card statements from the last three months. Highlight every charge that repeats.",
+   "kind": "receipt",
+   "title": "STEP 1: *AUDIT*",
+   "items": [
+    {
+     "label": "Streaming #1",
+     "price": "$15.49"
+    },
+    {
+     "label": "Cloud storage",
+     "price": "$2.99"
+    },
+    {
+     "label": "App you forgot",
+     "price": "$9.99",
+     "tag": "bad"
+    },
+    {
+     "label": "Gym you never visit",
+     "price": "$40.00",
+     "tag": "bad"
+    }
+   ],
+   "total": "Example statement",
+   "track": "PART 6 · PLAYBOOK"
+  },
+  {
+   "t": "Step two. For every one, ask a simple question. Did I use this in the last month? If not, cancel it today. And be honest. I might use it someday doesn't count.",
+   "kind": "compare",
+   "title": "STEP 2: *THE TEST*",
+   "items": [
+    {
+     "label": "Used it this month · keep",
+     "tag": "good"
+    },
+    {
+     "label": "Didn't use it · cancel",
+     "tag": "bad"
+    }
+   ],
+   "track": "PART 6 · PLAYBOOK"
+  },
+  {
+   "t": "Step three. When you start a free trial, set a phone reminder for the day before it ends. Right away. Not later.",
+   "kind": "phone",
+   "title": "STEP 3: *REMINDER*",
+   "items": [
+    {
+     "label": "Trial ends tomorrow!",
+     "tag": "⏰"
+    },
+    {
+     "label": "Cancel now or get charged",
+     "tag": "💳"
+    }
+   ],
+   "track": "PART 6 · PLAYBOOK"
+  },
+  {
+   "t": "Step four. Rotate your streaming. Keep one service at a time, watch what you want, cancel, and switch to the next one.",
+   "kind": "wheel",
+   "title": "STEP 4: *ROTATE*",
+   "label": "1 AT A TIME",
+   "track": "PART 6 · PLAYBOOK"
+  },
+  {
+   "t": "Bonus step. Some banks and apps let you create a virtual card for a single subscription. If you ever want out, just freeze the card. No maze, no guilt trip.",
+   "kind": "phone",
+   "title": "BONUS: *VIRTUAL CARD*",
+   "items": [
+    {
+     "label": "Card for trial · created",
+     "tag": "💳"
+    },
+    {
+     "label": "Card frozen · no more charges",
+     "tag": "🧊"
+    }
+   ],
+   "track": "PART 6 · PLAYBOOK"
+  },
+  {
+   "t": "Step five. When you try to cancel and they offer a discount… that's proof the price was never fixed. You can take the deal, or walk away.",
+   "kind": "big",
+   "title": "STEP 5: *USE THE OFFER*",
+   "icon": "🤝",
+   "track": "PART 6 · PLAYBOOK",
+   "beats": [
+    {
+     "kind": "big",
+     "title": "STEP 5: *USE THE OFFER*",
+     "icon": "🤝"
+    },
+    {
+     "kind": "prices",
+     "items": [
+      {
+       "label": "Normal price",
+       "price": "$15.99"
+      },
+      {
+       "label": "\"Please stay\" price",
+       "price": "$7.99"
+      }
+     ],
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "t": "Do this once, and the result can be big. Remember that one hundred and thirty-three dollar gap? Invested instead, at seven percent a year, for ten years, that's about twenty-two thousand dollars. Just an example, but real math.",
+   "kind": "jar",
+   "title": "IF YOU *INVESTED IT*",
+   "value": 22000,
+   "points": [
+    22000
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "track": "PART 6 · PLAYBOOK",
+   "beats": [
+    {
+     "kind": "jar",
+     "title": "IF YOU *INVESTED IT*",
+     "value": 22000,
+     "points": [
+      22000
+     ],
+     "decimals": 0,
+     "prefix": "$"
+    },
+    {
+     "kind": "line",
+     "title": "$133 / MONTH *AT 7%*",
+     "points": [
+      0,
+      1.6,
+      5.1,
+      9.2,
+      13.8,
+      22.1
+     ],
+     "prefix": "$",
+     "suffix": "K",
+     "decimals": 1,
+     "items": [
+      {
+       "label": "0"
+      },
+      {
+       "label": "1y"
+      },
+      {
+       "label": "3y"
+      },
+      {
+       "label": "5y"
+      },
+      {
+       "label": "7y"
+      },
+      {
+       "label": "10y"
+      }
+     ],
+     "label": "Example · not a promise"
+    }
+   ]
+  },
+  {
+   "t": "Let's recap the five tricks. Invisible payments. Free trials that convert. Price creep. Annual plans. And the cancellation maze. Now you know all of them.",
+   "kind": "list",
+   "title": "THE *5 TRICKS*",
+   "items": [
+    {
+     "label": "1 · Invisible payments"
+    },
+    {
+     "label": "2 · Auto-converting trials"
+    },
+    {
+     "label": "3 · Price creep"
+    },
+    {
+     "label": "4 · Annual plans"
+    },
+    {
+     "label": "5 · The cancellation maze"
+    }
+   ],
+   "bg": "stripes"
+  },
+  {
+   "t": "Subscriptions aren't evil. Some are worth every cent. The problem is the ones you forgot. So go check your statement today.",
+   "kind": "big",
+   "title": "CHECK YOUR *STATEMENT*",
+   "icon": "🔍",
+   "bg": "grid"
+  },
+  {
+   "t": "How many subscriptions did you find that you forgot about? Tell me in the comments. And subscribe… the only subscription that's free and easy to cancel.",
+   "kind": "outro",
+   "title": "HOW MANY DID *YOU* FIND?",
+   "sub": "Tell me in the comments 👇",
+   "hold": 4
+  }
+ ]
+}

@@ -1,0 +1,3620 @@
+{
+ "vertical": false,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "YOU'RE *STILL PAYING*",
+   "icon": "💸",
+   "bg": "neon",
+   "mus": "track:the_descent@4",
+   "s": 0.0,
+   "e": 3.02
+  },
+  {
+   "kind": "phone",
+   "title": "AUTO-RENEWED",
+   "items": [
+    {
+     "label": "Your subscription has renewed",
+     "tag": "🔁"
+    },
+    {
+     "label": "$14.99 charged to your card",
+     "tag": "💳"
+    }
+   ],
+   "bg": "neon",
+   "s": 3.02,
+   "e": 6.04
+  },
+  {
+   "kind": "big",
+   "title": "EASY IN. *HARD OUT.*",
+   "icon": "🪤",
+   "s": 6.04,
+   "e": 8.88
+  },
+  {
+   "kind": "compare",
+   "title": "THE DESIGN",
+   "items": [
+    {
+     "label": "Sign up · 1 click",
+     "tag": "good"
+    },
+    {
+     "label": "Cancel · many pages",
+     "tag": "bad"
+    }
+   ],
+   "s": 8.88,
+   "e": 11.73
+  },
+  {
+   "kind": "list",
+   "title": "IN THIS VIDEO",
+   "items": [
+    {
+     "label": "The forgetting machine"
+    },
+    {
+     "label": "The roach motel"
+    },
+    {
+     "label": "The $2.5 billion case"
+    },
+    {
+     "label": "Your escape plan"
+    }
+   ],
+   "s": 11.73,
+   "e": 14.61
+  },
+  {
+   "kind": "list",
+   "title": "IN THIS VIDEO",
+   "items": [
+    {
+     "label": "The forgetting machine"
+    },
+    {
+     "label": "The roach motel"
+    },
+    {
+     "label": "The $2.5 billion case"
+    },
+    {
+     "label": "Your escape plan"
+    }
+   ],
+   "s": 14.61,
+   "e": 17.48,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "IN THIS VIDEO",
+   "items": [
+    {
+     "label": "The forgetting machine"
+    },
+    {
+     "label": "The roach motel"
+    },
+    {
+     "label": "The $2.5 billion case"
+    },
+    {
+     "label": "Your escape plan"
+    }
+   ],
+   "s": 17.48,
+   "e": 20.36,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "meter",
+   "title": "MOST PEOPLE *FALL FOR IT*",
+   "value": 85,
+   "label": "TRICK #5",
+   "s": 20.36,
+   "e": 22.89
+  },
+  {
+   "kind": "big",
+   "title": "WAIT FOR *TRICK #5*",
+   "icon": "⚠️",
+   "s": 22.89,
+   "e": 25.41
+  },
+  {
+   "kind": "chapter",
+   "label": "PART 1",
+   "title": "THE FORGETTING *MACHINE*",
+   "bg": "grid",
+   "mus": "track:investigations@0",
+   "track": "PART 1 · FORGETTING",
+   "s": 25.41,
+   "e": 28.1
+  },
+  {
+   "kind": "timer",
+   "title": "TAKE A *GUESS*",
+   "label": "10 SECONDS",
+   "track": "PART 1 · FORGETTING",
+   "s": 28.1,
+   "e": 30.62
+  },
+  {
+   "kind": "timer",
+   "title": "TAKE A *GUESS*",
+   "label": "10 SECONDS",
+   "track": "PART 1 · FORGETTING",
+   "s": 30.62,
+   "e": 33.14,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 86,
+   "prefix": "$",
+   "label": "What people guessed · per month",
+   "title": "THE *GUESS*",
+   "source": "C+R Research, 2022",
+   "track": "PART 1 · FORGETTING",
+   "s": 33.14,
+   "e": 35.64
+  },
+  {
+   "kind": "stat",
+   "value": 86,
+   "prefix": "$",
+   "label": "What people guessed · per month",
+   "title": "THE *GUESS*",
+   "source": "C+R Research, 2022",
+   "track": "PART 1 · FORGETTING",
+   "s": 35.64,
+   "e": 38.13,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "people",
+   "title": "1,000 *PEOPLE* ASKED",
+   "value": 100,
+   "points": [
+    100
+   ],
+   "icon": "🧑",
+   "track": "PART 1 · FORGETTING",
+   "s": 38.13,
+   "e": 40.62
+  },
+  {
+   "kind": "people",
+   "title": "1,000 *PEOPLE* ASKED",
+   "value": 100,
+   "points": [
+    100
+   ],
+   "icon": "🧑",
+   "track": "PART 1 · FORGETTING",
+   "s": 40.62,
+   "e": 43.11,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 219,
+   "prefix": "$",
+   "label": "What they actually paid · per month",
+   "title": "THE *REALITY*",
+   "source": "C+R Research, 2022",
+   "track": "PART 1 · FORGETTING",
+   "s": 43.11,
+   "e": 46.23
+  },
+  {
+   "kind": "bars",
+   "title": "GUESS VS *REALITY*",
+   "items": [
+    {
+     "label": "Guessed",
+     "value": 86,
+     "display": "$86"
+    },
+    {
+     "label": "Actually paid",
+     "value": 219,
+     "display": "$219"
+    }
+   ],
+   "pick": 1,
+   "track": "PART 1 · FORGETTING",
+   "s": 46.23,
+   "e": 49.35
+  },
+  {
+   "kind": "receipt",
+   "title": "THE *GAP*",
+   "items": [
+    {
+     "label": "Actual",
+     "price": "$219"
+    },
+    {
+     "label": "Guess",
+     "price": "−$86"
+    },
+    {
+     "label": "Invisible spending",
+     "price": "$133",
+     "tag": "bad"
+    }
+   ],
+   "total": "$133 / month",
+   "track": "PART 1 · FORGETTING",
+   "s": 49.35,
+   "e": 52.11
+  },
+  {
+   "kind": "receipt",
+   "title": "THE *GAP*",
+   "items": [
+    {
+     "label": "Actual",
+     "price": "$219"
+    },
+    {
+     "label": "Guess",
+     "price": "−$86"
+    },
+    {
+     "label": "Invisible spending",
+     "price": "$133",
+     "tag": "bad"
+    }
+   ],
+   "total": "$133 / month",
+   "track": "PART 1 · FORGETTING",
+   "s": 52.11,
+   "e": 54.86,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "title": "EVERY *YEAR*",
+   "value": 1596,
+   "prefix": "$",
+   "decimals": 0,
+   "label": "$133 × 12",
+   "track": "PART 1 · FORGETTING",
+   "s": 54.86,
+   "e": 57.37
+  },
+  {
+   "kind": "stack",
+   "title": "EVERY *YEAR*",
+   "value": 1596,
+   "prefix": "$",
+   "decimals": 0,
+   "label": "$133 × 12",
+   "track": "PART 1 · FORGETTING",
+   "s": 57.37,
+   "e": 59.88,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "title": "FOUND *MONEY*",
+   "value": 133,
+   "prefix": "$",
+   "decimals": 0,
+   "label": "Every month",
+   "track": "PART 1 · FORGETTING",
+   "s": 59.88,
+   "e": 63.14
+  },
+  {
+   "kind": "stack",
+   "title": "FOUND *MONEY*",
+   "value": 133,
+   "prefix": "$",
+   "decimals": 0,
+   "label": "Every month",
+   "track": "PART 1 · FORGETTING",
+   "s": 63.14,
+   "e": 66.4,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "pie",
+   "title": "EASY TO *FORGET*",
+   "value": 74,
+   "decimals": 0,
+   "label": "say recurring charges are easy to forget",
+   "source": "C+R Research, 2022",
+   "track": "PART 1 · FORGETTING",
+   "s": 66.4,
+   "e": 68.78
+  },
+  {
+   "kind": "pie",
+   "title": "EASY TO *FORGET*",
+   "value": 74,
+   "decimals": 0,
+   "label": "say recurring charges are easy to forget",
+   "source": "C+R Research, 2022",
+   "track": "PART 1 · FORGETTING",
+   "s": 68.78,
+   "e": 71.16,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "pie",
+   "title": "EASY TO *FORGET*",
+   "value": 74,
+   "decimals": 0,
+   "label": "say recurring charges are easy to forget",
+   "source": "C+R Research, 2022",
+   "track": "PART 1 · FORGETTING",
+   "s": 71.16,
+   "e": 73.54,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "people",
+   "title": "ON *AUTOPAY*",
+   "value": 72,
+   "points": [
+    72
+   ],
+   "icon": "🔁",
+   "track": "PART 1 · FORGETTING",
+   "s": 73.54,
+   "e": 76.78
+  },
+  {
+   "kind": "big",
+   "title": "NO BILL. *NO PAIN.*",
+   "icon": "🙈",
+   "track": "PART 1 · FORGETTING",
+   "s": 76.78,
+   "e": 80.02
+  },
+  {
+   "kind": "compare",
+   "title": "THE PAIN OF *PAYING*",
+   "items": [
+    {
+     "label": "Cash in your hand · it hurts",
+     "tag": "good"
+    },
+    {
+     "label": "Silent auto-charge · no pain",
+     "tag": "bad"
+    }
+   ],
+   "track": "PART 1 · FORGETTING",
+   "s": 80.02,
+   "e": 82.81
+  },
+  {
+   "kind": "compare",
+   "title": "THE PAIN OF *PAYING*",
+   "items": [
+    {
+     "label": "Cash in your hand · it hurts",
+     "tag": "good"
+    },
+    {
+     "label": "Silent auto-charge · no pain",
+     "tag": "bad"
+    }
+   ],
+   "track": "PART 1 · FORGETTING",
+   "s": 82.81,
+   "e": 85.6,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "THE PAIN OF *PAYING*",
+   "items": [
+    {
+     "label": "Cash in your hand · it hurts",
+     "tag": "good"
+    },
+    {
+     "label": "Silent auto-charge · no pain",
+     "tag": "bad"
+    }
+   ],
+   "track": "PART 1 · FORGETTING",
+   "s": 85.6,
+   "e": 88.39,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "TRICK #1: *INVISIBLE*",
+   "icon": "👻",
+   "track": "PART 1 · FORGETTING",
+   "s": 88.39,
+   "e": 90.56
+  },
+  {
+   "kind": "slot",
+   "title": "TRICK *#1*",
+   "symbols": [
+    "👻",
+    "👻",
+    "👻"
+   ],
+   "label": "MAKE IT INVISIBLE",
+   "track": "PART 1 · FORGETTING",
+   "s": 90.56,
+   "e": 92.73
+  },
+  {
+   "kind": "big",
+   "title": "WHEN DID YOU *LAST CHECK?*",
+   "icon": "🧐",
+   "track": "PART 1 · FORGETTING",
+   "s": 92.73,
+   "e": 95.34
+  },
+  {
+   "kind": "big",
+   "title": "WHEN DID YOU *LAST CHECK?*",
+   "icon": "🧐",
+   "track": "PART 1 · FORGETTING",
+   "s": 95.34,
+   "e": 97.95,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "WHEN DID YOU *LAST CHECK?*",
+   "icon": "🧐",
+   "track": "PART 1 · FORGETTING",
+   "s": 97.95,
+   "e": 100.56,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "PART 2",
+   "title": "THE FREE *TRIAL*",
+   "bg": "stripes",
+   "mus": "track:darkest_child@0",
+   "track": "PART 2 · FREE TRIAL",
+   "s": 100.56,
+   "e": 103.22
+  },
+  {
+   "kind": "phone",
+   "title": "START FREE TRIAL",
+   "items": [
+    {
+     "label": "7 days free!",
+     "tag": "🎁"
+    },
+    {
+     "label": "Enter your card details",
+     "tag": "💳"
+    }
+   ],
+   "track": "PART 2 · FREE TRIAL",
+   "s": 103.22,
+   "e": 106.28
+  },
+  {
+   "kind": "phone",
+   "title": "START FREE TRIAL",
+   "items": [
+    {
+     "label": "7 days free!",
+     "tag": "🎁"
+    },
+    {
+     "label": "Enter your card details",
+     "tag": "💳"
+    }
+   ],
+   "track": "PART 2 · FREE TRIAL",
+   "s": 106.28,
+   "e": 109.35,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *REAL* PLAN",
+   "items": [
+    {
+     "label": "Day 1",
+     "display": "free"
+    },
+    {
+     "label": "Day 7",
+     "display": "forgot"
+    },
+    {
+     "label": "Day 8",
+     "display": "charged"
+    },
+    {
+     "label": "Month 6",
+     "display": "still paying"
+    }
+   ],
+   "track": "PART 2 · FREE TRIAL",
+   "s": 109.35,
+   "e": 111.82
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *REAL* PLAN",
+   "items": [
+    {
+     "label": "Day 1",
+     "display": "free"
+    },
+    {
+     "label": "Day 7",
+     "display": "forgot"
+    },
+    {
+     "label": "Day 8",
+     "display": "charged"
+    },
+    {
+     "label": "Month 6",
+     "display": "still paying"
+    }
+   ],
+   "track": "PART 2 · FREE TRIAL",
+   "s": 111.82,
+   "e": 114.29,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "THE CARD IS *THE POINT*",
+   "icon": "💳",
+   "track": "PART 2 · FREE TRIAL",
+   "s": 114.29,
+   "e": 117.43
+  },
+  {
+   "kind": "big",
+   "title": "THE CARD IS *THE POINT*",
+   "icon": "💳",
+   "track": "PART 2 · FREE TRIAL",
+   "s": 117.43,
+   "e": 120.58,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "THE CARD IS *THE POINT*",
+   "icon": "💳",
+   "track": "PART 2 · FREE TRIAL",
+   "s": 120.58,
+   "e": 123.72,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "TRICK #2: *AUTO-CONVERT*",
+   "icon": "⏰",
+   "track": "PART 2 · FREE TRIAL",
+   "s": 123.72,
+   "e": 127.38
+  },
+  {
+   "kind": "wheel",
+   "title": "THEY BET *YOU FORGET*",
+   "label": "$",
+   "track": "PART 2 · FREE TRIAL",
+   "s": 127.38,
+   "e": 131.03
+  },
+  {
+   "kind": "line",
+   "title": "PRICE *CREEP*",
+   "points": [
+    9.99,
+    10.99,
+    12.99,
+    13.99,
+    15.49
+   ],
+   "prefix": "$",
+   "decimals": 2,
+   "items": [
+    {
+     "label": "Year 1"
+    },
+    {
+     "label": "2"
+    },
+    {
+     "label": "3"
+    },
+    {
+     "label": "4"
+    },
+    {
+     "label": "5"
+    }
+   ],
+   "label": "Example only · a typical monthly plan",
+   "track": "PART 2 · FREE TRIAL",
+   "s": 131.03,
+   "e": 133.44
+  },
+  {
+   "kind": "line",
+   "title": "PRICE *CREEP*",
+   "points": [
+    9.99,
+    10.99,
+    12.99,
+    13.99,
+    15.49
+   ],
+   "prefix": "$",
+   "decimals": 2,
+   "items": [
+    {
+     "label": "Year 1"
+    },
+    {
+     "label": "2"
+    },
+    {
+     "label": "3"
+    },
+    {
+     "label": "4"
+    },
+    {
+     "label": "5"
+    }
+   ],
+   "label": "Example only · a typical monthly plan",
+   "track": "PART 2 · FREE TRIAL",
+   "s": 133.44,
+   "e": 135.84,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "line",
+   "title": "PRICE *CREEP*",
+   "points": [
+    9.99,
+    10.99,
+    12.99,
+    13.99,
+    15.49
+   ],
+   "prefix": "$",
+   "decimals": 2,
+   "items": [
+    {
+     "label": "Year 1"
+    },
+    {
+     "label": "2"
+    },
+    {
+     "label": "3"
+    },
+    {
+     "label": "4"
+    },
+    {
+     "label": "5"
+    }
+   ],
+   "label": "Example only · a typical monthly plan",
+   "track": "PART 2 · FREE TRIAL",
+   "s": 135.84,
+   "e": 138.25,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "SAME SERVICE, *MORE MONEY*",
+   "items": [
+    {
+     "label": "Year 1",
+     "value": 9.99,
+     "display": "$9.99"
+    },
+    {
+     "label": "Year 5",
+     "value": 15.49,
+     "display": "$15.49"
+    }
+   ],
+   "pick": 1,
+   "track": "PART 2 · FREE TRIAL",
+   "s": 138.25,
+   "e": 141.44
+  },
+  {
+   "kind": "bars",
+   "title": "SAME SERVICE, *MORE MONEY*",
+   "items": [
+    {
+     "label": "Year 1",
+     "value": 9.99,
+     "display": "$9.99"
+    },
+    {
+     "label": "Year 5",
+     "value": 15.49,
+     "display": "$15.49"
+    }
+   ],
+   "pick": 1,
+   "track": "PART 2 · FREE TRIAL",
+   "s": 141.44,
+   "e": 144.62,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "SAME SERVICE, *MORE MONEY*",
+   "items": [
+    {
+     "label": "Year 1",
+     "value": 9.99,
+     "display": "$9.99"
+    },
+    {
+     "label": "Year 5",
+     "value": 15.49,
+     "display": "$15.49"
+    }
+   ],
+   "pick": 1,
+   "track": "PART 2 · FREE TRIAL",
+   "s": 144.62,
+   "e": 147.81,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "receipt",
+   "title": "TRICK #4: *ANNUAL PLAN*",
+   "items": [
+    {
+     "label": "Paid upfront",
+     "price": "12 months"
+    },
+    {
+     "label": "Actually used",
+     "price": "3 months",
+     "tag": "bad"
+    }
+   ],
+   "total": "9 months wasted (example)",
+   "track": "PART 2 · FREE TRIAL",
+   "s": 147.81,
+   "e": 150.58
+  },
+  {
+   "kind": "receipt",
+   "title": "TRICK #4: *ANNUAL PLAN*",
+   "items": [
+    {
+     "label": "Paid upfront",
+     "price": "12 months"
+    },
+    {
+     "label": "Actually used",
+     "price": "3 months",
+     "tag": "bad"
+    }
+   ],
+   "total": "9 months wasted (example)",
+   "track": "PART 2 · FREE TRIAL",
+   "s": 150.58,
+   "e": 153.36,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "receipt",
+   "title": "TRICK #4: *ANNUAL PLAN*",
+   "items": [
+    {
+     "label": "Paid upfront",
+     "price": "12 months"
+    },
+    {
+     "label": "Actually used",
+     "price": "3 months",
+     "tag": "bad"
+    }
+   ],
+   "total": "9 months wasted (example)",
+   "track": "PART 2 · FREE TRIAL",
+   "s": 153.36,
+   "e": 156.13,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "BONUS",
+   "title": "THE *GYM* TRICK",
+   "bg": "waves",
+   "track": "BONUS · THE GYM",
+   "s": 156.13,
+   "e": 159.22
+  },
+  {
+   "kind": "chapter",
+   "label": "BONUS",
+   "title": "THE *GYM* TRICK",
+   "bg": "waves",
+   "track": "BONUS · THE GYM",
+   "s": 159.22,
+   "e": 162.3,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "THE GYM *STUDY*",
+   "icon": "🏋️",
+   "track": "BONUS · THE GYM",
+   "s": 162.3,
+   "e": 164.57
+  },
+  {
+   "kind": "big",
+   "title": "THE GYM *STUDY*",
+   "icon": "🏋️",
+   "track": "BONUS · THE GYM",
+   "s": 164.57,
+   "e": 166.85,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "people",
+   "title": "THOUSANDS OF *MEMBERS*",
+   "value": 100,
+   "points": [
+    100
+   ],
+   "icon": "🏃",
+   "track": "BONUS · THE GYM",
+   "s": 166.85,
+   "e": 169.13
+  },
+  {
+   "kind": "people",
+   "title": "THOUSANDS OF *MEMBERS*",
+   "value": 100,
+   "points": [
+    100
+   ],
+   "icon": "🏃",
+   "track": "BONUS · THE GYM",
+   "s": 169.13,
+   "e": 171.41,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 4.3,
+   "decimals": 1,
+   "label": "Average visits per month",
+   "title": "VISITS A *MONTH*",
+   "source": "AER, 2006",
+   "track": "BONUS · THE GYM",
+   "s": 171.41,
+   "e": 174.75
+  },
+  {
+   "kind": "stat",
+   "value": 4.3,
+   "decimals": 1,
+   "label": "Average visits per month",
+   "title": "VISITS A *MONTH*",
+   "source": "AER, 2006",
+   "track": "BONUS · THE GYM",
+   "s": 174.75,
+   "e": 178.1,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "prices",
+   "items": [
+    {
+     "label": "Monthly plan · per visit",
+     "price": "$17+"
+    },
+    {
+     "label": "10-visit pass · per visit",
+     "price": "$10"
+    }
+   ],
+   "pick": 1,
+   "track": "BONUS · THE GYM",
+   "s": 178.1,
+   "e": 181.7
+  },
+  {
+   "kind": "bars",
+   "title": "COST PER *VISIT*",
+   "items": [
+    {
+     "label": "Monthly plan",
+     "value": 17,
+     "display": "$17+"
+    },
+    {
+     "label": "Pay per visit",
+     "value": 10,
+     "display": "$10"
+    }
+   ],
+   "pick": 0,
+   "track": "BONUS · THE GYM",
+   "s": 181.7,
+   "e": 185.3
+  },
+  {
+   "kind": "jar",
+   "title": "PAYING NOT *TO GO*",
+   "value": 600,
+   "points": [
+    600
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "source": "AER, 2006",
+   "track": "BONUS · THE GYM",
+   "s": 185.3,
+   "e": 188.44
+  },
+  {
+   "kind": "jar",
+   "title": "PAYING NOT *TO GO*",
+   "value": 600,
+   "points": [
+    600
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "source": "AER, 2006",
+   "track": "BONUS · THE GYM",
+   "s": 188.44,
+   "e": 191.59,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "jar",
+   "title": "PAYING NOT *TO GO*",
+   "value": 600,
+   "points": [
+    600
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "source": "AER, 2006",
+   "track": "BONUS · THE GYM",
+   "s": 191.59,
+   "e": 194.73,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "YOU PAY FOR *GOOD INTENTIONS*",
+   "icon": "💭",
+   "track": "BONUS · THE GYM",
+   "s": 194.73,
+   "e": 197.88
+  },
+  {
+   "kind": "big",
+   "title": "YOU PAY FOR *GOOD INTENTIONS*",
+   "icon": "💭",
+   "track": "BONUS · THE GYM",
+   "s": 197.88,
+   "e": 201.02,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "SAME *IDEA* EVERYWHERE",
+   "items": [
+    {
+     "label": "Apps"
+    },
+    {
+     "label": "Streaming"
+    },
+    {
+     "label": "Meal kits"
+    },
+    {
+     "label": "Cloud storage"
+    }
+   ],
+   "track": "BONUS · THE GYM",
+   "s": 201.02,
+   "e": 203.77
+  },
+  {
+   "kind": "list",
+   "title": "SAME *IDEA* EVERYWHERE",
+   "items": [
+    {
+     "label": "Apps"
+    },
+    {
+     "label": "Streaming"
+    },
+    {
+     "label": "Meal kits"
+    },
+    {
+     "label": "Cloud storage"
+    }
+   ],
+   "track": "BONUS · THE GYM",
+   "s": 203.77,
+   "e": 206.52,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "SAME *IDEA* EVERYWHERE",
+   "items": [
+    {
+     "label": "Apps"
+    },
+    {
+     "label": "Streaming"
+    },
+    {
+     "label": "Meal kits"
+    },
+    {
+     "label": "Cloud storage"
+    }
+   ],
+   "track": "BONUS · THE GYM",
+   "s": 206.52,
+   "e": 209.27,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "SAME *IDEA* EVERYWHERE",
+   "items": [
+    {
+     "label": "Apps"
+    },
+    {
+     "label": "Streaming"
+    },
+    {
+     "label": "Meal kits"
+    },
+    {
+     "label": "Cloud storage"
+    }
+   ],
+   "track": "BONUS · THE GYM",
+   "s": 209.27,
+   "e": 212.02,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "PART 3",
+   "title": "THE ROACH *MOTEL*",
+   "bg": "neon",
+   "mus": "track:echoes_of_time@20",
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 212.02,
+   "e": 214.82
+  },
+  {
+   "kind": "big",
+   "title": "EASY IN, *NO WAY OUT*",
+   "icon": "🪳",
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 214.82,
+   "e": 218.03
+  },
+  {
+   "kind": "compare",
+   "title": "ROACH *MOTEL*",
+   "items": [
+    {
+     "label": "Join · one button",
+     "tag": "good"
+    },
+    {
+     "label": "Leave · a maze",
+     "tag": "bad"
+    }
+   ],
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 218.03,
+   "e": 221.25
+  },
+  {
+   "kind": "timeline",
+   "title": "TRICK #5: *THE MAZE*",
+   "items": [
+    {
+     "label": "Cancel?",
+     "display": "page 1"
+    },
+    {
+     "label": "Are you sure?",
+     "display": "page 2"
+    },
+    {
+     "label": "Special offer!",
+     "display": "page 3"
+    },
+    {
+     "label": "Last chance…",
+     "display": "page 4"
+    }
+   ],
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 221.25,
+   "e": 224.17
+  },
+  {
+   "kind": "timeline",
+   "title": "TRICK #5: *THE MAZE*",
+   "items": [
+    {
+     "label": "Cancel?",
+     "display": "page 1"
+    },
+    {
+     "label": "Are you sure?",
+     "display": "page 2"
+    },
+    {
+     "label": "Special offer!",
+     "display": "page 3"
+    },
+    {
+     "label": "Last chance…",
+     "display": "page 4"
+    }
+   ],
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 224.17,
+   "e": 227.09,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "TRICK #5: *THE MAZE*",
+   "items": [
+    {
+     "label": "Cancel?",
+     "display": "page 1"
+    },
+    {
+     "label": "Are you sure?",
+     "display": "page 2"
+    },
+    {
+     "label": "Special offer!",
+     "display": "page 3"
+    },
+    {
+     "label": "Last chance…",
+     "display": "page 4"
+    }
+   ],
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 227.09,
+   "e": 230.01,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "THE GUILT *TRIP*",
+   "items": [
+    {
+     "label": "Wait! Don't lose your benefits",
+     "tag": "😢"
+    },
+    {
+     "label": "Get 50% off instead",
+     "tag": "🎁"
+    },
+    {
+     "label": "No thanks, I like paying more",
+     "tag": "🙃"
+    }
+   ],
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 230.01,
+   "e": 233.0
+  },
+  {
+   "kind": "phone",
+   "title": "THE GUILT *TRIP*",
+   "items": [
+    {
+     "label": "Wait! Don't lose your benefits",
+     "tag": "😢"
+    },
+    {
+     "label": "Get 50% off instead",
+     "tag": "🎁"
+    },
+    {
+     "label": "No thanks, I like paying more",
+     "tag": "🙃"
+    }
+   ],
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 233.0,
+   "e": 235.99,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "THE GUILT *TRIP*",
+   "items": [
+    {
+     "label": "Wait! Don't lose your benefits",
+     "tag": "😢"
+    },
+    {
+     "label": "Get 50% off instead",
+     "tag": "🎁"
+    },
+    {
+     "label": "No thanks, I like paying more",
+     "tag": "🙃"
+    }
+   ],
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 235.99,
+   "e": 238.98,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "meter",
+   "title": "FRICTION = *PROFIT*",
+   "value": 80,
+   "label": "HOW HARD TO LEAVE",
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 238.98,
+   "e": 241.48
+  },
+  {
+   "kind": "meter",
+   "title": "FRICTION = *PROFIT*",
+   "value": 80,
+   "label": "HOW HARD TO LEAVE",
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 241.48,
+   "e": 243.97,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "meter",
+   "title": "FRICTION = *PROFIT*",
+   "value": 80,
+   "label": "HOW HARD TO LEAVE",
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 243.97,
+   "e": 246.47,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "WHERE'S THE *BUTTON?*",
+   "items": [
+    {
+     "label": "Account"
+    },
+    {
+     "label": "Membership"
+    },
+    {
+     "label": "Manage"
+    },
+    {
+     "label": "More options…"
+    }
+   ],
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 246.47,
+   "e": 249.36
+  },
+  {
+   "kind": "list",
+   "title": "WHERE'S THE *BUTTON?*",
+   "items": [
+    {
+     "label": "Account"
+    },
+    {
+     "label": "Membership"
+    },
+    {
+     "label": "Manage"
+    },
+    {
+     "label": "More options…"
+    }
+   ],
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 249.36,
+   "e": 252.24,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "WHERE'S THE *BUTTON?*",
+   "items": [
+    {
+     "label": "Account"
+    },
+    {
+     "label": "Membership"
+    },
+    {
+     "label": "Manage"
+    },
+    {
+     "label": "More options…"
+    }
+   ],
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 252.24,
+   "e": 255.13,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "THE *BIGGEST* PENALTY",
+   "icon": "⚖️",
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 255.13,
+   "e": 258.49
+  },
+  {
+   "kind": "big",
+   "title": "THE *BIGGEST* PENALTY",
+   "icon": "⚖️",
+   "track": "PART 3 · ROACH MOTEL",
+   "s": 258.49,
+   "e": 261.85,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "PART 4",
+   "title": "THE *$2.5 BILLION* CASE",
+   "bg": "blueprint",
+   "mus": "track:mistake_the_getaway@0",
+   "track": "PART 4 · THE CASE",
+   "s": 261.85,
+   "e": 263.87
+  },
+  {
+   "kind": "chapter",
+   "label": "PART 4",
+   "title": "THE *$2.5 BILLION* CASE",
+   "bg": "blueprint",
+   "track": "PART 4 · THE CASE",
+   "s": 263.87,
+   "e": 265.88,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *ACCUSATION*",
+   "items": [
+    {
+     "label": "Enrolled without clear consent"
+    },
+    {
+     "label": "Cancelling made hard on purpose"
+    }
+   ],
+   "source": "FTC v. Amazon",
+   "track": "PART 4 · THE CASE",
+   "s": 265.88,
+   "e": 269.01
+  },
+  {
+   "kind": "list",
+   "title": "THE *ACCUSATION*",
+   "items": [
+    {
+     "label": "Enrolled without clear consent"
+    },
+    {
+     "label": "Cancelling made hard on purpose"
+    }
+   ],
+   "source": "FTC v. Amazon",
+   "track": "PART 4 · THE CASE",
+   "s": 269.01,
+   "e": 272.14,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *ACCUSATION*",
+   "items": [
+    {
+     "label": "Enrolled without clear consent"
+    },
+    {
+     "label": "Cancelling made hard on purpose"
+    }
+   ],
+   "source": "FTC v. Amazon",
+   "track": "PART 4 · THE CASE",
+   "s": 272.14,
+   "e": 275.27,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "THE *SURPRISE*",
+   "icon": "😮",
+   "track": "PART 4 · THE CASE",
+   "s": 275.27,
+   "e": 277.39
+  },
+  {
+   "kind": "big",
+   "title": "THE *SURPRISE*",
+   "icon": "😮",
+   "track": "PART 4 · THE CASE",
+   "s": 277.39,
+   "e": 279.51,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "CODE NAME: *ILIAD*",
+   "icon": "🏛️",
+   "track": "PART 4 · THE CASE",
+   "s": 279.51,
+   "e": 282.86
+  },
+  {
+   "kind": "slot",
+   "title": "ILIAD",
+   "symbols": [
+    "🏛️",
+    "⚔️",
+    "🐴"
+   ],
+   "label": "THE SIEGE OF TROY",
+   "track": "PART 4 · THE CASE",
+   "s": 282.86,
+   "e": 286.21
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *ILIAD* FLOW",
+   "items": [
+    {
+     "label": "Page 1",
+     "display": "confirm"
+    },
+    {
+     "label": "Page 2",
+     "display": "confirm"
+    },
+    {
+     "label": "Page 3",
+     "display": "confirm"
+    }
+   ],
+   "track": "PART 4 · THE CASE",
+   "s": 286.21,
+   "e": 288.78
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *ILIAD* FLOW",
+   "items": [
+    {
+     "label": "Page 1",
+     "display": "confirm"
+    },
+    {
+     "label": "Page 2",
+     "display": "confirm"
+    },
+    {
+     "label": "Page 3",
+     "display": "confirm"
+    }
+   ],
+   "track": "PART 4 · THE CASE",
+   "s": 288.78,
+   "e": 291.34,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *ILIAD* FLOW",
+   "items": [
+    {
+     "label": "Page 1",
+     "display": "confirm"
+    },
+    {
+     "label": "Page 2",
+     "display": "confirm"
+    },
+    {
+     "label": "Page 3",
+     "display": "confirm"
+    }
+   ],
+   "track": "PART 4 · THE CASE",
+   "s": 291.34,
+   "e": 293.91,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 2.5,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Amazon settlement · Sept 2025",
+   "title": "THE *SETTLEMENT*",
+   "source": "FTC / PBS NewsHour",
+   "track": "PART 4 · THE CASE",
+   "s": 293.91,
+   "e": 296.03
+  },
+  {
+   "kind": "stat",
+   "value": 2.5,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Amazon settlement · Sept 2025",
+   "title": "THE *SETTLEMENT*",
+   "source": "FTC / PBS NewsHour",
+   "track": "PART 4 · THE CASE",
+   "s": 296.03,
+   "e": 298.15,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "title": "$2.5 *BILLION*",
+   "value": 2.5,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Settlement",
+   "track": "PART 4 · THE CASE",
+   "s": 298.15,
+   "e": 300.27
+  },
+  {
+   "kind": "stack",
+   "title": "$2.5 *BILLION*",
+   "value": 2.5,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Settlement",
+   "track": "PART 4 · THE CASE",
+   "s": 300.27,
+   "e": 302.39,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "pie",
+   "title": "REFUNDS",
+   "value": 60,
+   "decimals": 0,
+   "label": "$1.5B of $2.5B → customers",
+   "track": "PART 4 · THE CASE",
+   "s": 302.39,
+   "e": 304.33
+  },
+  {
+   "kind": "pie",
+   "title": "REFUNDS",
+   "value": 60,
+   "decimals": 0,
+   "label": "$1.5B of $2.5B → customers",
+   "track": "PART 4 · THE CASE",
+   "s": 304.33,
+   "e": 306.27,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "receipt",
+   "title": "THE *SPLIT*",
+   "items": [
+    {
+     "label": "Civil penalty",
+     "price": "$1.0B"
+    },
+    {
+     "label": "Customer refunds",
+     "price": "$1.5B",
+     "tag": "good"
+    }
+   ],
+   "total": "$2.5B",
+   "track": "PART 4 · THE CASE",
+   "s": 306.27,
+   "e": 308.2
+  },
+  {
+   "kind": "receipt",
+   "title": "THE *SPLIT*",
+   "items": [
+    {
+     "label": "Civil penalty",
+     "price": "$1.0B"
+    },
+    {
+     "label": "Customer refunds",
+     "price": "$1.5B",
+     "tag": "good"
+    }
+   ],
+   "total": "$2.5B",
+   "track": "PART 4 · THE CASE",
+   "s": 308.2,
+   "e": 310.14,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 51,
+   "prefix": "$",
+   "label": "Max refund per eligible customer",
+   "title": "YOUR *REFUND*",
+   "source": "NBC News, Sept 2025",
+   "track": "PART 4 · THE CASE",
+   "s": 310.14,
+   "e": 312.99
+  },
+  {
+   "kind": "stat",
+   "value": 51,
+   "prefix": "$",
+   "label": "Max refund per eligible customer",
+   "title": "YOUR *REFUND*",
+   "source": "NBC News, Sept 2025",
+   "track": "PART 4 · THE CASE",
+   "s": 312.99,
+   "e": 315.84,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 51,
+   "prefix": "$",
+   "label": "Max refund per eligible customer",
+   "title": "YOUR *REFUND*",
+   "source": "NBC News, Sept 2025",
+   "track": "PART 4 · THE CASE",
+   "s": 315.84,
+   "e": 318.69,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "wheel",
+   "title": "ONE *CASE*",
+   "label": "$2.5B",
+   "track": "PART 4 · THE CASE",
+   "s": 318.69,
+   "e": 321.57
+  },
+  {
+   "kind": "wheel",
+   "title": "ONE *CASE*",
+   "label": "$2.5B",
+   "track": "PART 4 · THE CASE",
+   "s": 321.57,
+   "e": 324.46,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "wheel",
+   "title": "ONE *CASE*",
+   "label": "$2.5B",
+   "track": "PART 4 · THE CASE",
+   "s": 324.46,
+   "e": 327.34,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *NEW RULE*",
+   "items": [
+    {
+     "label": "Not difficult"
+    },
+    {
+     "label": "Not costly"
+    },
+    {
+     "label": "Not confusing"
+    },
+    {
+     "label": "Not time consuming"
+    }
+   ],
+   "track": "PART 4 · THE CASE",
+   "s": 327.34,
+   "e": 330.38
+  },
+  {
+   "kind": "list",
+   "title": "THE *NEW RULE*",
+   "items": [
+    {
+     "label": "Not difficult"
+    },
+    {
+     "label": "Not costly"
+    },
+    {
+     "label": "Not confusing"
+    },
+    {
+     "label": "Not time consuming"
+    }
+   ],
+   "track": "PART 4 · THE CASE",
+   "s": 330.38,
+   "e": 333.41,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "AS EASY AS *JOINING*",
+   "items": [
+    {
+     "label": "Before · the Iliad",
+     "tag": "bad"
+    },
+    {
+     "label": "Now · simple exit",
+     "tag": "good"
+    }
+   ],
+   "track": "PART 4 · THE CASE",
+   "s": 333.41,
+   "e": 336.19
+  },
+  {
+   "kind": "compare",
+   "title": "AS EASY AS *JOINING*",
+   "items": [
+    {
+     "label": "Before · the Iliad",
+     "tag": "bad"
+    },
+    {
+     "label": "Now · simple exit",
+     "tag": "good"
+    }
+   ],
+   "track": "PART 4 · THE CASE",
+   "s": 336.19,
+   "e": 338.96,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "ADOBE *TOO*",
+   "icon": "🎨",
+   "track": "PART 4 · THE CASE",
+   "s": 338.96,
+   "e": 341.74
+  },
+  {
+   "kind": "big",
+   "title": "ADOBE *TOO*",
+   "icon": "🎨",
+   "track": "PART 4 · THE CASE",
+   "s": 341.74,
+   "e": 344.52,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "SURPRISE *FEE*",
+   "items": [
+    {
+     "label": "Cancel your annual plan?",
+     "tag": "❓"
+    },
+    {
+     "label": "Early termination fee applies",
+     "tag": "💸"
+    }
+   ],
+   "track": "PART 4 · THE CASE",
+   "s": 344.52,
+   "e": 347.3
+  },
+  {
+   "kind": "phone",
+   "title": "SURPRISE *FEE*",
+   "items": [
+    {
+     "label": "Cancel your annual plan?",
+     "tag": "❓"
+    },
+    {
+     "label": "Early termination fee applies",
+     "tag": "💸"
+    }
+   ],
+   "track": "PART 4 · THE CASE",
+   "s": 347.3,
+   "e": 350.09,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "PART 5",
+   "title": "ISN'T THIS *ILLEGAL?*",
+   "bg": "dots",
+   "mus": "track:five_armies@14",
+   "track": "PART 5 · THE LAW",
+   "s": 350.09,
+   "e": 353.33
+  },
+  {
+   "kind": "big",
+   "title": "CLICK TO *CANCEL*",
+   "icon": "🖱️",
+   "track": "PART 5 · THE LAW",
+   "s": 353.33,
+   "e": 355.2
+  },
+  {
+   "kind": "big",
+   "title": "CLICK TO *CANCEL*",
+   "icon": "🖱️",
+   "track": "PART 5 · THE LAW",
+   "s": 355.2,
+   "e": 357.08,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "THE RULE",
+   "items": [
+    {
+     "label": "Sign up: 1 click",
+     "tag": "good"
+    },
+    {
+     "label": "Cancel: 1 click",
+     "tag": "good"
+    }
+   ],
+   "track": "PART 5 · THE LAW",
+   "s": 357.08,
+   "e": 360.82
+  },
+  {
+   "kind": "timeline",
+   "title": "WHAT *HAPPENED*",
+   "items": [
+    {
+     "label": "2024",
+     "display": "rule created"
+    },
+    {
+     "label": "July 8, 2025",
+     "display": "vacated"
+    },
+    {
+     "label": "July 14",
+     "display": "was due to start"
+    }
+   ],
+   "source": "U.S. Court of Appeals, 8th Circuit",
+   "track": "PART 5 · THE LAW",
+   "s": 360.82,
+   "e": 363.14
+  },
+  {
+   "kind": "timeline",
+   "title": "WHAT *HAPPENED*",
+   "items": [
+    {
+     "label": "2024",
+     "display": "rule created"
+    },
+    {
+     "label": "July 8, 2025",
+     "display": "vacated"
+    },
+    {
+     "label": "July 14",
+     "display": "was due to start"
+    }
+   ],
+   "source": "U.S. Court of Appeals, 8th Circuit",
+   "track": "PART 5 · THE LAW",
+   "s": 363.14,
+   "e": 365.46,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "WHAT *HAPPENED*",
+   "items": [
+    {
+     "label": "2024",
+     "display": "rule created"
+    },
+    {
+     "label": "July 8, 2025",
+     "display": "vacated"
+    },
+    {
+     "label": "July 14",
+     "display": "was due to start"
+    }
+   ],
+   "source": "U.S. Court of Appeals, 8th Circuit",
+   "track": "PART 5 · THE LAW",
+   "s": 365.46,
+   "e": 367.78,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "MORE THAN *HALF* OF STATES",
+   "icon": "🗺️",
+   "source": "WilmerHale analysis, 2025",
+   "track": "PART 5 · THE LAW",
+   "s": 367.78,
+   "e": 370.55
+  },
+  {
+   "kind": "big",
+   "title": "MORE THAN *HALF* OF STATES",
+   "icon": "🗺️",
+   "source": "WilmerHale analysis, 2025",
+   "track": "PART 5 · THE LAW",
+   "s": 370.55,
+   "e": 373.31,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "MORE THAN *HALF* OF STATES",
+   "icon": "🗺️",
+   "source": "WilmerHale analysis, 2025",
+   "track": "PART 5 · THE LAW",
+   "s": 373.31,
+   "e": 376.08,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "meter",
+   "title": "KNOW THE *TRICKS*",
+   "value": 95,
+   "label": "YOUR DEFENSE",
+   "track": "PART 5 · THE LAW",
+   "s": 376.08,
+   "e": 379.44
+  },
+  {
+   "kind": "meter",
+   "title": "KNOW THE *TRICKS*",
+   "value": 95,
+   "label": "YOUR DEFENSE",
+   "track": "PART 5 · THE LAW",
+   "s": 379.44,
+   "e": 382.8,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "YOUR BEST PROTECTION: *YOU*",
+   "icon": "🛡️",
+   "track": "PART 5 · THE LAW",
+   "s": 382.8,
+   "e": 385.33
+  },
+  {
+   "kind": "chapter",
+   "label": "PART 6",
+   "title": "YOUR *ESCAPE PLAN*",
+   "bg": "rays",
+   "mus": "track:hitman@40",
+   "track": "PART 6 · PLAYBOOK",
+   "s": 385.33,
+   "e": 388.85
+  },
+  {
+   "kind": "receipt",
+   "title": "STEP 1: *AUDIT*",
+   "items": [
+    {
+     "label": "Streaming #1",
+     "price": "$15.49"
+    },
+    {
+     "label": "Cloud storage",
+     "price": "$2.99"
+    },
+    {
+     "label": "App you forgot",
+     "price": "$9.99",
+     "tag": "bad"
+    },
+    {
+     "label": "Gym you never visit",
+     "price": "$40.00",
+     "tag": "bad"
+    }
+   ],
+   "total": "Example statement",
+   "track": "PART 6 · PLAYBOOK",
+   "s": 388.85,
+   "e": 392.1
+  },
+  {
+   "kind": "receipt",
+   "title": "STEP 1: *AUDIT*",
+   "items": [
+    {
+     "label": "Streaming #1",
+     "price": "$15.49"
+    },
+    {
+     "label": "Cloud storage",
+     "price": "$2.99"
+    },
+    {
+     "label": "App you forgot",
+     "price": "$9.99",
+     "tag": "bad"
+    },
+    {
+     "label": "Gym you never visit",
+     "price": "$40.00",
+     "tag": "bad"
+    }
+   ],
+   "total": "Example statement",
+   "track": "PART 6 · PLAYBOOK",
+   "s": 392.1,
+   "e": 395.34,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "STEP 2: *THE TEST*",
+   "items": [
+    {
+     "label": "Used it this month · keep",
+     "tag": "good"
+    },
+    {
+     "label": "Didn't use it · cancel",
+     "tag": "bad"
+    }
+   ],
+   "track": "PART 6 · PLAYBOOK",
+   "s": 395.34,
+   "e": 397.98
+  },
+  {
+   "kind": "compare",
+   "title": "STEP 2: *THE TEST*",
+   "items": [
+    {
+     "label": "Used it this month · keep",
+     "tag": "good"
+    },
+    {
+     "label": "Didn't use it · cancel",
+     "tag": "bad"
+    }
+   ],
+   "track": "PART 6 · PLAYBOOK",
+   "s": 397.98,
+   "e": 400.62,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "STEP 2: *THE TEST*",
+   "items": [
+    {
+     "label": "Used it this month · keep",
+     "tag": "good"
+    },
+    {
+     "label": "Didn't use it · cancel",
+     "tag": "bad"
+    }
+   ],
+   "track": "PART 6 · PLAYBOOK",
+   "s": 400.62,
+   "e": 403.25,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "STEP 2: *THE TEST*",
+   "items": [
+    {
+     "label": "Used it this month · keep",
+     "tag": "good"
+    },
+    {
+     "label": "Didn't use it · cancel",
+     "tag": "bad"
+    }
+   ],
+   "track": "PART 6 · PLAYBOOK",
+   "s": 403.25,
+   "e": 405.89,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "STEP 3: *REMINDER*",
+   "items": [
+    {
+     "label": "Trial ends tomorrow!",
+     "tag": "⏰"
+    },
+    {
+     "label": "Cancel now or get charged",
+     "tag": "💳"
+    }
+   ],
+   "track": "PART 6 · PLAYBOOK",
+   "s": 405.89,
+   "e": 408.23
+  },
+  {
+   "kind": "phone",
+   "title": "STEP 3: *REMINDER*",
+   "items": [
+    {
+     "label": "Trial ends tomorrow!",
+     "tag": "⏰"
+    },
+    {
+     "label": "Cancel now or get charged",
+     "tag": "💳"
+    }
+   ],
+   "track": "PART 6 · PLAYBOOK",
+   "s": 408.23,
+   "e": 410.58,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "STEP 3: *REMINDER*",
+   "items": [
+    {
+     "label": "Trial ends tomorrow!",
+     "tag": "⏰"
+    },
+    {
+     "label": "Cancel now or get charged",
+     "tag": "💳"
+    }
+   ],
+   "track": "PART 6 · PLAYBOOK",
+   "s": 410.58,
+   "e": 412.92,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "wheel",
+   "title": "STEP 4: *ROTATE*",
+   "label": "1 AT A TIME",
+   "track": "PART 6 · PLAYBOOK",
+   "s": 412.92,
+   "e": 415.44
+  },
+  {
+   "kind": "wheel",
+   "title": "STEP 4: *ROTATE*",
+   "label": "1 AT A TIME",
+   "track": "PART 6 · PLAYBOOK",
+   "s": 415.44,
+   "e": 417.95,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "wheel",
+   "title": "STEP 4: *ROTATE*",
+   "label": "1 AT A TIME",
+   "track": "PART 6 · PLAYBOOK",
+   "s": 417.95,
+   "e": 420.47,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "BONUS: *VIRTUAL CARD*",
+   "items": [
+    {
+     "label": "Card for trial · created",
+     "tag": "💳"
+    },
+    {
+     "label": "Card frozen · no more charges",
+     "tag": "🧊"
+    }
+   ],
+   "track": "PART 6 · PLAYBOOK",
+   "s": 420.47,
+   "e": 423.71
+  },
+  {
+   "kind": "phone",
+   "title": "BONUS: *VIRTUAL CARD*",
+   "items": [
+    {
+     "label": "Card for trial · created",
+     "tag": "💳"
+    },
+    {
+     "label": "Card frozen · no more charges",
+     "tag": "🧊"
+    }
+   ],
+   "track": "PART 6 · PLAYBOOK",
+   "s": 423.71,
+   "e": 426.96,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "BONUS: *VIRTUAL CARD*",
+   "items": [
+    {
+     "label": "Card for trial · created",
+     "tag": "💳"
+    },
+    {
+     "label": "Card frozen · no more charges",
+     "tag": "🧊"
+    }
+   ],
+   "track": "PART 6 · PLAYBOOK",
+   "s": 426.96,
+   "e": 430.2,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "STEP 5: *USE THE OFFER*",
+   "icon": "🤝",
+   "track": "PART 6 · PLAYBOOK",
+   "s": 430.2,
+   "e": 432.27
+  },
+  {
+   "kind": "big",
+   "title": "STEP 5: *USE THE OFFER*",
+   "icon": "🤝",
+   "track": "PART 6 · PLAYBOOK",
+   "s": 432.27,
+   "e": 434.35,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "prices",
+   "items": [
+    {
+     "label": "Normal price",
+     "price": "$15.99"
+    },
+    {
+     "label": "\"Please stay\" price",
+     "price": "$7.99"
+    }
+   ],
+   "pick": 1,
+   "track": "PART 6 · PLAYBOOK",
+   "s": 434.35,
+   "e": 436.42
+  },
+  {
+   "kind": "prices",
+   "items": [
+    {
+     "label": "Normal price",
+     "price": "$15.99"
+    },
+    {
+     "label": "\"Please stay\" price",
+     "price": "$7.99"
+    }
+   ],
+   "pick": 1,
+   "track": "PART 6 · PLAYBOOK",
+   "s": 436.42,
+   "e": 438.49,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "jar",
+   "title": "IF YOU *INVESTED IT*",
+   "value": 22000,
+   "points": [
+    22000
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "track": "PART 6 · PLAYBOOK",
+   "s": 438.49,
+   "e": 440.82
+  },
+  {
+   "kind": "jar",
+   "title": "IF YOU *INVESTED IT*",
+   "value": 22000,
+   "points": [
+    22000
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "track": "PART 6 · PLAYBOOK",
+   "s": 440.82,
+   "e": 443.14,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "jar",
+   "title": "IF YOU *INVESTED IT*",
+   "value": 22000,
+   "points": [
+    22000
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "track": "PART 6 · PLAYBOOK",
+   "s": 443.14,
+   "e": 445.47,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "line",
+   "title": "$133 / MONTH *AT 7%*",
+   "points": [
+    0,
+    1.6,
+    5.1,
+    9.2,
+    13.8,
+    22.1
+   ],
+   "prefix": "$",
+   "suffix": "K",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "0"
+    },
+    {
+     "label": "1y"
+    },
+    {
+     "label": "3y"
+    },
+    {
+     "label": "5y"
+    },
+    {
+     "label": "7y"
+    },
+    {
+     "label": "10y"
+    }
+   ],
+   "label": "Example · not a promise",
+   "track": "PART 6 · PLAYBOOK",
+   "s": 445.47,
+   "e": 447.8
+  },
+  {
+   "kind": "line",
+   "title": "$133 / MONTH *AT 7%*",
+   "points": [
+    0,
+    1.6,
+    5.1,
+    9.2,
+    13.8,
+    22.1
+   ],
+   "prefix": "$",
+   "suffix": "K",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "0"
+    },
+    {
+     "label": "1y"
+    },
+    {
+     "label": "3y"
+    },
+    {
+     "label": "5y"
+    },
+    {
+     "label": "7y"
+    },
+    {
+     "label": "10y"
+    }
+   ],
+   "label": "Example · not a promise",
+   "track": "PART 6 · PLAYBOOK",
+   "s": 447.8,
+   "e": 450.12,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "line",
+   "title": "$133 / MONTH *AT 7%*",
+   "points": [
+    0,
+    1.6,
+    5.1,
+    9.2,
+    13.8,
+    22.1
+   ],
+   "prefix": "$",
+   "suffix": "K",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "0"
+    },
+    {
+     "label": "1y"
+    },
+    {
+     "label": "3y"
+    },
+    {
+     "label": "5y"
+    },
+    {
+     "label": "7y"
+    },
+    {
+     "label": "10y"
+    }
+   ],
+   "label": "Example · not a promise",
+   "track": "PART 6 · PLAYBOOK",
+   "s": 450.12,
+   "e": 452.45,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *5 TRICKS*",
+   "items": [
+    {
+     "label": "1 · Invisible payments"
+    },
+    {
+     "label": "2 · Auto-converting trials"
+    },
+    {
+     "label": "3 · Price creep"
+    },
+    {
+     "label": "4 · Annual plans"
+    },
+    {
+     "label": "5 · The cancellation maze"
+    }
+   ],
+   "bg": "stripes",
+   "s": 452.45,
+   "e": 455.15
+  },
+  {
+   "kind": "list",
+   "title": "THE *5 TRICKS*",
+   "items": [
+    {
+     "label": "1 · Invisible payments"
+    },
+    {
+     "label": "2 · Auto-converting trials"
+    },
+    {
+     "label": "3 · Price creep"
+    },
+    {
+     "label": "4 · Annual plans"
+    },
+    {
+     "label": "5 · The cancellation maze"
+    }
+   ],
+   "bg": "stripes",
+   "s": 455.15,
+   "e": 457.85,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *5 TRICKS*",
+   "items": [
+    {
+     "label": "1 · Invisible payments"
+    },
+    {
+     "label": "2 · Auto-converting trials"
+    },
+    {
+     "label": "3 · Price creep"
+    },
+    {
+     "label": "4 · Annual plans"
+    },
+    {
+     "label": "5 · The cancellation maze"
+    }
+   ],
+   "bg": "stripes",
+   "s": 457.85,
+   "e": 460.54,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *5 TRICKS*",
+   "items": [
+    {
+     "label": "1 · Invisible payments"
+    },
+    {
+     "label": "2 · Auto-converting trials"
+    },
+    {
+     "label": "3 · Price creep"
+    },
+    {
+     "label": "4 · Annual plans"
+    },
+    {
+     "label": "5 · The cancellation maze"
+    }
+   ],
+   "bg": "stripes",
+   "s": 460.54,
+   "e": 463.24,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "CHECK YOUR *STATEMENT*",
+   "icon": "🔍",
+   "bg": "grid",
+   "s": 463.24,
+   "e": 465.71
+  },
+  {
+   "kind": "big",
+   "title": "CHECK YOUR *STATEMENT*",
+   "icon": "🔍",
+   "bg": "grid",
+   "s": 465.71,
+   "e": 468.17,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "CHECK YOUR *STATEMENT*",
+   "icon": "🔍",
+   "bg": "grid",
+   "s": 468.17,
+   "e": 470.64,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "HOW MANY DID *YOU* FIND?",
+   "sub": "Tell me in the comments 👇",
+   "hold": 4,
+   "s": 470.64,
+   "e": 484.41
+  }
+ ],
+ "captions": [
+  {
+   "t": "Right now, money is leaving your account for something you forgot you even signed up for. Maybe more than one thing.",
+   "s": 0.05,
+   "e": 5.89
+  },
+  {
+   "t": "And that's not an accident. Subscriptions are designed to be easy to start… and painful to stop.",
+   "s": 6.09,
+   "e": 11.58
+  },
+  {
+   "t": "Today I'll show you the tricks companies use, the giant company that paid two and a half billion dollars over it, and the exact playbook to get your money back.",
+   "s": 11.78,
+   "e": 20.21
+  },
+  {
+   "t": "And stay until the end, because trick number five is the one almost everyone falls for.",
+   "s": 20.41,
+   "e": 25.26
+  },
+  {
+   "t": "Part one. The forgetting machine.",
+   "s": 25.76,
+   "e": 27.65
+  },
+  {
+   "t": "Here's a simple test. How much do you spend on subscriptions every month? Take a guess.",
+   "s": 28.15,
+   "e": 32.99
+  },
+  {
+   "t": "In a survey by C plus R Research, people were asked exactly that, and given just ten seconds to answer. On average, they guessed about eighty-six dollars a month.",
+   "s": 33.19,
+   "e": 42.96
+  },
+  {
+   "t": "Then they added up every subscription, one by one. The real number? Two hundred and nineteen dollars.",
+   "s": 43.16,
+   "e": 49.2
+  },
+  {
+   "t": "That's a gap of one hundred and thirty-three dollars a month. Money people didn't even know they were spending.",
+   "s": 49.4,
+   "e": 54.71
+  },
+  {
+   "t": "Over a year, that's almost sixteen hundred dollars. Gone. Quietly.",
+   "s": 54.91,
+   "e": 59.73
+  },
+  {
+   "t": "Imagine finding that money in an old jacket every single month. That's what cancelling the right subscriptions feels like.",
+   "s": 59.93,
+   "e": 66.25
+  },
+  {
+   "t": "Why does this happen? The same survey found that seventy-four percent of people said it's easy to forget about recurring charges.",
+   "s": 66.45,
+   "e": 73.39
+  },
+  {
+   "t": "And seventy-two percent put all their subscriptions on autopay. So you never see the bill. You never feel the payment.",
+   "s": 73.59,
+   "e": 79.87
+  },
+  {
+   "t": "Psychologists call it the pain of paying. When you hand over cash, it hurts a little. When a card is charged in the background, it doesn't hurt at all.",
+   "s": 80.07,
+   "e": 88.24
+  },
+  {
+   "t": "And companies know it. That's trick number one: make the payment invisible.",
+   "s": 88.44,
+   "e": 92.58
+  },
+  {
+   "t": "Think about it. When was the last time you looked at what you pay every month, line by line? For most people, the honest answer is never.",
+   "s": 92.78,
+   "e": 100.41
+  },
+  {
+   "t": "Part two. The free trial.",
+   "s": 100.91,
+   "e": 102.77
+  },
+  {
+   "t": "Free trials sound generous. Try it for free, cancel anytime. But look at what you give them first.",
+   "s": 103.27,
+   "e": 109.2
+  },
+  {
+   "t": "Your card number. Because the real business isn't the trial. It's the day it ends.",
+   "s": 109.4,
+   "e": 114.14
+  },
+  {
+   "t": "And here's the part nobody tells you. Many trials ask for your card even when the service could easily work without it. Why? Because the card is the whole point.",
+   "s": 114.34,
+   "e": 123.57
+  },
+  {
+   "t": "That's trick number two: the trial converts automatically, and you have to remember to stop it. Most companies are betting that you won't.",
+   "s": 123.77,
+   "e": 130.88
+  },
+  {
+   "t": "Trick number three is quieter. Price creep. A dollar here, two dollars there. Never big enough to make you cancel.",
+   "s": 131.08,
+   "e": 138.1
+  },
+  {
+   "t": "Each step feels tiny. But after a few years, you're paying fifty percent more for the same thing. This is just an example, but you've probably seen it on your own statement.",
+   "s": 138.3,
+   "e": 147.66
+  },
+  {
+   "t": "And trick number four: the annual plan. Pay for twelve months now and save a bit. Sounds smart, until you stop using it in month three.",
+   "s": 147.86,
+   "e": 155.98
+  },
+  {
+   "t": "Before we get to the worst trick, let's talk about the most famous subscription of all. The gym.",
+   "s": 156.48,
+   "e": 161.85
+  },
+  {
+   "t": "In a famous study published in two thousand six, economists Stefano DellaVigna and Ulrike Malmendier tracked thousands of members at three U.S. health clubs.",
+   "s": 162.35,
+   "e": 171.26
+  },
+  {
+   "t": "People on monthly contracts paid over seventy dollars a month. And on average, they went about four times a month.",
+   "s": 171.46,
+   "e": 177.95
+  },
+  {
+   "t": "That works out to more than seventeen dollars per visit. When a ten-visit pass at the same gyms cost just ten dollars a visit.",
+   "s": 178.15,
+   "e": 185.15
+  },
+  {
+   "t": "The researchers estimated a typical monthly member gave up around six hundred dollars over their membership. Paying for the person they planned to be, not the person they were.",
+   "s": 185.35,
+   "e": 194.58
+  },
+  {
+   "t": "That's the secret of many subscriptions. You don't pay for what you use. You pay for what you think you'll use.",
+   "s": 194.78,
+   "e": 200.87
+  },
+  {
+   "t": "And the same idea works for apps, streaming, meal kits, magazines, cloud storage… Every time, the company is betting on the gap between who you are and who you hope to be.",
+   "s": 201.07,
+   "e": 211.87
+  },
+  {
+   "t": "Part three. The roach motel.",
+   "s": 212.37,
+   "e": 214.37
+  },
+  {
+   "t": "Designers have a name for this trick. A roach motel. Easy to get in. Almost impossible to get out.",
+   "s": 214.87,
+   "e": 221.1
+  },
+  {
+   "t": "This is trick number five, the one almost everyone falls for. Signing up takes one click. But cancelling? Page after page after page.",
+   "s": 221.3,
+   "e": 229.86
+  },
+  {
+   "t": "Every page is a new chance for you to give up. A special offer. A guilt trip. A button that says, no, I want to keep my benefits.",
+   "s": 230.06,
+   "e": 238.83
+  },
+  {
+   "t": "Some companies even make you call during business hours, or cancel in person. All to add friction. Because friction keeps you paying.",
+   "s": 239.03,
+   "e": 246.32
+  },
+  {
+   "t": "Some services hide the cancel button deep in the settings. Account, then membership, then manage, then more options… you get the idea.",
+   "s": 246.52,
+   "e": 254.98
+  },
+  {
+   "t": "And one company took this so far… it ended up paying the biggest civil penalty in the history of the Federal Trade Commission.",
+   "s": 255.18,
+   "e": 261.7
+  },
+  {
+   "t": "Part four. The two and a half billion dollar case.",
+   "s": 262.2,
+   "e": 265.43
+  },
+  {
+   "t": "In twenty twenty-three, the FTC sued Amazon over Prime. The claim: people were signed up without clear consent, and cancelling was made deliberately hard.",
+   "s": 265.93,
+   "e": 275.12
+  },
+  {
+   "t": "So what did the case actually say? Here's the part that surprised me most.",
+   "s": 275.32,
+   "e": 279.36
+  },
+  {
+   "t": "According to reporting on the case, Amazon's own internal name for its cancellation process was… Iliad.",
+   "s": 279.56,
+   "e": 286.06
+  },
+  {
+   "t": "Like the ancient Greek poem about the very long siege of Troy. The flow made customers confirm they wanted to leave on page after page.",
+   "s": 286.26,
+   "e": 293.76
+  },
+  {
+   "t": "In September twenty twenty-five, in the middle of the trial, Amazon agreed to settle for two and a half billion dollars. Without admitting wrongdoing.",
+   "s": 293.96,
+   "e": 302.24
+  },
+  {
+   "t": "One billion was a civil penalty, the largest in FTC history. And one point five billion went back to customers as refunds.",
+   "s": 302.44,
+   "e": 309.99
+  },
+  {
+   "t": "Reports said eligible customers could get up to fifty-one dollars back each. Not a fortune. But proof that these tricks cost real people real money.",
+   "s": 310.19,
+   "e": 318.54
+  },
+  {
+   "t": "Think about the size of that. One case, one company, two and a half billion dollars. That's how much money is hiding inside subscriptions.",
+   "s": 318.74,
+   "e": 327.19
+  },
+  {
+   "t": "The settlement also says cancelling must not be difficult, costly, confusing or time consuming.",
+   "s": 327.39,
+   "e": 333.26
+  },
+  {
+   "t": "In other words, leaving should be as simple as joining. Which tells you a lot about how it worked before.",
+   "s": 333.46,
+   "e": 338.81
+  },
+  {
+   "t": "And Amazon isn't alone. In twenty twenty-four, the U.S. government also sued Adobe over early termination fees on its subscription plans that, it said, weren't clearly disclosed.",
+   "s": 339.01,
+   "e": 349.94
+  },
+  {
+   "t": "Part five. So isn't this illegal now?",
+   "s": 350.44,
+   "e": 352.88
+  },
+  {
+   "t": "Here's the twist. In twenty twenty-four, the FTC created a click-to-cancel rule. Cancelling had to be as easy as signing up.",
+   "s": 353.38,
+   "e": 360.67
+  },
+  {
+   "t": "But in July twenty twenty-five, just days before it was supposed to start, a federal appeals court threw it out over how it was made.",
+   "s": 360.87,
+   "e": 367.63
+  },
+  {
+   "t": "So there's no single national click-to-cancel rule today. But more than half of U.S. states have their own automatic renewal laws, and some are just as strict.",
+   "s": 367.83,
+   "e": 375.93
+  },
+  {
+   "t": "And even where there are laws, companies keep testing the limits. Knowing the tricks is the only way to be truly safe.",
+   "s": 376.13,
+   "e": 382.65
+  },
+  {
+   "t": "Which means your best protection… is still you.",
+   "s": 382.85,
+   "e": 385.18
+  },
+  {
+   "t": "Part six. The playbook to get your money back.",
+   "s": 385.68,
+   "e": 388.4
+  },
+  {
+   "t": "Step one. Open your bank and card statements from the last three months. Highlight every charge that repeats.",
+   "s": 388.9,
+   "e": 395.19
+  },
+  {
+   "t": "Step two. For every one, ask a simple question. Did I use this in the last month? If not, cancel it today. And be honest. I might use it someday doesn't count.",
+   "s": 395.39,
+   "e": 405.74
+  },
+  {
+   "t": "Step three. When you start a free trial, set a phone reminder for the day before it ends. Right away. Not later.",
+   "s": 405.94,
+   "e": 412.77
+  },
+  {
+   "t": "Step four. Rotate your streaming. Keep one service at a time, watch what you want, cancel, and switch to the next one.",
+   "s": 412.97,
+   "e": 420.32
+  },
+  {
+   "t": "Bonus step. Some banks and apps let you create a virtual card for a single subscription. If you ever want out, just freeze the card. No maze, no guilt trip.",
+   "s": 420.52,
+   "e": 430.05
+  },
+  {
+   "t": "Step five. When you try to cancel and they offer a discount… that's proof the price was never fixed. You can take the deal, or walk away.",
+   "s": 430.25,
+   "e": 438.34
+  },
+  {
+   "t": "Do this once, and the result can be big. Remember that one hundred and thirty-three dollar gap? Invested instead, at seven percent a year, for ten years, that's about twenty-two thousand dollars. Just an example, but real math.",
+   "s": 438.54,
+   "e": 452.3
+  },
+  {
+   "t": "Let's recap the five tricks. Invisible payments. Free trials that convert. Price creep. Annual plans. And the cancellation maze. Now you know all of them.",
+   "s": 452.5,
+   "e": 463.09
+  },
+  {
+   "t": "Subscriptions aren't evil. Some are worth every cent. The problem is the ones you forgot. So go check your statement today.",
+   "s": 463.29,
+   "e": 470.49
+  },
+  {
+   "t": "How many subscriptions did you find that you forgot about? Tell me in the comments. And subscribe… the only subscription that's free and easy to cancel.",
+   "s": 470.69,
+   "e": 479.31
+  }
+ ],
+ "voice": "money/audio/m-2026-12-01-largo-voz.wav",
+ "total": 484.41,
+ "brand": "MONEY DECODED"
+}

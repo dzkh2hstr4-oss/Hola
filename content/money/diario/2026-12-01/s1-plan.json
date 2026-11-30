@@ -1,0 +1,127 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:volatile_reaction@17",
+ "lines": [
+  {
+   "t": "Could you pay a surprise four hundred dollar bill today? With cash, no loans?",
+   "kind": "hook",
+   "title": "A *$400* SURPRISE",
+   "icon": "🚨",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "A *$400* SURPRISE",
+     "icon": "🚨"
+    },
+    {
+     "kind": "receipt",
+     "title": "SURPRISE BILL",
+     "items": [
+      {
+       "label": "Car repair",
+       "price": "$400",
+       "tag": "bad"
+      }
+     ],
+     "total": "Due today"
+    }
+   ]
+  },
+  {
+   "t": "The Federal Reserve asks Americans this every year. In its latest survey, sixty-three percent said yes, they could cover it with cash or its equivalent.",
+   "kind": "pie",
+   "title": "COULD *PAY IT*",
+   "value": 63,
+   "decimals": 0,
+   "label": "of U.S. adults · cash or equivalent",
+   "source": "Federal Reserve SHED, survey Oct 2025",
+   "bg": "grid"
+  },
+  {
+   "t": "Which means more than a third of adults could not. And twelve percent said they couldn't pay it at all, by any means.",
+   "kind": "people",
+   "title": "COULDN'T PAY *AT ALL*",
+   "value": 12,
+   "points": [
+    12
+   ],
+   "icon": "🧑",
+   "source": "Federal Reserve SHED",
+   "bg": "dots",
+   "beats": [
+    {
+     "kind": "people",
+     "title": "COULDN'T PAY *AT ALL*",
+     "value": 12,
+     "points": [
+      12
+     ],
+     "icon": "🧑"
+    },
+    {
+     "kind": "bars",
+     "title": "A $400 *EMERGENCY*",
+     "items": [
+      {
+       "label": "Cash or equivalent",
+       "value": 63,
+       "display": "63%"
+      },
+      {
+       "label": "Couldn't pay at all",
+       "value": 12,
+       "display": "12%"
+      }
+     ],
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "t": "And it used to be better. Back in twenty twenty-one, it was sixty-eight percent.",
+   "kind": "line",
+   "title": "GOING *DOWN*",
+   "points": [
+    68,
+    63
+   ],
+   "suffix": "%",
+   "decimals": 0,
+   "items": [
+    {
+     "label": "2021"
+    },
+    {
+     "label": "2025"
+    }
+   ],
+   "label": "Could cover $400 with cash or equivalent",
+   "bg": "blueprint"
+  },
+  {
+   "t": "The fix starts small. Put away even ten dollars a week, automatically. In forty weeks, you have your four hundred dollar cushion.",
+   "kind": "jar",
+   "title": "$10 A *WEEK*",
+   "value": 400,
+   "points": [
+    400
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "bg": "rays"
+  },
+  {
+   "t": "Could you cover it? Be honest in the comments. Follow for more.",
+   "kind": "outro",
+   "title": "COULD *YOU?*",
+   "bg": "neon"
+  }
+ ]
+}
