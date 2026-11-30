@@ -1,0 +1,494 @@
+{
+ "theme": "doc",
+ "voice": "es-ES-AlvaroNeural",
+ "rate": "+4%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "clipVolume": 0,
+ "brand": "GTA VI VS GTA V",
+ "lines": [
+  {
+   "t": "Trece años. Eso es lo que ha pasado entre GTA 5 y GTA 6. Y en trece años ha cambiado todo: la ciudad, los protagonistas, la forma de jugar… Hoy te enseño todas las diferencias, una a una.",
+   "kind": "intro",
+   "clips": [
+    "d_coche",
+    "d_torre",
+    "a_club",
+    "d_persecucion"
+   ],
+   "label": "GTA 6 VS GTA 5",
+   "title": "TODAS LAS DIFERENCIAS",
+   "rate": "+9%",
+   "pitch": "+4Hz",
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.7
+    },
+    {
+     "f": "wyr/sfx/riser.wav",
+     "at": 2.2,
+     "v": 0.4
+    }
+   ],
+   "mus": "track:hitman@1"
+  },
+  {
+   "t": "Y la última diferencia es la más importante de todas. Quédate hasta el final.",
+   "kind": "panel",
+   "clips": [
+    "img:keyart"
+   ],
+   "label": "AL FINAL",
+   "title": "LA MÁS IMPORTANTE",
+   "sub": "No es la que te imaginas"
+  },
+  {
+   "t": "Primero, un poco de contexto. GTA 5 salió el diecisiete de septiembre de dos mil trece. Y GTA 6, el diecinueve de noviembre de dos mil veintiséis.",
+   "kind": "stat",
+   "clips": [
+    "img:launch"
+   ],
+   "label": "AÑOS ENTRE GTA 5 Y GTA 6",
+   "stat": {
+    "value": 13
+   },
+   "title": "AÑOS DE ESPERA"
+  },
+  {
+   "t": "Entre medias, GTA 5 no paró de vender. Según Take-Two, ya supera los doscientos veinticinco millones de copias. Uno de los juegos más vendidos de la historia.",
+   "kind": "stat",
+   "clips": [
+    "img:preload"
+   ],
+   "label": "GTA 5 · COPIAS VENDIDAS",
+   "stat": {
+    "value": 225,
+    "suffix": " M"
+   },
+   "title": "FUENTE: TAKE-TWO"
+  },
+  {
+   "t": "Así que GTA 6 tenía un listón altísimo. Vamos con las diferencias.",
+   "kind": "chapter",
+   "clips": [
+    "d_torre"
+   ],
+   "label": "EMPEZAMOS",
+   "title": "DIFERENCIA A DIFERENCIA"
+  },
+  {
+   "t": "Diferencia número uno: la ciudad.",
+   "kind": "chapter",
+   "clips": [
+    "img:vice_city_15"
+   ],
+   "label": "DIFERENCIA #1",
+   "title": "LA CIUDAD",
+   "mus": "track:miami_nights@0"
+  },
+  {
+   "t": "GTA 5 pasaba en Los Santos, la versión de Los Ángeles, dentro del estado de San Andreas.",
+   "kind": "panel",
+   "clips": [
+    "img:vintage2"
+   ],
+   "label": "GTA 5",
+   "title": "LOS SANTOS",
+   "sub": "Inspirada en Los Ángeles"
+  },
+  {
+   "t": "GTA 6 vuelve a Vice City, la versión de Miami. Y alrededor, el estado de Leonida, que es Florida.",
+   "kind": "versus",
+   "clips": [
+    "img:vice_city_27",
+    "img:aerial"
+   ],
+   "items": [
+    "VICE CITY",
+    "MIAMI"
+   ],
+   "pin": [
+    -80.19,
+    25.77
+   ]
+  },
+  {
+   "t": "Y no es solo la ciudad. Leonida tiene pantanos, cayos, playas y pueblos. Rockstar habla de seis regiones distintas.",
+   "kind": "list",
+   "clips": [
+    "img:grassrivers_07"
+   ],
+   "label": "LEONIDA",
+   "title": "6 REGIONES",
+   "items": [
+    "Vice City",
+    "Leonida Keys",
+    "Grassrivers",
+    "Port Gellhorn",
+    "Ambrosia",
+    "Mount Kalaga"
+   ]
+  },
+  {
+   "t": "Y ojo, Vice City no es nueva: ya salía en el primer GTA, el de mil novecientos noventa y siete, y fue la protagonista de GTA Vice City en dos mil dos. Es una vuelta a casa.",
+   "kind": "clip",
+   "clips": [
+    "img:vintage1",
+    "d_noche"
+   ],
+   "label": "DATO",
+   "title": "UNA VUELTA A CASA"
+  },
+  {
+   "t": "Diferencia número dos: los protagonistas.",
+   "kind": "chapter",
+   "clips": [
+    "img:jason_and_lucia_15"
+   ],
+   "label": "DIFERENCIA #2",
+   "title": "LOS PROTAGONISTAS",
+   "mus": "track:i_can_feel_it_coming@0"
+  },
+  {
+   "t": "En GTA 5 había tres: Michael, el atracador retirado. Franklin, el chaval de barrio. Y Trevor… bueno, Trevor.",
+   "kind": "list",
+   "clips": [
+    "d_grupo"
+   ],
+   "label": "GTA 5",
+   "title": "3 PROTAGONISTAS",
+   "items": [
+    "Michael",
+    "Franklin",
+    "Trevor"
+   ]
+  },
+  {
+   "t": "Y podías cambiar entre los tres en cualquier momento, con aquella cámara que subía al cielo y bajaba en otro punto del mapa.",
+   "kind": "panel",
+   "clips": [
+    "img:aerial"
+   ],
+   "label": "GTA 5",
+   "title": "CAMBIO DE PERSONAJE",
+   "sub": "La cámara desde el cielo"
+  },
+  {
+   "t": "En GTA 6 son dos: Jason y Lucía. Una pareja. Y eso cambia la historia por completo.",
+   "kind": "clip",
+   "clips": [
+    "img:jason_and_lucia_17",
+    "img:jason_and_lucia_14"
+   ],
+   "label": "GTA 6",
+   "title": "JASON Y LUCÍA"
+  },
+  {
+   "t": "Y Lucía es la primera protagonista mujer de la saga principal en la era moderna. Algo que los fans llevaban años pidiendo.",
+   "kind": "clip",
+   "clips": [
+    "img:lucia_caminos_11",
+    "a_gym"
+   ],
+   "label": "GTA 6",
+   "title": "LUCÍA CAMINOS"
+  },
+  {
+   "t": "En GTA 5 eran tres tíos que se aguantaban como podían. En GTA 6 son dos personas que se quieren… y que se juegan todo juntos.",
+   "kind": "panel",
+   "clips": [
+    "img:jason_and_lucia_16"
+   ],
+   "label": "LA CLAVE",
+   "title": "NO SON SOCIOS",
+   "sub": "Son pareja"
+  },
+  {
+   "t": "Diferencia número tres: el móvil y las redes sociales.",
+   "kind": "chapter",
+   "clips": [
+    "d_mensaje"
+   ],
+   "label": "DIFERENCIA #3",
+   "title": "EL MÓVIL",
+   "mus": "track:show_your_moves@15"
+  },
+  {
+   "t": "En GTA 5 el móvil servía sobre todo para llamar y recibir misiones.",
+   "kind": "panel",
+   "clips": [
+    "d_llamada"
+   ],
+   "label": "GTA 5",
+   "title": "LLAMAR Y POCO MÁS"
+  },
+  {
+   "t": "En GTA 6, los mensajes te aparecen en pantalla en plena acción. Lucía le escribe a Jason en mitad de un tiroteo.",
+   "kind": "clip",
+   "clips": [
+    "d_mensaje"
+   ],
+   "label": "GTA 6",
+   "title": "MENSAJES EN DIRECTO"
+  },
+  {
+   "t": "Y la gente de Vice City graba con el móvil todo lo que pasa. Si haces el tonto, acabas en las redes.",
+   "kind": "clip",
+   "clips": [
+    "d_trunk"
+   ],
+   "label": "GTA 6",
+   "title": "TE GRABAN"
+  },
+  {
+   "t": "Incluso hay quien lo emite en directo: el chaval que se mete en el maletero lo retransmite todo mientras le persigue la policía.",
+   "kind": "clip",
+   "clips": [
+    "d_trunk"
+   ],
+   "label": "GTA 6",
+   "title": "EN DIRECTO"
+  },
+  {
+   "t": "Diferencia número cuatro: lo vivo que está el mundo.",
+   "kind": "chapter",
+   "clips": [
+    "a_playa"
+   ],
+   "label": "DIFERENCIA #4",
+   "title": "UN MUNDO VIVO",
+   "mus": "track:funkorama@9"
+  },
+  {
+   "t": "Las playas están llenas de gente. Cada uno a lo suyo: tomando el sol, bañándose, paseando.",
+   "kind": "clip",
+   "clips": [
+    "a_playa",
+    "a_mar"
+   ],
+   "label": "GTA 6",
+   "title": "PLAYAS LLENAS"
+  },
+  {
+   "t": "Los edificios tienen interiores con vida: vecinos discutiendo en los pasillos, gente en las escaleras.",
+   "kind": "clip",
+   "clips": [
+    "d_pasillo",
+    "d_grupo"
+   ],
+   "label": "GTA 6",
+   "title": "INTERIORES"
+  },
+  {
+   "t": "Y el tráfico se comporta como una ciudad de verdad. Coches, camiones y autobuses que frenan, adelantan y giran.",
+   "kind": "clip",
+   "clips": [
+    "d_coche"
+   ],
+   "label": "GTA 6",
+   "title": "TRÁFICO REAL"
+  },
+  {
+   "t": "Y en los clubs, cada persona baila a su manera. Nadie hace el mismo movimiento a la vez.",
+   "kind": "clip",
+   "clips": [
+    "a_club",
+    "a_disco"
+   ],
+   "label": "GTA 6",
+   "title": "CADA UNO A SU ROLLO"
+  },
+  {
+   "t": "Diferencia número cinco: los golpes.",
+   "kind": "chapter",
+   "clips": [
+    "m_joya1"
+   ],
+   "label": "DIFERENCIA #5",
+   "title": "LOS GOLPES",
+   "mus": "track:mistake_the_getaway@0"
+  },
+  {
+   "t": "En GTA 5, los grandes golpes eran misiones enormes, con planificación y equipo.",
+   "kind": "panel",
+   "clips": [
+    "m_golpe1"
+   ],
+   "label": "GTA 5",
+   "title": "GOLPES PLANEADOS"
+  },
+  {
+   "t": "En GTA 6 hay de todo: desde atracar una tienda de barrio en segundos hasta una joyería o una discoteca.",
+   "kind": "cards",
+   "clips": [
+    "m_tienda1",
+    "m_joya2",
+    "m_golpe2"
+   ],
+   "label": "GTA 6",
+   "title": "DE TODO",
+   "items": [
+    "TIENDA",
+    "JOYERÍA",
+    "DISCOTECA"
+   ]
+  },
+  {
+   "t": "Y lo haces en pareja. Jason y Lucía entran juntos, cada uno con su papel: uno vigila, el otro recoge.",
+   "kind": "clip",
+   "clips": [
+    "m_tienda2",
+    "m_tienda3"
+   ],
+   "label": "GTA 6",
+   "title": "EN PAREJA"
+  },
+  {
+   "t": "Y la policía no perdona: te persiguen, te embisten, y las huidas son mucho más intensas.",
+   "kind": "clip",
+   "clips": [
+    "d_persecucion",
+    "m_poli_flip"
+   ],
+   "label": "GTA 6",
+   "title": "LA POLICÍA"
+  },
+  {
+   "t": "Diferencia número seis: las cosas que hacer.",
+   "kind": "chapter",
+   "clips": [
+    "a_hidro"
+   ],
+   "label": "DIFERENCIA #6",
+   "title": "ACTIVIDADES",
+   "mus": "track:rocket@0"
+  },
+  {
+   "t": "GTA 5 ya tenía golf, tenis, yoga o paracaidismo. GTA 6 mantiene el paracaídas…",
+   "kind": "clip",
+   "clips": [
+    "a_paracaidas"
+   ],
+   "label": "GTA 6",
+   "title": "PARACAÍDAS"
+  },
+  {
+   "t": "…y añade cosas muy de Florida: hidrodeslizadores en los pantanos, motos de agua, kayak, gimnasio en la playa.",
+   "kind": "cards",
+   "clips": [
+    "a_hidro",
+    "a_jetski",
+    "a_gym"
+   ],
+   "label": "GTA 6",
+   "title": "MUY FLORIDA",
+   "items": [
+    "HIDRODESLIZADOR",
+    "MOTO DE AGUA",
+    "GIMNASIO"
+   ]
+  },
+  {
+   "t": "Diferencia número siete: los gráficos. Y aquí no hay color.",
+   "kind": "chapter",
+   "clips": [
+    "d_torre"
+   ],
+   "label": "DIFERENCIA #7",
+   "title": "LOS GRÁFICOS",
+   "mus": "track:ethernight_club@20"
+  },
+  {
+   "t": "GTA 5 salió en PlayStation 3 y Xbox 360, y luego se fue mejorando en tres generaciones de consolas.",
+   "kind": "panel",
+   "clips": [
+    "img:vintage3"
+   ],
+   "label": "GTA 5",
+   "title": "3 GENERACIONES",
+   "sub": "PS3 · PS4 · PS5"
+  },
+  {
+   "t": "GTA 6 sale directamente en PlayStation 5 y Xbox Series. Y se nota: la luz, el agua, la piel de los personajes… muchas veces parece una foto.",
+   "kind": "clip",
+   "clips": [
+    "a_mar",
+    "d_lucia",
+    "img:skyline_dusk"
+   ],
+   "label": "GTA 6",
+   "title": "PARECE REAL"
+  },
+  {
+   "t": "Fíjate en las caras: los gestos, las arrugas, cómo se mueven los ojos. Y de noche, el neón se refleja en el agua y en los coches.",
+   "kind": "clip",
+   "clips": [
+    "d_raul",
+    "d_noche",
+    "d_torre"
+   ],
+   "label": "GTA 6",
+   "title": "LOS DETALLES"
+  },
+  {
+   "t": "Y la última. La diferencia más importante de todas.",
+   "kind": "chapter",
+   "clips": [
+    "img:keyart"
+   ],
+   "label": "DIFERENCIA #8",
+   "title": "LA MÁS IMPORTANTE",
+   "mus": "track:five_armies@14"
+  },
+  {
+   "t": "Cuando salió GTA 5, nadie sabía lo grande que iba a ser. Con GTA 6 lo sabía todo el mundo antes de salir.",
+   "kind": "panel",
+   "clips": [
+    "img:extended"
+   ],
+   "label": "EL HYPE",
+   "title": "TODO EL MUNDO ESPERABA"
+  },
+  {
+   "t": "El segundo tráiler, según Take-Two, tuvo más de cuatrocientos setenta y cinco millones de visualizaciones en veinticuatro horas, sumando todas las plataformas. El mayor lanzamiento de un vídeo de la historia, según la compañía.",
+   "kind": "stat",
+   "clips": [
+    "img:jason_and_lucia_19"
+   ],
+   "label": "TRÁILER 2 · VISUALIZACIONES EN 24 H",
+   "stat": {
+    "value": 475,
+    "suffix": " M"
+   },
+   "title": "FUENTE: TAKE-TWO",
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ]
+  },
+  {
+   "t": "GTA 5 fue un juego que se convirtió en fenómeno. GTA 6 nació siendo un fenómeno. Y eso es lo que lo cambia todo.",
+   "kind": "panel",
+   "clips": [
+    "d_final"
+   ],
+   "label": "CONCLUSIÓN",
+   "title": "NACIÓ SIENDO UN FENÓMENO"
+  },
+  {
+   "t": "¿Cuál prefieres tú: GTA 5 o GTA 6? ¿Y qué echas de menos del 5? Te leo en comentarios. Y suscríbete, que vienen más vídeos de GTA 6.",
+   "kind": "outro",
+   "clips": [
+    "d_final"
+   ],
+   "title": "¿GTA 5 O GTA 6?",
+   "sub": "Te leo en comentarios 👇",
+   "mus": "track:hitman@40"
+  }
+ ]
+}

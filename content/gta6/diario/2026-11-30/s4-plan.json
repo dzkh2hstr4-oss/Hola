@@ -1,0 +1,112 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:funkorama@9",
+ "lines": [
+  {
+   "t": "Cuatro imágenes oficiales de GTA 6 en las que casi nadie se fijó.",
+   "imgs": [
+    "ue_style"
+   ],
+   "title": [
+    [
+     "4"
+    ],
+    [
+     "*IMÁGENES*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Una: Jason y Lucía tumbados en la terraza de un hotel, con ropa de vacaciones de lujo.",
+   "imgs": [
+    "ue_style"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Dos: un mecánico saludando delante de coches de carreras, en pleno taller al aire libre.",
+   "imgs": [
+    "ue_wyman"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Tres: una casa de madera sobre pilotes, junto al agua, con un coche clásico aparcado debajo.",
+   "imgs": [
+    "ue_safehouse"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y cuatro: un deportivo verde en la playa, con los rascacielos de fondo.",
+   "imgs": [
+    "beachcar"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Cuál es tu favorita: una, dos, tres o cuatro? ¡Comenta!",
+   "imgs": [
+    "beachcar"
+   ],
+   "title": [
+    [
+     "¿CUÁL",
+     "ES",
+     "TU"
+    ],
+    [
+     "*FAVORITA*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

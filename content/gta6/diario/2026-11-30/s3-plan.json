@@ -1,0 +1,119 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:hitman@1",
+ "lines": [
+  {
+   "t": "¿Recuerdas al hombre del jet privado? Esto es lo que pasa justo después.",
+   "imgs": [
+    "v:d_cochenoche"
+   ],
+   "title": [
+    [
+     "DESPUÉS",
+     "DEL"
+    ],
+    [
+     "*JET*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true,
+   "clipFrom": 0
+  },
+  {
+   "t": "Sigue en la pista, de noche, dando órdenes con la mano.",
+   "imgs": [
+    "v:d_cochenoche"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Jason abre la puerta del coche… y se pone al volante.",
+   "imgs": [
+    "v:d_cochenoche"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 3
+  },
+  {
+   "t": "Dentro van todos juntos. Jason conduce, serio, sin decir nada.",
+   "imgs": [
+    "v:d_cochenoche"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 6,
+   "speed": 0.8
+  },
+  {
+   "t": "Y el coche sale de la pista hacia las luces de Vice City.",
+   "imgs": [
+    "v:d_cochenoche"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 9
+  },
+  {
+   "t": "¿A dónde crees que van? ¡Comenta!",
+   "imgs": [
+    "v:d_cochenoche"
+   ],
+   "title": [
+    [
+     "¿A",
+     "DÓNDE"
+    ],
+    [
+     "*VAN*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ],
+   "clipFrom": 11
+  }
+ ]
+}

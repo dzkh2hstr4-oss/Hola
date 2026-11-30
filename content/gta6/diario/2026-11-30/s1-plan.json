@@ -1,0 +1,130 @@
+{
+ "rate": "+11%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:volatile_reaction@17",
+ "lines": [
+  {
+   "t": "Llamas a una puerta en GTA 6… y alguien te mira por la mirilla.",
+   "imgs": [
+    "v:d_puerta"
+   ],
+   "title": [
+    [
+     "LA"
+    ],
+    [
+     "*MIRILLA*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true,
+   "clipFrom": 2
+  },
+  {
+   "t": "Jason y Lucía buscan a un tal Raymond en un bloque de pisos.",
+   "imgs": [
+    "v:d_puerta"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Llaman. Se abre la mirilla. Unos ojos les miran desde dentro… y nadie abre.",
+   "imgs": [
+    "v:d_puerta"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 6
+  },
+  {
+   "t": "Jason espera. Silencio. La tensión se corta con un cuchillo.",
+   "imgs": [
+    "v:d_puerta"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 12
+  },
+  {
+   "t": "¡Ray, es la poli! ¡Están por todas partes!",
+   "quote": true,
+   "voice": "es-CO-GonzaloNeural",
+   "rate": "+12%",
+   "pitch": "+0Hz",
+   "imgs": [
+    "v:q_redada"
+   ],
+   "title": [],
+   "sfx": [],
+   "clipFrom": 0
+  },
+  {
+   "t": "Y en ese momento, el piso entero se vuelve loco.",
+   "imgs": [
+    "v:d_puerta"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 16
+  },
+  {
+   "t": "¿Tú habrías tirado la puerta abajo? ¡Comenta!",
+   "imgs": [
+    "v:d_puerta"
+   ],
+   "title": [
+    [
+     "¿TIRAS",
+     "LA"
+    ],
+    [
+     "*PUERTA*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ],
+   "clipFrom": 8
+  }
+ ]
+}

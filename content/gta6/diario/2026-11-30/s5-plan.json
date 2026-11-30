@@ -1,0 +1,114 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:danger_storm@0",
+ "lines": [
+  {
+   "t": "En GTA 6 hay gente con amigos en la policía. Y eso da miedo.",
+   "imgs": [
+    "v:q_ernesto"
+   ],
+   "title": [
+    [
+     "AMIGOS",
+     "EN LA"
+    ],
+    [
+     "*POLI*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true,
+   "clipFrom": 0
+  },
+  {
+   "t": "En pleno golpe, suena el teléfono. Es Ernesto.",
+   "imgs": [
+    "v:q_ernesto"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 2
+  },
+  {
+   "t": "Mis amigos del grupo especial van de camino… Dejad que se lleven lo que quieran.",
+   "quote": true,
+   "voice": "es-MX-JorgeNeural",
+   "rate": "-4%",
+   "pitch": "-6Hz",
+   "imgs": [
+    "v:q_ernesto"
+   ],
+   "title": [],
+   "sfx": [],
+   "clipFrom": 0
+  },
+  {
+   "t": "¿Amigos en el grupo especial? O sea, policías que trabajan para él.",
+   "imgs": [
+    "v:q_ernesto"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 6
+  },
+  {
+   "t": "En Vice City, no siempre está claro quién es el bueno y quién es el malo.",
+   "imgs": [
+    "vice_city_19"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Te fiarías de Ernesto? ¡Comenta!",
+   "imgs": [
+    "v:q_ernesto"
+   ],
+   "title": [
+    [
+     "¿TE"
+    ],
+    [
+     "*FIARÍAS*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ],
+   "clipFrom": 8
+  }
+ ]
+}
