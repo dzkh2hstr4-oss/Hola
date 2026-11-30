@@ -5,6 +5,7 @@
 |---|---|
 | 25-nov | 7 Black Friday tricks (anchoring, charm pricing, decoy, scarcity, BNPL, free shipping, doorbusters) |
 | 27-nov | How credit card companies make money (interest, swipe fees, fees, pain of paying, rewards, playbook) |
+| 1-dic | How subscriptions trap you (C+R $86 vs $219, free trials, price creep, gym study AER 2006, roach motel, Amazon Iliad $2.5B, click-to-cancel vacated, playbook) |
 | 29-nov | Why the casino always wins (house edge, Martingale, Thorp, near miss, LDWs, Monte Carlo 1913, parlays, Powerball, Megabucks) |
 
 ## Shorts
@@ -12,11 +13,12 @@
 - Rule of 72 · Powerball 560,000 years · 4 casino mind tricks · minimum payment trap · invest at 20 vs 30 · Monte Carlo 1913
 - 29-nov: Costco $1.50 hot dog (loss leader) · gas prices 9/10 of a cent · shrinkflation (Gatorade 32→28 oz, Toblerone)
 - 30-nov: movie popcorn markup (theater economics) · tipping everywhere (Pew 2023) · $5 a day for 40 years (compound example)
+- 1-dic: $400 emergency (Fed SHED 63%) · checking your credit score myth (soft inquiry) · Amazon "Iliad" cancel flow
 
 ## Ideas pendientes
 Largos: how billionaires pay less tax (buy-borrow-die, con fuentes) · why everything got so expensive (inflation, shrinkflation
-con datos BLS) · how subscriptions trap you · the psychology of supermarkets · how banks create money · why houses are so
+con datos BLS) · the psychology of supermarkets · how banks create money · why houses are so
 expensive · how much $100 was worth in 1980 vs today · the most expensive financial mistakes in history · lottery winners who went broke
 (solo casos documentados) · how airlines price tickets.
 Shorts: latte factor myth · inflation calculator · subscription traps ·
-the 50/30/20 rule · emergency fund · credit score myths.
+the 50/30/20 rule.

@@ -1,0 +1,200 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "CODE NAME: *ILIAD*",
+   "icon": "🏛️",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 2.98
+  },
+  {
+   "kind": "slot",
+   "title": "ILIAD",
+   "symbols": [
+    "🏛️",
+    "⚔️",
+    "🐴"
+   ],
+   "label": "THE SIEGE",
+   "bg": "neon",
+   "s": 2.98,
+   "e": 5.95
+  },
+  {
+   "kind": "big",
+   "title": "FTC VS *AMAZON*",
+   "icon": "⚖️",
+   "source": "PBS NewsHour / AP, 2025",
+   "bg": "grid",
+   "s": 5.95,
+   "e": 8.54
+  },
+  {
+   "kind": "big",
+   "title": "FTC VS *AMAZON*",
+   "icon": "⚖️",
+   "source": "PBS NewsHour / AP, 2025",
+   "bg": "grid",
+   "s": 8.54,
+   "e": 11.12,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *ILIAD* FLOW",
+   "items": [
+    {
+     "label": "Page 1",
+     "display": "confirm"
+    },
+    {
+     "label": "Page 2",
+     "display": "confirm"
+    },
+    {
+     "label": "Page 3",
+     "display": "confirm"
+    }
+   ],
+   "bg": "stripes",
+   "s": 11.12,
+   "e": 13.09
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *ILIAD* FLOW",
+   "items": [
+    {
+     "label": "Page 1",
+     "display": "confirm"
+    },
+    {
+     "label": "Page 2",
+     "display": "confirm"
+    },
+    {
+     "label": "Page 3",
+     "display": "confirm"
+    }
+   ],
+   "bg": "stripes",
+   "s": 13.09,
+   "e": 15.05,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 2.5,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Amazon settlement · Sept 2025",
+   "title": "THE *SETTLEMENT*",
+   "source": "FTC / PBS NewsHour",
+   "bg": "blueprint",
+   "s": 15.05,
+   "e": 18.13
+  },
+  {
+   "kind": "receipt",
+   "title": "THE *SPLIT*",
+   "items": [
+    {
+     "label": "Civil penalty",
+     "price": "$1.0B"
+    },
+    {
+     "label": "Customer refunds",
+     "price": "$1.5B",
+     "tag": "good"
+    }
+   ],
+   "total": "$2.5B",
+   "bg": "blueprint",
+   "s": 18.13,
+   "e": 21.21
+  },
+  {
+   "kind": "big",
+   "title": "RECORD *PENALTY*",
+   "icon": "🏆",
+   "bg": "rays",
+   "s": 21.21,
+   "e": 23.22
+  },
+  {
+   "kind": "big",
+   "title": "RECORD *PENALTY*",
+   "icon": "🏆",
+   "bg": "rays",
+   "s": 23.22,
+   "e": 25.23,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "CANCEL *SMARTER*",
+   "bg": "neon",
+   "s": 25.23,
+   "e": 29.82
+  }
+ ],
+ "captions": [
+  {
+   "t": "Amazon's cancellation process had a secret code name. Iliad. Like the poem about the endless siege of Troy.",
+   "s": 0.05,
+   "e": 5.8
+  },
+  {
+   "t": "That's according to reporting on the FTC's case against Amazon over Prime sign-ups and cancellations.",
+   "s": 6.0,
+   "e": 10.97
+  },
+  {
+   "t": "To cancel, customers had to confirm they wanted to leave on page after page.",
+   "s": 11.17,
+   "e": 14.9
+  },
+  {
+   "t": "In September twenty twenty-five, Amazon agreed to pay two and a half billion dollars to settle, without admitting wrongdoing.",
+   "s": 15.1,
+   "e": 21.06
+  },
+  {
+   "t": "One billion of that was a civil penalty. The largest in FTC history.",
+   "s": 21.26,
+   "e": 25.08
+  },
+  {
+   "t": "Full story of how subscriptions trap you is on my channel. Follow for more.",
+   "s": 25.28,
+   "e": 29.07
+  }
+ ],
+ "voice": "money/audio/m-2026-12-01-s3-voz.wav",
+ "total": 29.82,
+ "brand": "MONEY DECODED"
+}
