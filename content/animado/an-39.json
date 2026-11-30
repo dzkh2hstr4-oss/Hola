@@ -9,7 +9,7 @@
   "musica": "entrada/musica/Five Armies.mp3",
   "musicaDesde": 14,
   "publicar": "2026-11-30T18:00",
-  "status": "creado",
+  "status": "no_publicado",
   "escenas": [
     {
       "tipo": "trailer",
