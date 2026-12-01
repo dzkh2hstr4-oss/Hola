@@ -49,6 +49,11 @@
 | 30-nov-2026 | Después del jet (salida en coche) | ¿Recuerdas al del jet? | d_cochenoche |
 | 30-nov-2026 | 4 imágenes oficiales (hotel, taller, palafito, deportivo playa) | En las que nadie se fijó | img ue_style, ue_wyman, ue_safehouse, beachcar |
 | 30-nov-2026 | Ernesto y sus amigos en la poli | Amigos en la poli | q_ernesto |
+| 1-dic-2026 | La gente de Vice City (imágenes oficiales) | Así es la gente | img vice_city_20/21/22/24/25 |
+| 1-dic-2026 | Caimanes en Grassrivers | Hay caimanes | img grassrivers_08/07, a_hidro |
+| 1-dic-2026 | Lucía va en serio (3 imágenes) | 3 imágenes | img lucia_caminos_12/13/14 |
+| 1-dic-2026 | Un día con Jason (5 imágenes) | Un día cualquiera | img jason_duval_12/13/15/18/19 |
+| 1-dic-2026 | Top 5 personajes más peligrosos (opinión) | Ranking | img cal, drequan, boobie, brian, raul |
 
 ## Vídeos largos
 | Fecha | Tema | Formato |
