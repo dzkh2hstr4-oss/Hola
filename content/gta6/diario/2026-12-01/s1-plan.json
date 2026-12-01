@@ -1,0 +1,127 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:club_diver@3",
+ "lines": [
+  {
+   "t": "Así es la gente de Vice City. Y no se parece a nadie.",
+   "imgs": [
+    "vice_city_21"
+   ],
+   "title": [
+    [
+     "LA",
+     "GENTE",
+     "DE"
+    ],
+    [
+     "*VICE CITY*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Tatuajes hasta en la cara, cadenas de oro y miradas que dan miedo.",
+   "imgs": [
+    "vice_city_21"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Estudios de tatuaje abiertos hasta las tantas, con clientes que ya no tienen sitio para más.",
+   "imgs": [
+    "vice_city_20"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Coches tuneados en rosa, aparcados delante de los rascacielos, y sus dueños posando encima.",
+   "imgs": [
+    "vice_city_24"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Fiestas con luces de neón donde nadie mira la hora.",
+   "imgs": [
+    "vice_city_25"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y gasolineras con un donut gigante encima, que parecen sacadas de los ochenta.",
+   "imgs": [
+    "vice_city_22"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Con quién te irías de fiesta en Vice City? ¡Comenta!",
+   "imgs": [
+    "vice_city_25"
+   ],
+   "title": [
+    [
+     "¿CON",
+     "QUIÉN"
+    ],
+    [
+     "*TE IRÍAS*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

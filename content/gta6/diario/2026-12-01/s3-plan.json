@@ -1,0 +1,112 @@
+{
+ "rate": "+10%",
+ "pitch": "+4Hz",
+ "mic": true,
+ "music": "track:danger_storm@0",
+ "lines": [
+  {
+   "t": "Tres imágenes oficiales en las que Lucía va muy en serio.",
+   "imgs": [
+    "lucia_caminos_13"
+   ],
+   "title": [
+    [
+     "LUCÍA",
+     "VA"
+    ],
+    [
+     "*EN SERIO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Una: en el coche, con Jason al volante… y ella apuntando por la ventanilla.",
+   "imgs": [
+    "lucia_caminos_12"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Dos: un primer plano. Fíjate en la mirada. No hay ni una duda.",
+   "imgs": [
+    "lucia_caminos_13"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y tres: de noche, con las luces de la policía detrás. Y ella, tan tranquila.",
+   "imgs": [
+    "lucia_caminos_14"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Lucía no es la acompañante de Jason. Es la mitad del equipo.",
+   "imgs": [
+    "lucia_caminos_12"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Cuál de las tres imágenes es la mejor? ¡Comenta!",
+   "imgs": [
+    "lucia_caminos_14"
+   ],
+   "title": [
+    [
+     "¿UNA,",
+     "DOS"
+    ],
+    [
+     "*O TRES*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

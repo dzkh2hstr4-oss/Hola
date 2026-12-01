@@ -1,0 +1,111 @@
+{
+ "rate": "+11%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:the_descent@4",
+ "lines": [
+  {
+   "t": "En GTA 6 hay caimanes. Y no son de decoración.",
+   "imgs": [
+    "grassrivers_08"
+   ],
+   "title": [
+    [
+     "CUIDADO"
+    ],
+    [
+     "*CAIMANES*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Mira esta imagen oficial: de noche, en los pantanos de Grassrivers, un caimán enorme junto a una barca.",
+   "imgs": [
+    "grassrivers_08"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y dos tipos con linternas… que no parecen muy tranquilos.",
+   "imgs": [
+    "grassrivers_08"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Grassrivers es la versión de GTA de los Everglades de Florida, donde los caimanes son de verdad.",
+   "imgs": [
+    "grassrivers_07"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y ya en el primer tráiler salía un caimán entrando tan tranquilo en una tienda.",
+   "imgs": [
+    "v:a_hidro"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "¿Te meterías en el pantano de noche? ¡Comenta!",
+   "imgs": [
+    "grassrivers_08"
+   ],
+   "title": [
+    [
+     "¿TE"
+    ],
+    [
+     "*ATREVES*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:rocket@0",
+ "lines": [
+  {
+   "t": "Un día cualquiera en la vida de Jason Duval, en cinco imágenes oficiales.",
+   "imgs": [
+    "jason_duval_15"
+   ],
+   "title": [
+    [
+     "UN",
+     "DÍA",
+     "CON"
+    ],
+    [
+     "*JASON*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Por la mañana, gimnasio. Pesas, sin camiseta y con gorra.",
+   "imgs": [
+    "jason_duval_15"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Luego, carretera. Conduciendo concentrado, sin mirar a nadie.",
+   "imgs": [
+    "jason_duval_19"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Por la tarde, se complica: alguien entra en moto… dentro de una tienda.",
+   "imgs": [
+    "jason_duval_13"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y por la noche, Jason sale con la pistola en la mano.",
+   "imgs": [
+    "jason_duval_12"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Lo dice Rockstar: él solo quiere una vida tranquila. Pues no lo parece.",
+   "imgs": [
+    "jason_duval_18"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Te cambiarías por Jason un día? ¡Comenta!",
+   "imgs": [
+    "jason_duval_15"
+   ],
+   "title": [
+    [
+     "¿TE"
+    ],
+    [
+     "*CAMBIARÍAS*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

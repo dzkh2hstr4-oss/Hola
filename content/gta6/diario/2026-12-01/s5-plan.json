@@ -1,0 +1,144 @@
+{
+ "rate": "+11%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:hitman@1",
+ "lines": [
+  {
+   "t": "Mi ranking de los personajes más peligrosos de GTA 6. El número uno no te lo esperas.",
+   "imgs": [
+    "raul_bautista_02"
+   ],
+   "title": [
+    [
+     "TOP"
+    ],
+    [
+     "*PELIGROSOS*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Número cinco: Cal Hampton. Parece inofensivo, pero lo escucha todo por la radio.",
+   "imgs": [
+    "cal_hampton_01"
+   ],
+   "title": [
+    [
+     "#5"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Número cuatro: Dre'Quan Priest. Controla la música… y a quién deja entrar en el negocio.",
+   "imgs": [
+    "drequan_priest_02"
+   ],
+   "title": [
+    [
+     "#4"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Número tres: Boobie Ike. Una leyenda de Vice City con un imperio detrás.",
+   "imgs": [
+    "boobie_ike_01"
+   ],
+   "title": [
+    [
+     "#3"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Número dos: Brian Heder. El traficante veterano de los Cayos, con cara de abuelo simpático.",
+   "imgs": [
+    "brian_heder_02"
+   ],
+   "title": [
+    [
+     "#2"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y número uno: Raúl Bautista. Un atracador de bancos que siempre sonríe. Y eso es lo que da miedo.",
+   "imgs": [
+    "raul_bautista_03"
+   ],
+   "title": [
+    [
+     "#1"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Cuál pondrías tú el número uno? ¡Comenta!",
+   "imgs": [
+    "raul_bautista_02"
+   ],
+   "title": [
+    [
+     "¿TU"
+    ],
+    [
+     "*NÚMERO 1*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}
