@@ -1,0 +1,180 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "LOWER THAN *HIS STAFF*",
+   "icon": "📰",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 2.06
+  },
+  {
+   "kind": "big",
+   "title": "STOP CODDLING THE *SUPER-RICH*",
+   "icon": "📰",
+   "bg": "neon",
+   "s": 2.06,
+   "e": 4.12
+  },
+  {
+   "kind": "pie",
+   "title": "BUFFETT'S *RATE*",
+   "value": 17.4,
+   "decimals": 1,
+   "label": "of taxable income",
+   "source": "Warren Buffett, NYT 2011",
+   "bg": "grid",
+   "s": 4.12,
+   "e": 7.27
+  },
+  {
+   "kind": "pie",
+   "title": "BUFFETT'S *RATE*",
+   "value": 17.4,
+   "decimals": 1,
+   "label": "of taxable income",
+   "source": "Warren Buffett, NYT 2011",
+   "bg": "grid",
+   "s": 7.27,
+   "e": 10.41,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "BUFFETT VS *OFFICE*",
+   "items": [
+    {
+     "label": "Buffett",
+     "value": 17.4,
+     "display": "17.4%"
+    },
+    {
+     "label": "His office (avg)",
+     "value": 36,
+     "display": "36%"
+    }
+   ],
+   "pick": 0,
+   "source": "NYT 2011",
+   "bg": "stripes",
+   "s": 10.41,
+   "e": 12.62
+  },
+  {
+   "kind": "bars",
+   "title": "BUFFETT VS *OFFICE*",
+   "items": [
+    {
+     "label": "Buffett",
+     "value": 17.4,
+     "display": "17.4%"
+    },
+    {
+     "label": "His office (avg)",
+     "value": 36,
+     "display": "36%"
+    }
+   ],
+   "pick": 0,
+   "source": "NYT 2011",
+   "bg": "stripes",
+   "s": 12.62,
+   "e": 14.82,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "WHY *LOWER?*",
+   "items": [
+    {
+     "label": "Long-term capital gains · top 20%",
+     "tag": "good"
+    },
+    {
+     "label": "Top salary rate · 37%",
+     "tag": "bad"
+    }
+   ],
+   "bg": "blueprint",
+   "s": 14.82,
+   "e": 17.52
+  },
+  {
+   "kind": "compare",
+   "title": "WHY *LOWER?*",
+   "items": [
+    {
+     "label": "Long-term capital gains · top 20%",
+     "tag": "good"
+    },
+    {
+     "label": "Top salary rate · 37%",
+     "tag": "bad"
+    }
+   ],
+   "bg": "blueprint",
+   "s": 17.52,
+   "e": 20.21,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "HE ASKED TO *PAY MORE*",
+   "bg": "neon",
+   "s": 20.21,
+   "e": 25.07
+  }
+ ],
+ "captions": [
+  {
+   "t": "Warren Buffett once admitted that he paid a lower tax rate than the people in his office.",
+   "s": 0.05,
+   "e": 3.97
+  },
+  {
+   "t": "In a New York Times op-ed in twenty eleven, he said he paid about seventeen percent of his taxable income in federal taxes.",
+   "s": 4.17,
+   "e": 10.26
+  },
+  {
+   "t": "The other people in his office? Thirty-six percent on average. More than double.",
+   "s": 10.46,
+   "e": 14.67
+  },
+  {
+   "t": "Why? Most of his income came from investments, which are often taxed at lower rates than salaries.",
+   "s": 14.87,
+   "e": 20.06
+  },
+  {
+   "t": "And the twist? He was asking to pay more. Follow for more money secrets.",
+   "s": 20.26,
+   "e": 24.32
+  }
+ ],
+ "voice": "money/audio/m-2026-12-03-s2-voz.wav",
+ "total": 25.07,
+ "brand": "MONEY DECODED"
+}

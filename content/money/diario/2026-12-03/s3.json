@@ -1,0 +1,195 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "LOWER THAN A *NURSE?*",
+   "icon": "⚖️",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 1.55
+  },
+  {
+   "kind": "compare",
+   "title": "WHO PAYS *MORE?*",
+   "items": [
+    {
+     "label": "Nurse · salary",
+     "tag": "bad"
+    },
+    {
+     "label": "Billionaire · investments",
+     "tag": "good"
+    }
+   ],
+   "bg": "neon",
+   "s": 1.55,
+   "e": 3.09
+  },
+  {
+   "kind": "stat",
+   "value": 37,
+   "suffix": "%",
+   "label": "Top federal rate on wages",
+   "title": "SALARY",
+   "bg": "grid",
+   "s": 3.09,
+   "e": 5.17
+  },
+  {
+   "kind": "stat",
+   "value": 37,
+   "suffix": "%",
+   "label": "Top federal rate on wages",
+   "title": "SALARY",
+   "bg": "grid",
+   "s": 5.17,
+   "e": 7.26,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "TOP *RATES*",
+   "items": [
+    {
+     "label": "Salary",
+     "value": 37,
+     "display": "37%"
+    },
+    {
+     "label": "Long-term gains",
+     "value": 23.8,
+     "display": "20% + 3.8%"
+    }
+   ],
+   "pick": 1,
+   "bg": "stripes",
+   "s": 7.26,
+   "e": 10.11
+  },
+  {
+   "kind": "bars",
+   "title": "TOP *RATES*",
+   "items": [
+    {
+     "label": "Salary",
+     "value": 37,
+     "display": "37%"
+    },
+    {
+     "label": "Long-term gains",
+     "value": 23.8,
+     "display": "20% + 3.8%"
+    }
+   ],
+   "pick": 1,
+   "bg": "stripes",
+   "s": 10.11,
+   "e": 12.97,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "TOP *RATES*",
+   "items": [
+    {
+     "label": "Salary",
+     "value": 37,
+     "display": "37%"
+    },
+    {
+     "label": "Long-term gains",
+     "value": 23.8,
+     "display": "20% + 3.8%"
+    }
+   ],
+   "pick": 1,
+   "bg": "stripes",
+   "s": 12.97,
+   "e": 15.82,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "NEVER SELL, *NEVER TAXED*",
+   "icon": "🔒",
+   "bg": "blueprint",
+   "s": 15.82,
+   "e": 17.76
+  },
+  {
+   "kind": "big",
+   "title": "NEVER SELL, *NEVER TAXED*",
+   "icon": "🔒",
+   "bg": "blueprint",
+   "s": 17.76,
+   "e": 19.7,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "OWN *ASSETS*",
+   "bg": "neon",
+   "s": 19.7,
+   "e": 24.24
+  }
+ ],
+ "captions": [
+  {
+   "t": "Here's why a billionaire can pay a lower tax rate than a nurse.",
+   "s": 0.05,
+   "e": 2.94
+  },
+  {
+   "t": "In the U.S., the top federal tax rate on salary is thirty-seven percent.",
+   "s": 3.14,
+   "e": 7.11
+  },
+  {
+   "t": "But the top rate on long-term capital gains, profit from investments held over a year, is twenty percent. Plus a possible three point eight percent surtax.",
+   "s": 7.31,
+   "e": 15.67
+  },
+  {
+   "t": "And if the investments are never sold, that growth isn't taxed as income at all.",
+   "s": 15.87,
+   "e": 19.55
+  },
+  {
+   "t": "That's why the rich own assets, not just salaries. Follow for more.",
+   "s": 19.75,
+   "e": 23.49
+  }
+ ],
+ "voice": "money/audio/m-2026-12-03-s3-voz.wav",
+ "total": 24.24,
+ "brand": "MONEY DECODED"
+}
