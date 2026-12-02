@@ -54,6 +54,11 @@
 | 1-dic-2026 | Lucía va en serio (3 imágenes) | 3 imágenes | img lucia_caminos_12/13/14 |
 | 1-dic-2026 | Un día con Jason (5 imágenes) | Un día cualquiera | img jason_duval_12/13/15/18/19 |
 | 1-dic-2026 | Top 5 personajes más peligrosos (opinión) | Ranking | img cal, drequan, boobie, brian, raul |
+| 2-dic-2026 | La portada explicada | Esconde más de lo que parece | img keyart, music |
+| 2-dic-2026 | Historia de amor (3 imágenes) | Su historia de amor | img jason_and_lucia_14/16/18 |
+| 2-dic-2026 | Persecución en lancha por los canales | Persecución en lancha | img vice_city_17, vice_city_19 |
+| 2-dic-2026 | La discoteca selva | La más bestia | img vice_city_13, a_club |
+| 2-dic-2026 | El hombre que se tapa la cara | Nadie sabe quién es | img vice_city_16, vice_city_14 |
 
 ## Vídeos largos
 | Fecha | Tema | Formato |
@@ -66,6 +71,7 @@
 | 26-nov-2026 | Todos los golpes (tienda, joyería, discoteca, furgón, huida, ranking) | ranking / análisis |
 | 28-nov-2026 | ¿Cuánto cuesta vivir como en GTA 6 en la vida real? (casa, Testarossa, lancha Cigarette, jet, mesa VIP, total $731.000) | cálculo / precios reales |
 | 30-nov-2026 | GTA 6 vs GTA 5: todas las diferencias (ciudad, protas, móvil, mundo vivo, golpes, actividades, gráficos, hype) | comparativa |
+| 2-dic-2026 | Analizo las imágenes oficiales: 20 detalles (portada, pareja, cárcel, Jason, canales, discoteca, caimán, fondo del mar, hombre de la mano) | análisis de imágenes |
 | 24-nov-2026 | La historia de Vice City: 1997 → 2002 (Tommy, Lance) → VCS 2006 → GTA 6, 5 diferencias | documental cronológico |
 
 ## Ideas pendientes (tachar al usar)
