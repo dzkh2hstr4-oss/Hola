@@ -1,0 +1,750 @@
+{
+ "theme": "news",
+ "scenes": [
+  {
+   "kind": "intro",
+   "clips": [
+    "img:keyart",
+    "img:vice_city_17",
+    "img:jason_and_lucia_14",
+    "img:vice_city_13"
+   ],
+   "label": "GTA 6 · ANÁLISIS",
+   "title": "20 DETALLES OCULTOS",
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.7
+    },
+    {
+     "f": "wyr/sfx/riser.wav",
+     "at": 2.2,
+     "v": 0.4
+    }
+   ],
+   "mus": "track:investigations@0",
+   "s": 0.0,
+   "e": 13.6
+  },
+  {
+   "kind": "panel",
+   "clips": [
+    "img:vice_city_16"
+   ],
+   "label": "AL FINAL",
+   "title": "EL DETALLE Nº 1",
+   "sub": "Nadie sabe quién es",
+   "s": 13.6,
+   "e": 18.47
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:keyart"
+   ],
+   "label": "PARTE 1",
+   "title": "LA PORTADA",
+   "s": 18.47,
+   "e": 21.94
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:keyart"
+   ],
+   "label": "#20",
+   "title": "A LA MISMA ALTURA",
+   "s": 21.94,
+   "e": 31.61
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:keyart",
+    "img:lucia_caminos_13"
+   ],
+   "label": "#19",
+   "title": "LOS DOS ARMADOS",
+   "s": 31.61,
+   "e": 37.98
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:keyart",
+    "img:skyline_dusk"
+   ],
+   "label": "#18",
+   "title": "EL CIELO DE VICE CITY",
+   "s": 37.98,
+   "e": 47.08
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:music"
+   ],
+   "label": "#17",
+   "title": "ESTILO OCHENTERO",
+   "s": 47.08,
+   "e": 56.52
+  },
+  {
+   "kind": "panel",
+   "clips": [
+    "img:vice_city_19",
+    "img:skyline_dusk"
+   ],
+   "label": "DETALLE EXTRA",
+   "title": "LA HORA MÁGICA",
+   "sub": "Atardecer y neón",
+   "s": 56.52,
+   "e": 65.6
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:jason_and_lucia_16"
+   ],
+   "label": "PARTE 2",
+   "title": "JASON Y LUCÍA",
+   "mus": "track:echoes_of_time@0",
+   "s": 65.6,
+   "e": 67.68
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:jason_and_lucia_16"
+   ],
+   "label": "#16",
+   "title": "LA POSTAL",
+   "s": 67.68,
+   "e": 77.16
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:jason_and_lucia_19"
+   ],
+   "label": "#15",
+   "title": "LA HUIDA",
+   "s": 77.16,
+   "e": 85.5
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:jason_and_lucia_18"
+   ],
+   "label": "#14",
+   "title": "TRES CARAS",
+   "s": 85.5,
+   "e": 96.1
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:ue_style",
+    "img:jason_and_lucia_20"
+   ],
+   "label": "DETALLE EXTRA",
+   "title": "EL ARMARIO",
+   "s": 96.1,
+   "e": 105.69
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:lucia_caminos_05"
+   ],
+   "label": "#13",
+   "title": "LA CÁRCEL",
+   "s": 105.69,
+   "e": 114.65
+  },
+  {
+   "kind": "cards",
+   "clips": [
+    "img:lucia_caminos_05",
+    "img:lucia_caminos_02"
+   ],
+   "label": "#13",
+   "title": "ANTES Y DESPUÉS",
+   "items": [
+    "CÁRCEL",
+    "PISCINA"
+   ],
+   "s": 114.65,
+   "e": 122.72
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:lucia_caminos_04"
+   ],
+   "label": "DETALLE EXTRA",
+   "title": "SIEMPRE ALERTA",
+   "s": 122.72,
+   "e": 129.03
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:jason_duval_17"
+   ],
+   "label": "PARTE 3",
+   "title": "JASON DUVAL",
+   "mus": "track:hot_pursuit@8",
+   "s": 129.03,
+   "e": 130.75
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:jason_duval_17"
+   ],
+   "label": "#12",
+   "title": "EL EXMILITAR",
+   "s": 130.75,
+   "e": 138.75
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:jason_duval_15"
+   ],
+   "label": "#11",
+   "title": "EL GIMNASIO",
+   "s": 138.75,
+   "e": 147.12
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:jason_duval_01"
+   ],
+   "label": "#10",
+   "title": "LA MOTO",
+   "s": 147.12,
+   "e": 154.87
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:jason_duval_06"
+   ],
+   "label": "#9",
+   "title": "EL BAR",
+   "s": 154.87,
+   "e": 162.56
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:jason_duval_13"
+   ],
+   "label": "DETALLE EXTRA",
+   "title": "MOTOS EN LA TIENDA",
+   "s": 162.56,
+   "e": 170.97
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:jason_duval_04"
+   ],
+   "label": "DETALLE EXTRA",
+   "title": "EL MÓVIL",
+   "s": 170.97,
+   "e": 181.31
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:vice_city_17"
+   ],
+   "label": "PARTE 4",
+   "title": "VICE CITY",
+   "mus": "track:hitman@1",
+   "s": 181.31,
+   "e": 183.46
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_17"
+   ],
+   "label": "#8",
+   "title": "LOS CANALES",
+   "s": 183.46,
+   "e": 190.77
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_13"
+   ],
+   "label": "#7",
+   "title": "LA SELVA",
+   "s": 190.77,
+   "e": 196.72
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_22"
+   ],
+   "label": "#6",
+   "title": "EL DONUT",
+   "s": 196.72,
+   "e": 204.82
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_24"
+   ],
+   "label": "#5",
+   "title": "EL COCHE ROSA",
+   "s": 204.82,
+   "e": 211.81
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_21",
+    "img:vice_city_20"
+   ],
+   "label": "DETALLE EXTRA",
+   "title": "LOS TATUAJES",
+   "s": 211.81,
+   "e": 219.09
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_26",
+    "img:aerial"
+   ],
+   "label": "#4",
+   "title": "DESDE EL AIRE",
+   "s": 219.09,
+   "e": 228.33
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:grassrivers_08"
+   ],
+   "label": "PARTE 5",
+   "title": "FUERA DE LA CIUDAD",
+   "mus": "track:the_descent@4",
+   "s": 228.33,
+   "e": 231.24
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:grassrivers_08"
+   ],
+   "label": "#3",
+   "title": "EL CAIMÁN",
+   "s": 231.24,
+   "e": 239.04
+  },
+  {
+   "kind": "cards",
+   "clips": [
+    "img:ue_safehouse",
+    "img:ue_wyman",
+    "img:beachcar"
+   ],
+   "label": "DETALLE EXTRA",
+   "title": "LEONIDA REAL",
+   "items": [
+    "CASA SOBRE PILOTES",
+    "TALLER",
+    "PLAYA"
+   ],
+   "s": 239.04,
+   "e": 247.23
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:leonida_keys_07"
+   ],
+   "label": "#2",
+   "title": "BAJO EL AGUA",
+   "s": 247.23,
+   "e": 256.83
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:vice_city_16"
+   ],
+   "label": "#1",
+   "title": "EL DETALLE Nº 1",
+   "mus": "track:five_armies@14",
+   "s": 256.83,
+   "e": 258.53
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_16"
+   ],
+   "label": "#1",
+   "title": "EL HOMBRE QUE SE TAPA",
+   "s": 258.53,
+   "e": 265.68
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_14"
+   ],
+   "label": "DETALLE EXTRA",
+   "title": "LOS SECUNDARIOS",
+   "s": 265.68,
+   "e": 277.89
+  },
+  {
+   "kind": "panel",
+   "clips": [
+    "img:vice_city_16"
+   ],
+   "label": "#1",
+   "title": "¿QUIÉN ES?",
+   "sub": "Rockstar no lo ha dicho",
+   "s": 277.89,
+   "e": 287.8
+  },
+  {
+   "kind": "list",
+   "clips": [
+    "img:keyart"
+   ],
+   "label": "RESUMEN",
+   "title": "LA HISTORIA EN IMÁGENES",
+   "items": [
+    "Cárcel",
+    "Amor",
+    "Huidas",
+    "Fiestas",
+    "Peligro"
+   ],
+   "s": 287.8,
+   "e": 295.08
+  },
+  {
+   "kind": "outro",
+   "clips": [
+    "img:vice_city_16"
+   ],
+   "title": "¿QUÉ SE TE PASÓ?",
+   "sub": "Te leo en comentarios 👇",
+   "mus": "track:hitman@40",
+   "s": 295.08,
+   "e": 307.26
+  }
+ ],
+ "captions": [
+  {
+   "t": "Rockstar ha publicado decenas de imágenes oficiales de GTA 6. Y casi todo el mundo las ha visto por encima, sin pararse. Hoy las analizo con lupa, una por una: veinte detalles que seguramente se te pasaron… y alguno más de regalo.",
+   "s": 0.05,
+   "e": 13.42
+  },
+  {
+   "t": "Y el número uno es el que más me ha llamado la atención. Quédate hasta el final.",
+   "s": 13.65,
+   "e": 18.29
+  },
+  {
+   "t": "Empezamos por la imagen que todo el mundo conoce.",
+   "s": 18.87,
+   "e": 21.44
+  },
+  {
+   "t": "Número veinte. En la portada, Jason y Lucía están a la misma altura. Ninguno está delante del otro. Son una pareja y un equipo.",
+   "s": 21.99,
+   "e": 31.43
+  },
+  {
+   "t": "Número diecinueve. Los dos van armados. Ella no es la chica a la que hay que rescatar.",
+   "s": 31.66,
+   "e": 37.8
+  },
+  {
+   "t": "Número dieciocho. Al fondo, un helicóptero sobre Vice City al atardecer. El cielo rosa y naranja es casi una marca de la casa.",
+   "s": 38.03,
+   "e": 46.9
+  },
+  {
+   "t": "Número diecisiete. La otra ilustración oficial, la de los dos abrazados junto al coche, es puro estilo de los años ochenta: palmeras, rosa y morado.",
+   "s": 47.13,
+   "e": 56.34
+  },
+  {
+   "t": "Fíjate en la luz de todas estas imágenes: casi siempre es atardecer o noche, con neones. Es la firma visual de Vice City desde el juego de dos mil dos.",
+   "s": 56.57,
+   "e": 65.42
+  },
+  {
+   "t": "Ahora, la pareja.",
+   "s": 66.0,
+   "e": 67.18
+  },
+  {
+   "t": "Número dieciséis. En esta imagen están en mitad del campo, junto a un árbol, viendo la ciudad a lo lejos. Es casi una postal romántica.",
+   "s": 67.73,
+   "e": 76.98
+  },
+  {
+   "t": "Número quince. Aquí, en cambio, están en plena huida: ella dispara desde un descapotable mientras los motoristas los persiguen.",
+   "s": 77.21,
+   "e": 85.32
+  },
+  {
+   "t": "Número catorce. Y en esta otra, en un bar lleno de gente bailando, parecen una pareja de vacaciones. Amor, peligro y fiesta: las tres caras de su vida.",
+   "s": 85.55,
+   "e": 95.92
+  },
+  {
+   "t": "Y fíjate en la ropa: en cada imagen llevan algo distinto. Todo apunta a que el armario tendrá muchas opciones, como ya se veía en la ropa tirada por la casa en el gameplay.",
+   "s": 96.15,
+   "e": 105.51
+  },
+  {
+   "t": "Número trece. Lucía en la cárcel, con el mono naranja y las esposas. Según Rockstar, acabó en la penitenciaría de Leonida.",
+   "s": 105.74,
+   "e": 114.47
+  },
+  {
+   "t": "Y en otra imagen, la misma Lucía está en una piscina con un cóctel. Del mono naranja a la piscina: ese es el viaje del personaje.",
+   "s": 114.7,
+   "e": 122.54
+  },
+  {
+   "t": "Y una más de Lucía: en la oscuridad, con la pistola preparada y alguien detrás. Siempre alerta.",
+   "s": 122.77,
+   "e": 128.85
+  },
+  {
+   "t": "Ahora Jason.",
+   "s": 129.43,
+   "e": 130.25
+  },
+  {
+   "t": "Número doce. Jason con un fusil y helicópteros detrás. Encaja con lo que cuenta Rockstar: pasó por el ejército.",
+   "s": 130.8,
+   "e": 138.57
+  },
+  {
+   "t": "Número once. En otra, Jason en el gimnasio, levantando pesas. El ejercicio parece parte de su vida diaria.",
+   "s": 138.8,
+   "e": 146.94
+  },
+  {
+   "t": "Número diez. Y aquí, una moto deportiva, a pleno sol y con palmeras. Ojo al número de la moto.",
+   "s": 147.17,
+   "e": 154.69
+  },
+  {
+   "t": "Número nueve. En un bar con varios tipos, cervezas y una calavera en la pared. No es un sitio para turistas.",
+   "s": 154.92,
+   "e": 162.38
+  },
+  {
+   "t": "Y la más loca: dos motoristas atravesando una tienda por dentro, con la gente apartándose. En Vice City, cualquier cosa puede pasar.",
+   "s": 162.61,
+   "e": 170.79
+  },
+  {
+   "t": "Y en esta otra, Jason con el móvil en la mano, de noche, entre neones. El móvil está por todas partes en GTA 6: mensajes, redes y vídeos en directo.",
+   "s": 171.02,
+   "e": 181.13
+  },
+  {
+   "t": "Y ahora, la ciudad.",
+   "s": 181.71,
+   "e": 182.96
+  },
+  {
+   "t": "Número ocho. Una persecución en lancha por los canales, entre casas de lujo, con la policía y un helicóptero detrás.",
+   "s": 183.51,
+   "e": 190.59
+  },
+  {
+   "t": "Número siete. Una discoteca gigante, con plantas colgando del techo como si fuera una selva.",
+   "s": 190.82,
+   "e": 196.54
+  },
+  {
+   "t": "Número seis. Una gasolinera con un donut gigante encima. Un guiño a la estética de las carreteras americanas de siempre.",
+   "s": 196.77,
+   "e": 204.64
+  },
+  {
+   "t": "Número cinco. Un coche tuneado en rosa, aparcado delante de los rascacielos, y su dueño posando encima.",
+   "s": 204.87,
+   "e": 211.63
+  },
+  {
+   "t": "Y gente con tatuajes hasta en la cara, posando como una banda. Cada personaje de fondo parece tener su propia historia.",
+   "s": 211.86,
+   "e": 218.91
+  },
+  {
+   "t": "Número cuatro. Vista desde arriba: piscinas con forma curiosa, palmeras y hoteles. La ciudad se ve enorme incluso desde el aire.",
+   "s": 219.14,
+   "e": 228.15
+  },
+  {
+   "t": "Pero Leonida es mucho más que Vice City.",
+   "s": 228.73,
+   "e": 230.74
+  },
+  {
+   "t": "Número tres. En los pantanos de Grassrivers, de noche, un caimán enorme junto a una barca, y dos hombres con linternas.",
+   "s": 231.29,
+   "e": 238.86
+  },
+  {
+   "t": "También hay casas de madera sobre pilotes, junto al agua, como en los Cayos de verdad. Y talleres al aire libre llenos de coches de carreras.",
+   "s": 239.09,
+   "e": 247.05
+  },
+  {
+   "t": "Número dos. Bajo el agua, en los Cayos de Leonida: un buceador entre peces y corales. Todo apunta a que se podrá explorar el fondo del mar.",
+   "s": 247.28,
+   "e": 256.65
+  },
+  {
+   "t": "Y número uno.",
+   "s": 257.23,
+   "e": 258.03
+  },
+  {
+   "t": "Un hombre que se tapa la cara con la mano, mirando directamente a cámara. Anillos en los dedos, gorra de camuflaje.",
+   "s": 258.58,
+   "e": 265.5
+  },
+  {
+   "t": "Y fíjate en otra imagen: dos hombres en un coche, uno mayor con una pistola en la mano y el otro mirando hacia atrás, nervioso. Muchos fans creen que todos estos personajes secundarios tendrán su propia historia.",
+   "s": 265.73,
+   "e": 277.71
+  },
+  {
+   "t": "Rockstar no ha dicho quién es. Puede ser un personaje importante… o simplemente un vecino de Vice City. Pero en una imagen oficial nada está puesto al azar.",
+   "s": 277.94,
+   "e": 287.62
+  },
+  {
+   "t": "Si lo piensas, estas imágenes cuentan la historia completa antes de jugar: cárcel, amor, huidas, fiestas y peligro.",
+   "s": 287.85,
+   "e": 294.9
+  },
+  {
+   "t": "¿Qué detalle se te había pasado? ¿Y quién crees que es el hombre de la mano en la cara? Te leo en comentarios. Y suscríbete, que vienen más vídeos de GTA 6.",
+   "s": 295.13,
+   "e": 305.58
+  }
+ ],
+ "voice": "gta6/audio/largo-2026-12-02-voz.wav",
+ "total": 307.26,
+ "clipLen": {
+  "q_salte": 12.6,
+  "c_brian1": 14.5,
+  "d_ascensor3": 23.0,
+  "d_coche2": 40.0,
+  "d_parking": 34.0,
+  "d_carrusel": 73.0,
+  "c_callejon": 1.23,
+  "d_noche": 8.0,
+  "a_patinete": 3.5,
+  "d_coche": 50.0,
+  "c_entrada": 3.9,
+  "c_dentro": 2.47,
+  "d_grupo": 18.0,
+  "d_lucia": 26.0,
+  "d_raul": 35.0,
+  "q_redada": 5.8,
+  "d_tiro1": 17.0,
+  "a_hidro": 3.0,
+  "a_kayak": 2.0,
+  "d_ascensor": 21.0,
+  "a_selfie": 3.2,
+  "m_poli_tiro": 4.5,
+  "m_tienda1": 4.0,
+  "a_motocross": 4.2,
+  "q_prueba": 9.8,
+  "d_puerta_l": 20.0,
+  "d_huida": 27.0,
+  "d_cama": 15.0,
+  "a_jetski": 1.83,
+  "a_mar": 2.6,
+  "d_tele": 32.0,
+  "d_fiesta": 34.0,
+  "d_casa": 20.0,
+  "a_circuito": 5.3,
+  "d_final": 33.0,
+  "d_oficina": 36.0,
+  "d_pasillo": 14.0,
+  "d_monitores": 12.0,
+  "d_ascensor2": 15.0,
+  "d_mensaje": 16.0,
+  "q_gloria2": 6.8,
+  "d_torre": 7.0,
+  "d_llamada": 32.0,
+  "m_golpe2": 5.0,
+  "q_ernesto": 11.3,
+  "a_club": 4.0,
+  "q_trabajo": 12.8,
+  "m_golpe3": 7.0,
+  "q_ladrillos": 3.4,
+  "d_cochenoche_l": 14.0,
+  "d_persecucion": 30.0,
+  "d_callejera": 8.0,
+  "a_gym": 3.3,
+  "d_ropa": 16.0,
+  "d_tiro2": 28.0,
+  "d_mesa": 20.0,
+  "a_coche": 6.0,
+  "m_poli_flip": 6.0,
+  "d_titulo": 20.0,
+  "m_joya2": 6.6,
+  "d_redada": 18.0,
+  "d_discurso": 22.0,
+  "d_bolsa": 8.0,
+  "q_profesional": 11.4,
+  "m_tienda2": 6.0,
+  "m_joya1": 3.2,
+  "d_perro": 9.0,
+  "q_gloria": 16.0,
+  "m_tienda3": 3.0,
+  "m_furgon": 1.9,
+  "d_llegada": 8.0,
+  "d_ataque": 18.0,
+  "a_disco": 2.7,
+  "d_trunk": 19.0,
+  "m_golpe1": 6.0,
+  "d_cochenoche": 14.0,
+  "d_puerta": 20.0,
+  "d_azotea": 38.0,
+  "d_jet": 14.0,
+  "d_aeropuerto": 27.0,
+  "d_mesa2": 23.0,
+  "c_saludo": 2.47,
+  "d_tiro3": 42.0,
+  "q_trunk": 13.4,
+  "a_playa": 2.6,
+  "q_bajarte": 7.8,
+  "a_paracaidas": 9.7
+ },
+ "clipVolume": 0,
+ "brand": "GTA VI · 20 DETALLES"
+}

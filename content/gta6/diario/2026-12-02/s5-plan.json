@@ -1,0 +1,111 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:investigations@0",
+ "lines": [
+  {
+   "t": "Nadie sabe quién es este hombre de GTA 6. Y se está tapando la cara.",
+   "imgs": [
+    "vice_city_16"
+   ],
+   "title": [
+    [
+     "¿QUIÉN"
+    ],
+    [
+     "*ES*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Sale en una de las imágenes oficiales de Vice City. Mirando a cámara, con la mano en la cara.",
+   "imgs": [
+    "vice_city_16"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Anillos en los dedos, gorra de camuflaje… y unos ojos que lo dicen todo.",
+   "imgs": [
+    "vice_city_16"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Rockstar no ha dicho quién es. Puede ser alguien importante… o solo un vecino más de Vice City.",
+   "imgs": [
+    "vice_city_16"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Pero en GTA, nadie sale en una imagen oficial por casualidad.",
+   "imgs": [
+    "vice_city_14"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Quién crees que es? ¡Comenta!",
+   "imgs": [
+    "vice_city_16"
+   ],
+   "title": [
+    [
+     "¿QUIÉN",
+     "CREES"
+    ],
+    [
+     "*QUE ES*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

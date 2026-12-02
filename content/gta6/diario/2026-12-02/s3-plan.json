@@ -1,0 +1,111 @@
+{
+ "rate": "+11%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:volatile_reaction@17",
+ "lines": [
+  {
+   "t": "Una persecución en lancha por los canales de Vice City. Y es una imagen oficial.",
+   "imgs": [
+    "vice_city_17"
+   ],
+   "title": [
+    [
+     "PERSECUCIÓN"
+    ],
+    [
+     "*EN LANCHA*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Fíjate: lanchas a toda velocidad entre las casas de lujo, al atardecer.",
+   "imgs": [
+    "vice_city_17"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Detrás, coches de policía con las luces encendidas, y un helicóptero en el cielo.",
+   "imgs": [
+    "vice_city_17"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y la ciudad entera de fondo, con sus rascacielos. Así es una huida en Vice City.",
+   "imgs": [
+    "vice_city_17"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Por tierra, por mar… y por aire. Aquí la policía no te deja respirar.",
+   "imgs": [
+    "vice_city_19"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Tú huirías en lancha o en coche? ¡Comenta!",
+   "imgs": [
+    "vice_city_17"
+   ],
+   "title": [
+    [
+     "¿LANCHA",
+     "O"
+    ],
+    [
+     "*COCHE*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

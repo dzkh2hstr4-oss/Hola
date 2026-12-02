@@ -1,0 +1,110 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:cut_and_run@0",
+ "lines": [
+  {
+   "t": "La portada de GTA 6 esconde más de lo que parece. Mírala bien.",
+   "imgs": [
+    "keyart"
+   ],
+   "title": [
+    [
+     "LA"
+    ],
+    [
+     "*PORTADA*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Jason y Lucía, uno al lado del otro, los dos armados. No hay un protagonista: son un equipo.",
+   "imgs": [
+    "keyart"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Detrás, el skyline de Vice City al atardecer, con un helicóptero sobrevolando la ciudad.",
+   "imgs": [
+    "keyart"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Abajo, la fecha: diecinueve de noviembre de dos mil veintiséis. El día que por fin salió.",
+   "imgs": [
+    "keyart"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y en la otra imagen oficial, los dos abrazados junto a un coche, con palmeras y colores de los ochenta.",
+   "imgs": [
+    "music"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Te gusta la portada o la cambiarías? ¡Comenta!",
+   "imgs": [
+    "keyart"
+   ],
+   "title": [
+    [
+     "¿TE"
+    ],
+    [
+     "*GUSTA*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

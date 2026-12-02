@@ -1,0 +1,112 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:show_your_moves@15",
+ "lines": [
+  {
+   "t": "Esta es la discoteca más bestia de las imágenes oficiales de GTA 6.",
+   "imgs": [
+    "vice_city_13"
+   ],
+   "title": [
+    [
+     "LA",
+     "MÁS"
+    ],
+    [
+     "*BESTIA*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Una pista enorme, llena hasta arriba. Cientos de personas bailando.",
+   "imgs": [
+    "vice_city_13"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Plantas colgando del techo, como si fuera una selva, y luces verdes por todas partes.",
+   "imgs": [
+    "vice_city_13"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y en el gameplay real, los clubs se ven igual de vivos: cada uno bailando a su rollo.",
+   "imgs": [
+    "v:a_club"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "En Vice City, la noche no se acaba nunca.",
+   "imgs": [
+    "vice_city_13"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Irías a esta discoteca? ¡Comenta!",
+   "imgs": [
+    "vice_city_13"
+   ],
+   "title": [
+    [
+     "¿TE"
+    ],
+    [
+     "*APUNTAS*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

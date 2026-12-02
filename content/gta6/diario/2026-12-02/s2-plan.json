@@ -1,0 +1,111 @@
+{
+ "rate": "+8%",
+ "pitch": "+2Hz",
+ "mic": true,
+ "music": "track:echoes_of_time@0",
+ "lines": [
+  {
+   "t": "La historia de amor de Jason y Lucía, en tres imágenes oficiales.",
+   "imgs": [
+    "jason_and_lucia_16"
+   ],
+   "title": [
+    [
+     "HISTORIA",
+     "DE"
+    ],
+    [
+     "*AMOR*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Una: el atardecer. Un árbol solitario, un coche en el campo… y la ciudad a lo lejos.",
+   "imgs": [
+    "jason_and_lucia_16"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Dos: la noche. Luces de neón, abrazados, como si no existiera nadie más.",
+   "imgs": [
+    "jason_and_lucia_14"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Tres: un bar lleno de gente, bailando y riéndose como una pareja normal.",
+   "imgs": [
+    "jason_and_lucia_18"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Rockstar lo dejó claro desde el primer tráiler: esta vez la historia va de una pareja.",
+   "imgs": [
+    "jason_and_lucia_17"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Crees que acabarán juntos? ¡Comenta!",
+   "imgs": [
+    "jason_and_lucia_14"
+   ],
+   "title": [
+    [
+     "¿ACABAN"
+    ],
+    [
+     "*JUNTOS*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

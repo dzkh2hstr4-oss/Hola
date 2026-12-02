@@ -1,0 +1,423 @@
+{
+ "theme": "news",
+ "voice": "es-ES-AlvaroNeural",
+ "rate": "+3%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "clipVolume": 0,
+ "brand": "GTA VI · 20 DETALLES",
+ "lines": [
+  {
+   "t": "Rockstar ha publicado decenas de imágenes oficiales de GTA 6. Y casi todo el mundo las ha visto por encima, sin pararse. Hoy las analizo con lupa, una por una: veinte detalles que seguramente se te pasaron… y alguno más de regalo.",
+   "kind": "intro",
+   "clips": [
+    "img:keyart",
+    "img:vice_city_17",
+    "img:jason_and_lucia_14",
+    "img:vice_city_13"
+   ],
+   "label": "GTA 6 · ANÁLISIS",
+   "title": "20 DETALLES OCULTOS",
+   "rate": "+9%",
+   "pitch": "+4Hz",
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.7
+    },
+    {
+     "f": "wyr/sfx/riser.wav",
+     "at": 2.2,
+     "v": 0.4
+    }
+   ],
+   "mus": "track:investigations@0"
+  },
+  {
+   "t": "Y el número uno es el que más me ha llamado la atención. Quédate hasta el final.",
+   "kind": "panel",
+   "clips": [
+    "img:vice_city_16"
+   ],
+   "label": "AL FINAL",
+   "title": "EL DETALLE Nº 1",
+   "sub": "Nadie sabe quién es"
+  },
+  {
+   "t": "Empezamos por la imagen que todo el mundo conoce.",
+   "kind": "chapter",
+   "clips": [
+    "img:keyart"
+   ],
+   "label": "PARTE 1",
+   "title": "LA PORTADA"
+  },
+  {
+   "t": "Número veinte. En la portada, Jason y Lucía están a la misma altura. Ninguno está delante del otro. Son una pareja y un equipo.",
+   "kind": "clip",
+   "clips": [
+    "img:keyart"
+   ],
+   "label": "#20",
+   "title": "A LA MISMA ALTURA"
+  },
+  {
+   "t": "Número diecinueve. Los dos van armados. Ella no es la chica a la que hay que rescatar.",
+   "kind": "clip",
+   "clips": [
+    "img:keyart",
+    "img:lucia_caminos_13"
+   ],
+   "label": "#19",
+   "title": "LOS DOS ARMADOS"
+  },
+  {
+   "t": "Número dieciocho. Al fondo, un helicóptero sobre Vice City al atardecer. El cielo rosa y naranja es casi una marca de la casa.",
+   "kind": "clip",
+   "clips": [
+    "img:keyart",
+    "img:skyline_dusk"
+   ],
+   "label": "#18",
+   "title": "EL CIELO DE VICE CITY"
+  },
+  {
+   "t": "Número diecisiete. La otra ilustración oficial, la de los dos abrazados junto al coche, es puro estilo de los años ochenta: palmeras, rosa y morado.",
+   "kind": "clip",
+   "clips": [
+    "img:music"
+   ],
+   "label": "#17",
+   "title": "ESTILO OCHENTERO"
+  },
+  {
+   "t": "Fíjate en la luz de todas estas imágenes: casi siempre es atardecer o noche, con neones. Es la firma visual de Vice City desde el juego de dos mil dos.",
+   "kind": "panel",
+   "clips": [
+    "img:vice_city_19",
+    "img:skyline_dusk"
+   ],
+   "label": "DETALLE EXTRA",
+   "title": "LA HORA MÁGICA",
+   "sub": "Atardecer y neón"
+  },
+  {
+   "t": "Ahora, la pareja.",
+   "kind": "chapter",
+   "clips": [
+    "img:jason_and_lucia_16"
+   ],
+   "label": "PARTE 2",
+   "title": "JASON Y LUCÍA",
+   "mus": "track:echoes_of_time@0"
+  },
+  {
+   "t": "Número dieciséis. En esta imagen están en mitad del campo, junto a un árbol, viendo la ciudad a lo lejos. Es casi una postal romántica.",
+   "kind": "clip",
+   "clips": [
+    "img:jason_and_lucia_16"
+   ],
+   "label": "#16",
+   "title": "LA POSTAL"
+  },
+  {
+   "t": "Número quince. Aquí, en cambio, están en plena huida: ella dispara desde un descapotable mientras los motoristas los persiguen.",
+   "kind": "clip",
+   "clips": [
+    "img:jason_and_lucia_19"
+   ],
+   "label": "#15",
+   "title": "LA HUIDA"
+  },
+  {
+   "t": "Número catorce. Y en esta otra, en un bar lleno de gente bailando, parecen una pareja de vacaciones. Amor, peligro y fiesta: las tres caras de su vida.",
+   "kind": "clip",
+   "clips": [
+    "img:jason_and_lucia_18"
+   ],
+   "label": "#14",
+   "title": "TRES CARAS"
+  },
+  {
+   "t": "Y fíjate en la ropa: en cada imagen llevan algo distinto. Todo apunta a que el armario tendrá muchas opciones, como ya se veía en la ropa tirada por la casa en el gameplay.",
+   "kind": "clip",
+   "clips": [
+    "img:ue_style",
+    "img:jason_and_lucia_20"
+   ],
+   "label": "DETALLE EXTRA",
+   "title": "EL ARMARIO"
+  },
+  {
+   "t": "Número trece. Lucía en la cárcel, con el mono naranja y las esposas. Según Rockstar, acabó en la penitenciaría de Leonida.",
+   "kind": "clip",
+   "clips": [
+    "img:lucia_caminos_05"
+   ],
+   "label": "#13",
+   "title": "LA CÁRCEL"
+  },
+  {
+   "t": "Y en otra imagen, la misma Lucía está en una piscina con un cóctel. Del mono naranja a la piscina: ese es el viaje del personaje.",
+   "kind": "cards",
+   "clips": [
+    "img:lucia_caminos_05",
+    "img:lucia_caminos_02"
+   ],
+   "label": "#13",
+   "title": "ANTES Y DESPUÉS",
+   "items": [
+    "CÁRCEL",
+    "PISCINA"
+   ]
+  },
+  {
+   "t": "Y una más de Lucía: en la oscuridad, con la pistola preparada y alguien detrás. Siempre alerta.",
+   "kind": "clip",
+   "clips": [
+    "img:lucia_caminos_04"
+   ],
+   "label": "DETALLE EXTRA",
+   "title": "SIEMPRE ALERTA"
+  },
+  {
+   "t": "Ahora Jason.",
+   "kind": "chapter",
+   "clips": [
+    "img:jason_duval_17"
+   ],
+   "label": "PARTE 3",
+   "title": "JASON DUVAL",
+   "mus": "track:hot_pursuit@8"
+  },
+  {
+   "t": "Número doce. Jason con un fusil y helicópteros detrás. Encaja con lo que cuenta Rockstar: pasó por el ejército.",
+   "kind": "clip",
+   "clips": [
+    "img:jason_duval_17"
+   ],
+   "label": "#12",
+   "title": "EL EXMILITAR"
+  },
+  {
+   "t": "Número once. En otra, Jason en el gimnasio, levantando pesas. El ejercicio parece parte de su vida diaria.",
+   "kind": "clip",
+   "clips": [
+    "img:jason_duval_15"
+   ],
+   "label": "#11",
+   "title": "EL GIMNASIO"
+  },
+  {
+   "t": "Número diez. Y aquí, una moto deportiva, a pleno sol y con palmeras. Ojo al número de la moto.",
+   "kind": "clip",
+   "clips": [
+    "img:jason_duval_01"
+   ],
+   "label": "#10",
+   "title": "LA MOTO"
+  },
+  {
+   "t": "Número nueve. En un bar con varios tipos, cervezas y una calavera en la pared. No es un sitio para turistas.",
+   "kind": "clip",
+   "clips": [
+    "img:jason_duval_06"
+   ],
+   "label": "#9",
+   "title": "EL BAR"
+  },
+  {
+   "t": "Y la más loca: dos motoristas atravesando una tienda por dentro, con la gente apartándose. En Vice City, cualquier cosa puede pasar.",
+   "kind": "clip",
+   "clips": [
+    "img:jason_duval_13"
+   ],
+   "label": "DETALLE EXTRA",
+   "title": "MOTOS EN LA TIENDA"
+  },
+  {
+   "t": "Y en esta otra, Jason con el móvil en la mano, de noche, entre neones. El móvil está por todas partes en GTA 6: mensajes, redes y vídeos en directo.",
+   "kind": "clip",
+   "clips": [
+    "img:jason_duval_04"
+   ],
+   "label": "DETALLE EXTRA",
+   "title": "EL MÓVIL"
+  },
+  {
+   "t": "Y ahora, la ciudad.",
+   "kind": "chapter",
+   "clips": [
+    "img:vice_city_17"
+   ],
+   "label": "PARTE 4",
+   "title": "VICE CITY",
+   "mus": "track:hitman@1"
+  },
+  {
+   "t": "Número ocho. Una persecución en lancha por los canales, entre casas de lujo, con la policía y un helicóptero detrás.",
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_17"
+   ],
+   "label": "#8",
+   "title": "LOS CANALES"
+  },
+  {
+   "t": "Número siete. Una discoteca gigante, con plantas colgando del techo como si fuera una selva.",
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_13"
+   ],
+   "label": "#7",
+   "title": "LA SELVA"
+  },
+  {
+   "t": "Número seis. Una gasolinera con un donut gigante encima. Un guiño a la estética de las carreteras americanas de siempre.",
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_22"
+   ],
+   "label": "#6",
+   "title": "EL DONUT"
+  },
+  {
+   "t": "Número cinco. Un coche tuneado en rosa, aparcado delante de los rascacielos, y su dueño posando encima.",
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_24"
+   ],
+   "label": "#5",
+   "title": "EL COCHE ROSA"
+  },
+  {
+   "t": "Y gente con tatuajes hasta en la cara, posando como una banda. Cada personaje de fondo parece tener su propia historia.",
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_21",
+    "img:vice_city_20"
+   ],
+   "label": "DETALLE EXTRA",
+   "title": "LOS TATUAJES"
+  },
+  {
+   "t": "Número cuatro. Vista desde arriba: piscinas con forma curiosa, palmeras y hoteles. La ciudad se ve enorme incluso desde el aire.",
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_26",
+    "img:aerial"
+   ],
+   "label": "#4",
+   "title": "DESDE EL AIRE"
+  },
+  {
+   "t": "Pero Leonida es mucho más que Vice City.",
+   "kind": "chapter",
+   "clips": [
+    "img:grassrivers_08"
+   ],
+   "label": "PARTE 5",
+   "title": "FUERA DE LA CIUDAD",
+   "mus": "track:the_descent@4"
+  },
+  {
+   "t": "Número tres. En los pantanos de Grassrivers, de noche, un caimán enorme junto a una barca, y dos hombres con linternas.",
+   "kind": "clip",
+   "clips": [
+    "img:grassrivers_08"
+   ],
+   "label": "#3",
+   "title": "EL CAIMÁN"
+  },
+  {
+   "t": "También hay casas de madera sobre pilotes, junto al agua, como en los Cayos de verdad. Y talleres al aire libre llenos de coches de carreras.",
+   "kind": "cards",
+   "clips": [
+    "img:ue_safehouse",
+    "img:ue_wyman",
+    "img:beachcar"
+   ],
+   "label": "DETALLE EXTRA",
+   "title": "LEONIDA REAL",
+   "items": [
+    "CASA SOBRE PILOTES",
+    "TALLER",
+    "PLAYA"
+   ]
+  },
+  {
+   "t": "Número dos. Bajo el agua, en los Cayos de Leonida: un buceador entre peces y corales. Todo apunta a que se podrá explorar el fondo del mar.",
+   "kind": "clip",
+   "clips": [
+    "img:leonida_keys_07"
+   ],
+   "label": "#2",
+   "title": "BAJO EL AGUA"
+  },
+  {
+   "t": "Y número uno.",
+   "kind": "chapter",
+   "clips": [
+    "img:vice_city_16"
+   ],
+   "label": "#1",
+   "title": "EL DETALLE Nº 1",
+   "mus": "track:five_armies@14"
+  },
+  {
+   "t": "Un hombre que se tapa la cara con la mano, mirando directamente a cámara. Anillos en los dedos, gorra de camuflaje.",
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_16"
+   ],
+   "label": "#1",
+   "title": "EL HOMBRE QUE SE TAPA"
+  },
+  {
+   "t": "Y fíjate en otra imagen: dos hombres en un coche, uno mayor con una pistola en la mano y el otro mirando hacia atrás, nervioso. Muchos fans creen que todos estos personajes secundarios tendrán su propia historia.",
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_14"
+   ],
+   "label": "DETALLE EXTRA",
+   "title": "LOS SECUNDARIOS"
+  },
+  {
+   "t": "Rockstar no ha dicho quién es. Puede ser un personaje importante… o simplemente un vecino de Vice City. Pero en una imagen oficial nada está puesto al azar.",
+   "kind": "panel",
+   "clips": [
+    "img:vice_city_16"
+   ],
+   "label": "#1",
+   "title": "¿QUIÉN ES?",
+   "sub": "Rockstar no lo ha dicho"
+  },
+  {
+   "t": "Si lo piensas, estas imágenes cuentan la historia completa antes de jugar: cárcel, amor, huidas, fiestas y peligro.",
+   "kind": "list",
+   "clips": [
+    "img:keyart"
+   ],
+   "label": "RESUMEN",
+   "title": "LA HISTORIA EN IMÁGENES",
+   "items": [
+    "Cárcel",
+    "Amor",
+    "Huidas",
+    "Fiestas",
+    "Peligro"
+   ]
+  },
+  {
+   "t": "¿Qué detalle se te había pasado? ¿Y quién crees que es el hombre de la mano en la cara? Te leo en comentarios. Y suscríbete, que vienen más vídeos de GTA 6.",
+   "kind": "outro",
+   "clips": [
+    "img:vice_city_16"
+   ],
+   "title": "¿QUÉ SE TE PASÓ?",
+   "sub": "Te leo en comentarios 👇",
+   "mus": "track:hitman@40"
+  }
+ ]
+}
