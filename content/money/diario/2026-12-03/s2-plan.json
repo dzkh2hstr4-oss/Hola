@@ -1,0 +1,83 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:darkest_child@0",
+ "lines": [
+  {
+   "t": "Warren Buffett once admitted that he paid a lower tax rate than the people in his office.",
+   "kind": "hook",
+   "title": "LOWER THAN *HIS STAFF*",
+   "icon": "📰",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "LOWER THAN *HIS STAFF*",
+     "icon": "📰"
+    },
+    {
+     "kind": "big",
+     "title": "STOP CODDLING THE *SUPER-RICH*",
+     "icon": "📰"
+    }
+   ]
+  },
+  {
+   "t": "In a New York Times op-ed in twenty eleven, he said he paid about seventeen percent of his taxable income in federal taxes.",
+   "kind": "pie",
+   "title": "BUFFETT'S *RATE*",
+   "value": 17.4,
+   "decimals": 1,
+   "label": "of taxable income",
+   "source": "Warren Buffett, NYT 2011",
+   "bg": "grid"
+  },
+  {
+   "t": "The other people in his office? Thirty-six percent on average. More than double.",
+   "kind": "bars",
+   "title": "BUFFETT VS *OFFICE*",
+   "items": [
+    {
+     "label": "Buffett",
+     "value": 17.4,
+     "display": "17.4%"
+    },
+    {
+     "label": "His office (avg)",
+     "value": 36,
+     "display": "36%"
+    }
+   ],
+   "pick": 0,
+   "source": "NYT 2011",
+   "bg": "stripes"
+  },
+  {
+   "t": "Why? Most of his income came from investments, which are often taxed at lower rates than salaries.",
+   "kind": "compare",
+   "title": "WHY *LOWER?*",
+   "items": [
+    {
+     "label": "Long-term capital gains · top 20%",
+     "tag": "good"
+    },
+    {
+     "label": "Top salary rate · 37%",
+     "tag": "bad"
+    }
+   ],
+   "bg": "blueprint"
+  },
+  {
+   "t": "And the twist? He was asking to pay more. Follow for more money secrets.",
+   "kind": "outro",
+   "title": "HE ASKED TO *PAY MORE*",
+   "bg": "neon"
+  }
+ ]
+}

@@ -1,0 +1,1084 @@
+{
+ "vertical": false,
+ "voice": "en-US-AndrewNeural",
+ "rate": "-9%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "lines": [
+  {
+   "t": "Some of the richest people on Earth have paid zero dollars in federal income tax in some years. Completely legally.",
+   "kind": "hook",
+   "title": "$0 IN *INCOME TAX*",
+   "icon": "🏦",
+   "bg": "neon",
+   "mus": "track:the_descent@4",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "$0 IN *INCOME TAX*",
+     "icon": "🏦"
+    },
+    {
+     "kind": "receipt",
+     "title": "FEDERAL INCOME TAX",
+     "items": [
+      {
+       "label": "Billionaire (some years)",
+       "price": "$0",
+       "tag": "bad"
+      }
+     ],
+     "total": "Legal"
+    }
+   ]
+  },
+  {
+   "t": "Meanwhile, if you have a normal job, taxes come out of every single paycheck before you even see the money.",
+   "kind": "compare",
+   "title": "TWO *DIFFERENT* GAMES",
+   "items": [
+    {
+     "label": "Your paycheck · taxed every time",
+     "tag": "bad"
+    },
+    {
+     "label": "Billionaire wealth · often untaxed",
+     "tag": "good"
+    }
+   ]
+  },
+  {
+   "t": "Today I'll show you exactly how it works. The strategy even has a name: buy, borrow, die.",
+   "kind": "big",
+   "title": "BUY. BORROW. *DIE.*",
+   "icon": "💀",
+   "beats": [
+    {
+     "kind": "big",
+     "title": "BUY. BORROW. *DIE.*",
+     "icon": "💀"
+    },
+    {
+     "kind": "timeline",
+     "title": "THE *STRATEGY*",
+     "items": [
+      {
+       "label": "Buy",
+       "display": "assets"
+      },
+      {
+       "label": "Borrow",
+       "display": "against them"
+      },
+      {
+       "label": "Die",
+       "display": "pass them on"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "And stay until the end, because the last step is the one that makes billions in gains simply… disappear.",
+   "kind": "big",
+   "title": "THE GAINS *DISAPPEAR*",
+   "icon": "🫥",
+   "beats": [
+    {
+     "kind": "meter",
+     "title": "THE *FINAL STEP*",
+     "value": 95,
+     "label": "MOST POWERFUL"
+    },
+    {
+     "kind": "big",
+     "title": "THE GAINS *DISAPPEAR*",
+     "icon": "🫥"
+    }
+   ]
+  },
+  {
+   "t": "Part one. The leak.",
+   "kind": "chapter",
+   "label": "PART 1",
+   "title": "THE *LEAK*",
+   "bg": "blueprint",
+   "mus": "track:investigations@0",
+   "track": "PART 1 · THE LEAK",
+   "hold": 0.8
+  },
+  {
+   "t": "In June twenty twenty-one, the newsroom ProPublica published a huge story based on years of private IRS tax data of the richest Americans.",
+   "kind": "big",
+   "title": "THE SECRET *IRS FILES*",
+   "icon": "📁",
+   "source": "ProPublica, June 2021",
+   "track": "PART 1 · THE LEAK",
+   "beats": [
+    {
+     "kind": "big",
+     "title": "THE SECRET *IRS FILES*",
+     "icon": "📁"
+    },
+    {
+     "kind": "phone",
+     "title": "BREAKING",
+     "items": [
+      {
+       "label": "Secret IRS files leaked",
+       "tag": "📁"
+      },
+      {
+       "label": "How the richest avoid income tax",
+       "tag": "🏦"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "They looked at the twenty-five richest people in America. From twenty fourteen to twenty eighteen, their wealth grew by four hundred and one billion dollars.",
+   "kind": "stat",
+   "value": 401,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Wealth growth · 25 richest · 2014–2018",
+   "title": "THEIR WEALTH *GREW*",
+   "source": "ProPublica, 2021",
+   "track": "PART 1 · THE LEAK",
+   "beats": [
+    {
+     "kind": "stat",
+     "value": 401,
+     "prefix": "$",
+     "suffix": "B",
+     "label": "Wealth growth · 25 richest · 2014–2018",
+     "title": "THEIR WEALTH *GREW*",
+     "source": "ProPublica, 2021"
+    },
+    {
+     "kind": "stack",
+     "title": "$401 *BILLION*",
+     "value": 401,
+     "prefix": "$",
+     "suffix": "B",
+     "decimals": 0,
+     "label": "In 5 years"
+    }
+   ],
+   "hold": 0.8
+  },
+  {
+   "t": "In that time, they paid thirteen point six billion dollars in federal income taxes.",
+   "kind": "stat",
+   "value": 13.6,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Federal income taxes paid · 2014–2018",
+   "title": "THEY *PAID*",
+   "source": "ProPublica, 2021",
+   "track": "PART 1 · THE LEAK",
+   "hold": 0.8
+  },
+  {
+   "t": "To put that in perspective, imagine your wealth grows by one hundred thousand dollars, and you pay just three thousand four hundred in tax on it.",
+   "kind": "receipt",
+   "title": "IN NORMAL *NUMBERS*",
+   "items": [
+    {
+     "label": "Wealth growth",
+     "price": "$100,000"
+    },
+    {
+     "label": "Tax at 3.4%",
+     "price": "$3,400"
+    }
+   ],
+   "total": "Same ratio as the 25 richest",
+   "track": "PART 1 · THE LEAK"
+  },
+  {
+   "t": "ProPublica compared the two, and called it a true tax rate. Three point four percent.",
+   "kind": "pie",
+   "title": "TRUE TAX *RATE*",
+   "value": 3.4,
+   "decimals": 1,
+   "label": "tax paid ÷ wealth growth",
+   "source": "ProPublica, 2021",
+   "track": "PART 1 · THE LEAK",
+   "beats": [
+    {
+     "kind": "pie",
+     "title": "TRUE TAX *RATE*",
+     "value": 3.4,
+     "decimals": 1,
+     "label": "tax paid ÷ wealth growth"
+    },
+    {
+     "kind": "bars",
+     "title": "WEALTH VS *TAX*",
+     "items": [
+      {
+       "label": "Wealth growth",
+       "value": 401,
+       "display": "$401B"
+      },
+      {
+       "label": "Taxes paid",
+       "value": 13.6,
+       "display": "$13.6B"
+      }
+     ],
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "t": "Now, to be fair, that number compares taxes to wealth growth, not to income. And everything these people did was legal. But it shows how different the rules are at the top.",
+   "kind": "list",
+   "title": "TO BE *FAIR*",
+   "items": [
+    {
+     "label": "Compares tax to wealth growth"
+    },
+    {
+     "label": "Not to income"
+    },
+    {
+     "label": "Everything was legal"
+    }
+   ],
+   "track": "PART 1 · THE LEAK"
+  },
+  {
+   "t": "Some names stood out. According to ProPublica, Jeff Bezos paid zero federal income tax in two thousand seven… and again in twenty eleven.",
+   "kind": "timeline",
+   "title": "JEFF *BEZOS*",
+   "items": [
+    {
+     "label": "2007",
+     "display": "$0"
+    },
+    {
+     "label": "2011",
+     "display": "$0"
+    }
+   ],
+   "source": "ProPublica, 2021",
+   "track": "PART 1 · THE LEAK"
+  },
+  {
+   "t": "And in twenty eleven, he even claimed a four thousand dollar tax credit for his children. A tax credit meant to help families.",
+   "kind": "stat",
+   "value": 4000,
+   "prefix": "$",
+   "label": "Child tax credit claimed · 2011",
+   "title": "A CREDIT *FOR KIDS*",
+   "source": "ProPublica, 2021",
+   "track": "PART 1 · THE LEAK",
+   "hold": 0.8
+  },
+  {
+   "t": "Elon Musk? According to the same files, his federal income tax bill in twenty eighteen was zero.",
+   "kind": "receipt",
+   "title": "ELON *MUSK* · 2018",
+   "items": [
+    {
+     "label": "Federal income tax",
+     "price": "$0"
+    }
+   ],
+   "total": "ProPublica, 2021",
+   "track": "PART 1 · THE LEAK"
+  },
+  {
+   "t": "And Warren Buffett, one of the most famous investors in history? ProPublica calculated his true tax rate at just zero point one percent.",
+   "kind": "pie",
+   "title": "BUFFETT'S *TRUE RATE*",
+   "value": 0.1,
+   "decimals": 1,
+   "label": "ProPublica true tax rate · 2014–2018",
+   "source": "ProPublica, 2021",
+   "track": "PART 1 · THE LEAK"
+  },
+  {
+   "t": "So how is that even possible? It all starts with one simple fact about how taxes work.",
+   "kind": "big",
+   "title": "HOW IS IT *POSSIBLE?*",
+   "icon": "🤔",
+   "track": "PART 1 · THE LEAK"
+  },
+  {
+   "t": "Spoiler: it's not about secret offshore accounts or crime. It's about three simple steps that anyone with enough assets can follow.",
+   "kind": "list",
+   "title": "NOT WHAT YOU *THINK*",
+   "items": [
+    {
+     "label": "Not offshore accounts"
+    },
+    {
+     "label": "Not crime"
+    },
+    {
+     "label": "Three legal steps"
+    }
+   ],
+   "track": "PART 1 · THE LEAK"
+  },
+  {
+   "t": "Part two. Buy.",
+   "kind": "chapter",
+   "label": "PART 2",
+   "title": "STEP 1: *BUY*",
+   "bg": "grid",
+   "mus": "track:crypto@0",
+   "track": "PART 2 · BUY",
+   "hold": 0.8
+  },
+  {
+   "t": "In the U.S., income tax is mostly charged on income. A salary. Interest. Or profit when you sell something.",
+   "kind": "list",
+   "title": "WHAT GETS *TAXED*",
+   "items": [
+    {
+     "label": "Your salary"
+    },
+    {
+     "label": "Interest"
+    },
+    {
+     "label": "Profit when you SELL"
+    }
+   ],
+   "track": "PART 2 · BUY"
+  },
+  {
+   "t": "If you work a normal job, almost all of your money falls into the first box. Taxed before it even reaches your account.",
+   "kind": "phone",
+   "title": "YOUR *PAYCHECK*",
+   "items": [
+    {
+     "label": "Gross pay",
+     "tag": "💵"
+    },
+    {
+     "label": "Federal tax withheld",
+     "tag": "✂️"
+    },
+    {
+     "label": "State tax withheld",
+     "tag": "✂️"
+    }
+   ],
+   "track": "PART 2 · BUY"
+  },
+  {
+   "t": "But if you own shares and they go up in value, and you don't sell, that gain is called unrealized. And unrealized gains are generally not taxed.",
+   "kind": "compare",
+   "title": "UNREALIZED *GAINS*",
+   "items": [
+    {
+     "label": "You sell · taxed",
+     "tag": "bad"
+    },
+    {
+     "label": "You hold · not taxed",
+     "tag": "good"
+    }
+   ],
+   "track": "PART 2 · BUY",
+   "beats": [
+    {
+     "kind": "compare",
+     "title": "UNREALIZED *GAINS*",
+     "items": [
+      {
+       "label": "You sell · taxed",
+       "tag": "bad"
+      },
+      {
+       "label": "You hold · not taxed",
+       "tag": "good"
+      }
+     ]
+    },
+    {
+     "kind": "line",
+     "title": "SHARES GO *UP*",
+     "points": [
+      1,
+      1.6,
+      2.4,
+      4,
+      7,
+      12
+     ],
+     "prefix": "$",
+     "suffix": "B",
+     "decimals": 0,
+     "items": [
+      {
+       "label": "Y1"
+      },
+      {
+       "label": "Y2"
+      },
+      {
+       "label": "Y3"
+      },
+      {
+       "label": "Y4"
+      },
+      {
+       "label": "Y5"
+      },
+      {
+       "label": "Y6"
+      }
+     ],
+     "label": "Example only · value of shares, no sale = no tax"
+    }
+   ]
+  },
+  {
+   "t": "Most billionaires don't get rich from a salary. They get rich because they own a huge piece of a company, and that company grows.",
+   "kind": "pie",
+   "title": "WHERE THE *WEALTH* IS",
+   "value": 90,
+   "decimals": 0,
+   "label": "Example: most wealth in company shares",
+   "track": "PART 2 · BUY"
+  },
+  {
+   "t": "Some founders famously take tiny salaries. But their shares can grow by billions every year. And as long as they never sell, that growth isn't taxed as income.",
+   "kind": "bars",
+   "title": "SALARY VS *SHARES*",
+   "items": [
+    {
+     "label": "Salary (example)",
+     "value": 1,
+     "display": "small"
+    },
+    {
+     "label": "Share growth (example)",
+     "value": 100,
+     "display": "billions"
+    }
+   ],
+   "pick": 1,
+   "track": "PART 2 · BUY"
+  },
+  {
+   "t": "Think about what this means. A nurse earning sixty thousand dollars a year pays income tax on every dollar of it. A founder whose shares grow by a billion pays income tax on none of that growth, until something is sold.",
+   "kind": "compare",
+   "title": "NOT THE *SAME RULES*",
+   "items": [
+    {
+     "label": "Nurse · $60K salary · taxed",
+     "tag": "bad"
+    },
+    {
+     "label": "Founder · +$1B in shares · not taxed yet",
+     "tag": "good"
+    }
+   ],
+   "track": "PART 2 · BUY"
+  },
+  {
+   "t": "So step one is simple. Buy assets that grow. And never sell them. But wait… if you never sell, how do you pay for your mansion, your jet, your yacht?",
+   "kind": "big",
+   "title": "BUT HOW DO THEY *SPEND?*",
+   "icon": "🛥️",
+   "track": "PART 2 · BUY"
+  },
+  {
+   "t": "Part three. Borrow.",
+   "kind": "chapter",
+   "label": "PART 3",
+   "title": "STEP 2: *BORROW*",
+   "bg": "stripes",
+   "mus": "track:darkest_child@0",
+   "track": "PART 3 · BORROW",
+   "hold": 0.8
+  },
+  {
+   "t": "Here's the trick. Instead of selling shares, they borrow money, using the shares as collateral.",
+   "kind": "phone",
+   "title": "THE BANK *SAYS YES*",
+   "items": [
+    {
+     "label": "Loan approved · secured by your shares",
+     "tag": "🏦"
+    },
+    {
+     "label": "Funds available now",
+     "tag": "💵"
+    }
+   ],
+   "track": "PART 3 · BORROW"
+  },
+  {
+   "t": "And a loan is not income. You don't pay income tax on money you borrow. Because you have to pay it back.",
+   "kind": "big",
+   "title": "A LOAN IS NOT *INCOME*",
+   "icon": "📄",
+   "track": "PART 3 · BORROW",
+   "beats": [
+    {
+     "kind": "big",
+     "title": "A LOAN IS NOT *INCOME*",
+     "icon": "📄"
+    },
+    {
+     "kind": "compare",
+     "title": "TAX ON IT?",
+     "items": [
+      {
+       "label": "Salary · yes",
+       "tag": "bad"
+      },
+      {
+       "label": "Loan · no",
+       "tag": "good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "That's true for you too. If you take a car loan, you don't pay income tax on it. The difference is what the loan is backed by, and how cheap it is.",
+   "kind": "compare",
+   "title": "SAME RULE, *DIFFERENT LOAN*",
+   "items": [
+    {
+     "label": "Your car loan · no income tax",
+     "tag": "good"
+    },
+    {
+     "label": "Their loan · backed by billions",
+     "tag": "good"
+    }
+   ],
+   "track": "PART 3 · BORROW"
+  },
+  {
+   "t": "For the very rich, banks offer these loans at relatively low interest rates, because the collateral is so valuable.",
+   "kind": "meter",
+   "title": "LOW *INTEREST*",
+   "value": 25,
+   "label": "LOAN RATE (EXAMPLE)",
+   "track": "PART 3 · BORROW"
+  },
+  {
+   "t": "And the interest on the loan is often much smaller than the tax they would pay if they sold the shares instead.",
+   "kind": "bars",
+   "title": "LOAN VS *SELLING*",
+   "items": [
+    {
+     "label": "Interest on loan (example)",
+     "value": 5,
+     "display": "small"
+    },
+    {
+     "label": "Tax if they sold (example)",
+     "value": 20,
+     "display": "up to 20%+"
+    }
+   ],
+   "pick": 0,
+   "track": "PART 3 · BORROW"
+  },
+  {
+   "t": "Let's do a simple example. Not a real person, just the idea. Imagine you own ten billion dollars in shares.",
+   "kind": "stat",
+   "value": 10,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Example · shares you own",
+   "title": "JUST AN *EXAMPLE*",
+   "track": "PART 3 · BORROW",
+   "hold": 0.8
+  },
+  {
+   "t": "You borrow one hundred million against them. You spend it. No income tax. Meanwhile, your shares keep growing.",
+   "kind": "receipt",
+   "title": "THE EXAMPLE",
+   "items": [
+    {
+     "label": "Borrowed",
+     "price": "$100M"
+    },
+    {
+     "label": "Income tax on the loan",
+     "price": "$0",
+     "tag": "good"
+    },
+    {
+     "label": "Shares sold",
+     "price": "$0"
+    }
+   ],
+   "total": "Example only",
+   "track": "PART 3 · BORROW"
+  },
+  {
+   "t": "If the shares grow faster than the interest on the loan, you get richer while living on borrowed money. And when you need to pay the loan… you can borrow again.",
+   "kind": "line",
+   "title": "BORROW, *REPEAT*",
+   "points": [
+    10,
+    11,
+    12.2,
+    13.5,
+    15
+   ],
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Y1"
+    },
+    {
+     "label": "Y2"
+    },
+    {
+     "label": "Y3"
+    },
+    {
+     "label": "Y4"
+    },
+    {
+     "label": "Y5"
+    }
+   ],
+   "label": "Example only · shares keep growing",
+   "track": "PART 3 · BORROW"
+  },
+  {
+   "t": "It's like living off a credit line that keeps growing on its own. The richer you are, the cheaper the money gets.",
+   "kind": "wheel",
+   "title": "THE MONEY *LOOP*",
+   "label": "BORROW",
+   "track": "PART 3 · BORROW"
+  },
+  {
+   "t": "Now, some experts say borrowing is a smaller part of the story than people think. Many rich people simply hold, and live on a small part of their wealth. Which brings us to the real secret.",
+   "kind": "big",
+   "title": "THE *REAL* SECRET",
+   "icon": "🔑",
+   "track": "PART 3 · BORROW"
+  },
+  {
+   "t": "Part four. Die.",
+   "kind": "chapter",
+   "label": "PART 4",
+   "title": "STEP 3: *DIE*",
+   "bg": "neon",
+   "mus": "track:echoes_of_time@20",
+   "track": "PART 4 · DIE",
+   "hold": 0.8
+  },
+  {
+   "t": "This is the step that makes it all work. In the U.S. tax code, there's a rule called the step-up in basis.",
+   "kind": "big",
+   "title": "STEP-UP IN *BASIS*",
+   "icon": "📈",
+   "source": "Internal Revenue Code §1014",
+   "track": "PART 4 · DIE"
+  },
+  {
+   "t": "Basis is basically what you paid for an asset. When you sell, you pay tax on the difference between the price and the basis.",
+   "kind": "receipt",
+   "title": "NORMAL *SALE*",
+   "items": [
+    {
+     "label": "Sale price",
+     "price": "$100"
+    },
+    {
+     "label": "Basis (what you paid)",
+     "price": "−$10"
+    },
+    {
+     "label": "Taxable gain",
+     "price": "$90",
+     "tag": "bad"
+    }
+   ],
+   "total": "Example",
+   "track": "PART 4 · DIE"
+  },
+  {
+   "t": "But when someone dies and their heirs inherit those assets, the basis resets to the value on the day of death.",
+   "kind": "timeline",
+   "title": "THE *RESET*",
+   "items": [
+    {
+     "label": "Bought",
+     "display": "$10"
+    },
+    {
+     "label": "At death",
+     "display": "$100"
+    },
+    {
+     "label": "New basis",
+     "display": "$100"
+    }
+   ],
+   "track": "PART 4 · DIE"
+  },
+  {
+   "t": "Here's a simple example. Someone buys shares for ten dollars each. Decades later, they're worth one hundred. If they sold, they'd pay tax on the ninety dollar gain.",
+   "kind": "stack",
+   "title": "$10 → *$100*",
+   "value": 90,
+   "prefix": "$",
+   "decimals": 0,
+   "label": "Gain per share (example)",
+   "track": "PART 4 · DIE"
+  },
+  {
+   "t": "So all those decades of gains, that were never taxed while the person was alive… are never taxed as capital gains at all.",
+   "kind": "receipt",
+   "title": "AFTER *INHERITING*",
+   "items": [
+    {
+     "label": "Value at death",
+     "price": "$100"
+    },
+    {
+     "label": "New basis",
+     "price": "−$100"
+    },
+    {
+     "label": "Taxable gain",
+     "price": "$0",
+     "tag": "good"
+    }
+   ],
+   "total": "Example",
+   "track": "PART 4 · DIE",
+   "beats": [
+    {
+     "kind": "receipt",
+     "title": "AFTER *INHERITING*",
+     "items": [
+      {
+       "label": "Value at death",
+       "price": "$100"
+      },
+      {
+       "label": "New basis",
+       "price": "−$100"
+      },
+      {
+       "label": "Taxable gain",
+       "price": "$0",
+       "tag": "good"
+      }
+     ],
+     "total": "Example"
+    },
+    {
+     "kind": "big",
+     "title": "THE GAIN *VANISHES*",
+     "icon": "🫥"
+    }
+   ]
+  },
+  {
+   "t": "And the heirs can sell the assets and use that money to pay back the loans. Estate tax can still apply to very large estates, and the rich use other tools to reduce that too. But the income tax on those gains? Gone.",
+   "kind": "list",
+   "title": "THE *ENDGAME*",
+   "items": [
+    {
+     "label": "Heirs inherit at new basis"
+    },
+    {
+     "label": "Sell and repay the loans"
+    },
+    {
+     "label": "Capital gains tax: gone"
+    }
+   ],
+   "track": "PART 4 · DIE"
+  },
+  {
+   "t": "Put the three steps together and you get a family fortune that can grow for generations, with a big part of its gains never taxed as income.",
+   "kind": "line",
+   "title": "GENERATIONS OF *GROWTH*",
+   "points": [
+    1,
+    2,
+    4,
+    8,
+    16
+   ],
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Gen 1"
+    },
+    {
+     "label": "+20y"
+    },
+    {
+     "label": "+40y"
+    },
+    {
+     "label": "Gen 2"
+    },
+    {
+     "label": "Gen 3"
+    }
+   ],
+   "label": "Example only · illustrative growth",
+   "track": "PART 4 · DIE"
+  },
+  {
+   "t": "That's buy, borrow, die. Buy assets that grow. Borrow instead of selling. And let the step-up erase the gains.",
+   "kind": "slot",
+   "title": "BUY · BORROW · *DIE*",
+   "symbols": [
+    "📈",
+    "🏦",
+    "💀"
+   ],
+   "label": "THE FULL STRATEGY",
+   "track": "PART 4 · DIE"
+  },
+  {
+   "t": "Many economists call the step-up one of the biggest tax breaks for the very wealthy. Changing it has been proposed many times. But so far, it's still the law.",
+   "kind": "timeline",
+   "title": "STILL *THE LAW*",
+   "items": [
+    {
+     "label": "Proposed",
+     "display": "many times"
+    },
+    {
+     "label": "Changed",
+     "display": "not yet"
+    }
+   ],
+   "track": "PART 4 · DIE"
+  },
+  {
+   "t": "Part five. A billionaire who admitted it.",
+   "kind": "chapter",
+   "label": "PART 5",
+   "title": "BUFFETT'S *CONFESSION*",
+   "bg": "dots",
+   "mus": "track:mistake_the_getaway@0",
+   "track": "PART 5 · BUFFETT",
+   "hold": 0.8
+  },
+  {
+   "t": "In two thousand eleven, Warren Buffett wrote an op-ed in The New York Times called Stop Coddling the Super-Rich.",
+   "kind": "big",
+   "title": "STOP CODDLING THE *SUPER-RICH*",
+   "icon": "📰",
+   "source": "The New York Times, Aug 2011",
+   "track": "PART 5 · BUFFETT"
+  },
+  {
+   "t": "He said that the year before, he paid about seventeen percent of his taxable income in federal taxes.",
+   "kind": "pie",
+   "title": "BUFFETT'S *RATE*",
+   "value": 17.4,
+   "decimals": 1,
+   "label": "of taxable income · 2010",
+   "source": "Warren Buffett, NYT 2011",
+   "track": "PART 5 · BUFFETT"
+  },
+  {
+   "t": "And the other people in his office paid between thirty-three and forty-one percent. Thirty-six on average. More than double his rate.",
+   "kind": "bars",
+   "title": "BUFFETT VS *HIS OFFICE*",
+   "items": [
+    {
+     "label": "Buffett",
+     "value": 17.4,
+     "display": "17.4%"
+    },
+    {
+     "label": "His office (avg)",
+     "value": 36,
+     "display": "36%"
+    }
+   ],
+   "pick": 0,
+   "source": "Warren Buffett, NYT 2011",
+   "track": "PART 5 · BUFFETT"
+  },
+  {
+   "t": "Why? Because most of his income came from investments, which are often taxed at lower rates than salaries. And because, like other billionaires, most of his wealth grew without being sold.",
+   "kind": "compare",
+   "title": "WHY *LOWER?*",
+   "items": [
+    {
+     "label": "Long-term capital gains · top 20%",
+     "tag": "good"
+    },
+    {
+     "label": "Top salary rate · 37%",
+     "tag": "bad"
+    }
+   ],
+   "track": "PART 5 · BUFFETT"
+  },
+  {
+   "t": "And Buffett wasn't complaining about his own taxes. He was asking to pay more. Which tells you a lot about how the system works.",
+   "kind": "big",
+   "title": "HE ASKED TO *PAY MORE*",
+   "icon": "🙋",
+   "track": "PART 5 · BUFFETT"
+  },
+  {
+   "t": "Part six. What does this mean for you?",
+   "kind": "chapter",
+   "label": "PART 6",
+   "title": "WHAT *YOU* CAN LEARN",
+   "bg": "rays",
+   "mus": "track:five_armies@14",
+   "track": "PART 6 · LESSONS",
+   "hold": 0.8
+  },
+  {
+   "t": "You probably won't borrow against ten billion in shares. But the logic behind it works at any level.",
+   "kind": "big",
+   "title": "SAME LOGIC, *SMALLER SCALE*",
+   "icon": "🧠",
+   "track": "PART 6 · LESSONS"
+  },
+  {
+   "t": "Lesson one. Own assets that grow, not just a salary. Even small investments in a broad index fund can grow for decades.",
+   "kind": "line",
+   "title": "LESSON 1: *OWN ASSETS*",
+   "points": [
+    0,
+    15,
+    40,
+    80,
+    140
+   ],
+   "prefix": "$",
+   "suffix": "K",
+   "decimals": 0,
+   "items": [
+    {
+     "label": "0"
+    },
+    {
+     "label": "10y"
+    },
+    {
+     "label": "20y"
+    },
+    {
+     "label": "30y"
+    },
+    {
+     "label": "40y"
+    }
+   ],
+   "label": "Example only · regular investing, not a promise",
+   "track": "PART 6 · LESSONS"
+  },
+  {
+   "t": "Lesson two. Time matters. The longer you hold, the less you lose to taxes and fees from buying and selling.",
+   "kind": "timer",
+   "title": "LESSON 2: *HOLD*",
+   "label": "TIME IN THE MARKET",
+   "track": "PART 6 · LESSONS"
+  },
+  {
+   "t": "Every time you sell an investment at a profit in a regular account, you may owe tax. Holding gives your money more time to compound.",
+   "kind": "jar",
+   "title": "LET IT *COMPOUND*",
+   "value": 100,
+   "points": [
+    100
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "suffix": "K",
+   "track": "PART 6 · LESSONS"
+  },
+  {
+   "t": "Lesson three. Use the accounts the law gives you, like retirement accounts, where your investments can grow with tax advantages. Check the rules for your country.",
+   "kind": "list",
+   "title": "LESSON 3: *TAX-SMART*",
+   "items": [
+    {
+     "label": "Retirement accounts"
+    },
+    {
+     "label": "Tax-advantaged savings"
+    },
+    {
+     "label": "Check your country's rules"
+    }
+   ],
+   "track": "PART 6 · LESSONS"
+  },
+  {
+   "t": "And lesson four. Debt is a tool for the rich because their debt is cheap and backed by growing assets. For most people, high-interest debt does the opposite. Don't copy the borrow part with a credit card.",
+   "kind": "compare",
+   "title": "LESSON 4: *NOT ALL DEBT*",
+   "items": [
+    {
+     "label": "Cheap loan on growing assets",
+     "tag": "good"
+    },
+    {
+     "label": "Credit card at 20%+",
+     "tag": "bad"
+    }
+   ],
+   "track": "PART 6 · LESSONS"
+  },
+  {
+   "t": "This is not financial or tax advice. Just how the system works, so you can make smarter choices.",
+   "kind": "big",
+   "title": "NOT *ADVICE*",
+   "icon": "ℹ️",
+   "track": "PART 6 · LESSONS"
+  },
+  {
+   "t": "So next time you hear that a billionaire paid less tax than a teacher, now you know how. Not magic. Not always crime. Just three steps: buy, borrow, die.",
+   "kind": "slot",
+   "title": "NOW YOU *KNOW*",
+   "symbols": [
+    "📈",
+    "🏦",
+    "💀"
+   ],
+   "label": "BUY · BORROW · DIE"
+  },
+  {
+   "t": "One more thing. If you found this useful, share it with a friend who still thinks billionaires pay more tax than everyone else.",
+   "kind": "people",
+   "title": "SHARE IT *WITH A FRIEND*",
+   "value": 2,
+   "points": [
+    2
+   ],
+   "icon": "🧑"
+  },
+  {
+   "t": "Do you think buy, borrow, die should be legal? Tell me in the comments. And subscribe for more money secrets the rich don't explain.",
+   "kind": "outro",
+   "title": "SHOULD IT BE *LEGAL?*",
+   "sub": "Tell me in the comments 👇",
+   "hold": 7
+  }
+ ]
+}

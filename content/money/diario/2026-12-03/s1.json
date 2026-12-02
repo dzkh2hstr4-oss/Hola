@@ -1,0 +1,165 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "BEZOS PAID *$0*",
+   "icon": "📦",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 2.84
+  },
+  {
+   "kind": "timeline",
+   "title": "FEDERAL INCOME TAX",
+   "items": [
+    {
+     "label": "2007",
+     "display": "$0"
+    },
+    {
+     "label": "2011",
+     "display": "$0"
+    }
+   ],
+   "bg": "neon",
+   "s": 2.84,
+   "e": 5.68
+  },
+  {
+   "kind": "big",
+   "title": "THE SECRET *IRS FILES*",
+   "icon": "📁",
+   "source": "ProPublica, 2021",
+   "bg": "blueprint",
+   "s": 5.68,
+   "e": 8.25
+  },
+  {
+   "kind": "big",
+   "title": "THE SECRET *IRS FILES*",
+   "icon": "📁",
+   "source": "ProPublica, 2021",
+   "bg": "blueprint",
+   "s": 8.25,
+   "e": 10.83,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 4000,
+   "prefix": "$",
+   "label": "Child tax credit claimed · 2011",
+   "title": "A CREDIT *FOR KIDS*",
+   "source": "ProPublica, 2021",
+   "bg": "grid",
+   "s": 10.83,
+   "e": 12.79
+  },
+  {
+   "kind": "stat",
+   "value": 4000,
+   "prefix": "$",
+   "label": "Child tax credit claimed · 2011",
+   "title": "A CREDIT *FOR KIDS*",
+   "source": "ProPublica, 2021",
+   "bg": "grid",
+   "s": 12.79,
+   "e": 14.75,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "THE *TRICK*",
+   "items": [
+    {
+     "label": "Salary · taxed every year",
+     "tag": "bad"
+    },
+    {
+     "label": "Shares you don't sell · not taxed",
+     "tag": "good"
+    }
+   ],
+   "bg": "stripes",
+   "s": 14.75,
+   "e": 17.57
+  },
+  {
+   "kind": "compare",
+   "title": "THE *TRICK*",
+   "items": [
+    {
+     "label": "Salary · taxed every year",
+     "tag": "bad"
+    },
+    {
+     "label": "Shares you don't sell · not taxed",
+     "tag": "good"
+    }
+   ],
+   "bg": "stripes",
+   "s": 17.57,
+   "e": 20.4,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "BUY · BORROW · *DIE*",
+   "bg": "neon",
+   "s": 20.4,
+   "e": 26.89
+  }
+ ],
+ "captions": [
+  {
+   "t": "Jeff Bezos paid zero dollars in federal income tax in two thousand seven. And again in twenty eleven.",
+   "s": 0.05,
+   "e": 5.53
+  },
+  {
+   "t": "That's according to secret IRS files published by ProPublica in twenty twenty-one. And it was legal.",
+   "s": 5.73,
+   "e": 10.68
+  },
+  {
+   "t": "In twenty eleven, he even claimed a four thousand dollar tax credit for his kids.",
+   "s": 10.88,
+   "e": 14.6
+  },
+  {
+   "t": "How? His wealth was mostly Amazon shares. And shares that go up aren't taxed as income until you sell them.",
+   "s": 14.8,
+   "e": 20.25
+  },
+  {
+   "t": "The full strategy is called buy, borrow, die. I explain all of it on my channel. Follow for more.",
+   "s": 20.45,
+   "e": 26.14
+  }
+ ],
+ "voice": "money/audio/m-2026-12-03-s1-voz.wav",
+ "total": 26.89,
+ "brand": "MONEY DECODED"
+}

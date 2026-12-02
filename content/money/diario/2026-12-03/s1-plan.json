@@ -1,0 +1,80 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:investigations@0",
+ "lines": [
+  {
+   "t": "Jeff Bezos paid zero dollars in federal income tax in two thousand seven. And again in twenty eleven.",
+   "kind": "hook",
+   "title": "BEZOS PAID *$0*",
+   "icon": "📦",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "BEZOS PAID *$0*",
+     "icon": "📦"
+    },
+    {
+     "kind": "timeline",
+     "title": "FEDERAL INCOME TAX",
+     "items": [
+      {
+       "label": "2007",
+       "display": "$0"
+      },
+      {
+       "label": "2011",
+       "display": "$0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "That's according to secret IRS files published by ProPublica in twenty twenty-one. And it was legal.",
+   "kind": "big",
+   "title": "THE SECRET *IRS FILES*",
+   "icon": "📁",
+   "source": "ProPublica, 2021",
+   "bg": "blueprint"
+  },
+  {
+   "t": "In twenty eleven, he even claimed a four thousand dollar tax credit for his kids.",
+   "kind": "stat",
+   "value": 4000,
+   "prefix": "$",
+   "label": "Child tax credit claimed · 2011",
+   "title": "A CREDIT *FOR KIDS*",
+   "source": "ProPublica, 2021",
+   "bg": "grid"
+  },
+  {
+   "t": "How? His wealth was mostly Amazon shares. And shares that go up aren't taxed as income until you sell them.",
+   "kind": "compare",
+   "title": "THE *TRICK*",
+   "items": [
+    {
+     "label": "Salary · taxed every year",
+     "tag": "bad"
+    },
+    {
+     "label": "Shares you don't sell · not taxed",
+     "tag": "good"
+    }
+   ],
+   "bg": "stripes"
+  },
+  {
+   "t": "The full strategy is called buy, borrow, die. I explain all of it on my channel. Follow for more.",
+   "kind": "outro",
+   "title": "BUY · BORROW · *DIE*",
+   "bg": "neon"
+  }
+ ]
+}

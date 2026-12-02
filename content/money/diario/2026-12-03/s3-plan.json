@@ -1,0 +1,81 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:volatile_reaction@17",
+ "lines": [
+  {
+   "t": "Here's why a billionaire can pay a lower tax rate than a nurse.",
+   "kind": "hook",
+   "title": "LOWER THAN A *NURSE?*",
+   "icon": "⚖️",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "LOWER THAN A *NURSE?*",
+     "icon": "⚖️"
+    },
+    {
+     "kind": "compare",
+     "title": "WHO PAYS *MORE?*",
+     "items": [
+      {
+       "label": "Nurse · salary",
+       "tag": "bad"
+      },
+      {
+       "label": "Billionaire · investments",
+       "tag": "good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "In the U.S., the top federal tax rate on salary is thirty-seven percent.",
+   "kind": "stat",
+   "value": 37,
+   "suffix": "%",
+   "label": "Top federal rate on wages",
+   "title": "SALARY",
+   "bg": "grid"
+  },
+  {
+   "t": "But the top rate on long-term capital gains, profit from investments held over a year, is twenty percent. Plus a possible three point eight percent surtax.",
+   "kind": "bars",
+   "title": "TOP *RATES*",
+   "items": [
+    {
+     "label": "Salary",
+     "value": 37,
+     "display": "37%"
+    },
+    {
+     "label": "Long-term gains",
+     "value": 23.8,
+     "display": "20% + 3.8%"
+    }
+   ],
+   "pick": 1,
+   "bg": "stripes"
+  },
+  {
+   "t": "And if the investments are never sold, that growth isn't taxed as income at all.",
+   "kind": "big",
+   "title": "NEVER SELL, *NEVER TAXED*",
+   "icon": "🔒",
+   "bg": "blueprint"
+  },
+  {
+   "t": "That's why the rich own assets, not just salaries. Follow for more.",
+   "kind": "outro",
+   "title": "OWN *ASSETS*",
+   "bg": "neon"
+  }
+ ]
+}

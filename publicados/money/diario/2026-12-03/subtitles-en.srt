@@ -1,0 +1,251 @@
+1
+00:00:00,050 --> 00:00:06,990
+Some of the richest people on Earth have paid zero dollars in federal income tax in some years. Completely legally.
+
+2
+00:00:07,190 --> 00:00:13,360
+Meanwhile, if you have a normal job, taxes come out of every single paycheck before you even see the money.
+
+3
+00:00:13,560 --> 00:00:19,990
+Today I'll show you exactly how it works. The strategy even has a name: buy, borrow, die.
+
+4
+00:00:20,190 --> 00:00:26,410
+And stay until the end, because the last step is the one that makes billions in gains simply… disappear.
+
+5
+00:00:26,910 --> 00:00:28,440
+Part one. The leak.
+
+6
+00:00:29,190 --> 00:00:37,560
+In June twenty twenty-one, the newsroom ProPublica published a huge story based on years of private IRS tax data of the richest Americans.
+
+7
+00:00:37,760 --> 00:00:46,290
+They looked at the twenty-five richest people in America. From twenty fourteen to twenty eighteen, their wealth grew by four hundred and one billion dollars.
+
+8
+00:00:47,040 --> 00:00:52,310
+In that time, they paid thirteen point six billion dollars in federal income taxes.
+
+9
+00:00:53,060 --> 00:01:00,990
+To put that in perspective, imagine your wealth grows by one hundred thousand dollars, and you pay just three thousand four hundred in tax on it.
+
+10
+00:01:01,190 --> 00:01:06,420
+ProPublica compared the two, and called it a true tax rate. Three point four percent.
+
+11
+00:01:06,620 --> 00:01:16,610
+Now, to be fair, that number compares taxes to wealth growth, not to income. And everything these people did was legal. But it shows how different the rules are at the top.
+
+12
+00:01:16,810 --> 00:01:25,460
+Some names stood out. According to ProPublica, Jeff Bezos paid zero federal income tax in two thousand seven… and again in twenty eleven.
+
+13
+00:01:25,660 --> 00:01:32,760
+And in twenty eleven, he even claimed a four thousand dollar tax credit for his children. A tax credit meant to help families.
+
+14
+00:01:33,510 --> 00:01:39,870
+Elon Musk? According to the same files, his federal income tax bill in twenty eighteen was zero.
+
+15
+00:01:40,070 --> 00:01:48,380
+And Warren Buffett, one of the most famous investors in history? ProPublica calculated his true tax rate at just zero point one percent.
+
+16
+00:01:48,580 --> 00:01:53,770
+So how is that even possible? It all starts with one simple fact about how taxes work.
+
+17
+00:01:53,970 --> 00:02:01,890
+Spoiler: it's not about secret offshore accounts or crime. It's about three simple steps that anyone with enough assets can follow.
+
+18
+00:02:02,390 --> 00:02:03,760
+Part two. Buy.
+
+19
+00:02:04,510 --> 00:02:12,350
+In the U.S., income tax is mostly charged on income. A salary. Interest. Or profit when you sell something.
+
+20
+00:02:12,550 --> 00:02:19,610
+If you work a normal job, almost all of your money falls into the first box. Taxed before it even reaches your account.
+
+21
+00:02:19,810 --> 00:02:28,710
+But if you own shares and they go up in value, and you don't sell, that gain is called unrealized. And unrealized gains are generally not taxed.
+
+22
+00:02:28,910 --> 00:02:36,590
+Most billionaires don't get rich from a salary. They get rich because they own a huge piece of a company, and that company grows.
+
+23
+00:02:36,790 --> 00:02:46,610
+Some founders famously take tiny salaries. But their shares can grow by billions every year. And as long as they never sell, that growth isn't taxed as income.
+
+24
+00:02:46,810 --> 00:02:59,910
+Think about what this means. A nurse earning sixty thousand dollars a year pays income tax on every dollar of it. A founder whose shares grow by a billion pays income tax on none of that growth, until something is sold.
+
+25
+00:03:00,110 --> 00:03:10,050
+So step one is simple. Buy assets that grow. And never sell them. But wait… if you never sell, how do you pay for your mansion, your jet, your yacht?
+
+26
+00:03:10,550 --> 00:03:12,240
+Part three. Borrow.
+
+27
+00:03:12,990 --> 00:03:18,530
+Here's the trick. Instead of selling shares, they borrow money, using the shares as collateral.
+
+28
+00:03:18,730 --> 00:03:24,840
+And a loan is not income. You don't pay income tax on money you borrow. Because you have to pay it back.
+
+29
+00:03:25,040 --> 00:03:33,760
+That's true for you too. If you take a car loan, you don't pay income tax on it. The difference is what the loan is backed by, and how cheap it is.
+
+30
+00:03:33,960 --> 00:03:41,040
+For the very rich, banks offer these loans at relatively low interest rates, because the collateral is so valuable.
+
+31
+00:03:41,240 --> 00:03:46,690
+And the interest on the loan is often much smaller than the tax they would pay if they sold the shares instead.
+
+32
+00:03:46,890 --> 00:03:54,270
+Let's do a simple example. Not a real person, just the idea. Imagine you own ten billion dollars in shares.
+
+33
+00:03:55,020 --> 00:04:02,300
+You borrow one hundred million against them. You spend it. No income tax. Meanwhile, your shares keep growing.
+
+34
+00:04:02,500 --> 00:04:10,860
+If the shares grow faster than the interest on the loan, you get richer while living on borrowed money. And when you need to pay the loan… you can borrow again.
+
+35
+00:04:11,060 --> 00:04:17,120
+It's like living off a credit line that keeps growing on its own. The richer you are, the cheaper the money gets.
+
+36
+00:04:17,320 --> 00:04:28,740
+Now, some experts say borrowing is a smaller part of the story than people think. Many rich people simply hold, and live on a small part of their wealth. Which brings us to the real secret.
+
+37
+00:04:29,240 --> 00:04:30,720
+Part four. Die.
+
+38
+00:04:31,470 --> 00:04:37,780
+This is the step that makes it all work. In the U.S. tax code, there's a rule called the step-up in basis.
+
+39
+00:04:37,980 --> 00:04:45,600
+Basis is basically what you paid for an asset. When you sell, you pay tax on the difference between the price and the basis.
+
+40
+00:04:45,800 --> 00:04:52,100
+But when someone dies and their heirs inherit those assets, the basis resets to the value on the day of death.
+
+41
+00:04:52,300 --> 00:05:02,470
+Here's a simple example. Someone buys shares for ten dollars each. Decades later, they're worth one hundred. If they sold, they'd pay tax on the ninety dollar gain.
+
+42
+00:05:02,670 --> 00:05:09,720
+So all those decades of gains, that were never taxed while the person was alive… are never taxed as capital gains at all.
+
+43
+00:05:09,920 --> 00:05:23,130
+And the heirs can sell the assets and use that money to pay back the loans. Estate tax can still apply to very large estates, and the rich use other tools to reduce that too. But the income tax on those gains? Gone.
+
+44
+00:05:23,330 --> 00:05:30,860
+Put the three steps together and you get a family fortune that can grow for generations, with a big part of its gains never taxed as income.
+
+45
+00:05:31,060 --> 00:05:38,740
+That's buy, borrow, die. Buy assets that grow. Borrow instead of selling. And let the step-up erase the gains.
+
+46
+00:05:38,940 --> 00:05:48,870
+Many economists call the step-up one of the biggest tax breaks for the very wealthy. Changing it has been proposed many times. But so far, it's still the law.
+
+47
+00:05:49,370 --> 00:05:52,150
+Part five. A billionaire who admitted it.
+
+48
+00:05:52,900 --> 00:05:59,170
+In two thousand eleven, Warren Buffett wrote an op-ed in The New York Times called Stop Coddling the Super-Rich.
+
+49
+00:05:59,370 --> 00:06:05,260
+He said that the year before, he paid about seventeen percent of his taxable income in federal taxes.
+
+50
+00:06:05,460 --> 00:06:13,670
+And the other people in his office paid between thirty-three and forty-one percent. Thirty-six on average. More than double his rate.
+
+51
+00:06:13,870 --> 00:06:25,140
+Why? Because most of his income came from investments, which are often taxed at lower rates than salaries. And because, like other billionaires, most of his wealth grew without being sold.
+
+52
+00:06:25,340 --> 00:06:32,860
+And Buffett wasn't complaining about his own taxes. He was asking to pay more. Which tells you a lot about how the system works.
+
+53
+00:06:33,360 --> 00:06:35,930
+Part six. What does this mean for you?
+
+54
+00:06:36,680 --> 00:06:42,640
+You probably won't borrow against ten billion in shares. But the logic behind it works at any level.
+
+55
+00:06:42,840 --> 00:06:51,020
+Lesson one. Own assets that grow, not just a salary. Even small investments in a broad index fund can grow for decades.
+
+56
+00:06:51,220 --> 00:06:57,970
+Lesson two. Time matters. The longer you hold, the less you lose to taxes and fees from buying and selling.
+
+57
+00:06:58,170 --> 00:07:05,690
+Every time you sell an investment at a profit in a regular account, you may owe tax. Holding gives your money more time to compound.
+
+58
+00:07:05,890 --> 00:07:15,140
+Lesson three. Use the accounts the law gives you, like retirement accounts, where your investments can grow with tax advantages. Check the rules for your country.
+
+59
+00:07:15,340 --> 00:07:27,420
+And lesson four. Debt is a tool for the rich because their debt is cheap and backed by growing assets. For most people, high-interest debt does the opposite. Don't copy the borrow part with a credit card.
+
+60
+00:07:27,620 --> 00:07:33,790
+This is not financial or tax advice. Just how the system works, so you can make smarter choices.
+
+61
+00:07:33,990 --> 00:07:44,720
+So next time you hear that a billionaire paid less tax than a teacher, now you know how. Not magic. Not always crime. Just three steps: buy, borrow, die.
+
+62
+00:07:44,920 --> 00:07:51,770
+One more thing. If you found this useful, share it with a friend who still thinks billionaires pay more tax than everyone else.
+
+63
+00:07:51,970 --> 00:08:00,130
+Do you think buy, borrow, die should be legal? Tell me in the comments. And subscribe for more money secrets the rich don't explain.
