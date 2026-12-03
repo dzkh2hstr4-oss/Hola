@@ -59,6 +59,11 @@
 | 2-dic-2026 | Persecución en lancha por los canales | Persecución en lancha | img vice_city_17, vice_city_19 |
 | 2-dic-2026 | La discoteca selva | La más bestia | img vice_city_13, a_club |
 | 2-dic-2026 | El hombre que se tapa la cara | Nadie sabe quién es | img vice_city_16, vice_city_14 |
+| 3-dic-2026 | Acariciar al perro | ¿Se puede acariciar al perro? | d_perro (aclarado) |
+| 3-dic-2026 | Lucía: de la cárcel a la piscina | De la cárcel a esto | img lucia_caminos_05/02/04 |
+| 3-dic-2026 | Quiz verdadero o falso (5 datos) | ¿Verdadero o falso? | img keyart, launch, vice_city_27, aerial |
+| 3-dic-2026 | 5 cosas en tu primera hora | Tu primera hora | d_coche, a_playa, a_jetski, m_tienda1, d_noche |
+| 3-dic-2026 | Jason exmilitar vs tranquilo | Si lo ves así, corre | img jason_duval_17/06/04 |
 
 ## Vídeos largos
 | Fecha | Tema | Formato |
