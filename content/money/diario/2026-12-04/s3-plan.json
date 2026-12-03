@@ -1,0 +1,85 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:volatile_reaction@17",
+ "lines": [
+  {
+   "t": "Paying with a credit card can make you willing to pay way more for the exact same thing.",
+   "kind": "hook",
+   "title": "CARD VS *CASH*",
+   "icon": "💳",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "CARD VS *CASH*",
+     "icon": "💳"
+    },
+    {
+     "kind": "compare",
+     "title": "SAME *TICKET*",
+     "items": [
+      {
+       "label": "Pay with cash",
+       "tag": "good"
+      },
+      {
+       "label": "Pay with card",
+       "tag": "bad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "In two thousand one, MIT professors held a real auction for sold-out Boston Celtics tickets. Half the bidders had to pay with cash. Half with a credit card.",
+   "kind": "people",
+   "title": "THE *AUCTION*",
+   "value": 50,
+   "points": [
+    50
+   ],
+   "icon": "🎟️",
+   "source": "Prelec & Simester, MIT, 2001",
+   "bg": "grid"
+  },
+  {
+   "t": "The credit card group bid significantly higher. Reports say more than twice as much for the same tickets.",
+   "kind": "bars",
+   "title": "AVERAGE *BID*",
+   "items": [
+    {
+     "label": "Cash",
+     "value": 100,
+     "display": "1×"
+    },
+    {
+     "label": "Credit card",
+     "value": 200,
+     "display": "2×+"
+    }
+   ],
+   "pick": 1,
+   "source": "MIT study, as reported by Bloomberg",
+   "bg": "blueprint"
+  },
+  {
+   "t": "Why? Cash hurts to hand over. A card doesn't. Psychologists call it the pain of paying.",
+   "kind": "big",
+   "title": "THE PAIN OF *PAYING*",
+   "icon": "😣",
+   "bg": "stripes"
+  },
+  {
+   "t": "Try a cash budget for one week and see what happens. Follow for more money psychology.",
+   "kind": "outro",
+   "title": "TRY *CASH* FOR A WEEK",
+   "bg": "neon"
+  }
+ ]
+}

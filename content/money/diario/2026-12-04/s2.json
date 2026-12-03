@@ -1,0 +1,266 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "THE *SLOW MUSIC* TRICK",
+   "icon": "🎵",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 1.73
+  },
+  {
+   "kind": "meter",
+   "title": "TEMPO",
+   "value": 30,
+   "label": "SLOW",
+   "bg": "neon",
+   "s": 1.73,
+   "e": 3.46
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *STUDY*",
+   "items": [
+    {
+     "label": "Week 1",
+     "display": "slow"
+    },
+    {
+     "label": "Week 2",
+     "display": "fast"
+    },
+    {
+     "label": "…",
+     "display": "9 weeks"
+    }
+   ],
+   "source": "Milliman, Journal of Marketing, 1982",
+   "bg": "grid",
+   "s": 3.46,
+   "e": 5.85
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *STUDY*",
+   "items": [
+    {
+     "label": "Week 1",
+     "display": "slow"
+    },
+    {
+     "label": "Week 2",
+     "display": "fast"
+    },
+    {
+     "label": "…",
+     "display": "9 weeks"
+    }
+   ],
+   "source": "Milliman, Journal of Marketing, 1982",
+   "bg": "grid",
+   "s": 5.85,
+   "e": 8.23,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *STUDY*",
+   "items": [
+    {
+     "label": "Week 1",
+     "display": "slow"
+    },
+    {
+     "label": "Week 2",
+     "display": "fast"
+    },
+    {
+     "label": "…",
+     "display": "9 weeks"
+    }
+   ],
+   "source": "Milliman, Journal of Marketing, 1982",
+   "bg": "grid",
+   "s": 8.23,
+   "e": 10.62,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "DAILY *SALES*",
+   "items": [
+    {
+     "label": "Fast music",
+     "value": 100,
+     "display": "100"
+    },
+    {
+     "label": "Slow music (≈)",
+     "value": 138,
+     "display": "≈ +38%"
+    }
+   ],
+   "pick": 1,
+   "source": "Milliman, 1982",
+   "bg": "blueprint",
+   "s": 10.62,
+   "e": 13.31
+  },
+  {
+   "kind": "bars",
+   "title": "DAILY *SALES*",
+   "items": [
+    {
+     "label": "Fast music",
+     "value": 100,
+     "display": "100"
+    },
+    {
+     "label": "Slow music (≈)",
+     "value": 138,
+     "display": "≈ +38%"
+    }
+   ],
+   "pick": 1,
+   "source": "Milliman, 1982",
+   "bg": "blueprint",
+   "s": 13.31,
+   "e": 15.99,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "DAILY *SALES*",
+   "items": [
+    {
+     "label": "Fast music",
+     "value": 100,
+     "display": "100"
+    },
+    {
+     "label": "Slow music (≈)",
+     "value": 138,
+     "display": "≈ +38%"
+    }
+   ],
+   "pick": 1,
+   "source": "Milliman, 1982",
+   "bg": "blueprint",
+   "s": 15.99,
+   "e": 18.68,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "receipt",
+   "title": "MORE *TIME* = MORE CART",
+   "items": [
+    {
+     "label": "Planned items",
+     "price": "✓"
+    },
+    {
+     "label": "Extra items you saw",
+     "price": "+",
+     "tag": "bad"
+    }
+   ],
+   "total": "Example",
+   "bg": "stripes",
+   "s": 18.68,
+   "e": 20.57
+  },
+  {
+   "kind": "receipt",
+   "title": "MORE *TIME* = MORE CART",
+   "items": [
+    {
+     "label": "Planned items",
+     "price": "✓"
+    },
+    {
+     "label": "Extra items you saw",
+     "price": "+",
+     "tag": "bad"
+    }
+   ],
+   "total": "Example",
+   "bg": "stripes",
+   "s": 20.57,
+   "e": 22.47,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "BRING *A LIST*",
+   "bg": "neon",
+   "s": 22.47,
+   "e": 27.81
+  }
+ ],
+ "captions": [
+  {
+   "t": "That slow music in the supermarket? It might be making you spend more.",
+   "s": 0.05,
+   "e": 3.31
+  },
+  {
+   "t": "In a classic study from nineteen eighty-two, a researcher played slow or fast background music in a supermarket for nine weeks.",
+   "s": 3.51,
+   "e": 10.47
+  },
+  {
+   "t": "With slow music, shoppers walked more slowly through the store. And daily sales were significantly higher. One summary puts it at around thirty-eight percent.",
+   "s": 10.67,
+   "e": 18.53
+  },
+  {
+   "t": "Slower steps. More time in the aisles. More things in the cart.",
+   "s": 18.73,
+   "e": 22.32
+  },
+  {
+   "t": "The fix: shop with a list, and headphones help too. Follow for more store tricks.",
+   "s": 22.52,
+   "e": 27.06
+  }
+ ],
+ "voice": "money/audio/m-2026-12-04-s2-voz.wav",
+ "total": 27.81,
+ "brand": "MONEY DECODED"
+}

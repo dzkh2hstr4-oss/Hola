@@ -1,0 +1,99 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:investigations@0",
+ "lines": [
+  {
+   "t": "Why does IKEA make you build your own furniture? It's not just to save money. It's a trick on your brain.",
+   "kind": "hook",
+   "title": "THE *IKEA* EFFECT",
+   "icon": "🪑",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "THE *IKEA* EFFECT",
+     "icon": "🪑"
+    },
+    {
+     "kind": "timer",
+     "title": "ASSEMBLY *TIME*",
+     "label": "YOU BUILD IT"
+    }
+   ]
+  },
+  {
+   "t": "In a study by researchers from Harvard, Yale and Duke, people built simple IKEA boxes themselves.",
+   "kind": "list",
+   "title": "THE *STUDY*",
+   "items": [
+    {
+     "label": "Harvard"
+    },
+    {
+     "label": "Yale"
+    },
+    {
+     "label": "Duke"
+    }
+   ],
+   "source": "Norton, Mochon & Ariely, 2012",
+   "bg": "grid"
+  },
+  {
+   "t": "Then they were asked how much they'd pay for them. The builders were willing to pay sixty-three percent more than people offered the same box already assembled.",
+   "kind": "stat",
+   "value": 63,
+   "suffix": "%",
+   "label": "Willing to pay more for what they built",
+   "title": "THEY *PAID MORE*",
+   "source": "Journal of Consumer Psychology, 2012",
+   "bg": "blueprint",
+   "beats": [
+    {
+     "kind": "stat",
+     "value": 63,
+     "suffix": "%",
+     "label": "Willing to pay more for what they built",
+     "title": "THEY *PAID MORE*",
+     "source": "Journal of Consumer Psychology, 2012"
+    },
+    {
+     "kind": "bars",
+     "title": "SAME BOX, *DIFFERENT VALUE*",
+     "items": [
+      {
+       "label": "Pre-assembled",
+       "value": 100,
+       "display": "100"
+      },
+      {
+       "label": "Built it yourself",
+       "value": 163,
+       "display": "163"
+      }
+     ],
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "t": "It's called the IKEA effect. Our own effort makes us love things more. But only if we finish them.",
+   "kind": "big",
+   "title": "EFFORT = *LOVE*",
+   "icon": "❤️",
+   "bg": "stripes"
+  },
+  {
+   "t": "Watch out for it with anything you customize, build or design yourself. You'll overvalue it. Follow for more money psychology.",
+   "kind": "outro",
+   "title": "YOU *OVERVALUE IT*",
+   "bg": "neon"
+  }
+ ]
+}

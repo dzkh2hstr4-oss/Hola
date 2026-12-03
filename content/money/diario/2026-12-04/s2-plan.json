@@ -1,0 +1,97 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:darkest_child@0",
+ "lines": [
+  {
+   "t": "That slow music in the supermarket? It might be making you spend more.",
+   "kind": "hook",
+   "title": "THE *SLOW MUSIC* TRICK",
+   "icon": "🎵",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "THE *SLOW MUSIC* TRICK",
+     "icon": "🎵"
+    },
+    {
+     "kind": "meter",
+     "title": "TEMPO",
+     "value": 30,
+     "label": "SLOW"
+    }
+   ]
+  },
+  {
+   "t": "In a classic study from nineteen eighty-two, a researcher played slow or fast background music in a supermarket for nine weeks.",
+   "kind": "timeline",
+   "title": "THE *STUDY*",
+   "items": [
+    {
+     "label": "Week 1",
+     "display": "slow"
+    },
+    {
+     "label": "Week 2",
+     "display": "fast"
+    },
+    {
+     "label": "…",
+     "display": "9 weeks"
+    }
+   ],
+   "source": "Milliman, Journal of Marketing, 1982",
+   "bg": "grid"
+  },
+  {
+   "t": "With slow music, shoppers walked more slowly through the store. And daily sales were significantly higher. One summary puts it at around thirty-eight percent.",
+   "kind": "bars",
+   "title": "DAILY *SALES*",
+   "items": [
+    {
+     "label": "Fast music",
+     "value": 100,
+     "display": "100"
+    },
+    {
+     "label": "Slow music (≈)",
+     "value": 138,
+     "display": "≈ +38%"
+    }
+   ],
+   "pick": 1,
+   "source": "Milliman, 1982",
+   "bg": "blueprint"
+  },
+  {
+   "t": "Slower steps. More time in the aisles. More things in the cart.",
+   "kind": "receipt",
+   "title": "MORE *TIME* = MORE CART",
+   "items": [
+    {
+     "label": "Planned items",
+     "price": "✓"
+    },
+    {
+     "label": "Extra items you saw",
+     "price": "+",
+     "tag": "bad"
+    }
+   ],
+   "total": "Example",
+   "bg": "stripes"
+  },
+  {
+   "t": "The fix: shop with a list, and headphones help too. Follow for more store tricks.",
+   "kind": "outro",
+   "title": "BRING *A LIST*",
+   "bg": "neon"
+  }
+ ]
+}

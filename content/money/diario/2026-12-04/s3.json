@@ -1,0 +1,196 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "CARD VS *CASH*",
+   "icon": "💳",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 1.91
+  },
+  {
+   "kind": "compare",
+   "title": "SAME *TICKET*",
+   "items": [
+    {
+     "label": "Pay with cash",
+     "tag": "good"
+    },
+    {
+     "label": "Pay with card",
+     "tag": "bad"
+    }
+   ],
+   "bg": "neon",
+   "s": 1.91,
+   "e": 3.82
+  },
+  {
+   "kind": "people",
+   "title": "THE *AUCTION*",
+   "value": 50,
+   "points": [
+    50
+   ],
+   "icon": "🎟️",
+   "source": "Prelec & Simester, MIT, 2001",
+   "bg": "grid",
+   "s": 3.82,
+   "e": 6.66
+  },
+  {
+   "kind": "people",
+   "title": "THE *AUCTION*",
+   "value": 50,
+   "points": [
+    50
+   ],
+   "icon": "🎟️",
+   "source": "Prelec & Simester, MIT, 2001",
+   "bg": "grid",
+   "s": 6.66,
+   "e": 9.51,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "people",
+   "title": "THE *AUCTION*",
+   "value": 50,
+   "points": [
+    50
+   ],
+   "icon": "🎟️",
+   "source": "Prelec & Simester, MIT, 2001",
+   "bg": "grid",
+   "s": 9.51,
+   "e": 12.35,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "AVERAGE *BID*",
+   "items": [
+    {
+     "label": "Cash",
+     "value": 100,
+     "display": "1×"
+    },
+    {
+     "label": "Credit card",
+     "value": 200,
+     "display": "2×+"
+    }
+   ],
+   "pick": 1,
+   "source": "MIT study, as reported by Bloomberg",
+   "bg": "blueprint",
+   "s": 12.35,
+   "e": 15.09
+  },
+  {
+   "kind": "bars",
+   "title": "AVERAGE *BID*",
+   "items": [
+    {
+     "label": "Cash",
+     "value": 100,
+     "display": "1×"
+    },
+    {
+     "label": "Credit card",
+     "value": 200,
+     "display": "2×+"
+    }
+   ],
+   "pick": 1,
+   "source": "MIT study, as reported by Bloomberg",
+   "bg": "blueprint",
+   "s": 15.09,
+   "e": 17.83,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "THE PAIN OF *PAYING*",
+   "icon": "😣",
+   "bg": "stripes",
+   "s": 17.83,
+   "e": 20.49
+  },
+  {
+   "kind": "big",
+   "title": "THE PAIN OF *PAYING*",
+   "icon": "😣",
+   "bg": "stripes",
+   "s": 20.49,
+   "e": 23.16,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "TRY *CASH* FOR A WEEK",
+   "bg": "neon",
+   "s": 23.16,
+   "e": 28.42
+  }
+ ],
+ "captions": [
+  {
+   "t": "Paying with a credit card can make you willing to pay way more for the exact same thing.",
+   "s": 0.05,
+   "e": 3.67
+  },
+  {
+   "t": "In two thousand one, MIT professors held a real auction for sold-out Boston Celtics tickets. Half the bidders had to pay with cash. Half with a credit card.",
+   "s": 3.87,
+   "e": 12.2
+  },
+  {
+   "t": "The credit card group bid significantly higher. Reports say more than twice as much for the same tickets.",
+   "s": 12.4,
+   "e": 17.68
+  },
+  {
+   "t": "Why? Cash hurts to hand over. A card doesn't. Psychologists call it the pain of paying.",
+   "s": 17.88,
+   "e": 23.01
+  },
+  {
+   "t": "Try a cash budget for one week and see what happens. Follow for more money psychology.",
+   "s": 23.21,
+   "e": 27.67
+  }
+ ],
+ "voice": "money/audio/m-2026-12-04-s3-voz.wav",
+ "total": 28.42,
+ "brand": "MONEY DECODED"
+}

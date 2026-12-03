@@ -16,6 +16,7 @@
 - 30-nov: movie popcorn markup (theater economics) · tipping everywhere (Pew 2023) · $5 a day for 40 years (compound example)
 - 1-dic: $400 emergency (Fed SHED 63%) · checking your credit score myth (soft inquiry) · Amazon "Iliad" cancel flow
 - 3-dic: Bezos $0 federal income tax (2007, 2011) · Buffett lower rate than his staff · billionaire vs nurse tax rates
+- 4-dic: IKEA effect (63%) · slow music in supermarkets (Milliman 1982) · credit card vs cash (MIT Celtics auction)
 
 ## Ideas pendientes
 Largos: why everything got so expensive (inflation, shrinkflation

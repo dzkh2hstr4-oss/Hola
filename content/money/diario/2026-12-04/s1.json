@@ -1,0 +1,159 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "THE *IKEA* EFFECT",
+   "icon": "🪑",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 2.56
+  },
+  {
+   "kind": "timer",
+   "title": "ASSEMBLY *TIME*",
+   "label": "YOU BUILD IT",
+   "bg": "neon",
+   "s": 2.56,
+   "e": 5.13
+  },
+  {
+   "kind": "list",
+   "title": "THE *STUDY*",
+   "items": [
+    {
+     "label": "Harvard"
+    },
+    {
+     "label": "Yale"
+    },
+    {
+     "label": "Duke"
+    }
+   ],
+   "source": "Norton, Mochon & Ariely, 2012",
+   "bg": "grid",
+   "s": 5.13,
+   "e": 8.06
+  },
+  {
+   "kind": "list",
+   "title": "THE *STUDY*",
+   "items": [
+    {
+     "label": "Harvard"
+    },
+    {
+     "label": "Yale"
+    },
+    {
+     "label": "Duke"
+    }
+   ],
+   "source": "Norton, Mochon & Ariely, 2012",
+   "bg": "grid",
+   "s": 8.06,
+   "e": 11.0,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 63,
+   "suffix": "%",
+   "label": "Willing to pay more for what they built",
+   "title": "THEY *PAID MORE*",
+   "source": "Journal of Consumer Psychology, 2012",
+   "bg": "blueprint",
+   "s": 11.0,
+   "e": 14.72
+  },
+  {
+   "kind": "bars",
+   "title": "SAME BOX, *DIFFERENT VALUE*",
+   "items": [
+    {
+     "label": "Pre-assembled",
+     "value": 100,
+     "display": "100"
+    },
+    {
+     "label": "Built it yourself",
+     "value": 163,
+     "display": "163"
+    }
+   ],
+   "pick": 1,
+   "bg": "blueprint",
+   "s": 14.72,
+   "e": 18.43
+  },
+  {
+   "kind": "big",
+   "title": "EFFORT = *LOVE*",
+   "icon": "❤️",
+   "bg": "stripes",
+   "s": 18.43,
+   "e": 21.05
+  },
+  {
+   "kind": "big",
+   "title": "EFFORT = *LOVE*",
+   "icon": "❤️",
+   "bg": "stripes",
+   "s": 21.05,
+   "e": 23.66,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "YOU *OVERVALUE IT*",
+   "bg": "neon",
+   "s": 23.66,
+   "e": 26.13
+  }
+ ],
+ "captions": [
+  {
+   "t": "Why does IKEA make you build your own furniture? It's not just to save money. It's a trick on your brain.",
+   "s": 0.05,
+   "e": 4.98
+  },
+  {
+   "t": "In a study by researchers from Harvard, Yale and Duke, people built simple IKEA boxes themselves.",
+   "s": 5.18,
+   "e": 10.85
+  },
+  {
+   "t": "Then they were asked how much they'd pay for them. The builders were willing to pay sixty-three percent more than people offered the same box already assembled.",
+   "s": 11.05,
+   "e": 18.28
+  },
+  {
+   "t": "It's called the IKEA effect. Our own effort makes us love things more. But only if we finish them.",
+   "s": 18.48,
+   "e": 23.51
+  },
+  {
+   "t": "Watch out for it with anything you customize, build or design yourself. You'll overvalue it. Follow for more money psychology.",
+   "s": 23.71,
+   "e": 25.38
+  }
+ ],
+ "voice": "money/audio/m-2026-12-04-s1-voz.wav",
+ "total": 26.13,
+ "brand": "MONEY DECODED"
+}
