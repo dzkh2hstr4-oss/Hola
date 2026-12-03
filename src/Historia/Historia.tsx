@@ -70,7 +70,7 @@ const Stage: React.FC<{ scene: string; cam: string; params: Record<string, any>;
   const S = SCENES[scene];
   const { fps } = useVideoConfig();
   return (
-    <ThreeCanvas width={w} height={h} linear={false} gl={{ antialias: true }}>
+    <ThreeCanvas width={w} height={h} linear={false} shadows gl={{ antialias: true }}>
       <CamRig cam={cam} t={t} shake={shake} f={f} />
       <S params={params} t={t} f={f} fps={fps} />
       {boost ? <ambientLight color="#ffffff" intensity={boost} /> : null}
@@ -264,7 +264,7 @@ const Choice: React.FC<{ o: Record<string, any>; f: number; lineStarts: number[]
     const k = interpolate(f - at, [0, 9], [0, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.back(1.5)) });
     return (
       <div style={{ transform: `scale(${k})`, opacity: k, width: 900, height: 470, borderRadius: 34, border: `6px solid ${col}`, overflow: "hidden", position: "relative", background: "#000", boxShadow: `0 0 50px ${col}66` }}>
-        <Stage scene={c.scene} cam={c.cam} params={c.params ?? {}} t={t} f={f} w={888} h={458} />
+        <Stage scene={c.scene} cam={c.cam} params={c.params ?? {}} t={t} f={f} w={888} h={458} boost={0.5} />
         <div style={{ position: "absolute", top: 22, left: 22, display: "flex", alignItems: "center", gap: 16, background: "rgba(0,0,0,0.65)", borderRadius: 40, padding: "8px 26px 8px 8px" }}>
           <div style={{ width: 64, height: 64, borderRadius: "50%", background: col, color: "#111", fontWeight: 800, fontSize: 40, display: "flex", alignItems: "center", justifyContent: "center" }}>{letter}</div>
           <div style={{ color: "#fff", fontWeight: 800, fontSize: 36 }}>{c.text}</div>

@@ -3,12 +3,12 @@
 
     python3 scripts/historia.py <id> [--no-render] [--scale 1]
 
-1. Narrates every line with Piper (offline Spanish voice, es_ES-davefx-medium).
+1. Narrates every line with Kokoro (offline, Spanish male voice em_alex, pitched down).
 2. Lays out shots/lines/words on a timeline from the real voice durations.
 3. Synthesises the sound effects and the ambient drone and mixes everything.
 4. Renders the Remotion composition "Historia" and encodes historias/<id>.mp4.
 
-Voice model: downloaded on first use to ~/.cache/piper (from huggingface.co/rhasspy/piper-voices).
+Voice model: downloaded on first use to ~/.cache/kokoro (huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX). Needs: pip install kokoro-onnx
 In the lines, *words between asterisks* are the highlighted words of the captions.
 """
 import argparse, hashlib, json, os, re, subprocess, sys, wave
@@ -17,10 +17,12 @@ import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FPS = 30
 SR = 44100
-VOICE = "es_ES-davefx-medium"
-VOICE_URL = "https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium/"
-CACHE = os.path.expanduser("~/.cache/piper")
-GAP = 0.24
+KOKORO = "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/"
+VOICE = "em_alex"   # Kokoro Spanish male voice, pitched down to a deep narrator
+PITCH = 0.88
+CACHE = os.path.expanduser("~/.cache/kokoro")
+GAP = 0.26
+_k = None
 
 
 def sh(*a, **k):
@@ -28,13 +30,21 @@ def sh(*a, **k):
 
 
 def voice_model():
+    global _k
+    if _k:
+        return _k
     os.makedirs(CACHE, exist_ok=True)
-    m = os.path.join(CACHE, VOICE + ".onnx")
-    for ext in (".onnx", ".onnx.json"):
-        p = os.path.join(CACHE, VOICE + ext)
-        if not os.path.exists(p):
-            sh("curl", "-sfL", "-o", p, VOICE_URL + VOICE + ext)
-    return m
+    model = os.path.join(CACHE, "model.onnx")
+    if not os.path.exists(model):
+        sh("curl", "-sfL", "-o", model, KOKORO + "onnx/model.onnx")
+    vb = os.path.join(CACHE, VOICE + ".bin")
+    if not os.path.exists(vb):
+        sh("curl", "-sfL", "-o", vb, KOKORO + "voices/" + VOICE + ".bin")
+    vz = os.path.join(CACHE, "voices.npz")
+    np.savez(vz, **{VOICE: np.fromfile(vb, dtype=np.float32).reshape(-1, 1, 256)})
+    from kokoro_onnx import Kokoro
+    _k = Kokoro(model, vz)
+    return _k
 
 
 def read_wav(p):
@@ -43,15 +53,19 @@ def read_wav(p):
 
 
 def tts(text, model, cache_dir):
-    h = hashlib.md5((VOICE + "|v2|" + text).encode()).hexdigest()[:12]
-    raw = os.path.join(cache_dir, f"l_{h}.wav")
+    h = hashlib.md5((VOICE + f"|k{PITCH}|" + text).encode()).hexdigest()[:12]
+    raw = os.path.join(cache_dir, f"k_{h}.wav")
     if not os.path.exists(raw):
+        a, sr = voice_model().create(text, voice=VOICE, speed=0.9, lang="es")
         tmp = raw + ".tmp.wav"
-        subprocess.run([sys.executable, "-m", "piper", "-m", model, "-f", tmp, "--length-scale", "1.07", "--sentence-silence", "0.25"],
-                       input=text.encode(), check=True, capture_output=True)
-        # a bit deeper and with a small room, like a narrator
+        with wave.open(tmp, "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(sr)
+            w.writeframes((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes())
+        # deeper, close and a little roomy, like a late-night narrator
         sh("ffmpeg", "-v", "error", "-y", "-i", tmp, "-af",
-           "asetrate=22050*0.94,aresample=44100,atempo=1.0638,aecho=0.8:0.45:45|90:0.18|0.08,highpass=f=70",
+           f"asetrate={sr}*{PITCH},aresample={sr},atempo={1 / PITCH:.4f},bass=g=3:f=120,aecho=0.8:0.4:40|85:0.14|0.06,highpass=f=60",
            "-ar", str(SR), "-ac", "1", raw)
         os.remove(tmp)
     a = read_wav(raw)
@@ -207,6 +221,43 @@ def drone(n, swell_at):
     return s * fade
 
 
+def music(n, swell_at):
+    """Very soft, tense bed: slow minor pad + sparse high piano notes with echo."""
+    t = np.arange(n) / SR
+    chords = [(73.42, 110.0, 174.61), (58.27, 116.54, 146.83), (49.0, 98.0, 146.83), (55.0, 110.0, 138.59)]
+    pad = np.zeros(n)
+    seg = 8.0
+    for i in range(int(n / SR / seg) + 1):
+        a, b = int(i * seg * SR), min(n, int((i + 1) * seg * SR + SR))
+        if a >= n:
+            break
+        tt = np.arange(b - a) / SR
+        env = np.minimum(1, tt / 2.5) * np.minimum(1, (tt[-1] - tt) / 1.5)
+        for fq in chords[i % 4]:
+            for d in (0.997, 1.003):
+                ph = 2 * np.pi * fq * d * tt
+                pad[a:b] += (np.sin(ph) + 0.3 * np.sin(2 * ph) + 0.12 * np.sin(3 * ph)) * env
+    pad = lp_fast(pad, 900)
+    pno = np.zeros(n)
+    notes = [587.3, 698.5, 880.0, 523.3, 659.3, 440.0, 622.3]
+    rr = np.random.default_rng(3)
+    tpos = 1.5
+    while tpos < n / SR - 2:
+        fq = notes[rr.integers(len(notes))]
+        L = int(2.5 * SR)
+        tt = np.arange(L) / SR
+        nt = (np.sin(2 * np.pi * fq * tt) + 0.4 * np.sin(4 * np.pi * fq * tt) + 0.1 * np.sin(6 * np.pi * fq * tt)) * np.exp(-tt * 2.2)
+        i = int(tpos * SR)
+        for k, g in ((0, 1.0), (int(0.38 * SR), 0.35), (int(0.76 * SR), 0.12)):
+            j = i + k
+            pno[j:j + L] += nt[: max(0, min(L, n - j))] * g
+        tpos += 2.2 + rr.random() * 2.5
+    sw = 1 + 1.2 * np.clip((t - swell_at + 8) / 8, 0, 1) * (t < swell_at + 0.3)
+    fade = np.minimum(1, t / 2.0) * np.minimum(1, (t[-1] - t) / 2.0)
+    out = (pad / max(1e-6, np.max(np.abs(pad))) * 0.8 + pno / max(1e-6, np.max(np.abs(pno))) * 0.45) * sw * fade
+    return out
+
+
 # ------------------------------------------------------------------ main
 def words_of(line):
     out = []
@@ -296,7 +347,8 @@ def main():
         i = int(st * SR)
         mix[i:i + len(aud)] += aud * 1.0
     choice_t = next((s["start"] / FPS for s in shots if (s.get("overlay") or {}).get("type") == "choice"), cur)
-    mix += drone(n, choice_t) * 0.07
+    mix += drone(n, choice_t) * 0.05
+    mix += music(n, choice_t) * 0.045
     for st, name, v in events:
         s = sfx(name) * 0.42 * v
         i = max(0, int(st * SR))

@@ -2,53 +2,433 @@
  "titulo": "El piso de arriba",
  "gancho": "Sonido imposible: pasos en un piso vacío",
  "shots": [
-  {"scene":"bedroom","cam":"bedroom.top","params":{"phone":"off"},"rings":{"color":"white","x":38,"y":45},
-   "lines":["Alguien está caminando *encima de tu cama.*"],"sfx":[{"n":"steps","o":0}]},
-  {"scene":"bedroom","cam":"bedroom.ceiling","params":{"ceiling":true},"rings":{"color":"white","x":50,"y":30},
-   "lines":["Y el piso de arriba lleva tres años *vacío.*","Pasos lentos. *Descalzos.*"],"sfx":[{"n":"steps","l":1}]},
-  {"scene":"bedroom","cam":"bedroom.phone","params":{"phone":"blue"},
-   "lines":["Coges el móvil. En el grupo de vecinos hay un *mensaje nuevo.*"],"sfx":[{"n":"buzz","o":0.3}]},
-  {"scene":"bedroom","cam":"bedroom.top","params":{"phone":"blue"},
-   "overlay":{"type":"phone","mode":"chat","title":"Vecinos Portal 7","sub":"14 participantes","msgs":[
-     {"from":"Carmen 2ºB","text":"¿Alguien más oye pasos en el 4º? 😨","l":0,"o":0.4},
-     {"from":"Presidente","color":"#7fd1ff","text":"El 4º está vacío. Las llaves las tengo yo.","l":1,"o":0.3}]},
-   "lines":["Es la vecina del segundo: «¿Alguien más oye pasos en el cuarto?»","Y el presidente contesta: «El cuarto está vacío. Las llaves *las tengo yo.*»"],
-   "sfx":[{"n":"msg","o":0.4},{"n":"msg","l":1,"o":0.3}]},
-  {"scene":"bedroom","cam":"bedroom.ceiling","params":{"ceiling":true},"rings":{"color":"white","x":50,"y":34,"until":1},
-   "lines":["Los pasos *se paran.*","Justo encima de *tu almohada.*"],"sfx":[{"n":"steps","o":-0.6},{"n":"hit","l":1,"o":0.6}]},
-  {"scene":"hallway","cam":"hallway.fromBed","params":{"under":0},
-   "lines":["Silencio. Y entonces se oye la puerta del cuarto *abrirse.*"],"sfx":[{"n":"creak","o":2.2}]},
-  {"scene":"landing","cam":"landing.stairs","params":{"light":1},
-   "lines":["Alguien está bajando por la escalera. *Escalón… a escalón.*"],"sfx":[{"n":"steps","o":0.4}]},
-  {"scene":"hallway","cam":"hallway.door","params":{"under":1},
-   "lines":["Por debajo de tu puerta se enciende la *luz de la escalera.*"],"sfx":[{"n":"click","o":1.2}]},
-  {"scene":"hallway","cam":"hallway.low","params":{"under":1,"feet":true},"shake":1,
-   "lines":["Y en la rendija de luz aparecen *dos sombras.*","Dos pies. Quietos. *Delante de tu puerta.*"],"sfx":[{"n":"heart","l":1}]},
-  {"scene":"hallway","cam":"hallway.door","params":{"under":1,"feet":true},"flash":true,
-   "lines":["Tres golpes. *Muy suaves.*"],"sfx":[{"n":"knock3","o":0.1}]},
-  {"scene":"hallway","cam":"hallway.door","params":{"under":1,"feet":true},
-   "overlay":{"type":"phone","mode":"chat","title":"Vecinos Portal 7","sub":"14 participantes","vibrate":true,"msgs":[
-     {"from":"Presidente","color":"#7fd1ff","text":"El 4º está vacío. Las llaves las tengo yo.","l":0,"o":0},
-     {"from":"Presidente","color":"#7fd1ff","text":"Al del 3º: no le abras.","l":0,"o":0.9},
-     {"from":"Presidente","color":"#7fd1ff","text":"Hace tres años yo le abrí.","l":1,"o":0.3}]},
-   "lines":["El móvil vibra otra vez. El presidente: «Al del tercero: *no le abras.*»","«Hace tres años… *yo le abrí.*»"],
-   "sfx":[{"n":"buzz","o":0},{"n":"msg","o":0.9},{"n":"msg","l":1,"o":0.3},{"n":"hit","l":1,"o":1.2}]},
-  {"scene":"landing","cam":"landing.peephole","params":{"light":1},"overlay":{"type":"peephole"},
-   "lines":["Te acercas a la mirilla sin respirar.","Y en el rellano *no hay nadie.*"],"sfx":[{"n":"breath","o":0}]},
-  {"scene":"hallway","cam":"hallway.low","params":{"under":1,"note":0.25},
-   "lines":["Pero por debajo de la puerta, despacio, entra *un papel.*"],"sfx":[{"n":"whoosh","o":1.5,"v":0.5}]},
-  {"scene":"hallway","cam":"hallway.low","params":{"under":1,"note":0},"overlay":{"type":"note","text":"Sé que estás despierto. Te he oído."},
-   "lines":["Pone: «Sé que estás despierto. *Te he oído.*»"],"sfx":[{"n":"hit","o":1.6}]},
-  {"scene":"hallway","cam":"hallway.fromBed","params":{"under":0},"rings":{"color":"white","x":20,"y":52},
-   "lines":["La luz de la escalera se apaga.","Y los pasos vuelven a sonar. Pero esta vez… *dentro de tu casa.*"],
-   "sfx":[{"n":"click","o":0},{"n":"steps","l":1,"o":1.8},{"n":"hit","l":1,"o":2.8}]},
-  {"scene":"hallway","cam":"hallway.fromBed","params":{"under":0},
-   "lines":["Vienen del salón. Lentos. Descalzos.","Entre tú… y la *puerta de la calle.*"],"sfx":[{"n":"steps","o":0.5},{"n":"heart","l":1}]},
-  {"scene":"hallway","cam":"hallway.fromBed","params":{"under":0},
-   "overlay":{"type":"choice",
-     "a":{"text":"Corres a la puerta","scene":"hallway","cam":"hallway.door","params":{"under":0},"l":1},
-     "b":{"text":"Te escondes en la cama","scene":"bedroom","cam":"bedroom.top","params":{"empty":true},"l":2}},
-   "lines":["¿Qué haces?","La A: corres hacia la puerta y bajas a casa del presidente.","O la B: te metes en la cama y no haces *ningún ruido.*","Sígueme para ver cómo sigue."],
-   "hold":1.2}
+  {
+   "scene": "bedroom",
+   "cam": "bedroom.top",
+   "params": {
+    "phone": "off"
+   },
+   "rings": {
+    "color": "white",
+    "x": 38,
+    "y": 45
+   },
+   "lines": [
+    "Alguien está caminando *encima de tu cama.*"
+   ],
+   "sfx": [
+    {
+     "n": "steps",
+     "o": 0
+    }
+   ]
+  },
+  {
+   "scene": "bedroom",
+   "cam": "bedroom.ceiling",
+   "params": {
+    "ceiling": true
+   },
+   "rings": {
+    "color": "white",
+    "x": 50,
+    "y": 30
+   },
+   "lines": [
+    "Y el piso de arriba lleva tres años *vacío.*",
+    "Pasos lentos. *Descalzos.*"
+   ],
+   "sfx": [
+    {
+     "n": "steps",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "scene": "bedroom",
+   "cam": "bedroom.phone",
+   "params": {
+    "phone": "blue",
+    "grab": [
+     0.05,
+     0.55
+    ]
+   },
+   "lines": [
+    "Coges el móvil. En el grupo de vecinos hay un *mensaje nuevo.*"
+   ],
+   "sfx": [
+    {
+     "n": "buzz",
+     "o": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "bedroom",
+   "cam": "bedroom.top",
+   "params": {
+    "phone": "blue"
+   },
+   "overlay": {
+    "type": "phone",
+    "mode": "chat",
+    "title": "Vecinos Portal 7",
+    "sub": "14 participantes",
+    "msgs": [
+     {
+      "from": "Carmen 2ºB",
+      "text": "¿Alguien más oye pasos en el 4º? 😨",
+      "l": 0,
+      "o": 0.4
+     },
+     {
+      "from": "Presidente",
+      "color": "#7fd1ff",
+      "text": "El 4º está vacío. Las llaves las tengo yo.",
+      "l": 1,
+      "o": 0.3
+     }
+    ]
+   },
+   "lines": [
+    "Es la vecina del segundo: «¿Alguien más oye pasos en el cuarto?»",
+    "Y el presidente contesta: «El cuarto está vacío. Las llaves *las tengo yo.*»"
+   ],
+   "sfx": [
+    {
+     "n": "msg",
+     "o": 0.4
+    },
+    {
+     "n": "msg",
+     "l": 1,
+     "o": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "bedroom",
+   "cam": "bedroom.ceiling",
+   "params": {
+    "ceiling": true
+   },
+   "rings": {
+    "color": "white",
+    "x": 50,
+    "y": 34,
+    "until": 1
+   },
+   "lines": [
+    "Los pasos *se paran.*",
+    "Justo encima de *tu almohada.*"
+   ],
+   "sfx": [
+    {
+     "n": "steps",
+     "o": -0.6
+    },
+    {
+     "n": "hit",
+     "l": 1,
+     "o": 0.6
+    }
+   ]
+  },
+  {
+   "scene": "hallway",
+   "cam": "hallway.fromBed",
+   "params": {
+    "under": 0
+   },
+   "lines": [
+    "Silencio. Y entonces se oye la puerta del cuarto *abrirse.*"
+   ],
+   "sfx": [
+    {
+     "n": "creak",
+     "o": 2.2
+    }
+   ]
+  },
+  {
+   "scene": "landing",
+   "cam": "landing.stairs",
+   "params": {
+    "light": 1
+   },
+   "lines": [
+    "Alguien está bajando por la escalera. *Escalón… a escalón.*"
+   ],
+   "sfx": [
+    {
+     "n": "steps",
+     "o": 0.4
+    }
+   ]
+  },
+  {
+   "scene": "hallway",
+   "cam": "hallway.door",
+   "params": {
+    "under": 1
+   },
+   "lines": [
+    "Por debajo de tu puerta se enciende la *luz de la escalera.*"
+   ],
+   "sfx": [
+    {
+     "n": "click",
+     "o": 1.2
+    }
+   ]
+  },
+  {
+   "scene": "hallway",
+   "cam": "hallway.low",
+   "params": {
+    "under": 1,
+    "feet": true
+   },
+   "shake": 1,
+   "lines": [
+    "Y en la rendija de luz aparecen *dos sombras.*",
+    "Dos pies. Quietos. *Delante de tu puerta.*"
+   ],
+   "sfx": [
+    {
+     "n": "heart",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "scene": "hallway",
+   "cam": "hallway.door",
+   "params": {
+    "under": 1,
+    "feet": true
+   },
+   "flash": true,
+   "lines": [
+    "Tres golpes. *Muy suaves.*"
+   ],
+   "sfx": [
+    {
+     "n": "knock3",
+     "o": 0.1
+    }
+   ]
+  },
+  {
+   "scene": "hallway",
+   "cam": "hallway.door",
+   "params": {
+    "under": 1,
+    "feet": true
+   },
+   "overlay": {
+    "type": "phone",
+    "mode": "chat",
+    "title": "Vecinos Portal 7",
+    "sub": "14 participantes",
+    "vibrate": true,
+    "msgs": [
+     {
+      "from": "Presidente",
+      "color": "#7fd1ff",
+      "text": "El 4º está vacío. Las llaves las tengo yo.",
+      "l": 0,
+      "o": 0
+     },
+     {
+      "from": "Presidente",
+      "color": "#7fd1ff",
+      "text": "Al del 3º: no le abras.",
+      "l": 0,
+      "o": 0.9
+     },
+     {
+      "from": "Presidente",
+      "color": "#7fd1ff",
+      "text": "Hace tres años yo le abrí.",
+      "l": 1,
+      "o": 0.3
+     }
+    ]
+   },
+   "lines": [
+    "El móvil vibra otra vez. El presidente: «Al del tercero: *no le abras.*»",
+    "«Hace tres años… *yo le abrí.*»"
+   ],
+   "sfx": [
+    {
+     "n": "buzz",
+     "o": 0
+    },
+    {
+     "n": "msg",
+     "o": 0.9
+    },
+    {
+     "n": "msg",
+     "l": 1,
+     "o": 0.3
+    },
+    {
+     "n": "hit",
+     "l": 1,
+     "o": 1.2
+    }
+   ]
+  },
+  {
+   "scene": "landing",
+   "cam": "landing.peephole",
+   "params": {
+    "light": 1
+   },
+   "overlay": {
+    "type": "peephole"
+   },
+   "lines": [
+    "Te acercas a la mirilla sin respirar.",
+    "Y en el rellano *no hay nadie.*"
+   ],
+   "sfx": [
+    {
+     "n": "breath",
+     "o": 0
+    }
+   ]
+  },
+  {
+   "scene": "hallway",
+   "cam": "hallway.low",
+   "params": {
+    "under": 1,
+    "note": 0.25
+   },
+   "lines": [
+    "Pero por debajo de la puerta, despacio, entra *un papel.*"
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "o": 1.5,
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "scene": "hallway",
+   "cam": "hallway.low",
+   "params": {
+    "under": 1,
+    "note": 0
+   },
+   "overlay": {
+    "type": "note",
+    "text": "Sé que estás despierto. Te he oído."
+   },
+   "lines": [
+    "Pone: «Sé que estás despierto. *Te he oído.*»"
+   ],
+   "sfx": [
+    {
+     "n": "hit",
+     "o": 1.6
+    }
+   ]
+  },
+  {
+   "scene": "hallway",
+   "cam": "hallway.fromBed",
+   "params": {
+    "under": 0
+   },
+   "rings": {
+    "color": "white",
+    "x": 20,
+    "y": 52
+   },
+   "lines": [
+    "La luz de la escalera se apaga.",
+    "Y los pasos vuelven a sonar. Pero esta vez… *dentro de tu casa.*"
+   ],
+   "sfx": [
+    {
+     "n": "click",
+     "o": 0
+    },
+    {
+     "n": "steps",
+     "l": 1,
+     "o": 1.8
+    },
+    {
+     "n": "hit",
+     "l": 1,
+     "o": 2.8
+    }
+   ]
+  },
+  {
+   "scene": "hallway",
+   "cam": "hallway.fromBed",
+   "params": {
+    "under": 0
+   },
+   "lines": [
+    "Vienen del salón. Lentos. Descalzos.",
+    "Entre tú… y la *puerta de la calle.*"
+   ],
+   "sfx": [
+    {
+     "n": "steps",
+     "o": 0.5
+    },
+    {
+     "n": "heart",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "scene": "hallway",
+   "cam": "hallway.fromBed",
+   "params": {
+    "under": 0
+   },
+   "overlay": {
+    "type": "choice",
+    "a": {
+     "text": "Corres a la puerta",
+     "scene": "hallway",
+     "cam": "hallway.door",
+     "params": {
+      "under": 0.6
+     },
+     "l": 1
+    },
+    "b": {
+     "text": "Te escondes en la cama",
+     "scene": "bedroom",
+     "cam": "bedroom.top",
+     "params": {
+      "empty": true
+     },
+     "l": 2
+    }
+   },
+   "lines": [
+    "¿Qué haces?",
+    "La A: corres hacia la puerta y bajas a casa del presidente.",
+    "O la B: te metes en la cama y no haces *ningún ruido.*",
+    "Sígueme para ver cómo sigue."
+   ],
+   "hold": 1.2
+  }
  ]
 }
