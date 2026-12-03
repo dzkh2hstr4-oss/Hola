@@ -1,0 +1,113 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:hitman@1",
+ "lines": [
+  {
+   "t": "Si ves a Jason así… corre.",
+   "imgs": [
+    "jason_duval_17"
+   ],
+   "title": [
+    [
+     "SI",
+     "LO",
+     "VES"
+    ],
+    [
+     "*CORRE*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Rockstar cuenta que Jason pasó por el ejército. Y en esta imagen se nota.",
+   "imgs": [
+    "jason_duval_17"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Fusil en mano, helicópteros detrás y la mirada fija.",
+   "imgs": [
+    "jason_duval_17"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Pero en su día a día es otro: cerveza en un bar con los colegas…",
+   "imgs": [
+    "jason_duval_06"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "…o paseando de noche, con el móvil en la mano, como cualquiera.",
+   "imgs": [
+    "jason_duval_04"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Qué Jason te gusta más: el tranquilo o el soldado? ¡Comenta!",
+   "imgs": [
+    "jason_duval_17"
+   ],
+   "title": [
+    [
+     "¿TRANQUILO",
+     "O"
+    ],
+    [
+     "*SOLDADO*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "rate": "+10%",
+ "pitch": "+4Hz",
+ "mic": true,
+ "music": "track:funkorama@9",
+ "lines": [
+  {
+   "t": "¿Se puede acariciar al perro en GTA 6? Mira esto.",
+   "imgs": [
+    "v:d_perro_l"
+   ],
+   "title": [
+    [
+     "¿Y",
+     "EL"
+    ],
+    [
+     "*PERRO*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true,
+   "clipFrom": 0
+  },
+  {
+   "t": "En el gameplay real, un perro se lanza a por Jason nada más verlo… pero de buenas.",
+   "imgs": [
+    "v:d_perro_l"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Jason se agacha y lo acaricia. Así, sin más.",
+   "imgs": [
+    "v:d_perro_l"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 2.5
+  },
+  {
+   "t": "Y cuando Jason se va, el perro le sigue por el pasillo.",
+   "imgs": [
+    "v:d_perro_l"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 6
+  },
+  {
+   "t": "Era una de las preguntas que más se repetían en GTA 5. En GTA 6 ya tenemos la respuesta.",
+   "imgs": [
+    "v:d_perro_l"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 1
+  },
+  {
+   "t": "¿Tendrías perro en GTA 6? ¡Comenta!",
+   "imgs": [
+    "v:d_perro_l"
+   ],
+   "title": [
+    [
+     "¿TENDRÍAS"
+    ],
+    [
+     "*PERRO*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ],
+   "clipFrom": 3
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "rate": "+11%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:galactic_rap@0",
+ "lines": [
+  {
+   "t": "Verdadero o falso sobre GTA 6. A ver cuántas aciertas.",
+   "imgs": [
+    "keyart"
+   ],
+   "title": [
+    [
+     "¿VERDADERO",
+     "O"
+    ],
+    [
+     "*FALSO*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Uno: GTA 6 salió el diecinueve de noviembre de dos mil veintiséis. Verdadero.",
+   "imgs": [
+    "launch"
+   ],
+   "title": [
+    [
+     "1"
+    ],
+    [
+     "*VERDADERO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Dos: Vice City está inspirada en Miami. Verdadero.",
+   "imgs": [
+    "vice_city_27"
+   ],
+   "title": [
+    [
+     "2"
+    ],
+    [
+     "*VERDADERO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Tres: Jason y Lucía son hermanos. Falso: son pareja.",
+   "imgs": [
+    "jason_and_lucia_14"
+   ],
+   "title": [
+    [
+     "3"
+    ],
+    [
+     "*FALSO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Cuatro: Leonida tiene seis regiones según Rockstar. Verdadero.",
+   "imgs": [
+    "aerial"
+   ],
+   "title": [
+    [
+     "4"
+    ],
+    [
+     "*VERDADERO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y cinco: Lucía estuvo en la cárcel. Verdadero.",
+   "imgs": [
+    "lucia_caminos_05"
+   ],
+   "title": [
+    [
+     "5"
+    ],
+    [
+     "*VERDADERO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Cuántas acertaste de cinco? ¡Comenta!",
+   "imgs": [
+    "keyart"
+   ],
+   "title": [
+    [
+     "¿CUÁNTAS"
+    ],
+    [
+     "*ACERTASTE*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

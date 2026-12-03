@@ -1,0 +1,134 @@
+{
+ "rate": "+11%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:rocket@0",
+ "lines": [
+  {
+   "t": "Cinco cosas que tienes que hacer en tu primera hora de GTA 6.",
+   "imgs": [
+    "v:d_coche"
+   ],
+   "title": [
+    [
+     "TU",
+     "PRIMERA"
+    ],
+    [
+     "*HORA*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true,
+   "clipFrom": 20
+  },
+  {
+   "t": "Una: coge un coche y date una vuelta por Vice City, sin misión, solo para mirar.",
+   "imgs": [
+    "v:d_coche"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 22
+  },
+  {
+   "t": "Dos: baja a la playa. Está llena de gente y es de lo más bonito del juego.",
+   "imgs": [
+    "v:a_playa"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Tres: prueba el agua. Kayak, moto de agua o lancha.",
+   "imgs": [
+    "v:a_jetski"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "speed": 0.6,
+   "clipFrom": 0
+  },
+  {
+   "t": "Cuatro: entra en una tienda… pero solo a comprar. De momento.",
+   "imgs": [
+    "v:m_tienda1"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Y cinco: espera a que se haga de noche. Vice City cambia por completo.",
+   "imgs": [
+    "v:d_noche"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "¿Qué es lo primero que hiciste tú? ¡Comenta!",
+   "imgs": [
+    "v:d_torre"
+   ],
+   "title": [
+    [
+     "¿TU",
+     "PRIMERA"
+    ],
+    [
+     "*COSA*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ],
+   "clipFrom": 0
+  }
+ ]
+}

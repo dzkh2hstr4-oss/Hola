@@ -1,0 +1,111 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:echoes_of_time@0",
+ "lines": [
+  {
+   "t": "Lucía pasó de la cárcel… a esto.",
+   "imgs": [
+    "lucia_caminos_05"
+   ],
+   "title": [
+    [
+     "DE",
+     "LA"
+    ],
+    [
+     "*CÁRCEL*…"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "En una imagen oficial, Lucía lleva el mono naranja y las esposas. Según Rockstar, acabó en la penitenciaría de Leonida.",
+   "imgs": [
+    "lucia_caminos_05"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "En otra, está en una piscina, con gafas de sol y un cóctel delante.",
+   "imgs": [
+    "lucia_caminos_02"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y en la última, en la oscuridad, con la pistola preparada. Siempre alerta.",
+   "imgs": [
+    "lucia_caminos_04"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Rockstar dice que Lucía quiere una vida mejor para ella y su familia. Y está dispuesta a todo para conseguirla.",
+   "imgs": [
+    "lucia_caminos_02"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Merece Lucía una segunda oportunidad? ¡Comenta!",
+   "imgs": [
+    "lucia_caminos_05"
+   ],
+   "title": [
+    [
+     "¿SEGUNDA"
+    ],
+    [
+     "*OPORTUNIDAD*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}
