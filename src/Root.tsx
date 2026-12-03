@@ -3,6 +3,7 @@ import { Anuncio, ANUNCIO_DURATION } from "./Anuncio/Anuncio";
 import { QP_DURATION, QuePrefieres } from "./QuePrefieres/QuePrefieres";
 import { defaultReelProps, Reel, ReelProps } from "./Reel/Reel";
 import { defaultReel2Props, Reel2, Reel2Props, reel2Duration } from "./Reel2/Reel2";
+import { defaultHistoriaProps, Historia, HistoriaProps } from "./Historia/Historia";
 import { DURATION, FPS, H, W } from "./Lumora/common";
 import { Video1 } from "./Lumora/Video1";
 import { Video2 } from "./Lumora/Video2";
@@ -10,6 +11,16 @@ import { Video2 } from "./Lumora/Video2";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="Historia"
+        component={Historia}
+        durationInFrames={90}
+        fps={FPS}
+        width={W}
+        height={H}
+        defaultProps={defaultHistoriaProps}
+        calculateMetadata={({ props }: { props: HistoriaProps }) => ({ durationInFrames: props.total })}
+      />
       <Composition
         id="Reel2"
         component={Reel2}
