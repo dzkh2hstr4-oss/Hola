@@ -141,11 +141,11 @@ export const Bedroom: React.FC<SceneProps> = ({ params, f, t }) => {
       <Box p={[0.65, 0.28, -1.8]} s={[0.55, 0.56, 0.45]} c="#5d3e2d" />
       <Box p={[0.65, 0.36, -1.57]} s={[0.46, 0.18, 0.02]} c="#4b3224" />
       <Box p={[0.65, 0.36, -1.555]} s={[0.08, 0.025, 0.02]} c="#c9a24a" />
-      <Cyl p={[0.8, 0.62, -1.95]} r1={0.07} h={0.08} c="#cfc6b0" />
-      <Cyl p={[0.8, 0.75, -1.95]} r1={0.012} h={0.2} c="#888" />
-      <Cyl p={[0.8, 0.9, -1.95]} r1={0.16} r2={0.09} h={0.16} c={room ? "#ffe2a8" : "#d8cbb0"} basic={!!room} />
-      <Box p={[0.46, 0.585, -1.95]} s={[0.18, 0.03, 0.24]} c="#7a2f3a" />
-      <Box p={[0.46, 0.615, -1.95]} s={[0.16, 0.03, 0.22]} c="#2f4a7a" r={[0, 0.2, 0]} />
+      <Cyl p={[0.45, 0.62, -2.0]} r1={0.06} h={0.08} c="#cfc6b0" />
+      <Cyl p={[0.45, 0.72, -2.0]} r1={0.012} h={0.14} c="#888" />
+      <Cyl p={[0.45, 0.83, -2.0]} r1={0.12} r2={0.07} h={0.12} c={room ? "#ffe2a8" : "#d8cbb0"} basic={!!room} />
+      <Box p={[0.82, 0.585, -1.96]} s={[0.18, 0.03, 0.2]} c="#7a2f3a" />
+      <Box p={[0.82, 0.615, -1.96]} s={[0.16, 0.03, 0.22]} c="#2f4a7a" r={[0, 0.2, 0]} />
       <Cyl p={[0.86, 0.62, -1.66]} r1={0.03} h={0.1} c="#bcd6ff" />
       <group position={phonePos} rotation={[lift * 0.5, 0, 0]}>
         <Box p={[0, 0, 0]} s={[0.09, 0.012, 0.17]} c="#111" />
@@ -304,9 +304,9 @@ export const Hallway: React.FC<SceneProps> = ({ params, t, f }) => {
       <Box p={[0.7, 0.9, -6.5]} s={[0.05, 0.01, 0.08]} c="#d4ad55" r={[0, 0.5, 0]} />
       <Plant p={[0.7, 0.82, -6.85]} scale={0.6} />
       {/* coat rack + coats, mat + shoes */}
-      <Box p={[-0.9, 1.75, -7.3]} s={[0.04, 0.05, 0.9]} c="#3a2a20" />
-      <Ball p={[-0.8, 1.35, -7.55]} s={[0.12, 0.42, 0.18]} c="#5a2e2e" detail={0} />
-      <Ball p={[-0.8, 1.4, -7.1]} s={[0.12, 0.36, 0.17]} c="#2e3e5a" detail={0} />
+      <Box p={[-0.9, 1.75, -4.75]} s={[0.04, 0.05, 0.9]} c="#3a2a20" />
+      <Ball p={[-0.8, 1.35, -5.0]} s={[0.12, 0.42, 0.18]} c="#5a2e2e" detail={0} />
+      <Ball p={[-0.8, 1.4, -4.55]} s={[0.12, 0.36, 0.17]} c="#2e3e5a" detail={0} />
       <Shoe p={[-0.55, 0, -7.0]} ry={0.2} />
       <Shoe p={[-0.42, 0, -7.05]} ry={0.1} />
       <Shoe p={[-0.6, 0, -6.6]} ry={-0.3} c="#7a6a5a" />
@@ -345,6 +345,110 @@ export const Hallway: React.FC<SceneProps> = ({ params, t, f }) => {
         </>
       ) : null}
       {params.figure !== undefined ? <Figure p={[0.1, 0, params.figure as number]} /> : null}
+    </>
+  );
+};
+
+// ---------------------------------------------------------------- corte del edificio
+// Dollhouse cut of two stacked flats: yours (3º) with you asleep, and the empty one above (4º).
+const FLOOR2 = 3.1;
+const Walker: React.FC<{ walk: any; t: number; f: number; y: number; prints: boolean }> = ({ walk, t, f, y, prints }) => {
+  const [t0, t1, x0, x1] = walk as [number, number, number, number];
+  const k = clamp01((t - t0) / Math.max(0.001, t1 - t0));
+  const x = x0 + (x1 - x0) * k;
+  const moving = k > 0 && k < 1;
+  const bob = moving ? Math.abs(Math.sin(f * 0.35)) * 0.04 : 0;
+  const steps: React.ReactNode[] = [];
+  if (prints) {
+    const dir = Math.sign(x1 - x0) || 1;
+    for (let i = 0, sx = x0; dir > 0 ? sx <= x : sx >= x; i++, sx += dir * 0.32) {
+      steps.push(<Box key={i} p={[sx, y + 0.012, -0.5 + (i % 2 ? 0.1 : -0.1)]} s={[0.2, 0.004, 0.09]} c="#3a3430" />);
+    }
+  }
+  return (
+    <>
+      {steps}
+      <Figure p={[x, y + bob, -0.5]} ry={Math.sign(x1 - x0) >= 0 ? Math.PI / 2 : -Math.PI / 2} barefoot step={moving ? Math.sin(f * 0.35) : 0} />
+    </>
+  );
+};
+
+const Sheeted: React.FC<{ p: V3; s: V3 }> = ({ p, s }) => (
+  <Ball p={[p[0], p[1] + s[1] * 0.5, p[2]]} s={[s[0] / 2, s[1] / 2 + 0.05, s[2] / 2]} c="#cfcac0" detail={1} />
+);
+
+export const Section: React.FC<SceneProps> = ({ params, t, f }) => {
+  const breath = Math.sin((f / 30) * Math.PI * 0.5);
+  const scr = params.phone ?? "off";
+  const scrCol = SCREEN[scr] ?? scr;
+  const up = FLOOR2;
+  return (
+    <>
+      <color attach="background" args={["#05060c"]} />
+      <fog attach="fog" args={["#070912", 14, 30]} />
+      <ambientLight color="#5a6aa8" intensity={1.0} />
+      <hemisphereLight args={["#7d8fd0", "#2a1e30", 0.8]} />
+      <directionalLight position={[3, 8, 6]} color="#9fb4ff" intensity={0.9} castShadow shadow-mapSize-width={1024} shadow-mapSize-height={1024} shadow-camera-left={-6} shadow-camera-right={6} shadow-camera-top={8} shadow-camera-bottom={-2} />
+      <pointLight position={[2.6, 1.8, -1.2]} color="#7e95e8" intensity={3} distance={5} />
+      <pointLight position={[2.6, up + 1.8, -1.2]} color="#7e95e8" intensity={2.5} distance={5} />
+      {/* building shell: slabs, back wall, side walls, neighbouring floors */}
+      {[-0.15, up - 0.15, up * 2 - 0.15].map((y, i) => (
+        <Box key={`sl${i}`} p={[0, y, -0.5]} s={[6.4, 0.3, 3.6]} c="#6d6a7a" />
+      ))}
+      <Box p={[0, 1.4, -2.3]} s={[6.4, 2.8, 0.1]} c="#4f4d7c" />
+      <Box p={[0, up + 1.4, -2.3]} s={[6.4, 2.8, 0.1]} c="#5a5560" />
+      <Box p={[-3.2, up, -0.5]} s={[0.15, up * 2, 3.6]} c="#3d3b5c" />
+      <Box p={[3.2, up, -0.5]} s={[0.15, up * 2, 3.6]} c="#3d3b5c" />
+      <Box p={[0, -1.6, -0.5]} s={[6.8, 2.8, 3.6]} c="#25243a" />
+      <Box p={[0, up * 2 + 1.4, -0.5]} s={[6.8, 2.8, 3.6]} c="#25243a" />
+      <Box p={[-5.5, up, -0.5]} s={[4.4, up * 3, 3.6]} c="#1c1b2e" />
+      <Box p={[5.5, up, -0.5]} s={[4.4, up * 3, 3.6]} c="#1c1b2e" />
+      {/* windows on the back walls */}
+      {[0, up].map((y) => (
+        <group key={`w${y}`}>
+          <Box p={[2.2, y + 1.6, -2.24]} s={[1.0, 1.2, 0.02]} c="#1b2650" e="#22336e" ei={0.9} />
+          <Box p={[2.2, y + 1.6, -2.22]} s={[0.05, 1.2, 0.04]} c="#d8d8e8" />
+          <Box p={[2.2, y + 1.6, -2.22]} s={[1.0, 0.05, 0.04]} c="#d8d8e8" />
+        </group>
+      ))}
+      {/* 3º: your bedroom */}
+      {Array.from({ length: 12 }).map((_, i) => (
+        <Box key={`pl${i}`} p={[-2.9 + i * 0.53, 0.02, -0.5]} s={[0.52, 0.04, 3.5]} c={i % 2 ? "#6a4636" : "#74503c"} />
+      ))}
+      <group position={[0.4, 0, -0.9]} rotation={[0, Math.PI / 2, 0]}>
+        <Box p={[0, 0.18, 0]} s={[1.6, 0.3, 2.2]} c="#5a3b2c" />
+        <Box p={[0, 0.38, 0]} s={[1.5, 0.16, 2.1]} c="#e7e3ef" />
+        <Box p={[0, 0.85, -1.12]} s={[1.65, 0.95, 0.08]} c="#4a3024" />
+        <Ball p={[-0.35, 0.53, -0.88]} s={[0.32, 0.08, 0.18]} c="#f2f2f8" />
+        <Ball p={[0.35, 0.53, -0.88]} s={[0.32, 0.08, 0.18]} c="#eceaf4" />
+        <Box p={[0, 0.48, 0.12]} s={[1.56, 0.06, 1.5]} c="#4a5aa0" />
+        <Box p={[0, 0.52, -0.6]} s={[1.56, 0.05, 0.16]} c="#f0eef8" />
+        <group position={[0, 0.46, 0]}>
+          <Sleeper duvet="#4a5aa0" breath={breath} awake={params.awake} />
+        </group>
+      </group>
+      <Box p={[-1.3, 0.28, -1.8]} s={[0.5, 0.56, 0.45]} c="#5d3e2d" />
+      <Box p={[-1.3, 0.57, -1.75]} s={[0.09, 0.012, 0.17]} c={scrCol} basic={scr !== "off"} />
+      {scr !== "off" ? <pointLight position={[-1.3, 0.9, -1.5]} color={scrCol} intensity={2} distance={3} /> : null}
+      <Box p={[-2.75, 1.1, -1.4]} s={[0.6, 2.2, 1.4]} c="#4d3426" />
+      <Box p={[2.3, 0.01, 0.3]} s={[1.4, 0.02, 1.0]} c="#6d3a4c" />
+      <Plant p={[2.8, 0, -1.8]} />
+      {/* 4º: empty flat, dust, furniture under sheets, boxes */}
+      <Box p={[0, up + 0.02, -0.5]} s={[6.2, 0.04, 3.5]} c="#7d756c" />
+      <Sheeted p={[-2.2, up, -1.6]} s={[1.6, 0.9, 0.8]} />
+      <Sheeted p={[2.3, up, -1.5]} s={[0.9, 1.1, 0.8]} />
+      <Sheeted p={[1.0, up, -1.8]} s={[0.7, 1.6, 0.5]} />
+      <Box p={[2.4, up + 0.22, 0.4]} s={[0.5, 0.4, 0.5]} c="#a07a50" />
+      <Box p={[2.5, up + 0.6, 0.45]} s={[0.4, 0.36, 0.4]} c="#8e6c46" r={[0, 0.3, 0]} />
+      <Box p={[-0.6, up + 2.5, -2.2]} s={[1.4, 0.02, 0.02]} c="#bdb8b0" r={[0, 0, 0.4]} />
+      <Cyl p={[0, up + 2.45, -0.5]} r1={0.01} h={0.5} c="#222" />
+      <Ball p={[0, up + 2.15, -0.5]} s={[0.06, 0.08, 0.06]} c="#ddd" />
+      {params.walk ? <Walker walk={params.walk} t={t} f={f} y={up + 0.04} prints={params.prints !== false} /> : null}
+      {params.walkDown ? <Walker walk={params.walkDown} t={t} f={f} y={0.04} prints={false} /> : null}
+      {params.standUp !== undefined ? <Figure p={[params.standUp, up + 0.04, -0.5]} ry={Math.PI / 2} /> : null}
+      {params.lineDown !== undefined ? (
+        <Box p={[params.lineDown, up / 2 + 0.4, -0.5]} s={[0.03, up - 0.8, 0.03]} c="#ff3b4a" basic o={0.55 + 0.35 * pulse(f, 12)} />
+      ) : null}
     </>
   );
 };
@@ -577,14 +681,19 @@ export const SCENES: Record<string, React.FC<SceneProps>> = {
   landing: Landing,
   street: Street,
   facade: Facade,
+  section: Section,
 };
 
 // Camera presets: [pos start, pos end, target start, target end, fov]
 type Cam = { p0: V3; p1: V3; t0: V3; t1?: V3; fov: number };
 export const CAMS: Record<string, Cam> = {
+  "section.front": { p0: [0.3, 3.1, 10.5], p1: [0, 3.0, 9.0], t0: [0, 2.9, -0.5], fov: 45 },
+  "section.up": { p0: [-1.0, 4.9, 4.6], p1: [-0.6, 4.6, 3.9], t0: [-0.6, 3.4, -0.6], fov: 48 },
+  "section.feet": { p0: [-2.2, 4.3, 3.0], p1: [-1.7, 4.1, 2.6], t0: [-0.9, 3.3, -0.5], fov: 50 },
+  "section.down": { p0: [0.6, 1.9, 4.6], p1: [0.3, 1.7, 3.8], t0: [-0.2, 0.6, -0.8], fov: 50 },
   "bedroom.top": { p0: [3.2, 6.8, 4.6], p1: [2.7, 6.0, 3.8], t0: [-0.2, 0, -0.6], fov: 40 },
   "bedroom.phone": { p0: [1.5, 1.5, -0.5], p1: [1.2, 1.1, -1.0], t0: [0.6, 0.55, -1.8], fov: 40 },
-  "bedroom.monitor": { p0: [1.5, 1.2, -0.9], p1: [1.25, 1.0, -1.25], t0: [0.8, 0.65, -1.9], fov: 38 },
+  "bedroom.monitor": { p0: [1.55, 1.15, -0.85], p1: [1.3, 0.98, -1.15], t0: [0.82, 0.66, -1.72], fov: 38 },
   "bedroom.window": { p0: [-0.3, 1.5, 0.8], p1: [0.2, 1.55, 0.0], t0: [1.3, 1.6, -2.5], fov: 45 },
   "bedroom.ceiling": { p0: [-0.6, 1.0, -0.1], p1: [-0.6, 1.0, -0.5], t0: [-0.6, 2.85, -1.6], t1: [-0.6, 2.85, -1.9], fov: 62 },
   "bedroom.door": { p0: [-0.7, 0.95, -1.5], p1: [-0.5, 1.0, -1.1], t0: [2.5, 1.9, 0.9], fov: 42 },

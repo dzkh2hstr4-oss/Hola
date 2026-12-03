@@ -28,6 +28,7 @@ export type Shot = {
   lineStarts: number[];
   shake?: number;
   flash?: boolean;
+  tags?: { text: string; x: number; y: number; color?: string }[];
 };
 export type HistoriaProps = { audio?: string; shots: Shot[]; words: Word[]; lines: { s: number; e: number }[]; total: number };
 
@@ -340,6 +341,33 @@ const ShotView: React.FC<{ shot: Shot }> = ({ shot }) => {
       {ov?.type === "monitor" ? <Monitor o={ov} f={f} t={t} /> : null}
       {ov?.type === "note" ? <Note o={ov} f={f} /> : null}
       {ov?.type === "choice" ? <Choice o={ov} f={f} lineStarts={shot.lineStarts} t={t} /> : null}
+      {shot.tags
+        ? shot.tags.map((tg, i) => {
+            const k = interpolate(f, [3 + i * 4, 12 + i * 4], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.back(1.6)) });
+            return (
+              <div
+                key={i}
+                style={{
+                  position: "absolute",
+                  left: `${tg.x}%`,
+                  top: `${tg.y}%`,
+                  transform: `translate(-50%,-50%) scale(${k})`,
+                  background: tg.color ?? "rgba(0,0,0,0.75)",
+                  border: "3px solid rgba(255,255,255,0.85)",
+                  borderRadius: 18,
+                  padding: "10px 26px",
+                  fontFamily: FONT,
+                  fontWeight: 800,
+                  fontSize: 40,
+                  color: "#fff",
+                  whiteSpace: "nowrap",
+                }}
+              >
+                {tg.text}
+              </div>
+            );
+          })
+        : null}
       {flash ? <AbsoluteFill style={{ background: "#fff", opacity: flash }} /> : null}
     </AbsoluteFill>
   );

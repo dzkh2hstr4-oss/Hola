@@ -19,9 +19,9 @@ FPS = 30
 SR = 44100
 KOKORO = "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/"
 VOICE = "em_alex"   # Kokoro Spanish male voice, pitched down to a deep narrator
-PITCH = 0.88
+PITCH = 0.92
 CACHE = os.path.expanduser("~/.cache/kokoro")
-GAP = 0.26
+GAP = 0.34
 _k = None
 
 
@@ -53,10 +53,10 @@ def read_wav(p):
 
 
 def tts(text, model, cache_dir):
-    h = hashlib.md5((VOICE + f"|k{PITCH}|" + text).encode()).hexdigest()[:12]
+    h = hashlib.md5((VOICE + f"|rb{PITCH}|" + text).encode()).hexdigest()[:12]
     raw = os.path.join(cache_dir, f"k_{h}.wav")
     if not os.path.exists(raw):
-        a, sr = voice_model().create(text, voice=VOICE, speed=0.9, lang="es")
+        a, sr = voice_model().create(text, voice=VOICE, speed=0.86, lang="es")
         tmp = raw + ".tmp.wav"
         with wave.open(tmp, "wb") as w:
             w.setnchannels(1)
@@ -65,14 +65,16 @@ def tts(text, model, cache_dir):
             w.writeframes((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes())
         # deeper, close and a little roomy, like a late-night narrator
         sh("ffmpeg", "-v", "error", "-y", "-i", tmp, "-af",
-           f"asetrate={sr}*{PITCH},aresample={sr},atempo={1 / PITCH:.4f},bass=g=3:f=120,aecho=0.8:0.4:40|85:0.14|0.06,highpass=f=60",
+           f"rubberband=pitch={PITCH}:formant=preserved:pitchq=quality,bass=g=2.5:f=140,deesser=i=0.4,acompressor=threshold=0.1:ratio=3:attack=5:release=120,aecho=0.8:0.35:35|80:0.10|0.05,highpass=f=60",
            "-ar", str(SR), "-ac", "1", raw)
         os.remove(tmp)
     a = read_wav(raw)
     env = np.abs(a)
-    idx = np.where(env > 0.02)[0]
+    idx = np.where(env > 0.008)[0]
     if len(idx):
-        a = a[max(0, idx[0] - 400): min(len(a), idx[-1] + 2500)]
+        a = a[max(0, idx[0] - 800): min(len(a), idx[-1] + int(0.3 * SR))]
+        fade = min(len(a), int(0.08 * SR))
+        a[-fade:] *= np.linspace(1, 0, fade)
     return a
 
 
@@ -333,6 +335,7 @@ def main():
             "rings": sh_.get("rings"),
             "shake": sh_.get("shake", 0),
             "flash": sh_.get("flash", False),
+            "tags": sh_.get("tags"),
             "lineStarts": [round(x * FPS) - start_f for x in line_starts],
         })
         if sh_.get("cut", True) and len(shots) > 1:

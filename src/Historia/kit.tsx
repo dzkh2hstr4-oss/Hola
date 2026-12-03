@@ -57,16 +57,30 @@ export const Glow: React.FC<{ p: V3; s: [number, number]; c: string; o: number; 
 );
 
 // Faceless dark silhouette, ~1.85 m.
-export const Figure: React.FC<{ p: V3; ry?: number; phone?: boolean; scale?: number; pyjama?: boolean }> = ({
+export const Figure: React.FC<{ p: V3; ry?: number; phone?: boolean; scale?: number; pyjama?: boolean; barefoot?: boolean; step?: number }> = ({
   p,
   ry = 0,
   phone,
   scale = 1,
   pyjama,
+  barefoot,
+  step = 0,
 }) => {
   const c = pyjama ? "#3c4a7a" : "#0b0b12";
   return (
     <group position={p} rotation={[0, ry, 0]} scale={scale}>
+      {barefoot ? (
+        <>
+          <mesh position={[-0.08, 0.04, 0.06 + step * 0.12]}>
+            <boxGeometry args={[0.09, 0.06, 0.24]} />
+            <meshLambertMaterial color="#9c8476" flatShading />
+          </mesh>
+          <mesh position={[0.08, 0.04, 0.06 - step * 0.12]}>
+            <boxGeometry args={[0.09, 0.06, 0.24]} />
+            <meshLambertMaterial color="#9c8476" flatShading />
+          </mesh>
+        </>
+      ) : null}
       <mesh position={[0, 0.48, 0]}>
         <cylinderGeometry args={[0.16, 0.12, 0.95, 6]} />
         <meshLambertMaterial color={pyjama ? "#2c3760" : "#08080d"} flatShading />
