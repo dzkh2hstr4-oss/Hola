@@ -1,0 +1,86 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:investigations@0",
+ "lines": [
+  {
+   "t": "In June twenty twenty-two, U.S. prices rose faster than at any time in forty years.",
+   "kind": "hook",
+   "title": "A *40-YEAR* HIGH",
+   "icon": "📈",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "A *40-YEAR* HIGH",
+     "icon": "📈"
+    },
+    {
+     "kind": "timeline",
+     "title": "LAST TIME",
+     "items": [
+      {
+       "label": "Nov 1981"
+      },
+      {
+       "label": "Jun 2022"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Consumer prices were up nine point one percent from a year earlier. The biggest jump since November nineteen eighty-one.",
+   "kind": "stat",
+   "value": 9.1,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "CPI · 12 months to June 2022",
+   "title": "INFLATION",
+   "source": "U.S. Bureau of Labor Statistics",
+   "bg": "grid"
+  },
+  {
+   "t": "Food did even worse in twenty twenty-two: up ten point four percent.",
+   "kind": "bars",
+   "title": "2022",
+   "items": [
+    {
+     "label": "All items (peak)",
+     "value": 9.1,
+     "display": "9.1%"
+    },
+    {
+     "label": "Food",
+     "value": 10.4,
+     "display": "10.4%"
+    }
+   ],
+   "pick": 1,
+   "source": "BLS",
+   "bg": "blueprint"
+  },
+  {
+   "t": "Most people under forty had never seen anything like it.",
+   "kind": "people",
+   "title": "A WHOLE *GENERATION*",
+   "value": 40,
+   "points": [
+    40
+   ],
+   "icon": "🧑",
+   "bg": "stripes"
+  },
+  {
+   "t": "I explain all five reasons it happened in my new video. Follow for more.",
+   "kind": "outro",
+   "title": "5 *REASONS*",
+   "bg": "neon"
+  }
+ ]
+}

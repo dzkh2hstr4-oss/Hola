@@ -1,0 +1,1000 @@
+{
+ "vertical": false,
+ "voice": "en-US-AndrewNeural",
+ "rate": "-9%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "lines": [
+  {
+   "t": "Your grocery bill didn't just go up a little. In the U.S., prices rose faster than at any time in forty years. And most people still don't know exactly why.",
+   "kind": "hook",
+   "title": "WHY IS EVERYTHING *SO EXPENSIVE?*",
+   "icon": "🛒",
+   "bg": "neon",
+   "mus": "track:the_descent@4",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "WHY IS EVERYTHING *SO EXPENSIVE?*",
+     "icon": "🛒"
+    },
+    {
+     "kind": "receipt",
+     "title": "YOUR GROCERY BILL",
+     "items": [
+      {
+       "label": "2019",
+       "price": "$100"
+      },
+      {
+       "label": "Today",
+       "price": "$125+",
+       "tag": "bad"
+      }
+     ],
+     "total": "Example"
+    }
+   ]
+  },
+  {
+   "t": "Today I'll break down the five real reasons. With official data, not opinions.",
+   "kind": "list",
+   "title": "5 REAL *REASONS*",
+   "items": [
+    {
+     "label": "The money machine"
+    },
+    {
+     "label": "Broken supply chains"
+    },
+    {
+     "label": "Energy and war"
+    },
+    {
+     "label": "Shrinkflation and profits"
+    },
+    {
+     "label": "Why prices never go back"
+    }
+   ]
+  },
+  {
+   "t": "Because it wasn't one thing. It was five different forces hitting at the same time. A perfect storm. And some of them are still with us.",
+   "kind": "wheel",
+   "title": "A PERFECT *STORM*",
+   "label": "5"
+  },
+  {
+   "t": "And stay for the last one, because it explains why prices almost never come back down. Even when inflation ends.",
+   "kind": "big",
+   "title": "THEY *NEVER* COME BACK DOWN",
+   "icon": "📈",
+   "beats": [
+    {
+     "kind": "meter",
+     "title": "MOST MISUNDERSTOOD",
+     "value": 95,
+     "label": "REASON #5"
+    },
+    {
+     "kind": "big",
+     "title": "THEY *NEVER* COME BACK DOWN",
+     "icon": "📈"
+    }
+   ]
+  },
+  {
+   "t": "First, the numbers.",
+   "kind": "chapter",
+   "label": "PART 1",
+   "title": "THE *NUMBERS*",
+   "bg": "grid",
+   "mus": "track:investigations@0",
+   "track": "PART 1 · THE NUMBERS",
+   "hold": 0.8
+  },
+  {
+   "t": "In June twenty twenty-two, U.S. consumer prices were up nine point one percent from a year earlier. According to the Bureau of Labor Statistics, the biggest jump since November nineteen eighty-one.",
+   "kind": "stat",
+   "value": 9.1,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "CPI · 12 months to June 2022",
+   "title": "A 40-YEAR *HIGH*",
+   "source": "U.S. Bureau of Labor Statistics",
+   "track": "PART 1 · THE NUMBERS",
+   "beats": [
+    {
+     "kind": "stat",
+     "value": 9.1,
+     "decimals": 1,
+     "suffix": "%",
+     "label": "CPI · 12 months to June 2022",
+     "title": "A 40-YEAR *HIGH*",
+     "source": "U.S. Bureau of Labor Statistics"
+    },
+    {
+     "kind": "timeline",
+     "title": "LAST TIME IT WAS *THIS HIGH*",
+     "items": [
+      {
+       "label": "Nov 1981",
+       "display": "≥9.1%"
+      },
+      {
+       "label": "…",
+       "display": "40 years"
+      },
+      {
+       "label": "Jun 2022",
+       "display": "9.1%"
+      }
+     ]
+    }
+   ],
+   "hold": 0.8
+  },
+  {
+   "t": "To put that in perspective, most people under forty had never lived through inflation like that. For a whole generation, prices had barely moved.",
+   "kind": "people",
+   "title": "A WHOLE *GENERATION*",
+   "value": 40,
+   "points": [
+    40
+   ],
+   "icon": "🧑",
+   "track": "PART 1 · THE NUMBERS"
+  },
+  {
+   "t": "Food was even worse. Over the year twenty twenty-two, food prices rose ten point four percent. The most since early nineteen eighty-one.",
+   "kind": "bars",
+   "title": "2022 *PRICE RISE*",
+   "items": [
+    {
+     "label": "All items (peak)",
+     "value": 9.1,
+     "display": "9.1%"
+    },
+    {
+     "label": "Food (2022)",
+     "value": 10.4,
+     "display": "10.4%"
+    }
+   ],
+   "pick": 1,
+   "source": "BLS",
+   "track": "PART 1 · THE NUMBERS"
+  },
+  {
+   "t": "And it adds up. Pew Research calculated that by June twenty twenty-four, prices were almost twenty-two percent higher than in January twenty twenty.",
+   "kind": "stat",
+   "value": 21.8,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "Prices vs Jan 2020 · June 2024",
+   "title": "SINCE *2020*",
+   "source": "Pew Research Center, 2024",
+   "track": "PART 1 · THE NUMBERS",
+   "hold": 0.8
+  },
+  {
+   "t": "In plain English: something that cost one hundred dollars before the pandemic cost about one hundred and twenty-two dollars four and a half years later.",
+   "kind": "receipt",
+   "title": "$100 IN *2020*",
+   "items": [
+    {
+     "label": "January 2020",
+     "price": "$100.00"
+    },
+    {
+     "label": "June 2024",
+     "price": "$121.80",
+     "tag": "bad"
+    }
+   ],
+   "total": "Same basket",
+   "track": "PART 1 · THE NUMBERS"
+  },
+  {
+   "t": "Think about what that means for your savings. If you had ten thousand dollars under your mattress in twenty twenty, it could buy a lot less by twenty twenty-four.",
+   "kind": "jar",
+   "title": "YOUR *MATTRESS MONEY*",
+   "value": 10000,
+   "points": [
+    8200
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "track": "PART 1 · THE NUMBERS"
+  },
+  {
+   "t": "Some things went much higher. Pew found egg prices peaked in January twenty twenty-three, ninety-four percent above their January twenty twenty level. Almost double.",
+   "kind": "stat",
+   "value": 94,
+   "suffix": "%",
+   "label": "Eggs vs Jan 2020 · peak Jan 2023",
+   "title": "EGGS *ALMOST DOUBLED*",
+   "source": "Pew Research Center",
+   "track": "PART 1 · THE NUMBERS",
+   "beats": [
+    {
+     "kind": "stat",
+     "value": 94,
+     "suffix": "%",
+     "label": "Eggs vs Jan 2020 · peak Jan 2023",
+     "title": "EGGS *ALMOST DOUBLED*",
+     "source": "Pew Research Center"
+    },
+    {
+     "kind": "stack",
+     "title": "A DOZEN *EGGS*",
+     "value": 94,
+     "suffix": "%",
+     "decimals": 0,
+     "label": "Above 2020 level at the peak"
+    }
+   ],
+   "hold": 0.8
+  },
+  {
+   "t": "So what happened? Let's start with the most controversial reason.",
+   "kind": "big",
+   "title": "WHAT *HAPPENED?*",
+   "icon": "🤔",
+   "track": "PART 1 · THE NUMBERS"
+  },
+  {
+   "t": "Reason one. The money machine.",
+   "kind": "chapter",
+   "label": "REASON 1",
+   "title": "THE MONEY *MACHINE*",
+   "bg": "blueprint",
+   "mus": "track:crypto@0",
+   "track": "PART 2 · THE MONEY",
+   "hold": 0.8
+  },
+  {
+   "t": "When the pandemic hit, Washington and the Federal Reserve sent enormous amounts of money into the economy, to keep it from collapsing.",
+   "kind": "list",
+   "title": "EMERGENCY *MONEY*",
+   "items": [
+    {
+     "label": "Stimulus checks"
+    },
+    {
+     "label": "Business loans"
+    },
+    {
+     "label": "Near-zero interest rates"
+    },
+    {
+     "label": "Fed bond buying"
+    }
+   ],
+   "track": "PART 2 · THE MONEY"
+  },
+  {
+   "t": "To be clear, a lot of that help kept businesses open and people in their homes. The question economists ask is not whether to help, but how much, and for how long.",
+   "kind": "big",
+   "title": "HELP *OR TOO MUCH?*",
+   "icon": "⚖️",
+   "track": "PART 2 · THE MONEY"
+  },
+  {
+   "t": "Economists track the amount of money in circulation with a measure called M2. In February twenty twenty-one, M2 was up almost twenty-seven percent from a year earlier.",
+   "kind": "stat",
+   "value": 26.9,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "M2 money supply · year-over-year, Feb 2021",
+   "title": "RECORD *GROWTH*",
+   "source": "Federal Reserve Bank of St. Louis",
+   "track": "PART 2 · THE MONEY",
+   "hold": 0.8
+  },
+  {
+   "t": "The St. Louis Fed says that easily beat the growth during the inflation of the nineteen seventies and eighties.",
+   "kind": "bars",
+   "title": "MONEY SUPPLY *GROWTH*",
+   "items": [
+    {
+     "label": "1970s–80s peaks",
+     "value": 13,
+     "display": "lower"
+    },
+    {
+     "label": "Feb 2021",
+     "value": 26.9,
+     "display": "26.9%"
+    }
+   ],
+   "pick": 1,
+   "source": "St. Louis Fed",
+   "track": "PART 2 · THE MONEY"
+  },
+  {
+   "t": "From February twenty twenty to its peak in twenty twenty-two, one estimate puts the total increase at around forty-one percent.",
+   "kind": "line",
+   "title": "M2 *KEEPS CLIMBING*",
+   "points": [
+    100,
+    118,
+    125,
+    133,
+    141
+   ],
+   "suffix": "",
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Feb 20"
+    },
+    {
+     "label": "Jun 20"
+    },
+    {
+     "label": "Dec 20"
+    },
+    {
+     "label": "Jun 21"
+    },
+    {
+     "label": "Mar 22"
+    }
+   ],
+   "label": "Index, Feb 2020 = 100 · approximate",
+   "source": "Cato Institute estimate",
+   "track": "PART 2 · THE MONEY"
+  },
+  {
+   "t": "More money chasing the same amount of stuff. When that happens, prices tend to rise. Economists still debate how much of the inflation came from this. But almost all agree it played a part.",
+   "kind": "compare",
+   "title": "MORE MONEY, *SAME STUFF*",
+   "items": [
+    {
+     "label": "Money in circulation · way up",
+     "tag": "bad"
+    },
+    {
+     "label": "Goods available · not up",
+     "tag": "bad"
+    }
+   ],
+   "track": "PART 2 · THE MONEY"
+  },
+  {
+   "t": "Here's a simple way to picture it. Imagine an auction with ten paintings. If everyone in the room suddenly gets more money, the paintings don't change. But the bids go up.",
+   "kind": "slot",
+   "title": "THE *AUCTION*",
+   "symbols": [
+    "🖼️",
+    "💵",
+    "📈"
+   ],
+   "label": "SAME ITEMS, MORE MONEY",
+   "track": "PART 2 · THE MONEY"
+  },
+  {
+   "t": "Reason two. Broken supply chains.",
+   "kind": "chapter",
+   "label": "REASON 2",
+   "title": "BROKEN *SUPPLY CHAINS*",
+   "bg": "stripes",
+   "mus": "track:darkest_child@0",
+   "track": "PART 3 · SUPPLY",
+   "hold": 0.8
+  },
+  {
+   "t": "At the same time, it got harder to make and ship things. Factories closed. Ports got jammed. Shipping containers ended up in the wrong places.",
+   "kind": "list",
+   "title": "EVERYTHING *JAMMED*",
+   "items": [
+    {
+     "label": "Factories closed"
+    },
+    {
+     "label": "Ports jammed"
+    },
+    {
+     "label": "Containers stuck"
+    },
+    {
+     "label": "Chip shortages"
+    }
+   ],
+   "track": "PART 3 · SUPPLY"
+  },
+  {
+   "t": "Cars were a famous example. A shortage of computer chips meant fewer new cars were built. So people turned to used cars, and used car prices shot up too.",
+   "kind": "timeline",
+   "title": "THE *CAR* EXAMPLE",
+   "items": [
+    {
+     "label": "Chips",
+     "display": "short"
+    },
+    {
+     "label": "New cars",
+     "display": "fewer"
+    },
+    {
+     "label": "Used cars",
+     "display": "pricier"
+    }
+   ],
+   "track": "PART 3 · SUPPLY"
+  },
+  {
+   "t": "And people stuck at home bought more stuff. Furniture, electronics, home gym equipment. Demand went up just as supply went down.",
+   "kind": "compare",
+   "title": "THE *PERFECT STORM*",
+   "items": [
+    {
+     "label": "Demand · up",
+     "tag": "bad"
+    },
+    {
+     "label": "Supply · down",
+     "tag": "bad"
+    }
+   ],
+   "track": "PART 3 · SUPPLY"
+  },
+  {
+   "t": "When there's too little of something and everyone wants it, the price goes up. That's basic economics.",
+   "kind": "meter",
+   "title": "SUPPLY VS *DEMAND*",
+   "value": 90,
+   "label": "PRICE PRESSURE",
+   "track": "PART 3 · SUPPLY"
+  },
+  {
+   "t": "Most of these supply problems eased over time. But by then, higher prices had already spread through the whole economy.",
+   "kind": "line",
+   "title": "SUPPLY *RECOVERS*",
+   "points": [
+    100,
+    60,
+    70,
+    85,
+    95
+   ],
+   "decimals": 0,
+   "items": [
+    {
+     "label": "2019"
+    },
+    {
+     "label": "2020"
+    },
+    {
+     "label": "2021"
+    },
+    {
+     "label": "2022"
+    },
+    {
+     "label": "2023"
+    }
+   ],
+   "label": "Illustrative · supply problems easing",
+   "track": "PART 3 · SUPPLY"
+  },
+  {
+   "t": "Reason three. Energy and war.",
+   "kind": "chapter",
+   "label": "REASON 3",
+   "title": "ENERGY AND *WAR*",
+   "bg": "neon",
+   "mus": "track:echoes_of_time@20",
+   "track": "PART 4 · ENERGY",
+   "hold": 0.8
+  },
+  {
+   "t": "In February twenty twenty-two, Russia invaded Ukraine. Two of the world's big exporters of energy, wheat and fertilizer were suddenly at war.",
+   "kind": "big",
+   "title": "FEBRUARY *2022*",
+   "icon": "⚠️",
+   "track": "PART 4 · ENERGY",
+   "beats": [
+    {
+     "kind": "big",
+     "title": "FEBRUARY *2022*",
+     "icon": "⚠️"
+    },
+    {
+     "kind": "list",
+     "title": "WHAT GOT *MORE EXPENSIVE*",
+     "items": [
+      {
+       "label": "Oil and gas"
+      },
+      {
+       "label": "Wheat"
+      },
+      {
+       "label": "Fertilizer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "When energy gets more expensive, almost everything does. Trucks need fuel. Farms need fertilizer. Factories need power. Every one of those costs ends up in the final price.",
+   "kind": "timeline",
+   "title": "ENERGY *SPREADS*",
+   "items": [
+    {
+     "label": "Oil",
+     "display": "up"
+    },
+    {
+     "label": "Transport",
+     "display": "up"
+    },
+    {
+     "label": "Food",
+     "display": "up"
+    },
+    {
+     "label": "Your bill",
+     "display": "up"
+    }
+   ],
+   "track": "PART 4 · ENERGY"
+  },
+  {
+   "t": "You saw it at the gas station first. But it quietly showed up later in your groceries, your flights and your delivery fees.",
+   "kind": "receipt",
+   "title": "WHERE YOU *FELT IT*",
+   "items": [
+    {
+     "label": "Gas station",
+     "price": "first"
+    },
+    {
+     "label": "Groceries",
+     "price": "later"
+    },
+    {
+     "label": "Flights & delivery",
+     "price": "later"
+    }
+   ],
+   "total": "Same cause",
+   "track": "PART 4 · ENERGY"
+  },
+  {
+   "t": "Eggs had their own problem too: outbreaks of bird flu forced farms to cull millions of hens. Fewer hens, fewer eggs, higher prices.",
+   "kind": "stack",
+   "title": "BIRD *FLU*",
+   "value": 94,
+   "suffix": "%",
+   "decimals": 0,
+   "label": "Egg prices at the 2023 peak vs 2020",
+   "track": "PART 4 · ENERGY"
+  },
+  {
+   "t": "Reason four. Shrinkflation… and profits.",
+   "kind": "chapter",
+   "label": "REASON 4",
+   "title": "SHRINKFLATION AND *PROFITS*",
+   "bg": "dots",
+   "mus": "track:mistake_the_getaway@0",
+   "track": "PART 5 · PROFITS",
+   "hold": 0.8
+  },
+  {
+   "t": "Some companies didn't just raise prices. They made products smaller. Gatorade went from thirty-two ounces to twenty-eight, for example. Same price, less drink.",
+   "kind": "compare",
+   "title": "SHRINKFLATION",
+   "items": [
+    {
+     "label": "Old bottle · 32 oz",
+     "tag": "good"
+    },
+    {
+     "label": "New bottle · 28 oz",
+     "tag": "bad"
+    }
+   ],
+   "source": "NPR, 2022",
+   "track": "PART 5 · PROFITS"
+  },
+  {
+   "t": "Interestingly, the Bureau of Labor Statistics found that downsizing has a small effect on overall inflation numbers. But you feel it every time you open a bag of chips that's half air.",
+   "kind": "big",
+   "title": "SMALL IN DATA, *BIG IN YOUR CART*",
+   "icon": "🥔",
+   "track": "PART 5 · PROFITS"
+  },
+  {
+   "t": "Then there's the debate people call greedflation. Some argue companies used inflation as cover to raise prices more than their costs. Others say profits simply followed strong demand. Economists still disagree on how big that effect was.",
+   "kind": "compare",
+   "title": "THE *GREEDFLATION* DEBATE",
+   "items": [
+    {
+     "label": "Companies raised prices too much",
+     "tag": "bad"
+    },
+    {
+     "label": "Prices followed demand and costs",
+     "tag": "good"
+    }
+   ],
+   "track": "PART 5 · PROFITS"
+  },
+  {
+   "t": "What's clear is that when everyone expects prices to rise, it becomes easier for every company to raise them.",
+   "kind": "wheel",
+   "title": "EXPECTATIONS *SPIN*",
+   "label": "UP",
+   "track": "PART 5 · PROFITS"
+  },
+  {
+   "t": "And workers ask for higher wages to keep up. Which is fair. But higher wages can also push companies to raise prices again. Economists call it a wage price spiral. Central banks watch it very closely.",
+   "kind": "wheel",
+   "title": "WAGE-PRICE *SPIRAL*",
+   "label": "↺",
+   "track": "PART 5 · PROFITS"
+  },
+  {
+   "t": "And reason five. The one almost everyone gets wrong.",
+   "kind": "chapter",
+   "label": "REASON 5",
+   "title": "WHY PRICES *NEVER* GO BACK",
+   "bg": "rays",
+   "mus": "track:five_armies@14",
+   "track": "PART 6 · NEVER DOWN",
+   "hold": 0.8
+  },
+  {
+   "t": "To fight inflation, the Federal Reserve raised interest rates fast. From near zero in early twenty twenty-two, to a range of five and a quarter to five and a half percent by July twenty twenty-three. The highest in about twenty-two years.",
+   "kind": "line",
+   "title": "THE FED *HITS THE BRAKES*",
+   "points": [
+    0.1,
+    0.5,
+    1.75,
+    4.5,
+    5.25,
+    5.5
+   ],
+   "suffix": "%",
+   "decimals": 2,
+   "items": [
+    {
+     "label": "Mar 22"
+    },
+    {
+     "label": "May 22"
+    },
+    {
+     "label": "Jun 22"
+    },
+    {
+     "label": "Dec 22"
+    },
+    {
+     "label": "May 23"
+    },
+    {
+     "label": "Jul 23"
+    }
+   ],
+   "label": "Upper bound of the federal funds target range",
+   "track": "PART 6 · NEVER DOWN"
+  },
+  {
+   "t": "And it worked. By April twenty twenty-five, inflation had fallen to two point three percent, according to the BLS.",
+   "kind": "bars",
+   "title": "INFLATION *COOLED*",
+   "items": [
+    {
+     "label": "June 2022",
+     "value": 9.1,
+     "display": "9.1%"
+    },
+    {
+     "label": "April 2025",
+     "value": 2.3,
+     "display": "2.3%"
+    }
+   ],
+   "pick": 1,
+   "source": "BLS",
+   "track": "PART 6 · NEVER DOWN"
+  },
+  {
+   "t": "But here's the catch. Lower inflation doesn't mean lower prices. It means prices are rising more slowly. The higher prices stay.",
+   "kind": "compare",
+   "title": "THE *CATCH*",
+   "items": [
+    {
+     "label": "Inflation falls · prices rise slower",
+     "tag": "good"
+    },
+    {
+     "label": "Prices go back down · almost never",
+     "tag": "bad"
+    }
+   ],
+   "track": "PART 6 · NEVER DOWN",
+   "beats": [
+    {
+     "kind": "compare",
+     "title": "THE *CATCH*",
+     "items": [
+      {
+       "label": "Inflation falls · prices rise slower",
+       "tag": "good"
+      },
+      {
+       "label": "Prices go back down · almost never",
+       "tag": "bad"
+      }
+     ]
+    },
+    {
+     "kind": "line",
+     "title": "PRICES *KEEP CLIMBING*",
+     "points": [
+      100,
+      101,
+      108,
+      115,
+      119,
+      122
+     ],
+     "suffix": "",
+     "decimals": 0,
+     "items": [
+      {
+       "label": "2020"
+      },
+      {
+       "label": "2021"
+      },
+      {
+       "label": "2022"
+      },
+      {
+       "label": "2023"
+      },
+      {
+       "label": "2024"
+      },
+      {
+       "label": "2025"
+      }
+     ],
+     "label": "Price level, approximate · just slower now"
+    }
+   ]
+  },
+  {
+   "t": "Prices falling across the board is called deflation. It's rare, and central banks try hard to avoid it, because it can hurt the economy even more.",
+   "kind": "big",
+   "title": "DEFLATION IS *RARE*",
+   "icon": "📉",
+   "track": "PART 6 · NEVER DOWN"
+  },
+  {
+   "t": "Why? Because if people expect prices to fall, they wait to buy. Businesses sell less, cut jobs, and the economy slows down. That's why a little bit of inflation, around two percent, is actually the Fed's target.",
+   "kind": "pie",
+   "title": "THE FED'S *TARGET*",
+   "value": 2,
+   "decimals": 0,
+   "label": "inflation per year",
+   "track": "PART 6 · NEVER DOWN"
+  },
+  {
+   "t": "So the real question isn't when prices will go back down. It's whether your income catches up.",
+   "kind": "big",
+   "title": "CAN YOUR INCOME *CATCH UP?*",
+   "icon": "💼",
+   "track": "PART 6 · NEVER DOWN"
+  },
+  {
+   "t": "Because if your income grows faster than prices, you win. If it grows slower, you lose a little every single year, even if your salary number goes up.",
+   "kind": "compare",
+   "title": "WIN OR *LOSE*",
+   "items": [
+    {
+     "label": "Income grows faster · you win",
+     "tag": "good"
+    },
+    {
+     "label": "Income grows slower · you lose",
+     "tag": "bad"
+    }
+   ],
+   "track": "PART 6 · NEVER DOWN"
+  },
+  {
+   "t": "So what can you actually do?",
+   "kind": "chapter",
+   "label": "PART 7",
+   "title": "WHAT YOU *CAN DO*",
+   "bg": "grid",
+   "mus": "track:hitman@40",
+   "track": "PART 7 · WHAT TO DO",
+   "hold": 0.8
+  },
+  {
+   "t": "One. Ask for a raise, with numbers. If prices are up over twenty percent since twenty twenty and your pay isn't, you've had a pay cut in real terms.",
+   "kind": "receipt",
+   "title": "1: YOUR *REAL* PAY",
+   "items": [
+    {
+     "label": "Salary (same)",
+     "price": "$50,000"
+    },
+    {
+     "label": "Prices since 2020",
+     "price": "+21.8%",
+     "tag": "bad"
+    },
+    {
+     "label": "Buying power",
+     "price": "≈ $41,000",
+     "tag": "bad"
+    }
+   ],
+   "total": "Example",
+   "track": "PART 7 · WHAT TO DO"
+  },
+  {
+   "t": "Two. Don't let cash sit doing nothing. Money in a zero-interest account loses value every year that prices rise.",
+   "kind": "jar",
+   "title": "2: CASH *MELTS*",
+   "value": 100,
+   "points": [
+    78
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "track": "PART 7 · WHAT TO DO"
+  },
+  {
+   "t": "An emergency fund is still important. Just keep it somewhere that pays some interest, like a high-yield savings account, where available.",
+   "kind": "compare",
+   "title": "WHERE TO *KEEP IT*",
+   "items": [
+    {
+     "label": "0% account · melts",
+     "tag": "bad"
+    },
+    {
+     "label": "Interest-paying savings",
+     "tag": "good"
+    }
+   ],
+   "track": "PART 7 · WHAT TO DO"
+  },
+  {
+   "t": "Three. Own things that tend to grow with inflation over the long run, like broad stock market investments. Not a guarantee, and not advice. Just history.",
+   "kind": "line",
+   "title": "3: OWN *ASSETS*",
+   "points": [
+    100,
+    110,
+    125,
+    140,
+    160
+   ],
+   "prefix": "$",
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Y0"
+    },
+    {
+     "label": "Y5"
+    },
+    {
+     "label": "Y10"
+    },
+    {
+     "label": "Y15"
+    },
+    {
+     "label": "Y20"
+    }
+   ],
+   "label": "Example only · not a promise",
+   "track": "PART 7 · WHAT TO DO"
+  },
+  {
+   "t": "Four. Check the unit price, not the sticker price. It's the only way to catch shrinkflation.",
+   "kind": "list",
+   "title": "4: *UNIT PRICE*",
+   "items": [
+    {
+     "label": "Price per ounce"
+    },
+    {
+     "label": "Price per 100 g"
+    },
+    {
+     "label": "Not the sticker"
+    }
+   ],
+   "track": "PART 7 · WHAT TO DO"
+  },
+  {
+   "t": "Store brands help too. In many stores, the store-brand version is made to compete on price with the big names.",
+   "kind": "prices",
+   "items": [
+    {
+     "label": "Big brand",
+     "price": "$4.99"
+    },
+    {
+     "label": "Store brand",
+     "price": "$3.29"
+    }
+   ],
+   "pick": 1,
+   "track": "PART 7 · WHAT TO DO"
+  },
+  {
+   "t": "And five. Track your spending for one month. Most people find subscriptions and small daily costs that add up to more than they thought.",
+   "kind": "phone",
+   "title": "5: *TRACK IT*",
+   "items": [
+    {
+     "label": "Coffee · $5.50",
+     "tag": "☕"
+    },
+    {
+     "label": "App subscription · $9.99",
+     "tag": "📱"
+    },
+    {
+     "label": "Delivery fee · $6.99",
+     "tag": "🛵"
+    }
+   ],
+   "track": "PART 7 · WHAT TO DO"
+  },
+  {
+   "t": "Not financial advice. Just the tools that help when everything gets more expensive.",
+   "kind": "big",
+   "title": "NOT *ADVICE*",
+   "icon": "ℹ️"
+  },
+  {
+   "t": "So, the five reasons again. Extra money in the economy. Broken supply chains. Energy and war. Shrinkflation and the profits debate. And the fact that once prices go up, they rarely come down.",
+   "kind": "list",
+   "title": "THE *5 REASONS*",
+   "items": [
+    {
+     "label": "1 · More money"
+    },
+    {
+     "label": "2 · Supply chains"
+    },
+    {
+     "label": "3 · Energy & war"
+    },
+    {
+     "label": "4 · Shrinkflation & profits"
+    },
+    {
+     "label": "5 · Prices don't go back"
+    }
+   ],
+   "bg": "stripes"
+  },
+  {
+   "t": "What got more expensive for you? Tell me in the comments. And subscribe so your money doesn't lose the fight.",
+   "kind": "outro",
+   "title": "WHAT GOT *EXPENSIVE?*",
+   "sub": "Tell me in the comments 👇",
+   "hold": 8
+  }
+ ]
+}

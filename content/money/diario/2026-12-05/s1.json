@@ -1,0 +1,130 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "A *40-YEAR* HIGH",
+   "icon": "📈",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 2.19
+  },
+  {
+   "kind": "timeline",
+   "title": "LAST TIME",
+   "items": [
+    {
+     "label": "Nov 1981"
+    },
+    {
+     "label": "Jun 2022"
+    }
+   ],
+   "bg": "neon",
+   "s": 2.19,
+   "e": 4.39
+  },
+  {
+   "kind": "stat",
+   "value": 9.1,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "CPI · 12 months to June 2022",
+   "title": "INFLATION",
+   "source": "U.S. Bureau of Labor Statistics",
+   "bg": "grid",
+   "s": 4.39,
+   "e": 7.36
+  },
+  {
+   "kind": "stat",
+   "value": 9.1,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "CPI · 12 months to June 2022",
+   "title": "INFLATION",
+   "source": "U.S. Bureau of Labor Statistics",
+   "bg": "grid",
+   "s": 7.36,
+   "e": 10.33,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "2022",
+   "items": [
+    {
+     "label": "All items (peak)",
+     "value": 9.1,
+     "display": "9.1%"
+    },
+    {
+     "label": "Food",
+     "value": 10.4,
+     "display": "10.4%"
+    }
+   ],
+   "pick": 1,
+   "source": "BLS",
+   "bg": "blueprint",
+   "s": 10.33,
+   "e": 12.28
+  },
+  {
+   "kind": "people",
+   "title": "A WHOLE *GENERATION*",
+   "value": 40,
+   "points": [
+    40
+   ],
+   "icon": "🧑",
+   "bg": "stripes",
+   "s": 12.28,
+   "e": 15.06
+  },
+  {
+   "kind": "outro",
+   "title": "5 *REASONS*",
+   "bg": "neon",
+   "s": 15.06,
+   "e": 19.75
+  }
+ ],
+ "captions": [
+  {
+   "t": "In June twenty twenty-two, U.S. prices rose faster than at any time in forty years.",
+   "s": 0.05,
+   "e": 4.24
+  },
+  {
+   "t": "Consumer prices were up nine point one percent from a year earlier. The biggest jump since November nineteen eighty-one.",
+   "s": 4.44,
+   "e": 10.18
+  },
+  {
+   "t": "Food did even worse in twenty twenty-two: up ten point four percent.",
+   "s": 10.38,
+   "e": 12.13
+  },
+  {
+   "t": "Most people under forty had never seen anything like it.",
+   "s": 12.33,
+   "e": 14.91
+  },
+  {
+   "t": "I explain all five reasons it happened in my new video. Follow for more.",
+   "s": 15.11,
+   "e": 19.0
+  }
+ ],
+ "voice": "money/audio/m-2026-12-05-s1-voz.wav",
+ "total": 19.75,
+ "brand": "MONEY DECODED"
+}

@@ -1,0 +1,98 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:volatile_reaction@17",
+ "lines": [
+  {
+   "t": "Inflation is way down. So why are prices still so high?",
+   "kind": "hook",
+   "title": "WHY ARE PRICES *STILL HIGH?*",
+   "icon": "🤯",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "WHY ARE PRICES *STILL HIGH?*",
+     "icon": "🤯"
+    },
+    {
+     "kind": "bars",
+     "title": "INFLATION",
+     "items": [
+      {
+       "label": "June 2022",
+       "value": 9.1,
+       "display": "9.1%"
+      },
+      {
+       "label": "April 2025",
+       "value": 2.3,
+       "display": "2.3%"
+      }
+     ],
+     "pick": 1,
+     "source": "BLS"
+    }
+   ]
+  },
+  {
+   "t": "Because lower inflation doesn't mean lower prices. It means prices are rising more slowly.",
+   "kind": "line",
+   "title": "STILL *GOING UP*",
+   "points": [
+    100,
+    108,
+    115,
+    119,
+    122
+   ],
+   "decimals": 0,
+   "items": [
+    {
+     "label": "2021"
+    },
+    {
+     "label": "2022"
+    },
+    {
+     "label": "2023"
+    },
+    {
+     "label": "2024"
+    },
+    {
+     "label": "2025"
+    }
+   ],
+   "label": "Price level · approximate",
+   "bg": "grid"
+  },
+  {
+   "t": "Prices actually falling is called deflation. It's rare, and central banks try hard to avoid it.",
+   "kind": "big",
+   "title": "DEFLATION IS *RARE*",
+   "icon": "📉",
+   "bg": "blueprint"
+  },
+  {
+   "t": "The Fed even aims for about two percent inflation a year. So prices are designed to keep going up.",
+   "kind": "pie",
+   "title": "THE FED'S *TARGET*",
+   "value": 2,
+   "decimals": 0,
+   "label": "inflation per year",
+   "bg": "stripes"
+  },
+  {
+   "t": "The real question is whether your income keeps up. Follow for more.",
+   "kind": "outro",
+   "title": "KEEP *UP*",
+   "bg": "neon"
+  }
+ ]
+}

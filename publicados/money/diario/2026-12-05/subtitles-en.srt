@@ -1,0 +1,227 @@
+1
+00:00:00,050 --> 00:00:09,930
+Your grocery bill didn't just go up a little. In the U.S., prices rose faster than at any time in forty years. And most people still don't know exactly why.
+
+2
+00:00:10,130 --> 00:00:15,070
+Today I'll break down the five real reasons. With official data, not opinions.
+
+3
+00:00:15,270 --> 00:00:23,170
+Because it wasn't one thing. It was five different forces hitting at the same time. A perfect storm. And some of them are still with us.
+
+4
+00:00:23,370 --> 00:00:30,120
+And stay for the last one, because it explains why prices almost never come back down. Even when inflation ends.
+
+5
+00:00:30,620 --> 00:00:32,010
+First, the numbers.
+
+6
+00:00:32,760 --> 00:00:43,710
+In June twenty twenty-two, U.S. consumer prices were up nine point one percent from a year earlier. According to the Bureau of Labor Statistics, the biggest jump since November nineteen eighty-one.
+
+7
+00:00:44,460 --> 00:00:52,810
+To put that in perspective, most people under forty had never lived through inflation like that. For a whole generation, prices had barely moved.
+
+8
+00:00:53,010 --> 00:01:01,590
+Food was even worse. Over the year twenty twenty-two, food prices rose ten point four percent. The most since early nineteen eighty-one.
+
+9
+00:01:01,790 --> 00:01:10,600
+And it adds up. Pew Research calculated that by June twenty twenty-four, prices were almost twenty-two percent higher than in January twenty twenty.
+
+10
+00:01:11,350 --> 00:01:19,570
+In plain English: something that cost one hundred dollars before the pandemic cost about one hundred and twenty-two dollars four and a half years later.
+
+11
+00:01:19,770 --> 00:01:28,190
+Think about what that means for your savings. If you had ten thousand dollars under your mattress in twenty twenty, it could buy a lot less by twenty twenty-four.
+
+12
+00:01:28,390 --> 00:01:38,520
+Some things went much higher. Pew found egg prices peaked in January twenty twenty-three, ninety-four percent above their January twenty twenty level. Almost double.
+
+13
+00:01:39,270 --> 00:01:42,740
+So what happened? Let's start with the most controversial reason.
+
+14
+00:01:43,240 --> 00:01:45,230
+Reason one. The money machine.
+
+15
+00:01:45,980 --> 00:01:53,830
+When the pandemic hit, Washington and the Federal Reserve sent enormous amounts of money into the economy, to keep it from collapsing.
+
+16
+00:01:54,030 --> 00:02:04,150
+To be clear, a lot of that help kept businesses open and people in their homes. The question economists ask is not whether to help, but how much, and for how long.
+
+17
+00:02:04,350 --> 00:02:14,380
+Economists track the amount of money in circulation with a measure called M2. In February twenty twenty-one, M2 was up almost twenty-seven percent from a year earlier.
+
+18
+00:02:15,130 --> 00:02:21,340
+The St. Louis Fed says that easily beat the growth during the inflation of the nineteen seventies and eighties.
+
+19
+00:02:21,540 --> 00:02:28,410
+From February twenty twenty to its peak in twenty twenty-two, one estimate puts the total increase at around forty-one percent.
+
+20
+00:02:28,610 --> 00:02:40,040
+More money chasing the same amount of stuff. When that happens, prices tend to rise. Economists still debate how much of the inflation came from this. But almost all agree it played a part.
+
+21
+00:02:40,240 --> 00:02:50,340
+Here's a simple way to picture it. Imagine an auction with ten paintings. If everyone in the room suddenly gets more money, the paintings don't change. But the bids go up.
+
+22
+00:02:50,840 --> 00:02:53,350
+Reason two. Broken supply chains.
+
+23
+00:02:54,100 --> 00:03:03,510
+At the same time, it got harder to make and ship things. Factories closed. Ports got jammed. Shipping containers ended up in the wrong places.
+
+24
+00:03:03,710 --> 00:03:13,420
+Cars were a famous example. A shortage of computer chips meant fewer new cars were built. So people turned to used cars, and used car prices shot up too.
+
+25
+00:03:13,620 --> 00:03:19,200
+And people stuck at home bought more stuff. Furniture, electronics, home gym equipment. Demand went up just as supply went down.
+
+26
+00:03:19,400 --> 00:03:25,250
+When there's too little of something and everyone wants it, the price goes up. That's basic economics.
+
+27
+00:03:25,450 --> 00:03:32,210
+Most of these supply problems eased over time. But by then, higher prices had already spread through the whole economy.
+
+28
+00:03:32,710 --> 00:03:35,100
+Reason three. Energy and war.
+
+29
+00:03:35,850 --> 00:03:44,460
+In February twenty twenty-two, Russia invaded Ukraine. Two of the world's big exporters of energy, wheat and fertilizer were suddenly at war.
+
+30
+00:03:44,660 --> 00:03:56,360
+When energy gets more expensive, almost everything does. Trucks need fuel. Farms need fertilizer. Factories need power. Every one of those costs ends up in the final price.
+
+31
+00:03:56,560 --> 00:04:03,790
+You saw it at the gas station first. But it quietly showed up later in your groceries, your flights and your delivery fees.
+
+32
+00:04:03,990 --> 00:04:12,840
+Eggs had their own problem too: outbreaks of bird flu forced farms to cull millions of hens. Fewer hens, fewer eggs, higher prices.
+
+33
+00:04:13,340 --> 00:04:16,510
+Reason four. Shrinkflation… and profits.
+
+34
+00:04:17,260 --> 00:04:27,530
+Some companies didn't just raise prices. They made products smaller. Gatorade went from thirty-two ounces to twenty-eight, for example. Same price, less drink.
+
+35
+00:04:27,730 --> 00:04:38,040
+Interestingly, the Bureau of Labor Statistics found that downsizing has a small effect on overall inflation numbers. But you feel it every time you open a bag of chips that's half air.
+
+36
+00:04:38,240 --> 00:04:52,810
+Then there's the debate people call greedflation. Some argue companies used inflation as cover to raise prices more than their costs. Others say profits simply followed strong demand. Economists still disagree on how big that effect was.
+
+37
+00:04:53,010 --> 00:04:58,960
+What's clear is that when everyone expects prices to rise, it becomes easier for every company to raise them.
+
+38
+00:04:59,160 --> 00:05:12,090
+And workers ask for higher wages to keep up. Which is fair. But higher wages can also push companies to raise prices again. Economists call it a wage price spiral. Central banks watch it very closely.
+
+39
+00:05:12,590 --> 00:05:15,950
+And reason five. The one almost everyone gets wrong.
+
+40
+00:05:16,700 --> 00:05:31,720
+To fight inflation, the Federal Reserve raised interest rates fast. From near zero in early twenty twenty-two, to a range of five and a quarter to five and a half percent by July twenty twenty-three. The highest in about twenty-two years.
+
+41
+00:05:31,920 --> 00:05:39,610
+And it worked. By April twenty twenty-five, inflation had fallen to two point three percent, according to the BLS.
+
+42
+00:05:39,810 --> 00:05:48,360
+But here's the catch. Lower inflation doesn't mean lower prices. It means prices are rising more slowly. The higher prices stay.
+
+43
+00:05:48,560 --> 00:05:57,620
+Prices falling across the board is called deflation. It's rare, and central banks try hard to avoid it, because it can hurt the economy even more.
+
+44
+00:05:57,820 --> 00:06:11,910
+Why? Because if people expect prices to fall, they wait to buy. Businesses sell less, cut jobs, and the economy slows down. That's why a little bit of inflation, around two percent, is actually the Fed's target.
+
+45
+00:06:12,110 --> 00:06:17,360
+So the real question isn't when prices will go back down. It's whether your income catches up.
+
+46
+00:06:17,560 --> 00:06:26,520
+Because if your income grows faster than prices, you win. If it grows slower, you lose a little every single year, even if your salary number goes up.
+
+47
+00:06:27,020 --> 00:06:28,510
+So what can you actually do?
+
+48
+00:06:29,260 --> 00:06:38,860
+One. Ask for a raise, with numbers. If prices are up over twenty percent since twenty twenty and your pay isn't, you've had a pay cut in real terms.
+
+49
+00:06:39,060 --> 00:06:46,500
+Two. Don't let cash sit doing nothing. Money in a zero-interest account loses value every year that prices rise.
+
+50
+00:06:46,700 --> 00:06:54,560
+An emergency fund is still important. Just keep it somewhere that pays some interest, like a high-yield savings account, where available.
+
+51
+00:06:54,760 --> 00:07:04,950
+Three. Own things that tend to grow with inflation over the long run, like broad stock market investments. Not a guarantee, and not advice. Just history.
+
+52
+00:07:05,150 --> 00:07:11,170
+Four. Check the unit price, not the sticker price. It's the only way to catch shrinkflation.
+
+53
+00:07:11,370 --> 00:07:18,080
+Store brands help too. In many stores, the store-brand version is made to compete on price with the big names.
+
+54
+00:07:18,280 --> 00:07:26,120
+And five. Track your spending for one month. Most people find subscriptions and small daily costs that add up to more than they thought.
+
+55
+00:07:26,320 --> 00:07:31,140
+Not financial advice. Just the tools that help when everything gets more expensive.
+
+56
+00:07:31,340 --> 00:07:44,830
+So, the five reasons again. Extra money in the economy. Broken supply chains. Energy and war. Shrinkflation and the profits debate. And the fact that once prices go up, they rarely come down.
+
+57
+00:07:45,030 --> 00:07:51,310
+What got more expensive for you? Tell me in the comments. And subscribe so your money doesn't lose the fight.

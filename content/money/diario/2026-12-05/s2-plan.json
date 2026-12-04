@@ -1,0 +1,87 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:darkest_child@0",
+ "lines": [
+  {
+   "t": "One hundred dollars in twenty twenty bought what costs almost one hundred and twenty-two dollars just four and a half years later.",
+   "kind": "hook",
+   "title": "$100 → *$122*",
+   "icon": "💵",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "$100 → *$122*",
+     "icon": "💵"
+    },
+    {
+     "kind": "receipt",
+     "title": "SAME BASKET",
+     "items": [
+      {
+       "label": "Jan 2020",
+       "price": "$100.00"
+      },
+      {
+       "label": "Jun 2024",
+       "price": "$121.80",
+       "tag": "bad"
+      }
+     ],
+     "total": "Pew Research"
+    }
+   ]
+  },
+  {
+   "t": "Pew Research found U.S. prices were almost twenty-two percent higher in June twenty twenty-four than in January twenty twenty.",
+   "kind": "stat",
+   "value": 21.8,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "Prices vs January 2020",
+   "title": "SINCE *2020*",
+   "source": "Pew Research Center, 2024",
+   "bg": "grid"
+  },
+  {
+   "t": "So if your cash sat in an account paying nothing, it quietly lost a big chunk of its buying power.",
+   "kind": "jar",
+   "title": "CASH *MELTS*",
+   "value": 100,
+   "points": [
+    82
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "bg": "blueprint"
+  },
+  {
+   "t": "And if your salary didn't rise at least that much, you got a pay cut in real terms.",
+   "kind": "compare",
+   "title": "REAL *PAY*",
+   "items": [
+    {
+     "label": "Same salary number",
+     "tag": "good"
+    },
+    {
+     "label": "Less buying power",
+     "tag": "bad"
+    }
+   ],
+   "bg": "stripes"
+  },
+  {
+   "t": "Make your money grow faster than prices. Follow for more.",
+   "kind": "outro",
+   "title": "BEAT *INFLATION*",
+   "bg": "neon"
+  }
+ ]
+}

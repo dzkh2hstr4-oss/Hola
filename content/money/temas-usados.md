@@ -5,6 +5,7 @@
 |---|---|
 | 25-nov | 7 Black Friday tricks (anchoring, charm pricing, decoy, scarcity, BNPL, free shipping, doorbusters) |
 | 27-nov | How credit card companies make money (interest, swipe fees, fees, pain of paying, rewards, playbook) |
+| 5-dic | Why is everything so expensive? 5 reasons (CPI 9.1%, Pew +21.8%, M2, supply chains, energy/war, shrinkflation/greedflation, disinflation vs deflation, tips) |
 | 3-dic | How billionaires pay $0 tax: buy, borrow, die (ProPublica IRS files, step-up in basis, Buffett NYT 2011, lessons) |
 | 1-dic | How subscriptions trap you (C+R $86 vs $219, free trials, price creep, gym study AER 2006, roach motel, Amazon Iliad $2.5B, click-to-cancel vacated, playbook) |
 | 29-nov | Why the casino always wins (house edge, Martingale, Thorp, near miss, LDWs, Monte Carlo 1913, parlays, Powerball, Megabucks) |
@@ -17,10 +18,10 @@
 - 1-dic: $400 emergency (Fed SHED 63%) · checking your credit score myth (soft inquiry) · Amazon "Iliad" cancel flow
 - 3-dic: Bezos $0 federal income tax (2007, 2011) · Buffett lower rate than his staff · billionaire vs nurse tax rates
 - 4-dic: IKEA effect (63%) · slow music in supermarkets (Milliman 1982) · credit card vs cash (MIT Celtics auction)
+- 5-dic: 40-year inflation high (9.1%) · $100 in 2020 = $122 · why prices stay high after inflation falls
 
 ## Ideas pendientes
-Largos: why everything got so expensive (inflation, shrinkflation
-con datos BLS) · the psychology of supermarkets · how banks create money · why houses are so
+Largos: the psychology of supermarkets · how banks create money · why houses are so
 expensive · how much $100 was worth in 1980 vs today · the most expensive financial mistakes in history · lottery winners who went broke
 (solo casos documentados) · how airlines price tickets.
 Shorts: latte factor myth · inflation calculator · subscription traps ·
