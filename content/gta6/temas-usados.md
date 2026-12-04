@@ -64,6 +64,11 @@
 | 3-dic-2026 | Quiz verdadero o falso (5 datos) | ¿Verdadero o falso? | img keyart, launch, vice_city_27, aerial |
 | 3-dic-2026 | 5 cosas en tu primera hora | Tu primera hora | d_coche, a_playa, a_jetski, m_tienda1, d_noche |
 | 3-dic-2026 | Jason exmilitar vs tranquilo | Si lo ves así, corre | img jason_duval_17/06/04 |
+| 4-dic-2026 | Adivina el personaje por la cara | ¿Lo reconoces? | img guess_* + reveal |
+| 4-dic-2026 | Vice City 2002 vs 2026 | 2002 vs 2026 | img vintage1/3, vice_city_27, d_coche |
+| 4-dic-2026 | 3 cosas que existen en Florida | Es Florida de verdad | a_hidro, leonida_keys_07, d_trunk |
+| 4-dic-2026 | Precio real del deportivo (Testarossa) | ¿Cuánto cuesta? | img ue_cheetah, beachcar |
+| 4-dic-2026 | Precio real del jet privado | ¿Cuánto cuesta un jet? | d_jet, d_cochenoche |
 
 ## Vídeos largos
 | Fecha | Tema | Formato |
@@ -77,6 +82,7 @@
 | 28-nov-2026 | ¿Cuánto cuesta vivir como en GTA 6 en la vida real? (casa, Testarossa, lancha Cigarette, jet, mesa VIP, total $731.000) | cálculo / precios reales |
 | 30-nov-2026 | GTA 6 vs GTA 5: todas las diferencias (ciudad, protas, móvil, mundo vivo, golpes, actividades, gráficos, hype) | comparativa |
 | 2-dic-2026 | Analizo las imágenes oficiales: 20 detalles (portada, pareja, cárcel, Jason, canales, discoteca, caimán, fondo del mar, hombre de la mano) | análisis de imágenes |
+| 4-dic-2026 | Tier list de todos los personajes (Cal C, Real Dimez B, Dre'Quan B, Andrés C, Brian A, Boobie A, Raúl S, Jason A, Lucía S) | tier list |
 | 24-nov-2026 | La historia de Vice City: 1997 → 2002 (Tommy, Lance) → VCS 2006 → GTA 6, 5 diferencias | documental cronológico |
 
 ## Ideas pendientes (tachar al usar)
