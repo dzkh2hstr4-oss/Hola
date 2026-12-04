@@ -1,0 +1,197 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "WHY ARE PRICES *STILL HIGH?*",
+   "icon": "🤯",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 1.69
+  },
+  {
+   "kind": "bars",
+   "title": "INFLATION",
+   "items": [
+    {
+     "label": "June 2022",
+     "value": 9.1,
+     "display": "9.1%"
+    },
+    {
+     "label": "April 2025",
+     "value": 2.3,
+     "display": "2.3%"
+    }
+   ],
+   "pick": 1,
+   "source": "BLS",
+   "bg": "neon",
+   "s": 1.69,
+   "e": 3.39
+  },
+  {
+   "kind": "line",
+   "title": "STILL *GOING UP*",
+   "points": [
+    100,
+    108,
+    115,
+    119,
+    122
+   ],
+   "decimals": 0,
+   "items": [
+    {
+     "label": "2021"
+    },
+    {
+     "label": "2022"
+    },
+    {
+     "label": "2023"
+    },
+    {
+     "label": "2024"
+    },
+    {
+     "label": "2025"
+    }
+   ],
+   "label": "Price level · approximate",
+   "bg": "grid",
+   "s": 3.39,
+   "e": 5.92
+  },
+  {
+   "kind": "line",
+   "title": "STILL *GOING UP*",
+   "points": [
+    100,
+    108,
+    115,
+    119,
+    122
+   ],
+   "decimals": 0,
+   "items": [
+    {
+     "label": "2021"
+    },
+    {
+     "label": "2022"
+    },
+    {
+     "label": "2023"
+    },
+    {
+     "label": "2024"
+    },
+    {
+     "label": "2025"
+    }
+   ],
+   "label": "Price level · approximate",
+   "bg": "grid",
+   "s": 5.92,
+   "e": 8.45,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "DEFLATION IS *RARE*",
+   "icon": "📉",
+   "bg": "blueprint",
+   "s": 8.45,
+   "e": 11.09
+  },
+  {
+   "kind": "big",
+   "title": "DEFLATION IS *RARE*",
+   "icon": "📉",
+   "bg": "blueprint",
+   "s": 11.09,
+   "e": 13.74,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "pie",
+   "title": "THE FED'S *TARGET*",
+   "value": 2,
+   "decimals": 0,
+   "label": "inflation per year",
+   "bg": "stripes",
+   "s": 13.74,
+   "e": 16.36
+  },
+  {
+   "kind": "pie",
+   "title": "THE FED'S *TARGET*",
+   "value": 2,
+   "decimals": 0,
+   "label": "inflation per year",
+   "bg": "stripes",
+   "s": 16.36,
+   "e": 18.98,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "KEEP *UP*",
+   "bg": "neon",
+   "s": 18.98,
+   "e": 23.14
+  }
+ ],
+ "captions": [
+  {
+   "t": "Inflation is way down. So why are prices still so high?",
+   "s": 0.05,
+   "e": 3.24
+  },
+  {
+   "t": "Because lower inflation doesn't mean lower prices. It means prices are rising more slowly.",
+   "s": 3.44,
+   "e": 8.3
+  },
+  {
+   "t": "Prices actually falling is called deflation. It's rare, and central banks try hard to avoid it.",
+   "s": 8.5,
+   "e": 13.59
+  },
+  {
+   "t": "The Fed even aims for about two percent inflation a year. So prices are designed to keep going up.",
+   "s": 13.79,
+   "e": 18.83
+  },
+  {
+   "t": "The real question is whether your income keeps up. Follow for more.",
+   "s": 19.03,
+   "e": 22.39
+  }
+ ],
+ "voice": "money/audio/m-2026-12-05-s3-voz.wav",
+ "total": 23.14,
+ "brand": "MONEY DECODED"
+}
