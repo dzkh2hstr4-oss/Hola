@@ -1,0 +1,112 @@
+{
+ "rate": "+9%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:echoes_of_time@0",
+ "lines": [
+  {
+   "t": "Vice City en dos mil dos… y Vice City en GTA 6. Mira la diferencia.",
+   "imgs": [
+    "vintage1"
+   ],
+   "title": [
+    [
+     "2002"
+    ],
+    [
+     "*VS 2026*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "En GTA Vice City, de dos mil dos, la ciudad tenía este aspecto.",
+   "imgs": [
+    "vintage1"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Era el Miami de los ochenta, con Tommy Vercetti de protagonista.",
+   "imgs": [
+    "vintage3"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Más de veinte años después, Vice City vuelve. Y así se ve ahora.",
+   "imgs": [
+    "vice_city_27"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Rascacielos, puerto, playas y un tráfico que parece real.",
+   "imgs": [
+    "v:d_coche"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 25
+  },
+  {
+   "t": "¿Echas de menos el Vice City original? ¡Comenta!",
+   "imgs": [
+    "vice_city_15"
+   ],
+   "title": [
+    [
+     "¿EL",
+     "ORIGINAL"
+    ],
+    [
+     "*O EL NUEVO*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

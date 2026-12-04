@@ -1,0 +1,116 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:hot_pursuit@8",
+ "lines": [
+  {
+   "t": "¿Cuánto cuesta el deportivo de GTA 6… en la vida real?",
+   "imgs": [
+    "ue_cheetah"
+   ],
+   "title": [
+    [
+     "¿CUÁNTO"
+    ],
+    [
+     "*CUESTA*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "En la web oficial sale el Cheetah, que muchos fans comparan con el Ferrari Testarossa de los ochenta.",
+   "imgs": [
+    "ue_cheetah"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "El mismo de la serie Corrupción en Miami.",
+   "imgs": [
+    "v:d_cochenoche_l"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 9
+  },
+  {
+   "t": "En subastas de dos mil veinticinco, Testarossas reales se han vendido por entre ciento cincuenta y cinco mil y ciento setenta y cinco mil dólares.",
+   "imgs": [
+    "ue_cheetah"
+   ],
+   "title": [
+    [
+     "*$165.000*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y los que están como nuevos, por más de trescientos mil.",
+   "imgs": [
+    "beachcar"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Te lo comprarías o te quedas con el del juego? ¡Comenta!",
+   "imgs": [
+    "ue_cheetah"
+   ],
+   "title": [
+    [
+     "¿REAL",
+     "O"
+    ],
+    [
+     "*JUEGO*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

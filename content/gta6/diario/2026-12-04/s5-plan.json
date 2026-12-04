@@ -1,0 +1,122 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:mistake_the_getaway@0",
+ "lines": [
+  {
+   "t": "¿Cuánto cuesta llegar en jet privado como en GTA 6?",
+   "imgs": [
+    "v:d_jet"
+   ],
+   "title": [
+    [
+     "JET"
+    ],
+    [
+     "*PRIVADO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true,
+   "clipFrom": 0
+  },
+  {
+   "t": "En el gameplay, un hombre baja de un jet privado de noche y todos le reciben con abrazos.",
+   "imgs": [
+    "v:d_jet"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 2
+  },
+  {
+   "t": "En la vida real, alquilar un jet ligero cuesta entre tres mil quinientos y cinco mil quinientos dólares por hora, según Blade.",
+   "imgs": [
+    "v:d_jet"
+   ],
+   "title": [
+    [
+     "*$5.500*",
+     "/H"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 5
+  },
+  {
+   "t": "Y un viaje de tres horas, de ocho mil a doce mil dólares. Sin contar la tripulación.",
+   "imgs": [
+    "v:d_jet"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 9
+  },
+  {
+   "t": "En GTA 6 te sale gratis. En la vida real… mejor un vuelo normal.",
+   "imgs": [
+    "v:d_cochenoche_l"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 9
+  },
+  {
+   "t": "¿A dónde irías en jet privado? ¡Comenta!",
+   "imgs": [
+    "v:d_jet"
+   ],
+   "title": [
+    [
+     "¿A",
+     "DÓNDE"
+    ],
+    [
+     "*IRÍAS*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ],
+   "clipFrom": 4
+  }
+ ]
+}

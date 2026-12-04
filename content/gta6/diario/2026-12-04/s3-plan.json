@@ -1,0 +1,114 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:funkorama@9",
+ "lines": [
+  {
+   "t": "Tres cosas de GTA 6 que existen de verdad en Florida.",
+   "imgs": [
+    "aerial"
+   ],
+   "title": [
+    [
+     "ES",
+     "FLORIDA"
+    ],
+    [
+     "*DE VERDAD*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Una: los hidrodeslizadores. En los Everglades hay excursiones para turistas en estas barcas con hélice.",
+   "imgs": [
+    "v:a_hidro"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Dos: los cayos unidos por puentes larguísimos sobre el mar, como los Cayos de Florida.",
+   "imgs": [
+    "leonida_keys_07"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y tres: el famoso «Florida Man». Las noticias locas que inspiran a los personajes raros del juego.",
+   "imgs": [
+    "v:d_trunk"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Leonida no es un sitio inventado. Es Florida… con un poco más de caos.",
+   "imgs": [
+    "vice_city_19"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Has estado en Florida? ¡Comenta!",
+   "imgs": [
+    "aerial"
+   ],
+   "title": [
+    [
+     "¿HAS",
+     "ESTADO"
+    ],
+    [
+     "*EN FLORIDA*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

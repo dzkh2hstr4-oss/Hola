@@ -1,0 +1,887 @@
+{
+ "theme": "tier",
+ "scenes": [
+  {
+   "kind": "intro",
+   "clips": [
+    "img:keyart",
+    "img:boobie_ike_01",
+    "img:raul_bautista_03",
+    "img:lucia_caminos_13"
+   ],
+   "label": "TIER LIST",
+   "title": "TODOS LOS PERSONAJES",
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.7
+    }
+   ],
+   "mus": "track:hitman@1",
+   "s": 0.0,
+   "e": 7.6
+  },
+  {
+   "kind": "list",
+   "clips": [
+    "img:vice_city_19"
+   ],
+   "label": "LAS REGLAS",
+   "title": "MI CRITERIO",
+   "items": [
+    "¿Interesante?",
+    "¿Peligroso?",
+    "¿Quiero sus misiones?"
+   ],
+   "s": 7.6,
+   "e": 17.5
+  },
+  {
+   "kind": "panel",
+   "clips": [
+    "img:extended"
+   ],
+   "label": "FUENTES",
+   "title": "ROCKSTAR + GAMEPLAY",
+   "sub": "Y al final, la tabla completa",
+   "s": 17.5,
+   "e": 24.04
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:cal_hampton_01"
+   ],
+   "label": "PERSONAJE 1",
+   "title": "CAL HAMPTON",
+   "mus": "track:funkorama@9",
+   "s": 24.04,
+   "e": 25.57
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:cal_hampton_01"
+   ],
+   "label": "CAL",
+   "title": "EL PARANOICO",
+   "s": 25.57,
+   "e": 35.76
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:cal_hampton_01",
+    "img:leonida_keys_07"
+   ],
+   "label": "CAL",
+   "title": "¿EL NUEVO LESTER?",
+   "s": 35.76,
+   "e": 45.37
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_17"
+   ],
+   "label": "CAL",
+   "title": "EL OÍDO DEL MAR",
+   "s": 45.37,
+   "e": 52.36
+  },
+  {
+   "kind": "tier",
+   "clips": [
+    "img:cal_hampton_01"
+   ],
+   "label": "CAL",
+   "tier": {
+    "item": "Cal",
+    "rank": "C",
+    "thumb": "t_cal"
+   },
+   "s": 52.36,
+   "e": 58.13,
+   "reveal": 4.02
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:real_dimez_02"
+   ],
+   "label": "PERSONAJE 2",
+   "title": "REAL DIMEZ",
+   "mus": "track:club_diver@3",
+   "s": 58.13,
+   "e": 59.86
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:real_dimez_01",
+    "img:real_dimez_02"
+   ],
+   "label": "REAL DIMEZ",
+   "title": "LAS RAPERAS",
+   "s": 59.86,
+   "e": 69.74
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:real_dimez_02"
+   ],
+   "label": "REAL DIMEZ",
+   "title": "PURA FIESTA",
+   "s": 69.74,
+   "e": 76.47
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_trunk"
+   ],
+   "label": "REAL DIMEZ",
+   "title": "VIRALES",
+   "s": 76.47,
+   "e": 86.53
+  },
+  {
+   "kind": "tier",
+   "clips": [
+    "img:real_dimez_01"
+   ],
+   "label": "REAL DIMEZ",
+   "tier": {
+    "item": "Real Dimez",
+    "rank": "B",
+    "thumb": "t_realdimez"
+   },
+   "s": 86.53,
+   "e": 93.97,
+   "reveal": 5.69
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:drequan_priest_01"
+   ],
+   "label": "PERSONAJE 3",
+   "title": "DRE'QUAN PRIEST",
+   "mus": "track:show_your_moves@15",
+   "s": 93.97,
+   "e": 95.71
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:drequan_priest_01",
+    "img:drequan_priest_03"
+   ],
+   "label": "DRE'QUAN",
+   "title": "EL PRODUCTOR",
+   "s": 95.71,
+   "e": 102.01
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:drequan_priest_04"
+   ],
+   "label": "DRE'QUAN",
+   "title": "DÍAS CONTADOS",
+   "s": 102.01,
+   "e": 109.56
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_25"
+   ],
+   "label": "DRE'QUAN",
+   "title": "QUIERE MÁS",
+   "s": 109.56,
+   "e": 116.31
+  },
+  {
+   "kind": "tier",
+   "clips": [
+    "img:drequan_priest_02"
+   ],
+   "label": "DRE'QUAN",
+   "tier": {
+    "item": "Dre'Quan",
+    "rank": "B",
+    "thumb": "t_drequan"
+   },
+   "s": 116.31,
+   "e": 123.08,
+   "reveal": 5.02
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:andres_de_leon"
+   ],
+   "label": "PERSONAJE 4",
+   "title": "ANDRÉS DE LEÓN",
+   "mus": "track:i_can_feel_it_coming@0",
+   "s": 123.08,
+   "e": 124.89
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:andres_de_leon"
+   ],
+   "label": "ANDRÉS",
+   "title": "EL VIP",
+   "s": 124.89,
+   "e": 133.29
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_ataque",
+    "d_mensaje"
+   ],
+   "label": "ANDRÉS",
+   "title": "LA NOCHE QUE SE TUERCE",
+   "s": 133.29,
+   "e": 140.25
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_oficina",
+    "d_discurso"
+   ],
+   "label": "ANDRÉS",
+   "title": "EL CONTRASTE",
+   "s": 140.25,
+   "e": 147.19
+  },
+  {
+   "kind": "tier",
+   "clips": [
+    "img:andres_de_leon"
+   ],
+   "label": "ANDRÉS",
+   "tier": {
+    "item": "Andrés",
+    "rank": "C",
+    "thumb": "t_andres"
+   },
+   "s": 147.19,
+   "e": 153.0,
+   "reveal": 4.06
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:brian_heder_02"
+   ],
+   "label": "PERSONAJE 5",
+   "title": "BRIAN HEDER",
+   "mus": "track:mistake_the_getaway@0",
+   "s": 153.0,
+   "e": 154.64
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:brian_heder_01",
+    "img:brian_heder_03"
+   ],
+   "label": "BRIAN",
+   "title": "EL CASERO",
+   "s": 154.64,
+   "e": 163.74
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_carrusel"
+   ],
+   "label": "BRIAN",
+   "title": "SABER CUÁNDO BAJARSE",
+   "s": 163.74,
+   "e": 169.78
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:brian_heder_04"
+   ],
+   "label": "BRIAN",
+   "title": "¿UN AVISO?",
+   "s": 169.78,
+   "e": 177.26
+  },
+  {
+   "kind": "tier",
+   "clips": [
+    "img:brian_heder_02"
+   ],
+   "label": "BRIAN",
+   "tier": {
+    "item": "Brian",
+    "rank": "A",
+    "thumb": "t_brian"
+   },
+   "s": 177.26,
+   "e": 184.75,
+   "reveal": 5.74
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:boobie_ike_01"
+   ],
+   "label": "PERSONAJE 6",
+   "title": "BOOBIE IKE",
+   "mus": "track:volatile_reaction@17",
+   "s": 184.75,
+   "e": 186.33
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:boobie_ike_02",
+    "img:boobie_ike_03"
+   ],
+   "label": "BOOBIE",
+   "title": "EL IMPERIO",
+   "s": 186.33,
+   "e": 195.25
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_grupo",
+    "d_huida"
+   ],
+   "label": "BOOBIE",
+   "title": "EL ENCARGO",
+   "s": 195.25,
+   "e": 201.91
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:boobie_ike_04"
+   ],
+   "label": "BOOBIE",
+   "title": "MANDA A OTROS",
+   "s": 201.91,
+   "e": 210.06
+  },
+  {
+   "kind": "tier",
+   "clips": [
+    "img:boobie_ike_01"
+   ],
+   "label": "BOOBIE",
+   "tier": {
+    "item": "Boobie",
+    "rank": "A",
+    "thumb": "t_boobie"
+   },
+   "s": 210.06,
+   "e": 214.7,
+   "reveal": 2.89
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:raul_bautista_03"
+   ],
+   "label": "PERSONAJE 7",
+   "title": "RAÚL BAUTISTA",
+   "mus": "track:hot_pursuit@8",
+   "s": 214.7,
+   "e": 216.59
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:raul_bautista_02",
+    "img:raul_bautista_04"
+   ],
+   "label": "RAÚL",
+   "title": "EL VETERANO",
+   "s": 216.59,
+   "e": 223.63
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_raul"
+   ],
+   "label": "RAÚL",
+   "title": "LA PRUEBA",
+   "s": 223.63,
+   "e": 232.65
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:raul_bautista_01"
+   ],
+   "label": "RAÚL",
+   "title": "LA SONRISA",
+   "s": 232.65,
+   "e": 240.34
+  },
+  {
+   "kind": "tier",
+   "clips": [
+    "img:raul_bautista_03"
+   ],
+   "label": "RAÚL",
+   "tier": {
+    "item": "Raúl",
+    "rank": "S",
+    "thumb": "t_raul"
+   },
+   "s": 240.34,
+   "e": 248.75,
+   "reveal": 6.66
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:jason_and_lucia_14"
+   ],
+   "label": "LOS PROTAS",
+   "title": "JASON Y LUCÍA",
+   "mus": "track:echoes_of_time@0",
+   "s": 248.75,
+   "e": 251.32
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:jason_duval_17",
+    "img:jason_duval_15"
+   ],
+   "label": "JASON",
+   "title": "EL QUE QUIERE PAZ",
+   "s": 251.32,
+   "e": 260.61
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_coche2",
+    "d_raul"
+   ],
+   "label": "JASON",
+   "title": "EL DESCONFIADO",
+   "s": 260.61,
+   "e": 269.21
+  },
+  {
+   "kind": "tier",
+   "clips": [
+    "img:jason_duval_02"
+   ],
+   "label": "JASON",
+   "tier": {
+    "item": "Jason",
+    "rank": "A",
+    "thumb": "t_jason"
+   },
+   "s": 269.21,
+   "e": 276.39,
+   "reveal": 5.43
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:lucia_caminos_13",
+    "img:lucia_caminos_05"
+   ],
+   "label": "LUCÍA",
+   "title": "LA QUE NO SE RINDE",
+   "s": 276.39,
+   "e": 285.21
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_lucia",
+    "d_mensaje"
+   ],
+   "label": "LUCÍA",
+   "title": "LA INICIATIVA",
+   "s": 285.21,
+   "e": 291.88
+  },
+  {
+   "kind": "tier",
+   "clips": [
+    "img:lucia_caminos_14"
+   ],
+   "label": "LUCÍA",
+   "tier": {
+    "item": "Lucía",
+    "rank": "S",
+    "thumb": "t_lucia"
+   },
+   "s": 291.88,
+   "e": 298.44,
+   "reveal": 4.81
+  },
+  {
+   "kind": "board",
+   "label": "LA TABLA FINAL",
+   "mus": "track:five_armies@14",
+   "s": 298.44,
+   "e": 305.37
+  },
+  {
+   "kind": "outro",
+   "clips": [
+    "img:keyart"
+   ],
+   "title": "¿EN QUÉ ME EQUIVOCO?",
+   "sub": "Te leo en comentarios 👇",
+   "mus": "track:hitman@40",
+   "s": 305.37,
+   "e": 316.8
+  }
+ ],
+ "captions": [
+  {
+   "t": "He puntuado a todos los personajes de GTA 6 que conocemos, de la D a la S. Y el número uno no es quien te imaginas.",
+   "s": 0.05,
+   "e": 7.42
+  },
+  {
+   "t": "Mi criterio: lo interesante que parece, lo peligroso que es… y las ganas que tengo de jugar sus misiones. Es mi opinión, así que luego me dices en qué me equivoco.",
+   "s": 7.65,
+   "e": 17.32
+  },
+  {
+   "t": "Los datos de cada personaje salen de la web oficial de Rockstar y del gameplay real. Empezamos por abajo.",
+   "s": 17.55,
+   "e": 23.86
+  },
+  {
+   "t": "Cal Hampton.",
+   "s": 24.44,
+   "e": 25.07
+  },
+  {
+   "t": "Según Rockstar, es amigo de Jason y trabaja para Brian. Y donde más seguro se siente es en casa, con unas cervezas, escuchando las comunicaciones de la Guardia Costera.",
+   "s": 25.62,
+   "e": 35.58
+  },
+  {
+   "t": "Muchos fans lo comparan con Lester de GTA 5: el que lo sabe todo sin salir de casa. Me cae bien… pero no parece que vaya a darnos misiones muy locas.",
+   "s": 35.81,
+   "e": 45.19
+  },
+  {
+   "t": "Eso sí: un personaje que escucha a la Guardia Costera puede ser clave para saber cuándo mover mercancía por mar sin que te pillen.",
+   "s": 45.42,
+   "e": 52.18
+  },
+  {
+   "t": "Para mí, Cal se queda en la C. Simpático, útil, pero poco peligroso.",
+   "s": 52.61,
+   "e": 56.83
+  },
+  {
+   "t": "Real Dimez.",
+   "s": 58.53,
+   "e": 59.36
+  },
+  {
+   "t": "Son un dúo de raperas, Bae-Luxe y Roxy, amigas desde el instituto. Según Rockstar, convirtieron sus problemas con la calle en canciones y redes sociales.",
+   "s": 59.91,
+   "e": 69.56
+  },
+  {
+   "t": "Fichadas por el sello de Dre'Quan, montan fiesta encima de los coches y graban en el estudio. Pura energía.",
+   "s": 69.79,
+   "e": 76.29
+  },
+  {
+   "t": "Y fíjate en un detalle: en GTA 6 las redes sociales están por todas partes. Unas raperas virales encajan perfecto en ese mundo de móviles y vídeos en directo.",
+   "s": 76.52,
+   "e": 86.35
+  },
+  {
+   "t": "Real Dimez, a la B. Muy divertidas, y sus canciones pueden sonar por toda Vice City.",
+   "s": 86.78,
+   "e": 92.67
+  },
+  {
+   "t": "Dre'Quan Priest.",
+   "s": 94.37,
+   "e": 95.21
+  },
+  {
+   "t": "Según Rockstar, siempre fue más buscavidas que gánster. Hoy dirige un sello musical con Boobie.",
+   "s": 95.76,
+   "e": 101.83
+  },
+  {
+   "t": "Rockstar también dice que sus días organizando actuaciones en el club de Boobie podrían estar contados. Y eso huele a conflicto.",
+   "s": 102.06,
+   "e": 109.38
+  },
+  {
+   "t": "Y en las imágenes oficiales sale rodeado de fiestas, neones y gente importante. Se nota que quiere más.",
+   "s": 109.61,
+   "e": 116.13
+  },
+  {
+   "t": "Dre'Quan, a la B. Tiene ambición, y eso en un GTA siempre acaba en lío.",
+   "s": 116.56,
+   "e": 121.78
+  },
+  {
+   "t": "Andrés de León.",
+   "s": 123.48,
+   "e": 124.39
+  },
+  {
+   "t": "En el gameplay real, Jason y Lucía tienen que protegerle en una fiesta de lujo. Él, mientras, no quiere bajar ni a su propio discurso.",
+   "s": 124.94,
+   "e": 133.11
+  },
+  {
+   "t": "Y justo esa noche, aparecen hombres armados con mascarillas. Ser su guardaespaldas no parece buena idea.",
+   "s": 133.34,
+   "e": 140.07
+  },
+  {
+   "t": "Lo mejor de esa misión es el contraste: él arriba, pensando en sus ideas, y abajo la fiesta convertida en un tiroteo.",
+   "s": 140.3,
+   "e": 147.01
+  },
+  {
+   "t": "Andrés, a la C. Interesante, pero de momento es más problema que personaje.",
+   "s": 147.44,
+   "e": 151.7
+  },
+  {
+   "t": "Brian Heder.",
+   "s": 153.4,
+   "e": 154.14
+  },
+  {
+   "t": "Traficante de la vieja escuela de los Cayos. Según Rockstar, deja que Jason viva gratis en una de sus casas… a cambio de ayudarle a cobrar deudas.",
+   "s": 154.69,
+   "e": 163.56
+  },
+  {
+   "t": "Y en el gameplay, le cuenta a Jason la historia del carrusel y le suelta una frase: tienes que saber cuándo bajarte.",
+   "s": 163.79,
+   "e": 169.6
+  },
+  {
+   "t": "Ese consejo suena a aviso. Muchos fans creen que Brian sabe más de lo que cuenta sobre cómo acaban este tipo de historias.",
+   "s": 169.83,
+   "e": 177.08
+  },
+  {
+   "t": "Brian, a la A. Cara de abuelo simpático y negocios muy oscuros. Una combinación perfecta.",
+   "s": 177.51,
+   "e": 183.45
+  },
+  {
+   "t": "Boobie Ike.",
+   "s": 185.15,
+   "e": 185.83
+  },
+  {
+   "t": "Una leyenda de Vice City. Según Rockstar, convirtió su pasado en la calle en un imperio legal: inmuebles, un club y un estudio de grabación.",
+   "s": 186.38,
+   "e": 195.07
+  },
+  {
+   "t": "Y en el gameplay, manda a Jason y Lucía a recoger algo a un bloque de pisos… que termina con la policía por todas partes.",
+   "s": 195.3,
+   "e": 201.73
+  },
+  {
+   "t": "Y fíjate en el detalle: Boobie no va él. Manda a otros. Eso dice mucho de cómo funciona el poder en Vice City.",
+   "s": 201.96,
+   "e": 209.88
+  },
+  {
+   "t": "Boobie, a la A. Manda en Vice City sin mancharse las manos.",
+   "s": 210.31,
+   "e": 213.4
+  },
+  {
+   "t": "Raúl Bautista.",
+   "s": 215.1,
+   "e": 216.09
+  },
+  {
+   "t": "Atracador de bancos veterano. Según Rockstar, siempre está buscando gente con talento para su próximo golpe.",
+   "s": 216.64,
+   "e": 223.45
+  },
+  {
+   "t": "En el gameplay pone a prueba a Jason y Lucía en plena huida: un profesional se adapta. Y al final les dice que esto podría ser el principio de algo bueno.",
+   "s": 223.68,
+   "e": 232.47
+  },
+  {
+   "t": "Además, siempre sonríe. Incluso con la policía detrás. Ese tipo de calma es la que da más miedo.",
+   "s": 232.7,
+   "e": 240.16
+  },
+  {
+   "t": "Raúl, directo a la S. Golpes a bancos, carisma y peligro. Es el personaje que más ganas tengo de ver.",
+   "s": 240.59,
+   "e": 247.45
+  },
+  {
+   "t": "Y faltan los dos protagonistas.",
+   "s": 249.15,
+   "e": 250.82
+  },
+  {
+   "t": "Jason Duval: creció rodeado de estafadores, pasó por el ejército y acabó trabajando para traficantes en los Cayos. Solo quiere una vida tranquila.",
+   "s": 251.37,
+   "e": 260.43
+  },
+  {
+   "t": "En el gameplay le vemos tenso, desconfiado, preguntándose si pueden fiarse de la gente con la que trabajan. Es el que pone los pies en la tierra.",
+   "s": 260.66,
+   "e": 269.03
+  },
+  {
+   "t": "Jason, a la A. Un protagonista sólido, aunque la que roba el protagonismo es otra.",
+   "s": 269.46,
+   "e": 275.09
+  },
+  {
+   "t": "Lucía Caminos: su padre le enseñó a pelear de niña, acabó en la cárcel de Leonida y ahora quiere una vida mejor. En las imágenes nunca duda.",
+   "s": 276.44,
+   "e": 285.03
+  },
+  {
+   "t": "Y en el gameplay es la que toma la iniciativa: la que se pone el pañuelo primero, la que avisa por el móvil cuando todo se tuerce.",
+   "s": 285.26,
+   "e": 291.7
+  },
+  {
+   "t": "Y Lucía, a la S. Para mí, el mejor personaje de GTA 6.",
+   "s": 292.13,
+   "e": 297.14
+  },
+  {
+   "t": "Así queda la tabla completa. Arriba, Lucía y Raúl. Abajo, Cal y Andrés.",
+   "s": 298.49,
+   "e": 305.19
+  },
+  {
+   "t": "¿En qué me he equivocado? ¿A quién subirías o bajarías? Te leo en comentarios. Y suscríbete, que vienen más vídeos de GTA 6.",
+   "s": 305.42,
+   "e": 315.12
+  }
+ ],
+ "voice": "gta6/audio/largo-2026-12-04-voz.wav",
+ "total": 316.8,
+ "clipLen": {
+  "q_salte": 12.6,
+  "c_brian1": 14.5,
+  "d_ascensor3": 23.0,
+  "d_coche2": 40.0,
+  "d_parking": 34.0,
+  "d_carrusel": 73.0,
+  "c_callejon": 1.23,
+  "d_noche": 8.0,
+  "a_patinete": 3.5,
+  "d_coche": 50.0,
+  "c_entrada": 3.9,
+  "c_dentro": 2.47,
+  "d_grupo": 18.0,
+  "d_lucia": 26.0,
+  "d_raul": 35.0,
+  "q_redada": 5.8,
+  "d_tiro1": 17.0,
+  "a_hidro": 3.0,
+  "a_kayak": 2.0,
+  "d_ascensor": 21.0,
+  "a_selfie": 3.2,
+  "m_poli_tiro": 4.5,
+  "m_tienda1": 4.0,
+  "a_motocross": 4.2,
+  "q_prueba": 9.8,
+  "d_puerta_l": 20.0,
+  "d_huida": 27.0,
+  "d_cama": 15.0,
+  "a_jetski": 1.83,
+  "a_mar": 2.6,
+  "d_tele": 32.0,
+  "d_fiesta": 34.0,
+  "d_casa": 20.0,
+  "a_circuito": 5.3,
+  "d_final": 33.0,
+  "d_oficina": 36.0,
+  "d_pasillo": 14.0,
+  "d_monitores": 12.0,
+  "d_ascensor2": 15.0,
+  "d_mensaje": 16.0,
+  "q_gloria2": 6.8,
+  "d_torre": 7.0,
+  "d_llamada": 32.0,
+  "m_golpe2": 5.0,
+  "q_ernesto": 11.3,
+  "a_club": 4.0,
+  "q_trabajo": 12.8,
+  "m_golpe3": 7.0,
+  "q_ladrillos": 3.4,
+  "d_cochenoche_l": 14.0,
+  "d_persecucion": 30.0,
+  "d_callejera": 8.0,
+  "a_gym": 3.3,
+  "d_ropa": 16.0,
+  "d_tiro2": 28.0,
+  "d_perro_l": 9.0,
+  "d_mesa": 20.0,
+  "a_coche": 6.0,
+  "m_poli_flip": 6.0,
+  "d_titulo": 20.0,
+  "m_joya2": 6.6,
+  "d_redada": 18.0,
+  "d_discurso": 22.0,
+  "d_bolsa": 8.0,
+  "q_profesional": 11.4,
+  "m_tienda2": 6.0,
+  "m_joya1": 3.2,
+  "d_perro": 9.0,
+  "q_gloria": 16.0,
+  "m_tienda3": 3.0,
+  "m_furgon": 1.9,
+  "d_llegada": 8.0,
+  "d_ataque": 18.0,
+  "a_disco": 2.7,
+  "d_trunk": 19.0,
+  "m_golpe1": 6.0,
+  "d_cochenoche": 14.0,
+  "d_puerta": 20.0,
+  "d_azotea": 38.0,
+  "d_jet": 14.0,
+  "d_aeropuerto": 27.0,
+  "d_mesa2": 23.0,
+  "c_saludo": 2.47,
+  "d_tiro3": 42.0,
+  "q_trunk": 13.4,
+  "a_playa": 2.6,
+  "q_bajarte": 7.8,
+  "a_paracaidas": 9.7
+ },
+ "clipVolume": 0,
+ "brand": "TIER LIST · GTA VI"
+}

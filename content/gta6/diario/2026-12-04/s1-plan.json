@@ -1,0 +1,198 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:galactic_rap@0",
+ "lines": [
+  {
+   "t": "¿Reconoces a estos personajes de GTA 6 solo por la cara? Vamos a ver.",
+   "imgs": [
+    "guess_lucia_caminos_13"
+   ],
+   "title": [
+    [
+     "¿QUIÉN"
+    ],
+    [
+     "*ES*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Uno. Esta mirada… ¿quién es?",
+   "imgs": [
+    "guess_lucia_caminos_13"
+   ],
+   "title": [
+    [
+     "1"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Es Lucía Caminos, la protagonista.",
+   "imgs": [
+    "lucia_caminos_13"
+   ],
+   "title": [
+    [
+     "*LUCÍA*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 0,
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "t": "Dos. Gafas enormes y cara de negocios.",
+   "imgs": [
+    "guess_boobie_ike_01"
+   ],
+   "title": [
+    [
+     "2"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Boobie Ike, la leyenda de Vice City.",
+   "imgs": [
+    "boobie_ike_01"
+   ],
+   "title": [
+    [
+     "*BOOBIE*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 0,
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "t": "Tres. Pelo largo, gafas y sonrisa de lado.",
+   "imgs": [
+    "guess_raul_bautista_03"
+   ],
+   "title": [
+    [
+     "3"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Raúl Bautista, el atracador de bancos.",
+   "imgs": [
+    "raul_bautista_03"
+   ],
+   "title": [
+    [
+     "*RAÚL*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 0,
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "t": "Y cuatro. Pañuelo verde y cara de abuelo.",
+   "imgs": [
+    "guess_brian_heder_02"
+   ],
+   "title": [
+    [
+     "4"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Brian Heder, el traficante de los Cayos.",
+   "imgs": [
+    "brian_heder_02"
+   ],
+   "title": [
+    [
+     "*BRIAN*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 0,
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "t": "¿Cuántos acertaste de cuatro? ¡Comenta!",
+   "imgs": [
+    "keyart"
+   ],
+   "title": [
+    [
+     "¿CUÁNTOS"
+    ],
+    [
+     "*ACERTASTE*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}
