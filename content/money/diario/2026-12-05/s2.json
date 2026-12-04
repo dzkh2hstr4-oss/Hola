@@ -1,0 +1,177 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "$100 → *$122*",
+   "icon": "💵",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 2.92
+  },
+  {
+   "kind": "receipt",
+   "title": "SAME BASKET",
+   "items": [
+    {
+     "label": "Jan 2020",
+     "price": "$100.00"
+    },
+    {
+     "label": "Jun 2024",
+     "price": "$121.80",
+     "tag": "bad"
+    }
+   ],
+   "total": "Pew Research",
+   "bg": "neon",
+   "s": 2.92,
+   "e": 5.83
+  },
+  {
+   "kind": "stat",
+   "value": 21.8,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "Prices vs January 2020",
+   "title": "SINCE *2020*",
+   "source": "Pew Research Center, 2024",
+   "bg": "grid",
+   "s": 5.83,
+   "e": 8.89
+  },
+  {
+   "kind": "stat",
+   "value": 21.8,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "Prices vs January 2020",
+   "title": "SINCE *2020*",
+   "source": "Pew Research Center, 2024",
+   "bg": "grid",
+   "s": 8.89,
+   "e": 11.95,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "jar",
+   "title": "CASH *MELTS*",
+   "value": 100,
+   "points": [
+    82
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "bg": "blueprint",
+   "s": 11.95,
+   "e": 14.29
+  },
+  {
+   "kind": "jar",
+   "title": "CASH *MELTS*",
+   "value": 100,
+   "points": [
+    82
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "bg": "blueprint",
+   "s": 14.29,
+   "e": 16.64,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "REAL *PAY*",
+   "items": [
+    {
+     "label": "Same salary number",
+     "tag": "good"
+    },
+    {
+     "label": "Less buying power",
+     "tag": "bad"
+    }
+   ],
+   "bg": "stripes",
+   "s": 16.64,
+   "e": 18.66
+  },
+  {
+   "kind": "compare",
+   "title": "REAL *PAY*",
+   "items": [
+    {
+     "label": "Same salary number",
+     "tag": "good"
+    },
+    {
+     "label": "Less buying power",
+     "tag": "bad"
+    }
+   ],
+   "bg": "stripes",
+   "s": 18.66,
+   "e": 20.69,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "BEAT *INFLATION*",
+   "bg": "neon",
+   "s": 20.69,
+   "e": 24.6
+  }
+ ],
+ "captions": [
+  {
+   "t": "One hundred dollars in twenty twenty bought what costs almost one hundred and twenty-two dollars just four and a half years later.",
+   "s": 0.05,
+   "e": 5.68
+  },
+  {
+   "t": "Pew Research found U.S. prices were almost twenty-two percent higher in June twenty twenty-four than in January twenty twenty.",
+   "s": 5.88,
+   "e": 11.8
+  },
+  {
+   "t": "So if your cash sat in an account paying nothing, it quietly lost a big chunk of its buying power.",
+   "s": 12.0,
+   "e": 16.49
+  },
+  {
+   "t": "And if your salary didn't rise at least that much, you got a pay cut in real terms.",
+   "s": 16.69,
+   "e": 20.54
+  },
+  {
+   "t": "Make your money grow faster than prices. Follow for more.",
+   "s": 20.74,
+   "e": 23.85
+  }
+ ],
+ "voice": "money/audio/m-2026-12-05-s2-voz.wav",
+ "total": 24.6,
+ "brand": "MONEY DECODED"
+}
