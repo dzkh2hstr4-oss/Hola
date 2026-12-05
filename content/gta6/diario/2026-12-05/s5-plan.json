@@ -1,0 +1,117 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:cut_and_run@0",
+ "lines": [
+  {
+   "t": "Así sería tu día si fueras un vecino cualquiera de Vice City.",
+   "imgs": [
+    "v:a_selfie"
+   ],
+   "title": [
+    [
+     "POV:",
+     "ERES",
+     "UN"
+    ],
+    [
+     "*VECINO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true,
+   "speed": 0.6,
+   "clipFrom": 0
+  },
+  {
+   "t": "Por la mañana, gimnasio al aire libre junto a la playa.",
+   "imgs": [
+    "v:a_gym"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Luego, patinete eléctrico entre murales de colores.",
+   "imgs": [
+    "v:a_patinete"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "speed": 0.7,
+   "clipFrom": 0
+  },
+  {
+   "t": "Por la tarde, a grabar con el móvil al loco de turno.",
+   "imgs": [
+    "v:d_trunk"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Y por la noche, a bailar hasta que cierre la discoteca.",
+   "imgs": [
+    "v:a_disco"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "¿Vivirías en Vice City? ¡Comenta!",
+   "imgs": [
+    "vice_city_27"
+   ],
+   "title": [
+    [
+     "¿VIVIRÍAS",
+     "AQUÍ?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

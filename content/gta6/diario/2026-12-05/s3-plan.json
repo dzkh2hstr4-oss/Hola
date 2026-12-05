@@ -1,0 +1,145 @@
+{
+ "rate": "+14%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:rocket@0",
+ "lines": [
+  {
+   "t": "Cinco datos de GTA 6 en veinte segundos. ¿Preparado?",
+   "imgs": [
+    "keyart"
+   ],
+   "title": [
+    [
+     "5",
+     "DATOS"
+    ],
+    [
+     "*EN 20 S*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Uno: salió el diecinueve de noviembre de dos mil veintiséis.",
+   "imgs": [
+    "launch"
+   ],
+   "title": [
+    [
+     "1"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Dos: tiene dos protagonistas, Jason y Lucía.",
+   "imgs": [
+    "jason_and_lucia_17"
+   ],
+   "title": [
+    [
+     "2"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Tres: el estado de Leonida tiene seis regiones, según Rockstar.",
+   "imgs": [
+    "aerial"
+   ],
+   "title": [
+    [
+     "3"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Cuatro: su segundo tráiler superó los cuatrocientos setenta y cinco millones de visualizaciones en un día, según Take-Two.",
+   "imgs": [
+    "jason_and_lucia_19"
+   ],
+   "title": [
+    [
+     "4"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y cinco: Vice City vuelve, más de veinte años después de GTA Vice City.",
+   "imgs": [
+    "vice_city_27"
+   ],
+   "title": [
+    [
+     "5"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Cuántos sabías? ¡Comenta!",
+   "imgs": [
+    "keyart"
+   ],
+   "title": [
+    [
+     "¿CUÁNTOS"
+    ],
+    [
+     "*SABÍAS*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

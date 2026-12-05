@@ -1,0 +1,124 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:the_descent@4",
+ "lines": [
+  {
+   "t": "Tres misterios de GTA 6 que todavía nadie ha resuelto.",
+   "imgs": [
+    "vice_city_16"
+   ],
+   "title": [
+    [
+     "3"
+    ],
+    [
+     "*MISTERIOS*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Uno: ¿quién es el hombre que llega en jet privado y al que todos, incluido Jason, reciben con un abrazo?",
+   "imgs": [
+    "v:d_jet"
+   ],
+   "title": [
+    [
+     "1"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 3
+  },
+  {
+   "t": "Dos: ¿quién es el hombre que se tapa la cara en una de las imágenes oficiales?",
+   "imgs": [
+    "vice_city_16"
+   ],
+   "title": [
+    [
+     "2"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y tres: ¿quiénes son los hombres de mascarilla que asaltan la fiesta de lujo?",
+   "imgs": [
+    "v:d_ataque"
+   ],
+   "title": [
+    [
+     "3"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Rockstar no lo ha dicho. Y los fans tienen sus teorías.",
+   "imgs": [
+    "vice_city_14"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Tienes alguna teoría? ¡Comenta!",
+   "imgs": [
+    "vice_city_16"
+   ],
+   "title": [
+    [
+     "¿TU"
+    ],
+    [
+     "*TEORÍA*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

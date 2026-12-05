@@ -1,0 +1,148 @@
+{
+ "rate": "+6%",
+ "pitch": "+2Hz",
+ "mic": true,
+ "music": "track:echoes_of_time@0",
+ "lines": [
+  {
+   "t": "Las tres frases más míticas del gameplay de GTA 6. Dobladas al español.",
+   "imgs": [
+    "jason_and_lucia_15"
+   ],
+   "title": [
+    [
+     "TOP",
+     "3"
+    ],
+    [
+     "*FRASES*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Número tres. Raúl, en plena huida.",
+   "imgs": [
+    "raul_bautista_03"
+   ],
+   "title": [
+    [
+     "#3"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Siempre hay algún imprevisto. Un profesional se adapta.",
+   "quote": true,
+   "voice": "es-CL-LorenzoNeural",
+   "rate": "-4%",
+   "pitch": "-6Hz",
+   "imgs": [
+    "v:q_profesional"
+   ],
+   "title": [],
+   "sfx": [],
+   "clipFrom": 0
+  },
+  {
+   "t": "Número dos. Brian, en la azotea, hablando con Jason.",
+   "imgs": [
+    "brian_heder_02"
+   ],
+   "title": [
+    [
+     "#2"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Tienes que saber cuándo bajarte, Jason. ¿Me oyes?",
+   "quote": true,
+   "voice": "es-MX-JorgeNeural",
+   "rate": "-10%",
+   "pitch": "-10Hz",
+   "imgs": [
+    "v:q_bajarte"
+   ],
+   "title": [],
+   "sfx": [],
+   "clipFrom": 0
+  },
+  {
+   "t": "Y número uno. La frase con la que termina el gameplay.",
+   "imgs": [
+    "vice_city_19"
+   ],
+   "title": [
+    [
+     "#1"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Puede que no lo parezca, pero estos son tus días de gloria… Disfrútalo.",
+   "quote": true,
+   "voice": "es-CO-GonzaloNeural",
+   "rate": "-8%",
+   "pitch": "-6Hz",
+   "imgs": [
+    "v:q_gloria"
+   ],
+   "title": [],
+   "sfx": [],
+   "clipFrom": 6
+  },
+  {
+   "t": "¿Cuál es tu favorita? ¡Comenta!",
+   "imgs": [
+    "jason_and_lucia_17"
+   ],
+   "title": [
+    [
+     "¿TU"
+    ],
+    [
+     "*FAVORITA*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "rate": "+11%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:funkorama@9",
+ "lines": [
+  {
+   "t": "¿Qué prefieres en GTA 6? Tres decisiones difíciles.",
+   "imgs": [
+    "ue_safehouse"
+   ],
+   "title": [
+    [
+     "¿QUÉ"
+    ],
+    [
+     "*PREFIERES*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Una: ¿la casa de madera sobre pilotes junto al mar…",
+   "imgs": [
+    "ue_safehouse"
+   ],
+   "title": [
+    [
+     "CASA"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "…o la azotea de lujo con piscina en un rascacielos?",
+   "imgs": [
+    "v:d_azotea"
+   ],
+   "title": [
+    [
+     "*O ÁTICO*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Dos: ¿el deportivo clásico…",
+   "imgs": [
+    "ue_cheetah"
+   ],
+   "title": [
+    [
+     "COCHE"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "…o la lancha rápida por los canales?",
+   "imgs": [
+    "ue_squalo"
+   ],
+   "title": [
+    [
+     "*O LANCHA*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y tres: ¿un día de playa…",
+   "imgs": [
+    "v:a_playa"
+   ],
+   "title": [
+    [
+     "PLAYA"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "…o una noche entera de discoteca?",
+   "imgs": [
+    "v:a_club"
+   ],
+   "title": [
+    [
+     "*O FIESTA*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Dime tus tres respuestas en comentarios.",
+   "imgs": [
+    "vice_city_19"
+   ],
+   "title": [
+    [
+     "¿TUS",
+     "3"
+    ],
+    [
+     "*RESPUESTAS*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}
