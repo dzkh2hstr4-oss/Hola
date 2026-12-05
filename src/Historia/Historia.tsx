@@ -2,7 +2,7 @@
 // word-by-word captions and an A/B choice at the end.
 // Timing (shots, words, sfx) comes from scripts/historia.py, which also mixes the audio.
 import React, { useLayoutEffect } from "react";
-import { AbsoluteFill, Audio, Easing, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, Easing, Img, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import { loadFont } from "@remotion/fonts";
@@ -26,6 +26,7 @@ export type Shot = {
   overlay?: Record<string, any>;
   rings?: { color: string; x: number; y: number; l?: number; until?: number };
   lineStarts: number[];
+  images?: { src: string; m: string; start: number }[] | null;
   shake?: number;
   flash?: boolean;
   tags?: { text: string; x: number; y: number; color?: string }[];
@@ -265,7 +266,11 @@ const Choice: React.FC<{ o: Record<string, any>; f: number; lineStarts: number[]
     const k = interpolate(f - at, [0, 9], [0, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.back(1.5)) });
     return (
       <div style={{ transform: `scale(${k})`, opacity: k, width: 900, height: 470, borderRadius: 34, border: `6px solid ${col}`, overflow: "hidden", position: "relative", background: "#000", boxShadow: `0 0 50px ${col}66` }}>
-        <Stage scene={c.scene} cam={c.cam} params={c.params ?? {}} t={t} f={f} w={888} h={458} boost={0.5} />
+        {c.src ? (
+          <Img src={staticFile(c.src)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${1.05 + 0.05 * t})` }} />
+        ) : (
+          <Stage scene={c.scene} cam={c.cam} params={c.params ?? {}} t={t} f={f} w={888} h={458} boost={0.5} />
+        )}
         <div style={{ position: "absolute", top: 22, left: 22, display: "flex", alignItems: "center", gap: 16, background: "rgba(0,0,0,0.65)", borderRadius: 40, padding: "8px 26px 8px 8px" }}>
           <div style={{ width: 64, height: 64, borderRadius: "50%", background: col, color: "#111", fontWeight: 800, fontSize: 40, display: "flex", alignItems: "center", justifyContent: "center" }}>{letter}</div>
           <div style={{ color: "#fff", fontWeight: 800, fontSize: 36 }}>{c.text}</div>
@@ -319,6 +324,33 @@ const Captions: React.FC<{ words: Word[]; lines: { s: number; e: number }[] }> =
   );
 };
 
+// A generated still brought to life: slow camera move + handheld drift (+ shake).
+const ImageStage: React.FC<{ images: { src: string; m: string; start: number }[]; f: number; dur: number; shake?: number }> = ({ images, f, dur, shake = 0 }) => {
+  let i = 0;
+  for (let k = 0; k < images.length; k++) if (f >= images[k].start) i = k;
+  const im = images[i];
+  const end = images[i + 1]?.start ?? dur;
+  const p = Easing.inOut(Easing.quad)(Math.min(1, Math.max(0, (f - im.start) / Math.max(1, end - im.start))));
+  let sc = 1.12;
+  let tx = 0;
+  let ty = 0;
+  if (im.m === "in") sc = 1.04 + 0.16 * p;
+  else if (im.m === "out") sc = 1.2 - 0.16 * p;
+  else if (im.m === "up") ty = 4 - 8 * p;
+  else if (im.m === "down") ty = -4 + 8 * p;
+  else if (im.m === "left") tx = 4 - 8 * p;
+  else if (im.m === "right") tx = -4 + 8 * p;
+  const jitter = im.m === "shake" || shake ? 1 : 0;
+  tx += Math.sin(f * 0.05) * 0.4 + jitter * Math.sin(f * 2.3) * 0.5;
+  ty += Math.sin(f * 0.037 + 1) * 0.3 + jitter * Math.sin(f * 3.1) * 0.5;
+  const pop = interpolate(f - im.start, [0, 5], [1.04, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <AbsoluteFill style={{ overflow: "hidden", background: "#000" }}>
+      <Img src={staticFile(im.src)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${sc * pop}) translate(${tx}%, ${ty}%)` }} />
+    </AbsoluteFill>
+  );
+};
+
 const ShotView: React.FC<{ shot: Shot }> = ({ shot }) => {
   const f = useCurrentFrame();
   const { width, height } = useVideoConfig();
@@ -331,7 +363,11 @@ const ShotView: React.FC<{ shot: Shot }> = ({ shot }) => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <AbsoluteFill style={{ filter: covered ? "blur(7px) brightness(0.55)" : undefined, transform: covered ? "scale(1.05)" : undefined }}>
-        <Stage scene={shot.scene} cam={shot.cam} params={shot.params ?? {}} t={t} f={f} w={width} h={height} shake={shot.shake} />
+        {shot.images && shot.images.length ? (
+          <ImageStage images={shot.images} f={f} dur={shot.dur} shake={shot.shake} />
+        ) : (
+          <Stage scene={shot.scene} cam={shot.cam} params={shot.params ?? {}} t={t} f={f} w={width} h={height} shake={shot.shake} />
+        )}
       </AbsoluteFill>
       {ov?.type === "peephole" ? (
         <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 52%, transparent 0 34%, rgba(0,0,0,0.6) 40%, #000 46%)" }} />

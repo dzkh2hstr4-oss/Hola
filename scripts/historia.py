@@ -260,6 +260,43 @@ def music(n, swell_at):
     return out
 
 
+# ------------------------------------------------------------------ images
+STYLE = ("cinematic stylized 3D animated film still, moody night scene, deep blue moonlight with warm accents, "
+         "volumetric light, highly detailed, dramatic composition, vertical 9:16, no text, no watermark")
+FLUX = "https://black-forest-labs-flux-1-schnell.hf.space"
+_flux = None
+
+
+def gen_image(prompt, story_id, seed=11):
+    """Flux schnell on Hugging Face (free). Cached by prompt; returns the static path."""
+    global _flux
+    h = hashlib.md5(f"{prompt}|{seed}|v1".encode()).hexdigest()[:12]
+    cache = os.path.join(ROOT, "out/historias/img", h + ".jpg")
+    os.makedirs(os.path.dirname(cache), exist_ok=True)
+    if not os.path.exists(cache):
+        from gradio_client import Client
+        if _flux is None:
+            _flux = Client(FLUX, verbose=False)
+        for attempt in range(4):
+            try:
+                r = _flux.predict(prompt=prompt + ", " + STYLE, seed=seed, randomize_seed=False, width=768, height=1344,
+                                  num_inference_steps=4, api_name="/infer")
+                break
+            except Exception as e:  # queue hiccups
+                print("  reintento imagen:", str(e)[:80])
+                if attempt == 3:
+                    raise
+        src = r[0] if isinstance(r, (list, tuple)) else r
+        sh("ffmpeg", "-v", "error", "-y", "-i", src, "-q:v", "2", cache)
+        print("  imagen", h, prompt[:60])
+    rel = f"historias/{story_id}/{h}.jpg"
+    dst = os.path.join(ROOT, "public", rel)
+    if not os.path.exists(dst):
+        import shutil
+        shutil.copy(cache, dst)
+    return rel
+
+
 # ------------------------------------------------------------------ main
 def words_of(line):
     out = []
@@ -337,7 +374,17 @@ def main():
             "flash": sh_.get("flash", False),
             "tags": sh_.get("tags"),
             "lineStarts": [round(x * FPS) - start_f for x in line_starts],
+            "images": [{"src": gen_image(im["p"], a.id, im.get("seed", 11)), "m": im.get("m", "in"),
+                        "start": round(line_starts[min(i, len(line_starts) - 1)] * FPS) - start_f}
+                       for i, im in enumerate(sh_.get("img", []))] or None,
         })
+        ov = shots[-1]["overlay"]
+        if ov and ov.get("type") == "choice":
+            ov = json.loads(json.dumps(ov))
+            for k in ("a", "b"):
+                if ov[k].get("img"):
+                    ov[k]["src"] = gen_image(ov[k]["img"], a.id)
+            shots[-1]["overlay"] = ov
         if sh_.get("cut", True) and len(shots) > 1:
             events.append((s0 - 0.05, "whoosh", 0.25))
     cur += 0.6

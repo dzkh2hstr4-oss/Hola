@@ -39,6 +39,12 @@
      "n": "steps",
      "o": 0
     }
+   ],
+   "img": [
+    {
+     "p": "cinematic cutaway cross-section view of a two-story apartment building at night, like a dollhouse, lower floor: a young man with short dark hair sleeping in bed under a blue duvet, upper floor: an empty dark dusty apartment with furniture covered by white sheets, a dark shadowy barefoot human silhouette walking on the upper floor directly above the bed",
+     "m": "in"
+    }
    ]
   },
   {
@@ -61,6 +67,16 @@
      "n": "steps",
      "l": 1
     }
+   ],
+   "img": [
+    {
+     "p": "empty abandoned apartment at night, furniture covered with white dust sheets, dusty wooden floor, cardboard boxes, cobwebs, moonlight through the window",
+     "m": "right"
+    },
+    {
+     "p": "low angle close-up of pale bare feet walking slowly on a dusty wooden floor in a dark empty apartment, footprints in the dust, moonlight",
+     "m": "left"
+    }
    ]
   },
   {
@@ -80,6 +96,12 @@
     {
      "n": "buzz",
      "o": 0.3
+    }
+   ],
+   "img": [
+    {
+     "p": "close-up of a hand picking up a glowing smartphone from a wooden nightstand in a dark bedroom at night, blue screen light, bedside lamp",
+     "m": "in"
     }
    ]
   },
@@ -123,6 +145,12 @@
      "n": "msg",
      "l": 1,
      "o": 0.3
+    }
+   ],
+   "img": [
+    {
+     "p": "dark bedroom at night seen from above, a young man with short dark hair in bed holding a glowing smartphone, his face lit by the blue screen, worried",
+     "m": "in"
     }
    ]
   },
@@ -171,6 +199,16 @@
      "l": 1,
      "o": 0.6
     }
+   ],
+   "img": [
+    {
+     "p": "view from the bed looking up at a dark bedroom ceiling at night, ceiling lamp, moonlight window shadows on the ceiling, eerie",
+     "m": "in"
+    },
+    {
+     "p": "cinematic cutaway cross-section view of a two-story apartment building at night, like a dollhouse, lower floor: a young man with short dark hair sleeping in bed under a blue duvet, upper floor: an empty dark dusty apartment with furniture covered by white sheets, a dark shadowy silhouette standing completely still on the upper floor exactly above the sleeping man's head",
+     "m": "in"
+    }
    ]
   },
   {
@@ -188,6 +226,12 @@
      "n": "creak",
      "o": 2.2
     }
+   ],
+   "img": [
+    {
+     "p": "dark old apartment building stairwell landing at night, the wooden door of an upper floor apartment slightly open, pitch black inside, dim yellow light",
+     "m": "in"
+    }
    ]
   },
   {
@@ -204,6 +248,12 @@
      "n": "steps",
      "o": 0.4
     }
+   ],
+   "img": [
+    {
+     "p": "dark staircase of an old apartment building at night seen from below, the legs of a shadowy barefoot figure slowly descending the steps, dim yellow light",
+     "m": "up"
+    }
    ]
   },
   {
@@ -219,6 +269,12 @@
     {
      "n": "click",
      "o": 1.2
+    }
+   ],
+   "img": [
+    {
+     "p": "inside a dark apartment hallway at night, wooden front door at the end, warm yellow light shining through the gap under the door onto the wooden floor",
+     "m": "in"
     }
    ]
   },
@@ -239,6 +295,16 @@
      "n": "heart",
      "l": 1
     }
+   ],
+   "img": [
+    {
+     "p": "low angle close-up at floor level of a closed wooden front door at night, bright warm light under the door, the dark shadows of two feet standing behind the door interrupting the light, dark hallway",
+     "m": "in"
+    },
+    {
+     "p": "extreme close-up at floor level, thin line of bright light under a door broken by the black shadows of two bare feet standing still behind it, darkness",
+     "m": "in"
+    }
    ]
   },
   {
@@ -256,6 +322,12 @@
     {
      "n": "knock3",
      "o": 0.1
+    }
+   ],
+   "img": [
+    {
+     "p": "close-up of a dark wooden front door in a dark apartment hallway at night, brass door knob and peephole, warm light under the door, tense",
+     "m": "shake"
     }
    ]
   },
@@ -319,6 +391,12 @@
      "l": 1,
      "o": 1.2
     }
+   ],
+   "img": [
+    {
+     "p": "young man with short dark hair standing in a dark apartment hallway at night holding a glowing smartphone, screen light on his scared face, front door behind him",
+     "m": "in"
+    }
    ]
   },
   {
@@ -339,6 +417,16 @@
      "n": "breath",
      "o": 0
     }
+   ],
+   "img": [
+    {
+     "p": "extreme close-up of a scared man's eye looking through a door peephole in the dark",
+     "m": "in"
+    },
+    {
+     "p": "fisheye view through a door peephole of an empty apartment building landing at night, elevator door, neighbor door, dim yellow light, nobody there",
+     "m": "in"
+    }
    ]
   },
   {
@@ -356,6 +444,12 @@
      "n": "whoosh",
      "o": 1.5,
      "v": 0.5
+    }
+   ],
+   "img": [
+    {
+     "p": "low angle close-up of a folded white piece of paper sliding under a wooden front door, warm light behind it, dark hallway wooden floor at night",
+     "m": "in"
     }
    ]
   },
@@ -377,6 +471,12 @@
     {
      "n": "hit",
      "o": 1.6
+    }
+   ],
+   "img": [
+    {
+     "p": "low angle close-up of a folded white piece of paper sliding under a wooden front door, warm light behind it, dark hallway wooden floor at night",
+     "m": "out"
     }
    ]
   },
@@ -429,6 +529,16 @@
      "y": 62,
      "color": "rgba(40,70,160,0.85)"
     }
+   ],
+   "img": [
+    {
+     "p": "dark apartment building stairwell at night, the light just switched off, almost complete darkness, faint moonlight",
+     "m": "out"
+    },
+    {
+     "p": "dark apartment living room at night, a tall shadowy barefoot human silhouette standing between the sofa and the table, moonlight from the window, seen from the hallway",
+     "m": "in"
+    }
    ]
   },
   {
@@ -450,6 +560,16 @@
      "n": "heart",
      "l": 1
     }
+   ],
+   "img": [
+    {
+     "p": "dark apartment hallway at night seen from the bedroom door, living room doorway on the left, front door at the end, moonlight, wooden floor",
+     "m": "in"
+    },
+    {
+     "p": "dark apartment hallway at night seen from the bedroom door, a tall dark human silhouette standing in the middle of the hallway between the camera and the front door",
+     "m": "in"
+    }
    ]
   },
   {
@@ -467,7 +587,8 @@
      "params": {
       "under": 0.6
      },
-     "l": 1
+     "l": 1,
+     "img": "young man with short dark hair in pajamas running barefoot down a dark apartment hallway toward the front door at night, motion"
     },
     "b": {
      "text": "Te escondes en la cama",
@@ -476,7 +597,8 @@
      "params": {
       "empty": true
      },
-     "l": 2
+     "l": 2,
+     "img": "young man with short dark hair hiding under a blue duvet in bed at night, only his terrified eyes visible, dark bedroom, moonlight"
     }
    },
    "lines": [
@@ -485,7 +607,13 @@
     "O la B: te metes en la cama y no haces *ningún ruido.*",
     "Sígueme para ver cómo sigue."
    ],
-   "hold": 1.2
+   "hold": 1.2,
+   "img": [
+    {
+     "p": "dark apartment hallway at night seen from the bedroom door, front door at the end, moonlight, wooden floor, empty",
+     "m": "in"
+    }
+   ]
   }
  ]
 }
