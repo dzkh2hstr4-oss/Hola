@@ -69,6 +69,11 @@
 | 4-dic-2026 | 3 cosas que existen en Florida | Es Florida de verdad | a_hidro, leonida_keys_07, d_trunk |
 | 4-dic-2026 | Precio real del deportivo (Testarossa) | ¿Cuánto cuesta? | img ue_cheetah, beachcar |
 | 4-dic-2026 | Precio real del jet privado | ¿Cuánto cuesta un jet? | d_jet, d_cochenoche |
+| 5-dic-2026 | ¿Qué prefieres? (3 dilemas) | ¿Qué prefieres? | ue_safehouse, d_azotea, ue_cheetah, ue_squalo, a_playa, a_club |
+| 5-dic-2026 | Top 3 frases míticas (dobladas) | Top 3 frases | q_profesional, q_bajarte, q_gloria |
+| 5-dic-2026 | 5 datos en 20 segundos | 5 datos en 20 s | img keyart, launch, aerial, vice_city_27 |
+| 5-dic-2026 | 3 misterios sin resolver | 3 misterios | d_jet, vice_city_16, d_ataque |
+| 5-dic-2026 | POV vecino de Vice City | POV: eres un vecino | a_selfie, a_gym, a_patinete, d_trunk, a_disco |
 
 ## Vídeos largos
 | Fecha | Tema | Formato |
