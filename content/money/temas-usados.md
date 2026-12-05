@@ -19,6 +19,7 @@
 - 3-dic: Bezos $0 federal income tax (2007, 2011) · Buffett lower rate than his staff · billionaire vs nurse tax rates
 - 4-dic: IKEA effect (63%) · slow music in supermarkets (Milliman 1982) · credit card vs cash (MIT Celtics auction)
 - 5-dic: 40-year inflation high (9.1%) · $100 in 2020 = $122 · why prices stay high after inflation falls
+- 6-dic: lottery winners 70% broke myth (NEFE, Florida study) · anchoring with SSN digits (Ariely 2003) · 50/30/20 rule
 
 ## Ideas pendientes
 Largos: the psychology of supermarkets · how banks create money · why houses are so

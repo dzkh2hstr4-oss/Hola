@@ -1,0 +1,233 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "70% GO BROKE? *MYTH*",
+   "icon": "🎟️",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 1.88
+  },
+  {
+   "kind": "pie",
+   "title": "THE *VIRAL* STAT",
+   "value": 70,
+   "decimals": 0,
+   "label": "no reliable source",
+   "bg": "neon",
+   "s": 1.88,
+   "e": 3.76
+  },
+  {
+   "kind": "phone",
+   "title": "THE *SOURCE?*",
+   "items": [
+    {
+     "label": "Not backed by our research",
+     "tag": "❌"
+    },
+    {
+     "label": "Cannot be confirmed",
+     "tag": "❌"
+    }
+   ],
+   "source": "NEFE",
+   "bg": "grid",
+   "s": 3.76,
+   "e": 6.44
+  },
+  {
+   "kind": "phone",
+   "title": "THE *SOURCE?*",
+   "items": [
+    {
+     "label": "Not backed by our research",
+     "tag": "❌"
+    },
+    {
+     "label": "Cannot be confirmed",
+     "tag": "❌"
+    }
+   ],
+   "source": "NEFE",
+   "bg": "grid",
+   "s": 6.44,
+   "e": 9.12,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "THE *SOURCE?*",
+   "items": [
+    {
+     "label": "Not backed by our research",
+     "tag": "❌"
+    },
+    {
+     "label": "Cannot be confirmed",
+     "tag": "❌"
+    }
+   ],
+   "source": "NEFE",
+   "bg": "grid",
+   "s": 9.12,
+   "e": 11.8,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "people",
+   "title": "FLORIDA *WINNERS*",
+   "value": 6,
+   "points": [
+    6
+   ],
+   "icon": "🧑",
+   "source": "Florida lottery study, as reported by NZ Herald",
+   "bg": "blueprint",
+   "s": 11.8,
+   "e": 14.22
+  },
+  {
+   "kind": "people",
+   "title": "FLORIDA *WINNERS*",
+   "value": 6,
+   "points": [
+    6
+   ],
+   "icon": "🧑",
+   "source": "Florida lottery study, as reported by NZ Herald",
+   "bg": "blueprint",
+   "s": 14.22,
+   "e": 16.63,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "people",
+   "title": "FLORIDA *WINNERS*",
+   "value": 6,
+   "points": [
+    6
+   ],
+   "icon": "🧑",
+   "source": "Florida lottery study, as reported by NZ Herald",
+   "bg": "blueprint",
+   "s": 16.63,
+   "e": 19.05,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "REALITY *VS MYTH*",
+   "items": [
+    {
+     "label": "The myth",
+     "value": 70,
+     "display": "70%"
+    },
+    {
+     "label": "Florida study",
+     "value": 6,
+     "display": "<6%"
+    }
+   ],
+   "pick": 1,
+   "bg": "stripes",
+   "s": 19.05,
+   "e": 21.43
+  },
+  {
+   "kind": "bars",
+   "title": "REALITY *VS MYTH*",
+   "items": [
+    {
+     "label": "The myth",
+     "value": 70,
+     "display": "70%"
+    },
+    {
+     "label": "Florida study",
+     "value": 6,
+     "display": "<6%"
+    }
+   ],
+   "pick": 1,
+   "bg": "stripes",
+   "s": 21.43,
+   "e": 23.81,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "CHECK *THE SOURCE*",
+   "bg": "neon",
+   "s": 23.81,
+   "e": 27.87
+  }
+ ],
+ "captions": [
+  {
+   "t": "You've heard that seventy percent of lottery winners go broke. It's a myth.",
+   "s": 0.05,
+   "e": 3.61
+  },
+  {
+   "t": "The number is often linked to the National Endowment for Financial Education. But NEFE says it can't back it. It came from a comment at a two thousand one meeting.",
+   "s": 3.81,
+   "e": 11.65
+  },
+  {
+   "t": "A study of about thirty-five thousand Florida lottery winners found roughly two thousand later filed for bankruptcy. Under six percent.",
+   "s": 11.85,
+   "e": 18.9
+  },
+  {
+   "t": "Winners were a bit more likely to go bankrupt than non-winners. But most kept going just fine.",
+   "s": 19.1,
+   "e": 23.66
+  },
+  {
+   "t": "Don't believe every money stat you see online. Follow for more.",
+   "s": 23.86,
+   "e": 27.12
+  }
+ ],
+ "voice": "money/audio/m-2026-12-06-s1-voz.wav",
+ "total": 27.87,
+ "brand": "MONEY DECODED"
+}

@@ -1,0 +1,109 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:volatile_reaction@17",
+ "lines": [
+  {
+   "t": "The simplest budget rule in the world fits in three numbers. Fifty. Thirty. Twenty.",
+   "kind": "hook",
+   "title": "50 · 30 · *20*",
+   "icon": "💡",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "50 · 30 · *20*",
+     "icon": "💡"
+    },
+    {
+     "kind": "pie",
+     "title": "YOUR *PAYCHECK*",
+     "value": 50,
+     "decimals": 0,
+     "label": "needs"
+    }
+   ]
+  },
+  {
+   "t": "It was popularized by Elizabeth Warren and her daughter in their two thousand five book, All Your Worth.",
+   "kind": "big",
+   "title": "ALL YOUR *WORTH*",
+   "icon": "📘",
+   "source": "Warren & Warren Tyagi, 2005",
+   "bg": "grid"
+  },
+  {
+   "t": "Fifty percent of your take-home pay for needs: rent, groceries, bills. Thirty percent for wants. Twenty percent for savings and paying off debt.",
+   "kind": "list",
+   "title": "THE *SPLIT*",
+   "items": [
+    {
+     "label": "50% · Needs"
+    },
+    {
+     "label": "30% · Wants"
+    },
+    {
+     "label": "20% · Savings & debt"
+    }
+   ],
+   "bg": "blueprint",
+   "beats": [
+    {
+     "kind": "list",
+     "title": "THE *SPLIT*",
+     "items": [
+      {
+       "label": "50% · Needs"
+      },
+      {
+       "label": "30% · Wants"
+      },
+      {
+       "label": "20% · Savings & debt"
+      }
+     ]
+    },
+    {
+     "kind": "receipt",
+     "title": "EXAMPLE · $3,000/MONTH",
+     "items": [
+      {
+       "label": "Needs",
+       "price": "$1,500"
+      },
+      {
+       "label": "Wants",
+       "price": "$900"
+      },
+      {
+       "label": "Savings & debt",
+       "price": "$600",
+       "tag": "good"
+      }
+     ],
+     "total": "$3,000"
+    }
+   ]
+  },
+  {
+   "t": "It's not perfect, especially where rent is high. But it's a great place to start.",
+   "kind": "meter",
+   "title": "EASY *TO START*",
+   "value": 85,
+   "label": "SIMPLICITY",
+   "bg": "stripes"
+  },
+  {
+   "t": "What's your split right now? Tell me in the comments. Follow for more.",
+   "kind": "outro",
+   "title": "WHAT'S *YOUR* SPLIT?",
+   "bg": "neon"
+  }
+ ]
+}

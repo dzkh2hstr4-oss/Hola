@@ -1,0 +1,87 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:investigations@0",
+ "lines": [
+  {
+   "t": "You've heard that seventy percent of lottery winners go broke. It's a myth.",
+   "kind": "hook",
+   "title": "70% GO BROKE? *MYTH*",
+   "icon": "🎟️",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "70% GO BROKE? *MYTH*",
+     "icon": "🎟️"
+    },
+    {
+     "kind": "pie",
+     "title": "THE *VIRAL* STAT",
+     "value": 70,
+     "decimals": 0,
+     "label": "no reliable source"
+    }
+   ]
+  },
+  {
+   "t": "The number is often linked to the National Endowment for Financial Education. But NEFE says it can't back it. It came from a comment at a two thousand one meeting.",
+   "kind": "phone",
+   "title": "THE *SOURCE?*",
+   "items": [
+    {
+     "label": "Not backed by our research",
+     "tag": "❌"
+    },
+    {
+     "label": "Cannot be confirmed",
+     "tag": "❌"
+    }
+   ],
+   "source": "NEFE",
+   "bg": "grid"
+  },
+  {
+   "t": "A study of about thirty-five thousand Florida lottery winners found roughly two thousand later filed for bankruptcy. Under six percent.",
+   "kind": "people",
+   "title": "FLORIDA *WINNERS*",
+   "value": 6,
+   "points": [
+    6
+   ],
+   "icon": "🧑",
+   "source": "Florida lottery study, as reported by NZ Herald",
+   "bg": "blueprint"
+  },
+  {
+   "t": "Winners were a bit more likely to go bankrupt than non-winners. But most kept going just fine.",
+   "kind": "bars",
+   "title": "REALITY *VS MYTH*",
+   "items": [
+    {
+     "label": "The myth",
+     "value": 70,
+     "display": "70%"
+    },
+    {
+     "label": "Florida study",
+     "value": 6,
+     "display": "<6%"
+    }
+   ],
+   "pick": 1,
+   "bg": "stripes"
+  },
+  {
+   "t": "Don't believe every money stat you see online. Follow for more.",
+   "kind": "outro",
+   "title": "CHECK *THE SOURCE*",
+   "bg": "neon"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:darkest_child@0",
+ "lines": [
+  {
+   "t": "Your social security number can change how much you'll pay for a bottle of wine. Seriously.",
+   "kind": "hook",
+   "title": "A RANDOM *NUMBER*",
+   "icon": "🍷",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "A RANDOM *NUMBER*",
+     "icon": "🍷"
+    },
+    {
+     "kind": "slot",
+     "title": "LAST 2 DIGITS",
+     "symbols": [
+      "8",
+      "7",
+      "🍷"
+     ],
+     "label": "YOUR NUMBER"
+    }
+   ]
+  },
+  {
+   "t": "In a famous study, MIT researchers asked students to write the last two digits of their social security number. Then bid on products, like a bottle of wine.",
+   "kind": "list",
+   "title": "THE *EXPERIMENT*",
+   "items": [
+    {
+     "label": "Write your last 2 digits"
+    },
+    {
+     "label": "Then bid on wine"
+    }
+   ],
+   "source": "Ariely, Loewenstein & Prelec, 2003",
+   "bg": "grid"
+  },
+  {
+   "t": "Students with the highest numbers bid about twenty-eight dollars for the same wine. Those with the lowest numbers bid under nine.",
+   "kind": "bars",
+   "title": "SAME *WINE*",
+   "items": [
+    {
+     "label": "Lowest numbers",
+     "value": 8.64,
+     "display": "$8.64"
+    },
+    {
+     "label": "Highest numbers",
+     "value": 27.91,
+     "display": "$27.91"
+    }
+   ],
+   "pick": 1,
+   "source": "Quarterly Journal of Economics, 2003",
+   "bg": "blueprint"
+  },
+  {
+   "t": "A totally random number became an anchor. And their brain used it to decide what the wine was worth.",
+   "kind": "big",
+   "title": "IT'S *ANCHORING*",
+   "icon": "⚓",
+   "bg": "stripes"
+  },
+  {
+   "t": "That's why stores show you a high price first. Follow for more money psychology.",
+   "kind": "outro",
+   "title": "WATCH THE *FIRST NUMBER*",
+   "bg": "neon"
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "A RANDOM *NUMBER*",
+   "icon": "🍷",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 2.36
+  },
+  {
+   "kind": "slot",
+   "title": "LAST 2 DIGITS",
+   "symbols": [
+    "8",
+    "7",
+    "🍷"
+   ],
+   "label": "YOUR NUMBER",
+   "bg": "neon",
+   "s": 2.36,
+   "e": 4.72
+  },
+  {
+   "kind": "list",
+   "title": "THE *EXPERIMENT*",
+   "items": [
+    {
+     "label": "Write your last 2 digits"
+    },
+    {
+     "label": "Then bid on wine"
+    }
+   ],
+   "source": "Ariely, Loewenstein & Prelec, 2003",
+   "bg": "grid",
+   "s": 4.72,
+   "e": 7.54
+  },
+  {
+   "kind": "list",
+   "title": "THE *EXPERIMENT*",
+   "items": [
+    {
+     "label": "Write your last 2 digits"
+    },
+    {
+     "label": "Then bid on wine"
+    }
+   ],
+   "source": "Ariely, Loewenstein & Prelec, 2003",
+   "bg": "grid",
+   "s": 7.54,
+   "e": 10.35,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *EXPERIMENT*",
+   "items": [
+    {
+     "label": "Write your last 2 digits"
+    },
+    {
+     "label": "Then bid on wine"
+    }
+   ],
+   "source": "Ariely, Loewenstein & Prelec, 2003",
+   "bg": "grid",
+   "s": 10.35,
+   "e": 13.17,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "SAME *WINE*",
+   "items": [
+    {
+     "label": "Lowest numbers",
+     "value": 8.64,
+     "display": "$8.64"
+    },
+    {
+     "label": "Highest numbers",
+     "value": 27.91,
+     "display": "$27.91"
+    }
+   ],
+   "pick": 1,
+   "source": "Quarterly Journal of Economics, 2003",
+   "bg": "blueprint",
+   "s": 13.17,
+   "e": 16.06
+  },
+  {
+   "kind": "bars",
+   "title": "SAME *WINE*",
+   "items": [
+    {
+     "label": "Lowest numbers",
+     "value": 8.64,
+     "display": "$8.64"
+    },
+    {
+     "label": "Highest numbers",
+     "value": 27.91,
+     "display": "$27.91"
+    }
+   ],
+   "pick": 1,
+   "source": "Quarterly Journal of Economics, 2003",
+   "bg": "blueprint",
+   "s": 16.06,
+   "e": 18.95,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "IT'S *ANCHORING*",
+   "icon": "⚓",
+   "bg": "stripes",
+   "s": 18.95,
+   "e": 21.5
+  },
+  {
+   "kind": "big",
+   "title": "IT'S *ANCHORING*",
+   "icon": "⚓",
+   "bg": "stripes",
+   "s": 21.5,
+   "e": 24.05,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "WATCH THE *FIRST NUMBER*",
+   "bg": "neon",
+   "s": 24.05,
+   "e": 28.91
+  }
+ ],
+ "captions": [
+  {
+   "t": "Your social security number can change how much you'll pay for a bottle of wine. Seriously.",
+   "s": 0.05,
+   "e": 4.57
+  },
+  {
+   "t": "In a famous study, MIT researchers asked students to write the last two digits of their social security number. Then bid on products, like a bottle of wine.",
+   "s": 4.77,
+   "e": 13.02
+  },
+  {
+   "t": "Students with the highest numbers bid about twenty-eight dollars for the same wine. Those with the lowest numbers bid under nine.",
+   "s": 13.22,
+   "e": 18.8
+  },
+  {
+   "t": "A totally random number became an anchor. And their brain used it to decide what the wine was worth.",
+   "s": 19.0,
+   "e": 23.9
+  },
+  {
+   "t": "That's why stores show you a high price first. Follow for more money psychology.",
+   "s": 24.1,
+   "e": 28.16
+  }
+ ],
+ "voice": "money/audio/m-2026-12-06-s2-voz.wav",
+ "total": 28.91,
+ "brand": "MONEY DECODED"
+}

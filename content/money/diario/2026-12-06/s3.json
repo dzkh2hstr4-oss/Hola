@@ -1,0 +1,210 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "50 · 30 · *20*",
+   "icon": "💡",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 2.73
+  },
+  {
+   "kind": "pie",
+   "title": "YOUR *PAYCHECK*",
+   "value": 50,
+   "decimals": 0,
+   "label": "needs",
+   "bg": "neon",
+   "s": 2.73,
+   "e": 5.46
+  },
+  {
+   "kind": "big",
+   "title": "ALL YOUR *WORTH*",
+   "icon": "📘",
+   "source": "Warren & Warren Tyagi, 2005",
+   "bg": "grid",
+   "s": 5.46,
+   "e": 8.04
+  },
+  {
+   "kind": "big",
+   "title": "ALL YOUR *WORTH*",
+   "icon": "📘",
+   "source": "Warren & Warren Tyagi, 2005",
+   "bg": "grid",
+   "s": 8.04,
+   "e": 10.62,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *SPLIT*",
+   "items": [
+    {
+     "label": "50% · Needs"
+    },
+    {
+     "label": "30% · Wants"
+    },
+    {
+     "label": "20% · Savings & debt"
+    }
+   ],
+   "bg": "blueprint",
+   "s": 10.62,
+   "e": 12.68
+  },
+  {
+   "kind": "list",
+   "title": "THE *SPLIT*",
+   "items": [
+    {
+     "label": "50% · Needs"
+    },
+    {
+     "label": "30% · Wants"
+    },
+    {
+     "label": "20% · Savings & debt"
+    }
+   ],
+   "bg": "blueprint",
+   "s": 12.68,
+   "e": 14.75,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "receipt",
+   "title": "EXAMPLE · $3,000/MONTH",
+   "items": [
+    {
+     "label": "Needs",
+     "price": "$1,500"
+    },
+    {
+     "label": "Wants",
+     "price": "$900"
+    },
+    {
+     "label": "Savings & debt",
+     "price": "$600",
+     "tag": "good"
+    }
+   ],
+   "total": "$3,000",
+   "bg": "blueprint",
+   "s": 14.75,
+   "e": 16.82
+  },
+  {
+   "kind": "receipt",
+   "title": "EXAMPLE · $3,000/MONTH",
+   "items": [
+    {
+     "label": "Needs",
+     "price": "$1,500"
+    },
+    {
+     "label": "Wants",
+     "price": "$900"
+    },
+    {
+     "label": "Savings & debt",
+     "price": "$600",
+     "tag": "good"
+    }
+   ],
+   "total": "$3,000",
+   "bg": "blueprint",
+   "s": 16.82,
+   "e": 18.89,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "meter",
+   "title": "EASY *TO START*",
+   "value": 85,
+   "label": "SIMPLICITY",
+   "bg": "stripes",
+   "s": 18.89,
+   "e": 21.01
+  },
+  {
+   "kind": "meter",
+   "title": "EASY *TO START*",
+   "value": 85,
+   "label": "SIMPLICITY",
+   "bg": "stripes",
+   "s": 21.01,
+   "e": 23.12,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "WHAT'S *YOUR* SPLIT?",
+   "bg": "neon",
+   "s": 23.12,
+   "e": 27.56
+  }
+ ],
+ "captions": [
+  {
+   "t": "The simplest budget rule in the world fits in three numbers. Fifty. Thirty. Twenty.",
+   "s": 0.05,
+   "e": 5.31
+  },
+  {
+   "t": "It was popularized by Elizabeth Warren and her daughter in their two thousand five book, All Your Worth.",
+   "s": 5.51,
+   "e": 10.47
+  },
+  {
+   "t": "Fifty percent of your take-home pay for needs: rent, groceries, bills. Thirty percent for wants. Twenty percent for savings and paying off debt.",
+   "s": 10.67,
+   "e": 18.74
+  },
+  {
+   "t": "It's not perfect, especially where rent is high. But it's a great place to start.",
+   "s": 18.94,
+   "e": 22.97
+  },
+  {
+   "t": "What's your split right now? Tell me in the comments. Follow for more.",
+   "s": 23.17,
+   "e": 26.81
+  }
+ ],
+ "voice": "money/audio/m-2026-12-06-s3-voz.wav",
+ "total": 27.56,
+ "brand": "MONEY DECODED"
+}
