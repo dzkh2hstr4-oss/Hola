@@ -1,0 +1,128 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:rocket@0",
+ "lines": [
+  {
+   "t": "Si me dieran un millón en GTA 6, esto es lo que haría.",
+   "imgs": [
+    "vice_city_24"
+   ],
+   "title": [
+    [
+     "1",
+     "MILLÓN"
+    ],
+    [
+     "*EN GTA 6*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Primero, una casa sobre pilotes en los Cayos, junto al agua.",
+   "imgs": [
+    "ue_safehouse"
+   ],
+   "title": [
+    [
+     "CASA"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Luego, el deportivo clásico, para cruzar Vice City al atardecer.",
+   "imgs": [
+    "ue_cheetah"
+   ],
+   "title": [
+    [
+     "COCHE"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Una lancha para los canales…",
+   "imgs": [
+    "ue_squalo"
+   ],
+   "title": [
+    [
+     "LANCHA"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "…y lo que sobre, para la mejor mesa de la discoteca.",
+   "imgs": [
+    "vice_city_13"
+   ],
+   "title": [
+    [
+     "FIESTA"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Tú en qué te lo gastarías? ¡Comenta!",
+   "imgs": [
+    "vice_city_24"
+   ],
+   "title": [
+    [
+     "¿Y",
+     "TÚ"
+    ],
+    [
+     "*QUÉ HARÍAS*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

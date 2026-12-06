@@ -1,0 +1,163 @@
+{
+ "rate": "+14%",
+ "pitch": "+4Hz",
+ "mic": true,
+ "music": "track:galactic_rap@0",
+ "lines": [
+  {
+   "t": "Elige rápido, sin pensar. Personajes de GTA 6.",
+   "imgs": [
+    "keyart"
+   ],
+   "title": [
+    [
+     "ELIGE"
+    ],
+    [
+     "*RÁPIDO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "¿Jason… o Lucía?",
+   "imgs": [
+    "jason_duval_17"
+   ],
+   "title": [
+    [
+     "JASON"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/tick.wav",
+     "at": 0,
+     "v": 0.35
+    }
+   ]
+  },
+  {
+   "t": "¿Lucía?",
+   "imgs": [
+    "lucia_caminos_13"
+   ],
+   "title": [
+    [
+     "*O LUCÍA*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/tick.wav",
+     "at": 0,
+     "v": 0.35
+    }
+   ]
+  },
+  {
+   "t": "¿Raúl el atracador… o Brian el traficante?",
+   "imgs": [
+    "raul_bautista_03"
+   ],
+   "title": [
+    [
+     "RAÚL"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/tick.wav",
+     "at": 0,
+     "v": 0.35
+    }
+   ]
+  },
+  {
+   "t": "¿Brian?",
+   "imgs": [
+    "brian_heder_02"
+   ],
+   "title": [
+    [
+     "*O BRIAN*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/tick.wav",
+     "at": 0,
+     "v": 0.35
+    }
+   ]
+  },
+  {
+   "t": "¿Boobie, el jefe… o Dre'Quan, el productor?",
+   "imgs": [
+    "boobie_ike_01"
+   ],
+   "title": [
+    [
+     "BOOBIE"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/tick.wav",
+     "at": 0,
+     "v": 0.35
+    }
+   ]
+  },
+  {
+   "t": "¿Dre'Quan?",
+   "imgs": [
+    "drequan_priest_03"
+   ],
+   "title": [
+    [
+     "*O DRE'QUAN*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/tick.wav",
+     "at": 0,
+     "v": 0.35
+    }
+   ]
+  },
+  {
+   "t": "Pon tus tres elecciones en comentarios. Rápido.",
+   "imgs": [
+    "keyart"
+   ],
+   "title": [
+    [
+     "¿TUS",
+     "3"
+    ],
+    [
+     "*ELECCIONES*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

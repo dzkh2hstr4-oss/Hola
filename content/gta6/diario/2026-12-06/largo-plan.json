@@ -1,0 +1,493 @@
+{
+ "theme": "news",
+ "voice": "es-ES-AlvaroNeural",
+ "rate": "-2%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "clipVolume": 0,
+ "brand": "GTA VI · RESUMEN",
+ "lines": [
+  {
+   "t": "Si no has seguido nada de GTA 6, o simplemente quieres tenerlo todo claro de una vez, este es tu vídeo. Todo lo que sabemos, de forma ordenada y con datos oficiales, en cinco minutos.",
+   "kind": "intro",
+   "clips": [
+    "img:keyart",
+    "img:vice_city_27",
+    "img:jason_and_lucia_14",
+    "img:vice_city_17"
+   ],
+   "label": "GTA 6 · RESUMEN",
+   "title": "TODO LO QUE SABEMOS",
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.7
+    }
+   ],
+   "mus": "track:hitman@1"
+  },
+  {
+   "t": "Fecha, historia, mapa, personajes, cómo se juega… y los récords que ha batido. Vamos por partes.",
+   "kind": "list",
+   "clips": [
+    "img:extended"
+   ],
+   "label": "ÍNDICE",
+   "title": "EN ESTE VÍDEO",
+   "items": [
+    "La fecha",
+    "La historia",
+    "El mapa",
+    "Los personajes",
+    "El gameplay",
+    "Los récords"
+   ]
+  },
+  {
+   "t": "Parte uno. La fecha.",
+   "kind": "chapter",
+   "clips": [
+    "img:launch"
+   ],
+   "label": "PARTE 1",
+   "title": "LA FECHA",
+   "mus": "track:i_can_feel_it_coming@0"
+  },
+  {
+   "t": "GTA 6 salió el diecinueve de noviembre de dos mil veintiséis, para PlayStation 5 y Xbox Series.",
+   "kind": "stat",
+   "clips": [
+    "img:launch"
+   ],
+   "label": "LANZAMIENTO",
+   "stat": {
+    "value": 19
+   },
+   "title": "DE NOVIEMBRE DE 2026"
+  },
+  {
+   "t": "Antes se retrasó dos veces: primero de dos mil veinticinco a mayo de dos mil veintiséis, y después hasta noviembre.",
+   "kind": "list",
+   "clips": [
+    "img:preload"
+   ],
+   "label": "LOS RETRASOS",
+   "title": "DOS RETRASOS",
+   "items": [
+    "2025 → mayo 2026",
+    "mayo → noviembre 2026"
+   ]
+  },
+  {
+   "t": "Cada retraso fue un drama en redes. Pero Rockstar siempre dijo lo mismo: necesitaban más tiempo para pulir el juego.",
+   "kind": "panel",
+   "clips": [
+    "img:preload"
+   ],
+   "label": "LOS RETRASOS",
+   "title": "MÁS TIEMPO",
+   "sub": "Para pulirlo"
+  },
+  {
+   "t": "Trece años después de GTA 5, que salió en septiembre de dos mil trece y ya supera los doscientos veinticinco millones de copias, según Take-Two.",
+   "kind": "stat",
+   "clips": [
+    "img:vintage3"
+   ],
+   "label": "GTA 5 · COPIAS",
+   "stat": {
+    "value": 225,
+    "suffix": " M"
+   },
+   "title": "EL LISTÓN"
+  },
+  {
+   "t": "La espera fue tan larga que hay jugadores que eran niños cuando salió GTA 5 y que hoy juegan a GTA 6 siendo adultos.",
+   "kind": "panel",
+   "clips": [
+    "img:vintage3"
+   ],
+   "label": "DATO",
+   "title": "UNA GENERACIÓN ENTERA",
+   "sub": "Trece años de espera"
+  },
+  {
+   "t": "Parte dos. La historia.",
+   "kind": "chapter",
+   "clips": [
+    "img:jason_and_lucia_17"
+   ],
+   "label": "PARTE 2",
+   "title": "LA HISTORIA",
+   "mus": "track:echoes_of_time@0"
+  },
+  {
+   "t": "Los protagonistas son Jason Duval y Lucía Caminos. Una pareja que se mete en el mundo del crimen de Leonida.",
+   "kind": "clip",
+   "clips": [
+    "img:jason_and_lucia_14",
+    "img:jason_and_lucia_16"
+   ],
+   "label": "LA PAREJA",
+   "title": "JASON Y LUCÍA"
+  },
+  {
+   "t": "Jason, según Rockstar, creció rodeado de estafadores, pasó por el ejército y acabó trabajando para traficantes en los Cayos. Solo quiere una vida tranquila.",
+   "kind": "clip",
+   "clips": [
+    "img:jason_duval_17",
+    "img:jason_duval_15"
+   ],
+   "label": "JASON",
+   "title": "EL EXMILITAR"
+  },
+  {
+   "t": "En las imágenes oficiales le vemos en el gimnasio, en un bar con amigos, conduciendo o con un fusil en la mano. Un tipo tranquilo… hasta que deja de serlo.",
+   "kind": "cards",
+   "clips": [
+    "img:jason_duval_15",
+    "img:jason_duval_06",
+    "img:jason_duval_19"
+   ],
+   "label": "JASON",
+   "title": "SUS DOS CARAS",
+   "items": [
+    "GIMNASIO",
+    "BAR",
+    "CARRETERA"
+   ]
+  },
+  {
+   "t": "Lucía aprendió a pelear de niña, acabó en la cárcel de Leonida y ahora quiere una vida mejor. Es la primera protagonista mujer de la saga principal en la era moderna.",
+   "kind": "clip",
+   "clips": [
+    "img:lucia_caminos_05",
+    "img:lucia_caminos_13"
+   ],
+   "label": "LUCÍA",
+   "title": "LA LUCHADORA"
+  },
+  {
+   "t": "En el gameplay se ve claramente su relación: se cuidan, se avisan por el móvil, deciden juntos. No son dos protagonistas por separado, son un equipo.",
+   "kind": "clip",
+   "clips": [
+    "d_mensaje",
+    "d_coche2"
+   ],
+   "label": "LA PAREJA",
+   "title": "UN EQUIPO"
+  },
+  {
+   "t": "Lo que empieza como golpes pequeños se va complicando cada vez más.",
+   "kind": "clip",
+   "clips": [
+    "m_tienda1",
+    "m_joya1"
+   ],
+   "label": "EL TONO",
+   "title": "CADA VEZ MÁS GRANDE"
+  },
+  {
+   "t": "Y en esa escalada aparecen jefes peligrosos, encargos que salen mal y gente en la que no está claro si se puede confiar.",
+   "kind": "clip",
+   "clips": [
+    "d_grupo",
+    "d_huida"
+   ],
+   "label": "EL TONO",
+   "title": "EN QUIÉN CONFIAR"
+  },
+  {
+   "t": "Parte tres. El mapa.",
+   "kind": "chapter",
+   "clips": [
+    "img:aerial"
+   ],
+   "label": "PARTE 3",
+   "title": "EL MAPA",
+   "mus": "track:miami_nights@0"
+  },
+  {
+   "t": "Todo pasa en el estado de Leonida, la versión de GTA de Florida. Según Rockstar, tiene seis regiones.",
+   "kind": "list",
+   "clips": [
+    "img:aerial"
+   ],
+   "label": "LEONIDA",
+   "title": "6 REGIONES",
+   "items": [
+    "Vice City",
+    "Leonida Keys",
+    "Grassrivers",
+    "Port Gellhorn",
+    "Ambrosia",
+    "Mount Kalaga"
+   ]
+  },
+  {
+   "t": "Vice City, inspirada en Miami, vuelve más de veinte años después de GTA Vice City.",
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_27",
+    "img:vice_city_15"
+   ],
+   "label": "VICE CITY",
+   "title": "LA CIUDAD"
+  },
+  {
+   "t": "Rascacielos, puerto, playas de arena blanca, clubs de neón y calles llenas de murales. Todo con ese aire de los años ochenta que siempre ha tenido Vice City.",
+   "kind": "clip",
+   "clips": [
+    "d_torre",
+    "a_patinete"
+   ],
+   "label": "VICE CITY",
+   "title": "SU ESTILO"
+  },
+  {
+   "t": "Los Cayos de Leonida, con islas, puentes y un fondo marino para explorar.",
+   "kind": "clip",
+   "clips": [
+    "img:leonida_keys_07",
+    "img:ue_safehouse"
+   ],
+   "label": "LOS CAYOS",
+   "title": "ISLAS Y MAR"
+  },
+  {
+   "t": "Y Grassrivers, los pantanos inspirados en los Everglades, con hidrodeslizadores… y caimanes.",
+   "kind": "clip",
+   "clips": [
+    "a_hidro",
+    "img:grassrivers_08"
+   ],
+   "label": "GRASSRIVERS",
+   "title": "PANTANOS"
+  },
+  {
+   "t": "Del resto de regiones, Port Gellhorn, Ambrosia y Mount Kalaga, Rockstar ha enseñado mucho menos. Las iremos descubriendo jugando.",
+   "kind": "list",
+   "clips": [
+    "img:aerial"
+   ],
+   "label": "POR DESCUBRIR",
+   "title": "LO QUE FALTA",
+   "items": [
+    "Port Gellhorn",
+    "Ambrosia",
+    "Mount Kalaga"
+   ]
+  },
+  {
+   "t": "Parte cuatro. Los personajes.",
+   "kind": "chapter",
+   "clips": [
+    "img:boobie_ike_01"
+   ],
+   "label": "PARTE 4",
+   "title": "LOS PERSONAJES",
+   "mus": "track:club_diver@3"
+  },
+  {
+   "t": "Boobie Ike, leyenda de Vice City con inmuebles, un club y un estudio de grabación. Y Dre'Quan Priest, su socio en el sello musical.",
+   "kind": "cards",
+   "clips": [
+    "img:boobie_ike_01",
+    "img:drequan_priest_01"
+   ],
+   "label": "LA MÚSICA",
+   "title": "BOOBIE Y DRE'QUAN",
+   "items": [
+    "BOOBIE IKE",
+    "DRE'QUAN"
+   ]
+  },
+  {
+   "t": "Real Dimez, el dúo de raperas virales. Brian Heder, el traficante veterano de los Cayos. Y Cal Hampton, el amigo paranoico de Jason.",
+   "kind": "cards",
+   "clips": [
+    "img:real_dimez_02",
+    "img:brian_heder_02",
+    "img:cal_hampton_01"
+   ],
+   "label": "LOS CAYOS Y LA CALLE",
+   "title": "MÁS PERSONAJES",
+   "items": [
+    "REAL DIMEZ",
+    "BRIAN",
+    "CAL"
+   ]
+  },
+  {
+   "t": "Y Raúl Bautista, el atracador de bancos que pone a prueba a la pareja en el gameplay.",
+   "kind": "clip",
+   "clips": [
+    "img:raul_bautista_03"
+   ],
+   "label": "RAÚL",
+   "title": "EL ATRACADOR"
+  },
+  {
+   "t": "También salen Andrés de León, el famoso al que hay que proteger en una fiesta, y Ernesto, que en pleno golpe avisa de que sus amigos del grupo especial van de camino.",
+   "kind": "cards",
+   "clips": [
+    "img:andres_de_leon",
+    "q_ernesto"
+   ],
+   "label": "SECUNDARIOS",
+   "title": "MÁS NOMBRES",
+   "items": [
+    "ANDRÉS DE LEÓN",
+    "ERNESTO"
+   ]
+  },
+  {
+   "t": "Parte cinco. Cómo se juega.",
+   "kind": "chapter",
+   "clips": [
+    "d_coche"
+   ],
+   "label": "PARTE 5",
+   "title": "EL GAMEPLAY",
+   "mus": "track:hot_pursuit@8"
+  },
+  {
+   "t": "Según lo que se ha visto, el mundo es continuo: entras en edificios sin cortes y la ciudad está llena de vida.",
+   "kind": "clip",
+   "clips": [
+    "d_pasillo",
+    "a_playa"
+   ],
+   "label": "MUNDO VIVO",
+   "title": "SIN CORTES"
+  },
+  {
+   "t": "Los vecinos discuten en los pasillos, la gente toma el sol en la playa, el tráfico frena y adelanta como en una ciudad real.",
+   "kind": "clip",
+   "clips": [
+    "d_coche",
+    "a_mar"
+   ],
+   "label": "MUNDO VIVO",
+   "title": "CADA UNO A LO SUYO"
+  },
+  {
+   "t": "Los golpes van desde tiendas hasta joyerías y discotecas, con persecuciones muy intensas.",
+   "kind": "clip",
+   "clips": [
+    "m_golpe1",
+    "d_persecucion"
+   ],
+   "label": "GOLPES",
+   "title": "ACCIÓN"
+  },
+  {
+   "t": "Y la policía no se lo pone fácil a nadie: embiste, persigue por tierra y, en las imágenes oficiales, también por agua y aire.",
+   "kind": "clip",
+   "clips": [
+    "m_poli_flip",
+    "img:vice_city_17"
+   ],
+   "label": "LA POLICÍA",
+   "title": "NO PERDONA"
+  },
+  {
+   "t": "El móvil es clave: mensajes en pantalla en plena acción, y gente grabando y emitiendo en directo todo lo que pasa.",
+   "kind": "clip",
+   "clips": [
+    "d_mensaje",
+    "d_trunk"
+   ],
+   "label": "EL MÓVIL",
+   "title": "REDES SOCIALES"
+  },
+  {
+   "t": "Esto encaja con la Florida real, donde las noticias virales locas son casi un género propio. GTA 6 lo convierte en parte del juego.",
+   "kind": "clip",
+   "clips": [
+    "d_trunk"
+   ],
+   "label": "FLORIDA MAN",
+   "title": "LO VIRAL"
+  },
+  {
+   "t": "Y hay de todo para desconectar: playa, gimnasio, kayak, motos de agua, paracaídas, discotecas.",
+   "kind": "cards",
+   "clips": [
+    "a_kayak",
+    "a_jetski",
+    "a_paracaidas"
+   ],
+   "label": "OCIO",
+   "title": "QUÉ HACER",
+   "items": [
+    "KAYAK",
+    "MOTO DE AGUA",
+    "PARACAÍDAS"
+   ]
+  },
+  {
+   "t": "E incluso detalles pequeños, como poder acariciar a un perro, que tanto pedían los fans.",
+   "kind": "clip",
+   "clips": [
+    "d_perro_l"
+   ],
+   "label": "DETALLE",
+   "title": "EL PERRO"
+  },
+  {
+   "t": "Y parte seis. Los récords.",
+   "kind": "chapter",
+   "clips": [
+    "img:jason_and_lucia_19"
+   ],
+   "label": "PARTE 6",
+   "title": "LOS RÉCORDS",
+   "mus": "track:five_armies@14"
+  },
+  {
+   "t": "Según Take-Two, el segundo tráiler superó los cuatrocientos setenta y cinco millones de visualizaciones en veinticuatro horas, sumando plataformas. El mayor lanzamiento de un vídeo de la historia, según la compañía.",
+   "kind": "stat",
+   "clips": [
+    "img:jason_and_lucia_19"
+   ],
+   "label": "TRÁILER 2 · 24 HORAS",
+   "stat": {
+    "value": 475,
+    "suffix": " M"
+   },
+   "title": "FUENTE: TAKE-TWO"
+  },
+  {
+   "t": "Antes de salir, GTA 6 ya era, probablemente, el juego más esperado de la historia. Y ahora la gente por fin está jugando.",
+   "kind": "panel",
+   "clips": [
+    "img:keyart"
+   ],
+   "label": "CONCLUSIÓN",
+   "title": "EL MÁS ESPERADO",
+   "sub": "Y por fin está aquí"
+  },
+  {
+   "t": "Y esto es solo lo que sabemos. Todo lo que descubramos jugando lo iré contando aquí, en vídeos nuevos cada día.",
+   "kind": "panel",
+   "clips": [
+    "img:vice_city_19"
+   ],
+   "label": "Y AHORA",
+   "title": "LO QUE VIENE",
+   "sub": "Vídeos nuevos cada día"
+  },
+  {
+   "t": "¿Qué es lo que más te ha gustado hasta ahora? Te leo en comentarios. Y suscríbete, que vienen más vídeos de GTA 6.",
+   "kind": "outro",
+   "clips": [
+    "d_final"
+   ],
+   "title": "¿QUÉ TE HA GUSTADO?",
+   "sub": "Te leo en comentarios 👇",
+   "mus": "track:hitman@40"
+  }
+ ]
+}

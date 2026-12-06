@@ -1,0 +1,119 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:danger_storm@0",
+ "lines": [
+  {
+   "t": "Brian contra Raúl. ¿Quién es peor jefe en GTA 6?",
+   "imgs": [
+    "brian_heder_02"
+   ],
+   "title": [
+    [
+     "BRIAN"
+    ],
+    [
+     "*VS RAÚL*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Brian: traficante de la vieja escuela. Te deja una casa gratis… pero tienes que cobrar deudas por él.",
+   "imgs": [
+    "brian_heder_03"
+   ],
+   "title": [
+    [
+     "BRIAN"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Raúl: atracador de bancos veterano. Te prueba en plena huida, con la policía detrás.",
+   "imgs": [
+    "raul_bautista_04"
+   ],
+   "title": [
+    [
+     "RAÚL"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Uno te hace trabajar en los Cayos. El otro te mete en golpes cada vez más grandes.",
+   "imgs": [
+    "raul_bautista_03"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Los dos sonríen mucho. Y eso, en GTA, nunca es buena señal.",
+   "imgs": [
+    "brian_heder_01"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Con quién trabajarías? ¡Comenta!",
+   "imgs": [
+    "raul_bautista_02"
+   ],
+   "title": [
+    [
+     "¿BRIAN",
+     "O"
+    ],
+    [
+     "*RAÚL*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "rate": "+11%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:hep_cats@0",
+ "lines": [
+  {
+   "t": "Errores que TODOS vamos a cometer en GTA 6. Admítelo.",
+   "imgs": [
+    "v:d_persecucion"
+   ],
+   "title": [
+    [
+     "ERRORES"
+    ],
+    [
+     "*DE NOVATO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true,
+   "clipFrom": 0
+  },
+  {
+   "t": "Uno: entrar en una tienda a comprar… y acabar con la policía detrás.",
+   "imgs": [
+    "v:m_tienda2"
+   ],
+   "title": [
+    [
+     "1"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Dos: meterte en el pantano de noche sin pensar en los caimanes.",
+   "imgs": [
+    "grassrivers_08"
+   ],
+   "title": [
+    [
+     "2"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Tres: salir en patinete y acabar en el suelo a la primera curva.",
+   "imgs": [
+    "v:a_patinete"
+   ],
+   "title": [
+    [
+     "3"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "speed": 0.7,
+   "clipFrom": 0
+  },
+  {
+   "t": "Y cuatro: hacer el tonto en la calle… y que te graben con el móvil.",
+   "imgs": [
+    "v:d_trunk"
+   ],
+   "title": [
+    [
+     "4"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "¿Cuál vas a cometer tú seguro? ¡Comenta!",
+   "imgs": [
+    "v:d_persecucion"
+   ],
+   "title": [
+    [
+     "¿CUÁL",
+     "ES",
+     "EL"
+    ],
+    [
+     "*TUYO*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ],
+   "clipFrom": 6
+  }
+ ]
+}

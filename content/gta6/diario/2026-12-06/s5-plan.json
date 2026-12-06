@@ -1,0 +1,130 @@
+{
+ "rate": "+11%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:cut_and_run@0",
+ "lines": [
+  {
+   "t": "Cuatro cosas que GTA 6 hace mejor que GTA 5. En treinta segundos.",
+   "imgs": [
+    "vice_city_27"
+   ],
+   "title": [
+    [
+     "MEJOR",
+     "QUE"
+    ],
+    [
+     "*GTA 5*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Uno: la ciudad. Vice City y todo Leonida, en vez de Los Santos.",
+   "imgs": [
+    "aerial"
+   ],
+   "title": [
+    [
+     "1"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Dos: una pareja de protagonistas, con Lucía como primera prota mujer de la saga moderna.",
+   "imgs": [
+    "jason_and_lucia_14"
+   ],
+   "title": [
+    [
+     "2"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Tres: un mundo más vivo, con gente grabando y emitiendo en directo.",
+   "imgs": [
+    "v:d_trunk"
+   ],
+   "title": [
+    [
+     "3"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Y cuatro: los gráficos. Muchas veces parece una foto.",
+   "imgs": [
+    "v:a_mar"
+   ],
+   "title": [
+    [
+     "4"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "¿Qué echas de menos de GTA 5? ¡Comenta!",
+   "imgs": [
+    "keyart"
+   ],
+   "title": [
+    [
+     "¿QUÉ",
+     "ECHAS"
+    ],
+    [
+     "*DE MENOS*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

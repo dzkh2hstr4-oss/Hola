@@ -1,0 +1,835 @@
+{
+ "theme": "news",
+ "scenes": [
+  {
+   "kind": "intro",
+   "clips": [
+    "img:keyart",
+    "img:vice_city_27",
+    "img:jason_and_lucia_14",
+    "img:vice_city_17"
+   ],
+   "label": "GTA 6 · RESUMEN",
+   "title": "TODO LO QUE SABEMOS",
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.7
+    }
+   ],
+   "mus": "track:hitman@1",
+   "s": 0.0,
+   "e": 11.88
+  },
+  {
+   "kind": "list",
+   "clips": [
+    "img:extended"
+   ],
+   "label": "ÍNDICE",
+   "title": "EN ESTE VÍDEO",
+   "items": [
+    "La fecha",
+    "La historia",
+    "El mapa",
+    "Los personajes",
+    "El gameplay",
+    "Los récords"
+   ],
+   "s": 11.88,
+   "e": 19.86
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:launch"
+   ],
+   "label": "PARTE 1",
+   "title": "LA FECHA",
+   "mus": "track:i_can_feel_it_coming@0",
+   "s": 19.86,
+   "e": 22.94
+  },
+  {
+   "kind": "stat",
+   "clips": [
+    "img:launch"
+   ],
+   "label": "LANZAMIENTO",
+   "stat": {
+    "value": 19
+   },
+   "title": "DE NOVIEMBRE DE 2026",
+   "s": 22.94,
+   "e": 29.15
+  },
+  {
+   "kind": "list",
+   "clips": [
+    "img:preload"
+   ],
+   "label": "LOS RETRASOS",
+   "title": "DOS RETRASOS",
+   "items": [
+    "2025 → mayo 2026",
+    "mayo → noviembre 2026"
+   ],
+   "s": 29.15,
+   "e": 35.79
+  },
+  {
+   "kind": "panel",
+   "clips": [
+    "img:preload"
+   ],
+   "label": "LOS RETRASOS",
+   "title": "MÁS TIEMPO",
+   "sub": "Para pulirlo",
+   "s": 35.79,
+   "e": 43.42
+  },
+  {
+   "kind": "stat",
+   "clips": [
+    "img:vintage3"
+   ],
+   "label": "GTA 5 · COPIAS",
+   "stat": {
+    "value": 225,
+    "suffix": " M"
+   },
+   "title": "EL LISTÓN",
+   "s": 43.42,
+   "e": 51.71
+  },
+  {
+   "kind": "panel",
+   "clips": [
+    "img:vintage3"
+   ],
+   "label": "DATO",
+   "title": "UNA GENERACIÓN ENTERA",
+   "sub": "Trece años de espera",
+   "s": 51.71,
+   "e": 59.21
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:jason_and_lucia_17"
+   ],
+   "label": "PARTE 2",
+   "title": "LA HISTORIA",
+   "mus": "track:echoes_of_time@0",
+   "s": 59.21,
+   "e": 62.45
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:jason_and_lucia_14",
+    "img:jason_and_lucia_16"
+   ],
+   "label": "LA PAREJA",
+   "title": "JASON Y LUCÍA",
+   "s": 62.45,
+   "e": 69.31
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:jason_duval_17",
+    "img:jason_duval_15"
+   ],
+   "label": "JASON",
+   "title": "EL EXMILITAR",
+   "s": 69.31,
+   "e": 79.85
+  },
+  {
+   "kind": "cards",
+   "clips": [
+    "img:jason_duval_15",
+    "img:jason_duval_06",
+    "img:jason_duval_19"
+   ],
+   "label": "JASON",
+   "title": "SUS DOS CARAS",
+   "items": [
+    "GIMNASIO",
+    "BAR",
+    "CARRETERA"
+   ],
+   "s": 79.85,
+   "e": 89.52
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:lucia_caminos_05",
+    "img:lucia_caminos_13"
+   ],
+   "label": "LUCÍA",
+   "title": "LA LUCHADORA",
+   "s": 89.52,
+   "e": 99.36
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_mensaje",
+    "d_coche2"
+   ],
+   "label": "LA PAREJA",
+   "title": "UN EQUIPO",
+   "s": 99.36,
+   "e": 109.26
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "m_tienda1",
+    "m_joya1"
+   ],
+   "label": "EL TONO",
+   "title": "CADA VEZ MÁS GRANDE",
+   "s": 109.26,
+   "e": 113.02
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_grupo",
+    "d_huida"
+   ],
+   "label": "EL TONO",
+   "title": "EN QUIÉN CONFIAR",
+   "s": 113.02,
+   "e": 119.99
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:aerial"
+   ],
+   "label": "PARTE 3",
+   "title": "EL MAPA",
+   "mus": "track:miami_nights@0",
+   "s": 119.99,
+   "e": 123.12
+  },
+  {
+   "kind": "list",
+   "clips": [
+    "img:aerial"
+   ],
+   "label": "LEONIDA",
+   "title": "6 REGIONES",
+   "items": [
+    "Vice City",
+    "Leonida Keys",
+    "Grassrivers",
+    "Port Gellhorn",
+    "Ambrosia",
+    "Mount Kalaga"
+   ],
+   "s": 123.12,
+   "e": 130.46
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_27",
+    "img:vice_city_15"
+   ],
+   "label": "VICE CITY",
+   "title": "LA CIUDAD",
+   "s": 130.46,
+   "e": 135.56
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_torre",
+    "a_patinete"
+   ],
+   "label": "VICE CITY",
+   "title": "SU ESTILO",
+   "s": 135.56,
+   "e": 145.73
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:leonida_keys_07",
+    "img:ue_safehouse"
+   ],
+   "label": "LOS CAYOS",
+   "title": "ISLAS Y MAR",
+   "s": 145.73,
+   "e": 150.21
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "a_hidro",
+    "img:grassrivers_08"
+   ],
+   "label": "GRASSRIVERS",
+   "title": "PANTANOS",
+   "s": 150.21,
+   "e": 156.18
+  },
+  {
+   "kind": "list",
+   "clips": [
+    "img:aerial"
+   ],
+   "label": "POR DESCUBRIR",
+   "title": "LO QUE FALTA",
+   "items": [
+    "Port Gellhorn",
+    "Ambrosia",
+    "Mount Kalaga"
+   ],
+   "s": 156.18,
+   "e": 164.81
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:boobie_ike_01"
+   ],
+   "label": "PARTE 4",
+   "title": "LOS PERSONAJES",
+   "mus": "track:club_diver@3",
+   "s": 164.81,
+   "e": 168.5
+  },
+  {
+   "kind": "cards",
+   "clips": [
+    "img:boobie_ike_01",
+    "img:drequan_priest_01"
+   ],
+   "label": "LA MÚSICA",
+   "title": "BOOBIE Y DRE'QUAN",
+   "items": [
+    "BOOBIE IKE",
+    "DRE'QUAN"
+   ],
+   "s": 168.5,
+   "e": 177.07
+  },
+  {
+   "kind": "cards",
+   "clips": [
+    "img:real_dimez_02",
+    "img:brian_heder_02",
+    "img:cal_hampton_01"
+   ],
+   "label": "LOS CAYOS Y LA CALLE",
+   "title": "MÁS PERSONAJES",
+   "items": [
+    "REAL DIMEZ",
+    "BRIAN",
+    "CAL"
+   ],
+   "s": 177.07,
+   "e": 187.26
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:raul_bautista_03"
+   ],
+   "label": "RAÚL",
+   "title": "EL ATRACADOR",
+   "s": 187.26,
+   "e": 191.99
+  },
+  {
+   "kind": "cards",
+   "clips": [
+    "img:andres_de_leon",
+    "q_ernesto"
+   ],
+   "label": "SECUNDARIOS",
+   "title": "MÁS NOMBRES",
+   "items": [
+    "ANDRÉS DE LEÓN",
+    "ERNESTO"
+   ],
+   "s": 191.99,
+   "e": 201.09
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "d_coche"
+   ],
+   "label": "PARTE 5",
+   "title": "EL GAMEPLAY",
+   "mus": "track:hot_pursuit@8",
+   "s": 201.09,
+   "e": 204.59
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_pasillo",
+    "a_playa"
+   ],
+   "label": "MUNDO VIVO",
+   "title": "SIN CORTES",
+   "s": 204.59,
+   "e": 210.63
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_coche",
+    "a_mar"
+   ],
+   "label": "MUNDO VIVO",
+   "title": "CADA UNO A LO SUYO",
+   "s": 210.63,
+   "e": 217.88
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "m_golpe1",
+    "d_persecucion"
+   ],
+   "label": "GOLPES",
+   "title": "ACCIÓN",
+   "s": 217.88,
+   "e": 223.11
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "m_poli_flip",
+    "img:vice_city_17"
+   ],
+   "label": "LA POLICÍA",
+   "title": "NO PERDONA",
+   "s": 223.11,
+   "e": 230.86
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_mensaje",
+    "d_trunk"
+   ],
+   "label": "EL MÓVIL",
+   "title": "REDES SOCIALES",
+   "s": 230.86,
+   "e": 237.78
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_trunk"
+   ],
+   "label": "FLORIDA MAN",
+   "title": "LO VIRAL",
+   "s": 237.78,
+   "e": 246.47
+  },
+  {
+   "kind": "cards",
+   "clips": [
+    "a_kayak",
+    "a_jetski",
+    "a_paracaidas"
+   ],
+   "label": "OCIO",
+   "title": "QUÉ HACER",
+   "items": [
+    "KAYAK",
+    "MOTO DE AGUA",
+    "PARACAÍDAS"
+   ],
+   "s": 246.47,
+   "e": 253.87
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_perro_l"
+   ],
+   "label": "DETALLE",
+   "title": "EL PERRO",
+   "s": 253.87,
+   "e": 259.14
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:jason_and_lucia_19"
+   ],
+   "label": "PARTE 6",
+   "title": "LOS RÉCORDS",
+   "mus": "track:five_armies@14",
+   "s": 259.14,
+   "e": 262.86
+  },
+  {
+   "kind": "stat",
+   "clips": [
+    "img:jason_and_lucia_19"
+   ],
+   "label": "TRÁILER 2 · 24 HORAS",
+   "stat": {
+    "value": 475,
+    "suffix": " M"
+   },
+   "title": "FUENTE: TAKE-TWO",
+   "s": 262.86,
+   "e": 275.68
+  },
+  {
+   "kind": "panel",
+   "clips": [
+    "img:keyart"
+   ],
+   "label": "CONCLUSIÓN",
+   "title": "EL MÁS ESPERADO",
+   "sub": "Y por fin está aquí",
+   "s": 275.68,
+   "e": 284.32
+  },
+  {
+   "kind": "panel",
+   "clips": [
+    "img:vice_city_19"
+   ],
+   "label": "Y AHORA",
+   "title": "LO QUE VIENE",
+   "sub": "Vídeos nuevos cada día",
+   "s": 284.32,
+   "e": 291.59
+  },
+  {
+   "kind": "outro",
+   "clips": [
+    "d_final"
+   ],
+   "title": "¿QUÉ TE HA GUSTADO?",
+   "sub": "Te leo en comentarios 👇",
+   "mus": "track:hitman@40",
+   "s": 291.59,
+   "e": 301.31
+  }
+ ],
+ "captions": [
+  {
+   "t": "Si no has seguido nada de GTA 6, o simplemente quieres tenerlo todo claro de una vez, este es tu vídeo. Todo lo que sabemos, de forma ordenada y con datos oficiales, en cinco minutos.",
+   "s": 0.05,
+   "e": 11.7
+  },
+  {
+   "t": "Fecha, historia, mapa, personajes, cómo se juega… y los récords que ha batido. Vamos por partes.",
+   "s": 11.93,
+   "e": 19.68
+  },
+  {
+   "t": "Parte uno. La fecha.",
+   "s": 20.26,
+   "e": 22.44
+  },
+  {
+   "t": "GTA 6 salió el diecinueve de noviembre de dos mil veintiséis, para PlayStation 5 y Xbox Series.",
+   "s": 22.99,
+   "e": 28.97
+  },
+  {
+   "t": "Antes se retrasó dos veces: primero de dos mil veinticinco a mayo de dos mil veintiséis, y después hasta noviembre.",
+   "s": 29.2,
+   "e": 35.61
+  },
+  {
+   "t": "Cada retraso fue un drama en redes. Pero Rockstar siempre dijo lo mismo: necesitaban más tiempo para pulir el juego.",
+   "s": 35.84,
+   "e": 43.24
+  },
+  {
+   "t": "Trece años después de GTA 5, que salió en septiembre de dos mil trece y ya supera los doscientos veinticinco millones de copias, según Take-Two.",
+   "s": 43.47,
+   "e": 51.53
+  },
+  {
+   "t": "La espera fue tan larga que hay jugadores que eran niños cuando salió GTA 5 y que hoy juegan a GTA 6 siendo adultos.",
+   "s": 51.76,
+   "e": 59.03
+  },
+  {
+   "t": "Parte dos. La historia.",
+   "s": 59.61,
+   "e": 61.95
+  },
+  {
+   "t": "Los protagonistas son Jason Duval y Lucía Caminos. Una pareja que se mete en el mundo del crimen de Leonida.",
+   "s": 62.5,
+   "e": 69.13
+  },
+  {
+   "t": "Jason, según Rockstar, creció rodeado de estafadores, pasó por el ejército y acabó trabajando para traficantes en los Cayos. Solo quiere una vida tranquila.",
+   "s": 69.36,
+   "e": 79.67
+  },
+  {
+   "t": "En las imágenes oficiales le vemos en el gimnasio, en un bar con amigos, conduciendo o con un fusil en la mano. Un tipo tranquilo… hasta que deja de serlo.",
+   "s": 79.9,
+   "e": 89.34
+  },
+  {
+   "t": "Lucía aprendió a pelear de niña, acabó en la cárcel de Leonida y ahora quiere una vida mejor. Es la primera protagonista mujer de la saga principal en la era moderna.",
+   "s": 89.57,
+   "e": 99.18
+  },
+  {
+   "t": "En el gameplay se ve claramente su relación: se cuidan, se avisan por el móvil, deciden juntos. No son dos protagonistas por separado, son un equipo.",
+   "s": 99.41,
+   "e": 109.08
+  },
+  {
+   "t": "Lo que empieza como golpes pequeños se va complicando cada vez más.",
+   "s": 109.31,
+   "e": 112.84
+  },
+  {
+   "t": "Y en esa escalada aparecen jefes peligrosos, encargos que salen mal y gente en la que no está claro si se puede confiar.",
+   "s": 113.07,
+   "e": 119.81
+  },
+  {
+   "t": "Parte tres. El mapa.",
+   "s": 120.39,
+   "e": 122.62
+  },
+  {
+   "t": "Todo pasa en el estado de Leonida, la versión de GTA de Florida. Según Rockstar, tiene seis regiones.",
+   "s": 123.17,
+   "e": 130.28
+  },
+  {
+   "t": "Vice City, inspirada en Miami, vuelve más de veinte años después de GTA Vice City.",
+   "s": 130.51,
+   "e": 135.38
+  },
+  {
+   "t": "Rascacielos, puerto, playas de arena blanca, clubs de neón y calles llenas de murales. Todo con ese aire de los años ochenta que siempre ha tenido Vice City.",
+   "s": 135.61,
+   "e": 145.55
+  },
+  {
+   "t": "Los Cayos de Leonida, con islas, puentes y un fondo marino para explorar.",
+   "s": 145.78,
+   "e": 150.03
+  },
+  {
+   "t": "Y Grassrivers, los pantanos inspirados en los Everglades, con hidrodeslizadores… y caimanes.",
+   "s": 150.26,
+   "e": 156.0
+  },
+  {
+   "t": "Del resto de regiones, Port Gellhorn, Ambrosia y Mount Kalaga, Rockstar ha enseñado mucho menos. Las iremos descubriendo jugando.",
+   "s": 156.23,
+   "e": 164.63
+  },
+  {
+   "t": "Parte cuatro. Los personajes.",
+   "s": 165.21,
+   "e": 168.0
+  },
+  {
+   "t": "Boobie Ike, leyenda de Vice City con inmuebles, un club y un estudio de grabación. Y Dre'Quan Priest, su socio en el sello musical.",
+   "s": 168.55,
+   "e": 176.89
+  },
+  {
+   "t": "Real Dimez, el dúo de raperas virales. Brian Heder, el traficante veterano de los Cayos. Y Cal Hampton, el amigo paranoico de Jason.",
+   "s": 177.12,
+   "e": 187.08
+  },
+  {
+   "t": "Y Raúl Bautista, el atracador de bancos que pone a prueba a la pareja en el gameplay.",
+   "s": 187.31,
+   "e": 191.81
+  },
+  {
+   "t": "También salen Andrés de León, el famoso al que hay que proteger en una fiesta, y Ernesto, que en pleno golpe avisa de que sus amigos del grupo especial van de camino.",
+   "s": 192.04,
+   "e": 200.91
+  },
+  {
+   "t": "Parte cinco. Cómo se juega.",
+   "s": 201.49,
+   "e": 204.09
+  },
+  {
+   "t": "Según lo que se ha visto, el mundo es continuo: entras en edificios sin cortes y la ciudad está llena de vida.",
+   "s": 204.64,
+   "e": 210.45
+  },
+  {
+   "t": "Los vecinos discuten en los pasillos, la gente toma el sol en la playa, el tráfico frena y adelanta como en una ciudad real.",
+   "s": 210.68,
+   "e": 217.7
+  },
+  {
+   "t": "Los golpes van desde tiendas hasta joyerías y discotecas, con persecuciones muy intensas.",
+   "s": 217.93,
+   "e": 222.93
+  },
+  {
+   "t": "Y la policía no se lo pone fácil a nadie: embiste, persigue por tierra y, en las imágenes oficiales, también por agua y aire.",
+   "s": 223.16,
+   "e": 230.68
+  },
+  {
+   "t": "El móvil es clave: mensajes en pantalla en plena acción, y gente grabando y emitiendo en directo todo lo que pasa.",
+   "s": 230.91,
+   "e": 237.6
+  },
+  {
+   "t": "Esto encaja con la Florida real, donde las noticias virales locas son casi un género propio. GTA 6 lo convierte en parte del juego.",
+   "s": 237.83,
+   "e": 246.29
+  },
+  {
+   "t": "Y hay de todo para desconectar: playa, gimnasio, kayak, motos de agua, paracaídas, discotecas.",
+   "s": 246.52,
+   "e": 253.69
+  },
+  {
+   "t": "E incluso detalles pequeños, como poder acariciar a un perro, que tanto pedían los fans.",
+   "s": 253.92,
+   "e": 258.96
+  },
+  {
+   "t": "Y parte seis. Los récords.",
+   "s": 259.54,
+   "e": 262.36
+  },
+  {
+   "t": "Según Take-Two, el segundo tráiler superó los cuatrocientos setenta y cinco millones de visualizaciones en veinticuatro horas, sumando plataformas. El mayor lanzamiento de un vídeo de la historia, según la compañía.",
+   "s": 262.91,
+   "e": 275.5
+  },
+  {
+   "t": "Antes de salir, GTA 6 ya era, probablemente, el juego más esperado de la historia. Y ahora la gente por fin está jugando.",
+   "s": 275.73,
+   "e": 284.14
+  },
+  {
+   "t": "Y esto es solo lo que sabemos. Todo lo que descubramos jugando lo iré contando aquí, en vídeos nuevos cada día.",
+   "s": 284.37,
+   "e": 291.41
+  },
+  {
+   "t": "¿Qué es lo que más te ha gustado hasta ahora? Te leo en comentarios. Y suscríbete, que vienen más vídeos de GTA 6.",
+   "s": 291.64,
+   "e": 299.63
+  }
+ ],
+ "voice": "gta6/audio/largo-2026-12-06-voz.wav",
+ "total": 301.31,
+ "clipLen": {
+  "q_salte": 12.6,
+  "c_brian1": 14.5,
+  "d_ascensor3": 23.0,
+  "d_coche2": 40.0,
+  "d_parking": 34.0,
+  "d_carrusel": 73.0,
+  "c_callejon": 1.23,
+  "d_noche": 8.0,
+  "a_patinete": 3.5,
+  "d_coche": 50.0,
+  "c_entrada": 3.9,
+  "c_dentro": 2.47,
+  "d_grupo": 18.0,
+  "d_lucia": 26.0,
+  "d_raul": 35.0,
+  "q_redada": 5.8,
+  "d_tiro1": 17.0,
+  "a_hidro": 3.0,
+  "a_kayak": 2.0,
+  "d_ascensor": 21.0,
+  "a_selfie": 3.2,
+  "m_poli_tiro": 4.5,
+  "m_tienda1": 4.0,
+  "a_motocross": 4.2,
+  "q_prueba": 9.8,
+  "d_puerta_l": 20.0,
+  "d_huida": 27.0,
+  "d_cama": 15.0,
+  "a_jetski": 1.83,
+  "a_mar": 2.6,
+  "d_tele": 32.0,
+  "d_fiesta": 34.0,
+  "d_casa": 20.0,
+  "a_circuito": 5.3,
+  "d_final": 33.0,
+  "d_oficina": 36.0,
+  "d_pasillo": 14.0,
+  "d_monitores": 12.0,
+  "d_ascensor2": 15.0,
+  "d_mensaje": 16.0,
+  "q_gloria2": 6.8,
+  "d_torre": 7.0,
+  "d_llamada": 32.0,
+  "m_golpe2": 5.0,
+  "q_ernesto": 11.3,
+  "a_club": 4.0,
+  "q_trabajo": 12.8,
+  "m_golpe3": 7.0,
+  "q_ladrillos": 3.4,
+  "d_cochenoche_l": 14.0,
+  "d_persecucion": 30.0,
+  "d_callejera": 8.0,
+  "a_gym": 3.3,
+  "d_ropa": 16.0,
+  "d_tiro2": 28.0,
+  "d_perro_l": 9.0,
+  "d_mesa": 20.0,
+  "a_coche": 6.0,
+  "m_poli_flip": 6.0,
+  "d_titulo": 20.0,
+  "m_joya2": 6.6,
+  "d_redada": 18.0,
+  "d_discurso": 22.0,
+  "d_bolsa": 8.0,
+  "q_profesional": 11.4,
+  "m_tienda2": 6.0,
+  "m_joya1": 3.2,
+  "d_perro": 9.0,
+  "q_gloria": 16.0,
+  "m_tienda3": 3.0,
+  "m_furgon": 1.9,
+  "d_llegada": 8.0,
+  "d_ataque": 18.0,
+  "a_disco": 2.7,
+  "d_trunk": 19.0,
+  "m_golpe1": 6.0,
+  "d_cochenoche": 14.0,
+  "d_puerta": 20.0,
+  "d_azotea": 38.0,
+  "d_jet": 14.0,
+  "d_aeropuerto": 27.0,
+  "d_mesa2": 23.0,
+  "c_saludo": 2.47,
+  "d_tiro3": 42.0,
+  "q_trunk": 13.4,
+  "a_playa": 2.6,
+  "q_bajarte": 7.8,
+  "a_paracaidas": 9.7
+ },
+ "clipVolume": 0,
+ "brand": "GTA VI · RESUMEN"
+}
