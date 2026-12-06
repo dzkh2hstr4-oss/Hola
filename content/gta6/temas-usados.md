@@ -74,6 +74,11 @@
 | 5-dic-2026 | 5 datos en 20 segundos | 5 datos en 20 s | img keyart, launch, aerial, vice_city_27 |
 | 5-dic-2026 | 3 misterios sin resolver | 3 misterios | d_jet, vice_city_16, d_ataque |
 | 5-dic-2026 | POV vecino de Vice City | POV: eres un vecino | a_selfie, a_gym, a_patinete, d_trunk, a_disco |
+| 6-dic-2026 | Elige rápido (personajes) | Elige rápido | img personajes |
+| 6-dic-2026 | Errores de novato | Errores que cometerás | m_tienda2, grassrivers_08, a_patinete, d_trunk |
+| 6-dic-2026 | Qué haría con 1 millón | 1 millón en GTA 6 | img ue_safehouse, ue_cheetah, ue_squalo, vice_city_13 |
+| 6-dic-2026 | Brian vs Raúl (peor jefe) | ¿Quién es peor jefe? | img brian_heder_*, raul_bautista_* |
+| 6-dic-2026 | 4 cosas mejores que GTA 5 | Mejor que GTA 5 | img aerial, jason_and_lucia_14, d_trunk, a_mar |
 
 ## Vídeos largos
 | Fecha | Tema | Formato |
@@ -88,6 +93,7 @@
 | 30-nov-2026 | GTA 6 vs GTA 5: todas las diferencias (ciudad, protas, móvil, mundo vivo, golpes, actividades, gráficos, hype) | comparativa |
 | 2-dic-2026 | Analizo las imágenes oficiales: 20 detalles (portada, pareja, cárcel, Jason, canales, discoteca, caimán, fondo del mar, hombre de la mano) | análisis de imágenes |
 | 4-dic-2026 | Tier list de todos los personajes (Cal C, Real Dimez B, Dre'Quan B, Andrés C, Brian A, Boobie A, Raúl S, Jason A, Lucía S) | tier list |
+| 6-dic-2026 | Todo lo que sabemos de GTA 6 en 5 minutos (fecha, historia, mapa, personajes, gameplay, récords) | resumen |
 | 24-nov-2026 | La historia de Vice City: 1997 → 2002 (Tommy, Lance) → VCS 2006 → GTA 6, 5 diferencias | documental cronológico |
 
 ## Ideas pendientes (tachar al usar)
