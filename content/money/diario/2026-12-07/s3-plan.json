@@ -1,0 +1,85 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:volatile_reaction@17",
+ "lines": [
+  {
+   "t": "Netflix once offered to sell itself to Blockbuster for fifty million dollars. Blockbuster said no.",
+   "kind": "hook",
+   "title": "NETFLIX FOR *$50M*",
+   "icon": "📼",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "NETFLIX FOR *$50M*",
+     "icon": "📼"
+    },
+    {
+     "kind": "receipt",
+     "title": "THE OFFER · 2000",
+     "items": [
+      {
+       "label": "Netflix",
+       "price": "$50M"
+      }
+     ],
+     "total": "Rejected"
+    }
+   ]
+  },
+  {
+   "t": "According to Netflix co-founder Marc Randolph, Blockbuster's team basically laughed at them.",
+   "kind": "big",
+   "title": "THEY *LAUGHED*",
+   "icon": "😂",
+   "bg": "grid"
+  },
+  {
+   "t": "Back then, Blockbuster had thousands of stores. Netflix was a small company mailing DVDs.",
+   "kind": "bars",
+   "title": "THE YEAR *2000*",
+   "items": [
+    {
+     "label": "Blockbuster",
+     "value": 100,
+     "display": "giant"
+    },
+    {
+     "label": "Netflix",
+     "value": 3,
+     "display": "tiny"
+    }
+   ],
+   "pick": 0,
+   "bg": "blueprint"
+  },
+  {
+   "t": "Ten years later, Blockbuster filed for bankruptcy. Netflix became a global giant.",
+   "kind": "timeline",
+   "title": "WHAT *HAPPENED*",
+   "items": [
+    {
+     "label": "2000",
+     "display": "says no"
+    },
+    {
+     "label": "2010",
+     "display": "bankrupt"
+    }
+   ],
+   "bg": "stripes"
+  },
+  {
+   "t": "Never laugh at the small company. Follow for more.",
+   "kind": "outro",
+   "title": "DON'T *LAUGH*",
+   "bg": "neon"
+  }
+ ]
+}

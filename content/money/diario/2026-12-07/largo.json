@@ -1,0 +1,3728 @@
+{
+ "vertical": false,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "THE MOST EXPENSIVE *MISTAKES*",
+   "icon": "💸",
+   "bg": "neon",
+   "mus": "track:the_descent@4",
+   "s": 0.0,
+   "e": 2.71
+  },
+  {
+   "kind": "hook",
+   "title": "THE MOST EXPENSIVE *MISTAKES*",
+   "icon": "💸",
+   "bg": "neon",
+   "s": 2.71,
+   "e": 5.43,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "prices",
+   "items": [
+    {
+     "label": "Sold for",
+     "price": "$800"
+    },
+    {
+     "label": "Worth today (reported)",
+     "price": "$300B+"
+    }
+   ],
+   "pick": 1,
+   "bg": "neon",
+   "s": 5.43,
+   "e": 8.14
+  },
+  {
+   "kind": "prices",
+   "items": [
+    {
+     "label": "Sold for",
+     "price": "$800"
+    },
+    {
+     "label": "Worth today (reported)",
+     "price": "$300B+"
+    }
+   ],
+   "pick": 1,
+   "bg": "neon",
+   "s": 8.14,
+   "e": 10.86,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "7 REAL *STORIES*",
+   "items": [
+    {
+     "label": "Apple's forgotten founder"
+    },
+    {
+     "label": "The billion-dollar pizza"
+    },
+    {
+     "label": "The hard drive in the trash"
+    },
+    {
+     "label": "Blockbuster and Netflix"
+    },
+    {
+     "label": "The band nobody wanted"
+    },
+    {
+     "label": "Kodak's own invention"
+    },
+    {
+     "label": "The speech that sank a company"
+    }
+   ],
+   "s": 10.86,
+   "e": 13.82
+  },
+  {
+   "kind": "list",
+   "title": "7 REAL *STORIES*",
+   "items": [
+    {
+     "label": "Apple's forgotten founder"
+    },
+    {
+     "label": "The billion-dollar pizza"
+    },
+    {
+     "label": "The hard drive in the trash"
+    },
+    {
+     "label": "Blockbuster and Netflix"
+    },
+    {
+     "label": "The band nobody wanted"
+    },
+    {
+     "label": "Kodak's own invention"
+    },
+    {
+     "label": "The speech that sank a company"
+    }
+   ],
+   "s": 13.82,
+   "e": 16.79,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "7 REAL *STORIES*",
+   "items": [
+    {
+     "label": "Apple's forgotten founder"
+    },
+    {
+     "label": "The billion-dollar pizza"
+    },
+    {
+     "label": "The hard drive in the trash"
+    },
+    {
+     "label": "Blockbuster and Netflix"
+    },
+    {
+     "label": "The band nobody wanted"
+    },
+    {
+     "label": "Kodak's own invention"
+    },
+    {
+     "label": "The speech that sank a company"
+    }
+   ],
+   "s": 16.79,
+   "e": 19.75,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "7 REAL *STORIES*",
+   "items": [
+    {
+     "label": "Apple's forgotten founder"
+    },
+    {
+     "label": "The billion-dollar pizza"
+    },
+    {
+     "label": "The hard drive in the trash"
+    },
+    {
+     "label": "Blockbuster and Netflix"
+    },
+    {
+     "label": "The band nobody wanted"
+    },
+    {
+     "label": "Kodak's own invention"
+    },
+    {
+     "label": "The speech that sank a company"
+    }
+   ],
+   "s": 19.75,
+   "e": 22.72,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "title": "MILLIONS TO *BILLIONS*",
+   "value": 400,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 0,
+   "label": "The biggest one (estimated)",
+   "hold": 1.0,
+   "s": 22.72,
+   "e": 25.41
+  },
+  {
+   "kind": "stack",
+   "title": "MILLIONS TO *BILLIONS*",
+   "value": 400,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 0,
+   "label": "The biggest one (estimated)",
+   "hold": 1.0,
+   "s": 25.41,
+   "e": 28.09,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "title": "MILLIONS TO *BILLIONS*",
+   "value": 400,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 0,
+   "label": "The biggest one (estimated)",
+   "hold": 1.0,
+   "s": 28.09,
+   "e": 30.78,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "title": "MILLIONS TO *BILLIONS*",
+   "value": 400,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 0,
+   "label": "The biggest one (estimated)",
+   "hold": 1.0,
+   "s": 30.78,
+   "e": 33.47,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "meter",
+   "title": "HOW PAINFUL",
+   "value": 98,
+   "label": "MISTAKE #5",
+   "s": 33.47,
+   "e": 35.76
+  },
+  {
+   "kind": "big",
+   "title": "NUMBER 5 *HURTS*",
+   "icon": "🤦",
+   "s": 35.76,
+   "e": 38.05
+  },
+  {
+   "kind": "chapter",
+   "label": "MISTAKE 1",
+   "title": "APPLE'S *THIRD FOUNDER*",
+   "bg": "grid",
+   "mus": "track:investigations@0",
+   "track": "1 · APPLE",
+   "hold": 1.0,
+   "s": 38.05,
+   "e": 40.12
+  },
+  {
+   "kind": "chapter",
+   "label": "MISTAKE 1",
+   "title": "APPLE'S *THIRD FOUNDER*",
+   "bg": "grid",
+   "track": "1 · APPLE",
+   "hold": 1.0,
+   "s": 40.12,
+   "e": 42.2,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "people",
+   "title": "THREE *FOUNDERS*",
+   "value": 3,
+   "points": [
+    3
+   ],
+   "icon": "🧑",
+   "track": "1 · APPLE",
+   "s": 42.2,
+   "e": 44.53
+  },
+  {
+   "kind": "people",
+   "title": "THREE *FOUNDERS*",
+   "value": 3,
+   "points": [
+    3
+   ],
+   "icon": "🧑",
+   "track": "1 · APPLE",
+   "s": 44.53,
+   "e": 46.85,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "pie",
+   "title": "WAYNE'S *SHARE*",
+   "value": 10,
+   "decimals": 0,
+   "label": "of Apple",
+   "track": "1 · APPLE",
+   "s": 46.85,
+   "e": 49.17
+  },
+  {
+   "kind": "pie",
+   "title": "WAYNE'S *SHARE*",
+   "value": 10,
+   "decimals": 0,
+   "label": "of Apple",
+   "track": "1 · APPLE",
+   "s": 49.17,
+   "e": 51.5,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "WHO WAS *WAYNE?*",
+   "items": [
+    {
+     "label": "In his forties"
+    },
+    {
+     "label": "Wrote the agreement"
+    },
+    {
+     "label": "Drew the first logo"
+    }
+   ],
+   "track": "1 · APPLE",
+   "s": 51.5,
+   "e": 54.5
+  },
+  {
+   "kind": "list",
+   "title": "WHO WAS *WAYNE?*",
+   "items": [
+    {
+     "label": "In his forties"
+    },
+    {
+     "label": "Wrote the agreement"
+    },
+    {
+     "label": "Drew the first logo"
+    }
+   ],
+   "track": "1 · APPLE",
+   "s": 54.5,
+   "e": 57.49,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "WHO WAS *WAYNE?*",
+   "items": [
+    {
+     "label": "In his forties"
+    },
+    {
+     "label": "Wrote the agreement"
+    },
+    {
+     "label": "Drew the first logo"
+    }
+   ],
+   "track": "1 · APPLE",
+   "s": 57.49,
+   "e": 60.49,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "receipt",
+   "title": "WHAT HE *GOT*",
+   "items": [
+    {
+     "label": "Sold 10% stake",
+     "price": "$800"
+    },
+    {
+     "label": "Later, to give up claims",
+     "price": "$1,500"
+    }
+   ],
+   "total": "$2,300",
+   "source": "Wikipedia / Fortune",
+   "track": "1 · APPLE",
+   "s": 60.49,
+   "e": 63.18
+  },
+  {
+   "kind": "receipt",
+   "title": "WHAT HE *GOT*",
+   "items": [
+    {
+     "label": "Sold 10% stake",
+     "price": "$800"
+    },
+    {
+     "label": "Later, to give up claims",
+     "price": "$1,500"
+    }
+   ],
+   "total": "$2,300",
+   "source": "Wikipedia / Fortune",
+   "track": "1 · APPLE",
+   "s": 63.18,
+   "e": 65.86,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "receipt",
+   "title": "WHAT HE *GOT*",
+   "items": [
+    {
+     "label": "Sold 10% stake",
+     "price": "$800"
+    },
+    {
+     "label": "Later, to give up claims",
+     "price": "$1,500"
+    }
+   ],
+   "total": "$2,300",
+   "source": "Wikipedia / Fortune",
+   "track": "1 · APPLE",
+   "s": 65.86,
+   "e": 68.55,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "receipt",
+   "title": "WHAT HE *GOT*",
+   "items": [
+    {
+     "label": "Sold 10% stake",
+     "price": "$800"
+    },
+    {
+     "label": "Later, to give up claims",
+     "price": "$1,500"
+    }
+   ],
+   "total": "$2,300",
+   "source": "Wikipedia / Fortune",
+   "track": "1 · APPLE",
+   "s": 68.55,
+   "e": 71.23,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "jar",
+   "title": "$2,300 *TOTAL*",
+   "value": 2300,
+   "points": [
+    2300
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "track": "1 · APPLE",
+   "s": 71.23,
+   "e": 74.34
+  },
+  {
+   "kind": "jar",
+   "title": "$2,300 *TOTAL*",
+   "value": 2300,
+   "points": [
+    2300
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "track": "1 · APPLE",
+   "s": 74.34,
+   "e": 77.46,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "IT FELT *SAFE*",
+   "icon": "🛡️",
+   "track": "1 · APPLE",
+   "s": 77.46,
+   "e": 79.94
+  },
+  {
+   "kind": "big",
+   "title": "IT FELT *SAFE*",
+   "icon": "🛡️",
+   "track": "1 · APPLE",
+   "s": 79.94,
+   "e": 82.42,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "IT FELT *SAFE*",
+   "icon": "🛡️",
+   "track": "1 · APPLE",
+   "s": 82.42,
+   "e": 84.9,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "WHO HAD MORE *TO LOSE*",
+   "items": [
+    {
+     "label": "Jobs & Wozniak · little to lose",
+     "tag": "good"
+    },
+    {
+     "label": "Wayne · house and savings",
+     "tag": "bad"
+    }
+   ],
+   "track": "1 · APPLE",
+   "s": 84.9,
+   "e": 87.59
+  },
+  {
+   "kind": "compare",
+   "title": "WHO HAD MORE *TO LOSE*",
+   "items": [
+    {
+     "label": "Jobs & Wozniak · little to lose",
+     "tag": "good"
+    },
+    {
+     "label": "Wayne · house and savings",
+     "tag": "bad"
+    }
+   ],
+   "track": "1 · APPLE",
+   "s": 87.59,
+   "e": 90.27,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "WHO HAD MORE *TO LOSE*",
+   "items": [
+    {
+     "label": "Jobs & Wozniak · little to lose",
+     "tag": "good"
+    },
+    {
+     "label": "Wayne · house and savings",
+     "tag": "bad"
+    }
+   ],
+   "track": "1 · APPLE",
+   "s": 90.27,
+   "e": 92.96,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "WHO HAD MORE *TO LOSE*",
+   "items": [
+    {
+     "label": "Jobs & Wozniak · little to lose",
+     "tag": "good"
+    },
+    {
+     "label": "Wayne · house and savings",
+     "tag": "bad"
+    }
+   ],
+   "track": "1 · APPLE",
+   "s": 92.96,
+   "e": 95.64,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "WHO HAD MORE *TO LOSE*",
+   "items": [
+    {
+     "label": "Jobs & Wozniak · little to lose",
+     "tag": "good"
+    },
+    {
+     "label": "Wayne · house and savings",
+     "tag": "bad"
+    }
+   ],
+   "track": "1 · APPLE",
+   "s": 95.64,
+   "e": 98.33,
+   "cont": 4,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 400,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Estimated value today (Fortune, 2025)",
+   "title": "UP TO",
+   "source": "Fortune, 2025",
+   "track": "1 · APPLE",
+   "hold": 1.0,
+   "s": 98.33,
+   "e": 101.09
+  },
+  {
+   "kind": "stat",
+   "value": 400,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Estimated value today (Fortune, 2025)",
+   "title": "UP TO",
+   "source": "Fortune, 2025",
+   "track": "1 · APPLE",
+   "hold": 1.0,
+   "s": 101.09,
+   "e": 103.85,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 400,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Estimated value today (Fortune, 2025)",
+   "title": "UP TO",
+   "source": "Fortune, 2025",
+   "track": "1 · APPLE",
+   "hold": 1.0,
+   "s": 103.85,
+   "e": 106.61,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "RISK VS *UPSIDE*",
+   "items": [
+    {
+     "label": "Avoided personal debt risk",
+     "tag": "good"
+    },
+    {
+     "label": "Gave up 10% of Apple",
+     "tag": "bad"
+    }
+   ],
+   "track": "1 · APPLE",
+   "s": 106.61,
+   "e": 108.98
+  },
+  {
+   "kind": "compare",
+   "title": "RISK VS *UPSIDE*",
+   "items": [
+    {
+     "label": "Avoided personal debt risk",
+     "tag": "good"
+    },
+    {
+     "label": "Gave up 10% of Apple",
+     "tag": "bad"
+    }
+   ],
+   "track": "1 · APPLE",
+   "s": 108.98,
+   "e": 111.34,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "RISK VS *UPSIDE*",
+   "items": [
+    {
+     "label": "Avoided personal debt risk",
+     "tag": "good"
+    },
+    {
+     "label": "Gave up 10% of Apple",
+     "tag": "bad"
+    }
+   ],
+   "track": "1 · APPLE",
+   "s": 111.34,
+   "e": 113.71,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "WOULD *YOU* RISK IT?",
+   "icon": "🤔",
+   "track": "1 · APPLE",
+   "s": 113.71,
+   "e": 116.88
+  },
+  {
+   "kind": "big",
+   "title": "WOULD *YOU* RISK IT?",
+   "icon": "🤔",
+   "track": "1 · APPLE",
+   "s": 116.88,
+   "e": 120.05,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "WOULD *YOU* RISK IT?",
+   "icon": "🤔",
+   "track": "1 · APPLE",
+   "s": 120.05,
+   "e": 123.22,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "MISTAKE 2",
+   "title": "THE BILLION-DOLLAR *PIZZA*",
+   "bg": "stripes",
+   "mus": "track:crypto@0",
+   "track": "2 · PIZZA",
+   "hold": 1.0,
+   "s": 123.22,
+   "e": 125.33
+  },
+  {
+   "kind": "chapter",
+   "label": "MISTAKE 2",
+   "title": "THE BILLION-DOLLAR *PIZZA*",
+   "bg": "stripes",
+   "track": "2 · PIZZA",
+   "hold": 1.0,
+   "s": 125.33,
+   "e": 127.43,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "MAY 22, *2010*",
+   "items": [
+    {
+     "label": "Offer",
+     "display": "10,000 BTC"
+    },
+    {
+     "label": "Deal",
+     "display": "2 pizzas"
+    }
+   ],
+   "source": "Bitcoin Magazine / CoinDesk",
+   "track": "2 · PIZZA",
+   "s": 127.43,
+   "e": 130.04
+  },
+  {
+   "kind": "timeline",
+   "title": "MAY 22, *2010*",
+   "items": [
+    {
+     "label": "Offer",
+     "display": "10,000 BTC"
+    },
+    {
+     "label": "Deal",
+     "display": "2 pizzas"
+    }
+   ],
+   "source": "Bitcoin Magazine / CoinDesk",
+   "track": "2 · PIZZA",
+   "s": 130.04,
+   "e": 132.66,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "MAY 22, *2010*",
+   "items": [
+    {
+     "label": "Offer",
+     "display": "10,000 BTC"
+    },
+    {
+     "label": "Deal",
+     "display": "2 pizzas"
+    }
+   ],
+   "source": "Bitcoin Magazine / CoinDesk",
+   "track": "2 · PIZZA",
+   "s": 132.66,
+   "e": 135.27,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "prices",
+   "items": [
+    {
+     "label": "10,000 BTC in 2010",
+     "price": "≈$41"
+    },
+    {
+     "label": "2 pizzas",
+     "price": "≈$30–41"
+    }
+   ],
+   "track": "2 · PIZZA",
+   "s": 135.27,
+   "e": 137.88
+  },
+  {
+   "kind": "prices",
+   "items": [
+    {
+     "label": "10,000 BTC in 2010",
+     "price": "≈$41"
+    },
+    {
+     "label": "2 pizzas",
+     "price": "≈$30–41"
+    }
+   ],
+   "track": "2 · PIZZA",
+   "s": 137.88,
+   "e": 140.48,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "prices",
+   "items": [
+    {
+     "label": "10,000 BTC in 2010",
+     "price": "≈$41"
+    },
+    {
+     "label": "2 pizzas",
+     "price": "≈$30–41"
+    }
+   ],
+   "track": "2 · PIZZA",
+   "s": 140.48,
+   "e": 143.09,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 1.1,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "10,000 BTC in 2025 (reported)",
+   "title": "THE MOST EXPENSIVE *PIZZA*",
+   "source": "Decrypt, 2025",
+   "track": "2 · PIZZA",
+   "s": 143.09,
+   "e": 146.13
+  },
+  {
+   "kind": "line",
+   "title": "SAME 10,000 *COINS*",
+   "points": [
+    0,
+    1,
+    10,
+    100,
+    1100
+   ],
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 0,
+   "items": [
+    {
+     "label": "2010"
+    },
+    {
+     "label": "2013"
+    },
+    {
+     "label": "2017"
+    },
+    {
+     "label": "2020"
+    },
+    {
+     "label": "2025"
+    }
+   ],
+   "label": "Approximate value, log-like jumps · illustrative",
+   "track": "2 · PIZZA",
+   "s": 146.13,
+   "e": 149.16
+  },
+  {
+   "kind": "big",
+   "title": "BITCOIN *PIZZA DAY*",
+   "icon": "🍕",
+   "track": "2 · PIZZA",
+   "s": 149.16,
+   "e": 152.36
+  },
+  {
+   "kind": "big",
+   "title": "BITCOIN *PIZZA DAY*",
+   "icon": "🍕",
+   "track": "2 · PIZZA",
+   "s": 152.36,
+   "e": 155.55,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "NO *REGRETS*",
+   "icon": "🍕",
+   "track": "2 · PIZZA",
+   "s": 155.55,
+   "e": 158.21
+  },
+  {
+   "kind": "big",
+   "title": "NO *REGRETS*",
+   "icon": "🍕",
+   "track": "2 · PIZZA",
+   "s": 158.21,
+   "e": 160.86,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "NO *REGRETS*",
+   "icon": "🍕",
+   "track": "2 · PIZZA",
+   "s": 160.86,
+   "e": 163.52,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "people",
+   "title": "HE WASN'T *ALONE*",
+   "value": 50,
+   "points": [
+    50
+   ],
+   "icon": "🧑",
+   "track": "2 · PIZZA",
+   "s": 163.52,
+   "e": 166.25
+  },
+  {
+   "kind": "people",
+   "title": "HE WASN'T *ALONE*",
+   "value": 50,
+   "points": [
+    50
+   ],
+   "icon": "🧑",
+   "track": "2 · PIZZA",
+   "s": 166.25,
+   "e": 168.99,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "people",
+   "title": "HE WASN'T *ALONE*",
+   "value": 50,
+   "points": [
+    50
+   ],
+   "icon": "🧑",
+   "track": "2 · PIZZA",
+   "s": 168.99,
+   "e": 171.72,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "MISTAKE 3",
+   "title": "THE HARD DRIVE IN *THE TRASH*",
+   "bg": "neon",
+   "mus": "track:darkest_child@0",
+   "track": "3 · HARD DRIVE",
+   "hold": 1.0,
+   "s": 171.72,
+   "e": 173.94
+  },
+  {
+   "kind": "chapter",
+   "label": "MISTAKE 3",
+   "title": "THE HARD DRIVE IN *THE TRASH*",
+   "bg": "neon",
+   "track": "3 · HARD DRIVE",
+   "hold": 1.0,
+   "s": 173.94,
+   "e": 176.15,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "WRONG *DRIVE*",
+   "items": [
+    {
+     "label": "Old hard drive → trash",
+     "tag": "🗑️"
+    },
+    {
+     "label": "≈8,000 bitcoin inside",
+     "tag": "₿"
+    }
+   ],
+   "track": "3 · HARD DRIVE",
+   "s": 176.15,
+   "e": 178.88
+  },
+  {
+   "kind": "phone",
+   "title": "WRONG *DRIVE*",
+   "items": [
+    {
+     "label": "Old hard drive → trash",
+     "tag": "🗑️"
+    },
+    {
+     "label": "≈8,000 bitcoin inside",
+     "tag": "₿"
+    }
+   ],
+   "track": "3 · HARD DRIVE",
+   "s": 178.88,
+   "e": 181.61,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "WRONG *DRIVE*",
+   "items": [
+    {
+     "label": "Old hard drive → trash",
+     "tag": "🗑️"
+    },
+    {
+     "label": "≈8,000 bitcoin inside",
+     "tag": "₿"
+    }
+   ],
+   "track": "3 · HARD DRIVE",
+   "s": 181.61,
+   "e": 184.33,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "WRONG *DRIVE*",
+   "items": [
+    {
+     "label": "Old hard drive → trash",
+     "tag": "🗑️"
+    },
+    {
+     "label": "≈8,000 bitcoin inside",
+     "tag": "₿"
+    }
+   ],
+   "track": "3 · HARD DRIVE",
+   "s": 184.33,
+   "e": 187.06,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "TWO *IDENTICAL* DRIVES",
+   "items": [
+    {
+     "label": "Drive 1 · empty",
+     "tag": "good"
+    },
+    {
+     "label": "Drive 2 · ≈8,000 BTC",
+     "tag": "bad"
+    }
+   ],
+   "track": "3 · HARD DRIVE",
+   "s": 187.06,
+   "e": 189.55
+  },
+  {
+   "kind": "compare",
+   "title": "TWO *IDENTICAL* DRIVES",
+   "items": [
+    {
+     "label": "Drive 1 · empty",
+     "tag": "good"
+    },
+    {
+     "label": "Drive 2 · ≈8,000 BTC",
+     "tag": "bad"
+    }
+   ],
+   "track": "3 · HARD DRIVE",
+   "s": 189.55,
+   "e": 192.05,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "TWO *IDENTICAL* DRIVES",
+   "items": [
+    {
+     "label": "Drive 1 · empty",
+     "tag": "good"
+    },
+    {
+     "label": "Drive 2 · ≈8,000 BTC",
+     "tag": "bad"
+    }
+   ],
+   "track": "3 · HARD DRIVE",
+   "s": 192.05,
+   "e": 194.54,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *FIGHT*",
+   "items": [
+    {
+     "label": "2013",
+     "display": "thrown away"
+    },
+    {
+     "label": "Years",
+     "display": "requests"
+    },
+    {
+     "label": "Court",
+     "display": "no dig"
+    }
+   ],
+   "track": "3 · HARD DRIVE",
+   "s": 194.54,
+   "e": 197.54
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *FIGHT*",
+   "items": [
+    {
+     "label": "2013",
+     "display": "thrown away"
+    },
+    {
+     "label": "Years",
+     "display": "requests"
+    },
+    {
+     "label": "Court",
+     "display": "no dig"
+    }
+   ],
+   "track": "3 · HARD DRIVE",
+   "s": 197.54,
+   "e": 200.53,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *FIGHT*",
+   "items": [
+    {
+     "label": "2013",
+     "display": "thrown away"
+    },
+    {
+     "label": "Years",
+     "display": "requests"
+    },
+    {
+     "label": "Court",
+     "display": "no dig"
+    }
+   ],
+   "track": "3 · HARD DRIVE",
+   "s": 200.53,
+   "e": 203.53,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "title": "IN THE *LANDFILL*",
+   "value": 800,
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 0,
+   "label": "8,000 BTC × $100,000 (example)",
+   "track": "3 · HARD DRIVE",
+   "hold": 1.0,
+   "s": 203.53,
+   "e": 206.77
+  },
+  {
+   "kind": "stack",
+   "title": "IN THE *LANDFILL*",
+   "value": 800,
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 0,
+   "label": "8,000 BTC × $100,000 (example)",
+   "track": "3 · HARD DRIVE",
+   "hold": 1.0,
+   "s": 206.77,
+   "e": 210.02,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "title": "IN THE *LANDFILL*",
+   "value": 800,
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 0,
+   "label": "8,000 BTC × $100,000 (example)",
+   "track": "3 · HARD DRIVE",
+   "hold": 1.0,
+   "s": 210.02,
+   "e": 213.26,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "HIS *OFFER*",
+   "items": [
+    {
+     "label": "Pay for the dig himself"
+    },
+    {
+     "label": "Use experts and machines"
+    },
+    {
+     "label": "Share part with the city"
+    }
+   ],
+   "track": "3 · HARD DRIVE",
+   "s": 213.26,
+   "e": 216.04
+  },
+  {
+   "kind": "list",
+   "title": "HIS *OFFER*",
+   "items": [
+    {
+     "label": "Pay for the dig himself"
+    },
+    {
+     "label": "Use experts and machines"
+    },
+    {
+     "label": "Share part with the city"
+    }
+   ],
+   "track": "3 · HARD DRIVE",
+   "s": 216.04,
+   "e": 218.82,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "HIS *OFFER*",
+   "items": [
+    {
+     "label": "Pay for the dig himself"
+    },
+    {
+     "label": "Use experts and machines"
+    },
+    {
+     "label": "Share part with the city"
+    }
+   ],
+   "track": "3 · HARD DRIVE",
+   "s": 218.82,
+   "e": 221.6,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "BACK IT *UP*",
+   "icon": "💾",
+   "track": "3 · HARD DRIVE",
+   "s": 221.6,
+   "e": 223.9
+  },
+  {
+   "kind": "big",
+   "title": "BACK IT *UP*",
+   "icon": "💾",
+   "track": "3 · HARD DRIVE",
+   "s": 223.9,
+   "e": 226.2,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "MISTAKE 4",
+   "title": "BLOCKBUSTER *SAYS NO*",
+   "bg": "blueprint",
+   "mus": "track:echoes_of_time@20",
+   "track": "4 · BLOCKBUSTER",
+   "hold": 1.0,
+   "s": 226.2,
+   "e": 228.52
+  },
+  {
+   "kind": "chapter",
+   "label": "MISTAKE 4",
+   "title": "BLOCKBUSTER *SAYS NO*",
+   "bg": "blueprint",
+   "track": "4 · BLOCKBUSTER",
+   "hold": 1.0,
+   "s": 228.52,
+   "e": 230.84,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "receipt",
+   "title": "THE *OFFER*",
+   "items": [
+    {
+     "label": "Netflix asking price",
+     "price": "$50M"
+    }
+   ],
+   "total": "Year 2000",
+   "source": "Netflix co-founder Marc Randolph",
+   "track": "4 · BLOCKBUSTER",
+   "s": 230.84,
+   "e": 233.91
+  },
+  {
+   "kind": "receipt",
+   "title": "THE *OFFER*",
+   "items": [
+    {
+     "label": "Netflix asking price",
+     "price": "$50M"
+    }
+   ],
+   "total": "Year 2000",
+   "source": "Netflix co-founder Marc Randolph",
+   "track": "4 · BLOCKBUSTER",
+   "s": 233.91,
+   "e": 236.98,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "receipt",
+   "title": "THE *OFFER*",
+   "items": [
+    {
+     "label": "Netflix asking price",
+     "price": "$50M"
+    }
+   ],
+   "total": "Year 2000",
+   "source": "Netflix co-founder Marc Randolph",
+   "track": "4 · BLOCKBUSTER",
+   "s": 236.98,
+   "e": 240.05,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *PITCH*",
+   "items": [
+    {
+     "label": "Netflix runs online"
+    },
+    {
+     "label": "Blockbuster runs stores"
+    },
+    {
+     "label": "Price: $50 million"
+    }
+   ],
+   "track": "4 · BLOCKBUSTER",
+   "s": 240.05,
+   "e": 242.59
+  },
+  {
+   "kind": "list",
+   "title": "THE *PITCH*",
+   "items": [
+    {
+     "label": "Netflix runs online"
+    },
+    {
+     "label": "Blockbuster runs stores"
+    },
+    {
+     "label": "Price: $50 million"
+    }
+   ],
+   "track": "4 · BLOCKBUSTER",
+   "s": 242.59,
+   "e": 245.12,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *PITCH*",
+   "items": [
+    {
+     "label": "Netflix runs online"
+    },
+    {
+     "label": "Blockbuster runs stores"
+    },
+    {
+     "label": "Price: $50 million"
+    }
+   ],
+   "track": "4 · BLOCKBUSTER",
+   "s": 245.12,
+   "e": 247.66,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *PITCH*",
+   "items": [
+    {
+     "label": "Netflix runs online"
+    },
+    {
+     "label": "Blockbuster runs stores"
+    },
+    {
+     "label": "Price: $50 million"
+    }
+   ],
+   "track": "4 · BLOCKBUSTER",
+   "s": 247.66,
+   "e": 250.19,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "THEY *LAUGHED*",
+   "icon": "😂",
+   "track": "4 · BLOCKBUSTER",
+   "s": 250.19,
+   "e": 253.46
+  },
+  {
+   "kind": "big",
+   "title": "THEY *LAUGHED*",
+   "icon": "😂",
+   "track": "4 · BLOCKBUSTER",
+   "s": 253.46,
+   "e": 256.72,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "2000: *THE GIANT*",
+   "items": [
+    {
+     "label": "Blockbuster",
+     "value": 100,
+     "display": "thousands of stores"
+    },
+    {
+     "label": "Netflix",
+     "value": 3,
+     "display": "small DVD mailer"
+    }
+   ],
+   "pick": 0,
+   "track": "4 · BLOCKBUSTER",
+   "s": 256.72,
+   "e": 259.75
+  },
+  {
+   "kind": "bars",
+   "title": "2000: *THE GIANT*",
+   "items": [
+    {
+     "label": "Blockbuster",
+     "value": 100,
+     "display": "thousands of stores"
+    },
+    {
+     "label": "Netflix",
+     "value": 3,
+     "display": "small DVD mailer"
+    }
+   ],
+   "pick": 0,
+   "track": "4 · BLOCKBUSTER",
+   "s": 259.75,
+   "e": 262.78,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "2000: *THE GIANT*",
+   "items": [
+    {
+     "label": "Blockbuster",
+     "value": 100,
+     "display": "thousands of stores"
+    },
+    {
+     "label": "Netflix",
+     "value": 3,
+     "display": "small DVD mailer"
+    }
+   ],
+   "pick": 0,
+   "track": "4 · BLOCKBUSTER",
+   "s": 262.78,
+   "e": 265.81,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "WHAT *HAPPENED NEXT*",
+   "items": [
+    {
+     "label": "Blockbuster",
+     "value": 5,
+     "display": "bankrupt (2010)"
+    },
+    {
+     "label": "Netflix",
+     "value": 100,
+     "display": "global giant"
+    }
+   ],
+   "pick": 1,
+   "track": "4 · BLOCKBUSTER",
+   "s": 265.81,
+   "e": 268.37
+  },
+  {
+   "kind": "bars",
+   "title": "WHAT *HAPPENED NEXT*",
+   "items": [
+    {
+     "label": "Blockbuster",
+     "value": 5,
+     "display": "bankrupt (2010)"
+    },
+    {
+     "label": "Netflix",
+     "value": 100,
+     "display": "global giant"
+    }
+   ],
+   "pick": 1,
+   "track": "4 · BLOCKBUSTER",
+   "s": 268.37,
+   "e": 270.92,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "WHAT *HAPPENED NEXT*",
+   "items": [
+    {
+     "label": "Blockbuster",
+     "value": 5,
+     "display": "bankrupt (2010)"
+    },
+    {
+     "label": "Netflix",
+     "value": 100,
+     "display": "global giant"
+    }
+   ],
+   "pick": 1,
+   "track": "4 · BLOCKBUSTER",
+   "s": 270.92,
+   "e": 273.48,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *SWITCH*",
+   "items": [
+    {
+     "label": "DVD by mail",
+     "display": "Netflix"
+    },
+    {
+     "label": "Streaming",
+     "display": "Netflix first"
+    },
+    {
+     "label": "Stores",
+     "display": "closing"
+    }
+   ],
+   "track": "4 · BLOCKBUSTER",
+   "s": 273.48,
+   "e": 275.85
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *SWITCH*",
+   "items": [
+    {
+     "label": "DVD by mail",
+     "display": "Netflix"
+    },
+    {
+     "label": "Streaming",
+     "display": "Netflix first"
+    },
+    {
+     "label": "Stores",
+     "display": "closing"
+    }
+   ],
+   "track": "4 · BLOCKBUSTER",
+   "s": 275.85,
+   "e": 278.21,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *SWITCH*",
+   "items": [
+    {
+     "label": "DVD by mail",
+     "display": "Netflix"
+    },
+    {
+     "label": "Streaming",
+     "display": "Netflix first"
+    },
+    {
+     "label": "Stores",
+     "display": "closing"
+    }
+   ],
+   "track": "4 · BLOCKBUSTER",
+   "s": 278.21,
+   "e": 280.58,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "DON'T *LAUGH*",
+   "items": [
+    {
+     "label": "Small and silly today",
+     "tag": "good"
+    },
+    {
+     "label": "Replaces you tomorrow",
+     "tag": "bad"
+    }
+   ],
+   "track": "4 · BLOCKBUSTER",
+   "s": 280.58,
+   "e": 283.38
+  },
+  {
+   "kind": "compare",
+   "title": "DON'T *LAUGH*",
+   "items": [
+    {
+     "label": "Small and silly today",
+     "tag": "good"
+    },
+    {
+     "label": "Replaces you tomorrow",
+     "tag": "bad"
+    }
+   ],
+   "track": "4 · BLOCKBUSTER",
+   "s": 283.38,
+   "e": 286.17,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "MISTAKE 5",
+   "title": "KODAK'S OWN *INVENTION*",
+   "bg": "dots",
+   "mus": "track:mistake_the_getaway@0",
+   "track": "5 · KODAK",
+   "hold": 1.0,
+   "s": 286.17,
+   "e": 288.84
+  },
+  {
+   "kind": "chapter",
+   "label": "MISTAKE 5",
+   "title": "KODAK'S OWN *INVENTION*",
+   "bg": "dots",
+   "track": "5 · KODAK",
+   "hold": 1.0,
+   "s": 288.84,
+   "e": 291.5,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "KODAK *INVENTS*",
+   "items": [
+    {
+     "label": "1975",
+     "display": "digital camera"
+    },
+    {
+     "label": "Inventor",
+     "display": "Steven Sasson"
+    }
+   ],
+   "track": "5 · KODAK",
+   "s": 291.5,
+   "e": 294.16
+  },
+  {
+   "kind": "timeline",
+   "title": "KODAK *INVENTS*",
+   "items": [
+    {
+     "label": "1975",
+     "display": "digital camera"
+    },
+    {
+     "label": "Inventor",
+     "display": "Steven Sasson"
+    }
+   ],
+   "track": "5 · KODAK",
+   "s": 294.16,
+   "e": 296.82,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "KODAK *INVENTS*",
+   "items": [
+    {
+     "label": "1975",
+     "display": "digital camera"
+    },
+    {
+     "label": "Inventor",
+     "display": "Steven Sasson"
+    }
+   ],
+   "track": "5 · KODAK",
+   "s": 296.82,
+   "e": 299.48,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timer",
+   "title": "23 SECONDS *PER PHOTO*",
+   "label": "1975 PROTOTYPE",
+   "track": "5 · KODAK",
+   "s": 299.48,
+   "e": 301.99
+  },
+  {
+   "kind": "timer",
+   "title": "23 SECONDS *PER PHOTO*",
+   "label": "1975 PROTOTYPE",
+   "track": "5 · KODAK",
+   "s": 301.99,
+   "e": 304.5,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timer",
+   "title": "23 SECONDS *PER PHOTO*",
+   "label": "1975 PROTOTYPE",
+   "track": "5 · KODAK",
+   "s": 304.5,
+   "e": 307.01,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timer",
+   "title": "23 SECONDS *PER PHOTO*",
+   "label": "1975 PROTOTYPE",
+   "track": "5 · KODAK",
+   "s": 307.01,
+   "e": 309.52,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "THE *DILEMMA*",
+   "items": [
+    {
+     "label": "Film · huge profits",
+     "tag": "good"
+    },
+    {
+     "label": "Digital · kills film",
+     "tag": "bad"
+    }
+   ],
+   "track": "5 · KODAK",
+   "s": 309.52,
+   "e": 312.45
+  },
+  {
+   "kind": "compare",
+   "title": "THE *DILEMMA*",
+   "items": [
+    {
+     "label": "Film · huge profits",
+     "tag": "good"
+    },
+    {
+     "label": "Digital · kills film",
+     "tag": "bad"
+    }
+   ],
+   "track": "5 · KODAK",
+   "s": 312.45,
+   "e": 315.39,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "THE *DILEMMA*",
+   "items": [
+    {
+     "label": "Film · huge profits",
+     "tag": "good"
+    },
+    {
+     "label": "Digital · kills film",
+     "tag": "bad"
+    }
+   ],
+   "track": "5 · KODAK",
+   "s": 315.39,
+   "e": 318.32,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "THE INNOVATOR'S *DILEMMA*",
+   "icon": "📚",
+   "track": "5 · KODAK",
+   "s": 318.32,
+   "e": 321.47
+  },
+  {
+   "kind": "big",
+   "title": "THE INNOVATOR'S *DILEMMA*",
+   "icon": "📚",
+   "track": "5 · KODAK",
+   "s": 321.47,
+   "e": 324.62,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "THE INNOVATOR'S *DILEMMA*",
+   "icon": "📚",
+   "track": "5 · KODAK",
+   "s": 324.62,
+   "e": 327.77,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *ENDING*",
+   "items": [
+    {
+     "label": "1975",
+     "display": "invents it"
+    },
+    {
+     "label": "2000s",
+     "display": "digital wins"
+    },
+    {
+     "label": "2012",
+     "display": "bankruptcy"
+    }
+   ],
+   "track": "5 · KODAK",
+   "s": 327.77,
+   "e": 330.26
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *ENDING*",
+   "items": [
+    {
+     "label": "1975",
+     "display": "invents it"
+    },
+    {
+     "label": "2000s",
+     "display": "digital wins"
+    },
+    {
+     "label": "2012",
+     "display": "bankruptcy"
+    }
+   ],
+   "track": "5 · KODAK",
+   "s": 330.26,
+   "e": 332.76,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *ENDING*",
+   "items": [
+    {
+     "label": "1975",
+     "display": "invents it"
+    },
+    {
+     "label": "2000s",
+     "display": "digital wins"
+    },
+    {
+     "label": "2012",
+     "display": "bankruptcy"
+    }
+   ],
+   "track": "5 · KODAK",
+   "s": 332.76,
+   "e": 335.25,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "THEY *HAD IT*",
+   "icon": "📷",
+   "track": "5 · KODAK",
+   "s": 335.25,
+   "e": 338.84
+  },
+  {
+   "kind": "chapter",
+   "label": "MISTAKE 6",
+   "title": "THE BAND *NOBODY WANTED*",
+   "bg": "rays",
+   "mus": "track:five_armies@14",
+   "track": "6 · BEATLES",
+   "hold": 1.0,
+   "s": 338.84,
+   "e": 341.01
+  },
+  {
+   "kind": "chapter",
+   "label": "MISTAKE 6",
+   "title": "THE BAND *NOBODY WANTED*",
+   "bg": "rays",
+   "track": "6 · BEATLES",
+   "hold": 1.0,
+   "s": 341.01,
+   "e": 343.19,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "DECCA *SAYS NO*",
+   "icon": "🎸",
+   "track": "6 · BEATLES",
+   "s": 343.19,
+   "e": 345.67
+  },
+  {
+   "kind": "big",
+   "title": "DECCA *SAYS NO*",
+   "icon": "🎸",
+   "track": "6 · BEATLES",
+   "s": 345.67,
+   "e": 348.15,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "DECCA *SAYS NO*",
+   "icon": "🎸",
+   "track": "6 · BEATLES",
+   "s": 348.15,
+   "e": 350.63,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 1962,
+   "label": "The year Decca rejected The Beatles",
+   "title": "THE *BEATLES*",
+   "track": "6 · BEATLES",
+   "hold": 1.0,
+   "s": 350.63,
+   "e": 353.21
+  },
+  {
+   "kind": "stat",
+   "value": 1962,
+   "label": "The year Decca rejected The Beatles",
+   "title": "THE *BEATLES*",
+   "track": "6 · BEATLES",
+   "hold": 1.0,
+   "s": 353.21,
+   "e": 355.8,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 1962,
+   "label": "The year Decca rejected The Beatles",
+   "title": "THE *BEATLES*",
+   "track": "6 · BEATLES",
+   "hold": 1.0,
+   "s": 355.8,
+   "e": 358.38,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "PARLOPHONE *SAYS YES*",
+   "icon": "✅",
+   "track": "6 · BEATLES",
+   "s": 358.38,
+   "e": 361.42
+  },
+  {
+   "kind": "big",
+   "title": "PARLOPHONE *SAYS YES*",
+   "icon": "✅",
+   "track": "6 · BEATLES",
+   "s": 361.42,
+   "e": 364.46,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "THE *REJECTION*",
+   "items": [
+    {
+     "label": "Guitar groups are on the way out",
+     "tag": "🎸"
+    },
+    {
+     "label": "Thanks, but no thanks",
+     "tag": "❌"
+    }
+   ],
+   "track": "6 · BEATLES",
+   "s": 364.46,
+   "e": 367.5
+  },
+  {
+   "kind": "phone",
+   "title": "THE *REJECTION*",
+   "items": [
+    {
+     "label": "Guitar groups are on the way out",
+     "tag": "🎸"
+    },
+    {
+     "label": "Thanks, but no thanks",
+     "tag": "❌"
+    }
+   ],
+   "track": "6 · BEATLES",
+   "s": 367.5,
+   "e": 370.54,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "THE *REJECTION*",
+   "items": [
+    {
+     "label": "Guitar groups are on the way out",
+     "tag": "🎸"
+    },
+    {
+     "label": "Thanks, but no thanks",
+     "tag": "❌"
+    }
+   ],
+   "track": "6 · BEATLES",
+   "s": 370.54,
+   "e": 373.58,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "DECCA'S *SECOND CHANCE*",
+   "items": [
+    {
+     "label": "1962",
+     "display": "no to Beatles"
+    },
+    {
+     "label": "1963",
+     "display": "yes to Stones"
+    }
+   ],
+   "track": "6 · BEATLES",
+   "s": 373.58,
+   "e": 376.45
+  },
+  {
+   "kind": "timeline",
+   "title": "DECCA'S *SECOND CHANCE*",
+   "items": [
+    {
+     "label": "1962",
+     "display": "no to Beatles"
+    },
+    {
+     "label": "1963",
+     "display": "yes to Stones"
+    }
+   ],
+   "track": "6 · BEATLES",
+   "s": 376.45,
+   "e": 379.33,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "DECCA'S *SECOND CHANCE*",
+   "items": [
+    {
+     "label": "1962",
+     "display": "no to Beatles"
+    },
+    {
+     "label": "1963",
+     "display": "yes to Stones"
+    }
+   ],
+   "track": "6 · BEATLES",
+   "s": 379.33,
+   "e": 382.2,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "MISTAKE 7",
+   "title": "THE *SPEECH*",
+   "bg": "grid",
+   "mus": "track:volatile_reaction@17",
+   "track": "7 · RATNER",
+   "hold": 1.0,
+   "s": 382.2,
+   "e": 384.54
+  },
+  {
+   "kind": "chapter",
+   "label": "MISTAKE 7",
+   "title": "THE *SPEECH*",
+   "bg": "grid",
+   "track": "7 · RATNER",
+   "hold": 1.0,
+   "s": 384.54,
+   "e": 386.88,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "\"TOTAL *CRAP*\"",
+   "icon": "🎤",
+   "track": "7 · RATNER",
+   "s": 386.88,
+   "e": 390.08
+  },
+  {
+   "kind": "big",
+   "title": "\"TOTAL *CRAP*\"",
+   "icon": "🎤",
+   "track": "7 · RATNER",
+   "s": 390.08,
+   "e": 393.28,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "\"TOTAL *CRAP*\"",
+   "icon": "🎤",
+   "track": "7 · RATNER",
+   "s": 393.28,
+   "e": 396.48,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "title": "WIPED *OUT*",
+   "value": 500,
+   "prefix": "£",
+   "suffix": "M",
+   "decimals": 0,
+   "label": "Widely reported loss in value",
+   "track": "7 · RATNER",
+   "hold": 1.0,
+   "s": 396.48,
+   "e": 399.25
+  },
+  {
+   "kind": "stack",
+   "title": "WIPED *OUT*",
+   "value": 500,
+   "prefix": "£",
+   "suffix": "M",
+   "decimals": 0,
+   "label": "Widely reported loss in value",
+   "track": "7 · RATNER",
+   "hold": 1.0,
+   "s": 399.25,
+   "e": 402.01,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "title": "WIPED *OUT*",
+   "value": 500,
+   "prefix": "£",
+   "suffix": "M",
+   "decimals": 0,
+   "label": "Widely reported loss in value",
+   "track": "7 · RATNER",
+   "hold": 1.0,
+   "s": 402.01,
+   "e": 404.78,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "title": "WIPED *OUT*",
+   "value": 500,
+   "prefix": "£",
+   "suffix": "M",
+   "decimals": 0,
+   "label": "Widely reported loss in value",
+   "track": "7 · RATNER",
+   "hold": 1.0,
+   "s": 404.78,
+   "e": 407.55,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "IT WENT *EVERYWHERE*",
+   "items": [
+    {
+     "label": "Newspapers: Ratner's joke",
+     "tag": "📰"
+    },
+    {
+     "label": "Customers: never again",
+     "tag": "😠"
+    }
+   ],
+   "track": "7 · RATNER",
+   "s": 407.55,
+   "e": 410.28
+  },
+  {
+   "kind": "phone",
+   "title": "IT WENT *EVERYWHERE*",
+   "items": [
+    {
+     "label": "Newspapers: Ratner's joke",
+     "tag": "📰"
+    },
+    {
+     "label": "Customers: never again",
+     "tag": "😠"
+    }
+   ],
+   "track": "7 · RATNER",
+   "s": 410.28,
+   "e": 413.02,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "IT WENT *EVERYWHERE*",
+   "items": [
+    {
+     "label": "Newspapers: Ratner's joke",
+     "tag": "📰"
+    },
+    {
+     "label": "Customers: never again",
+     "tag": "😠"
+    }
+   ],
+   "track": "7 · RATNER",
+   "s": 413.02,
+   "e": 415.75,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "DOING A *RATNER*",
+   "icon": "🤐",
+   "track": "7 · RATNER",
+   "s": 415.75,
+   "e": 419.41
+  },
+  {
+   "kind": "big",
+   "title": "CUSTOMERS ARE *LISTENING*",
+   "icon": "👂",
+   "track": "7 · RATNER",
+   "s": 419.41,
+   "e": 422.1
+  },
+  {
+   "kind": "big",
+   "title": "CUSTOMERS ARE *LISTENING*",
+   "icon": "👂",
+   "track": "7 · RATNER",
+   "s": 422.1,
+   "e": 424.79,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "THE LESSON",
+   "title": "WHAT CONNECTS *THEM*",
+   "bg": "neon",
+   "mus": "track:hitman@40",
+   "track": "LESSONS",
+   "hold": 1.0,
+   "s": 424.79,
+   "e": 427.44
+  },
+  {
+   "kind": "list",
+   "title": "NOT *STUPID*",
+   "items": [
+    {
+     "label": "Wayne avoided risk"
+    },
+    {
+     "label": "Kodak protected film"
+    },
+    {
+     "label": "Blockbuster trusted its model"
+    }
+   ],
+   "track": "LESSONS",
+   "s": 427.44,
+   "e": 430.57
+  },
+  {
+   "kind": "list",
+   "title": "NOT *STUPID*",
+   "items": [
+    {
+     "label": "Wayne avoided risk"
+    },
+    {
+     "label": "Kodak protected film"
+    },
+    {
+     "label": "Blockbuster trusted its model"
+    }
+   ],
+   "track": "LESSONS",
+   "s": 430.57,
+   "e": 433.7,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "THE REAL *MISTAKE*",
+   "items": [
+    {
+     "label": "Protect the present",
+     "tag": "bad"
+    },
+    {
+     "label": "Prepare for the future",
+     "tag": "good"
+    }
+   ],
+   "track": "LESSONS",
+   "s": 433.7,
+   "e": 436.0
+  },
+  {
+   "kind": "compare",
+   "title": "THE REAL *MISTAKE*",
+   "items": [
+    {
+     "label": "Protect the present",
+     "tag": "bad"
+    },
+    {
+     "label": "Prepare for the future",
+     "tag": "good"
+    }
+   ],
+   "track": "LESSONS",
+   "s": 436.0,
+   "e": 438.3,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "THE REAL *MISTAKE*",
+   "items": [
+    {
+     "label": "Protect the present",
+     "tag": "bad"
+    },
+    {
+     "label": "Prepare for the future",
+     "tag": "good"
+    }
+   ],
+   "track": "LESSONS",
+   "s": 438.3,
+   "e": 440.6,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "GROWTH *VS* PROTECTION",
+   "items": [
+    {
+     "label": "Underestimated growth",
+     "value": 4,
+     "display": "Apple · Bitcoin · Netflix"
+    },
+    {
+     "label": "Protected the past",
+     "value": 2,
+     "display": "Kodak · Blockbuster"
+    }
+   ],
+   "pick": 0,
+   "track": "LESSONS",
+   "s": 440.6,
+   "e": 443.42
+  },
+  {
+   "kind": "bars",
+   "title": "GROWTH *VS* PROTECTION",
+   "items": [
+    {
+     "label": "Underestimated growth",
+     "value": 4,
+     "display": "Apple · Bitcoin · Netflix"
+    },
+    {
+     "label": "Protected the past",
+     "value": 2,
+     "display": "Kodak · Blockbuster"
+    }
+   ],
+   "pick": 0,
+   "track": "LESSONS",
+   "s": 443.42,
+   "e": 446.23,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "GROWTH *VS* PROTECTION",
+   "items": [
+    {
+     "label": "Underestimated growth",
+     "value": 4,
+     "display": "Apple · Bitcoin · Netflix"
+    },
+    {
+     "label": "Protected the past",
+     "value": 2,
+     "display": "Kodak · Blockbuster"
+    }
+   ],
+   "pick": 0,
+   "track": "LESSONS",
+   "s": 446.23,
+   "e": 449.05,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "line",
+   "title": "THINK *LONG TERM*",
+   "points": [
+    1,
+    2,
+    4,
+    8,
+    16
+   ],
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Now"
+    },
+    {
+     "label": "+10y"
+    },
+    {
+     "label": "+20y"
+    },
+    {
+     "label": "+30y"
+    },
+    {
+     "label": "+40y"
+    }
+   ],
+   "label": "Illustrative · small things compound",
+   "track": "LESSONS",
+   "s": 449.05,
+   "e": 451.88
+  },
+  {
+   "kind": "line",
+   "title": "THINK *LONG TERM*",
+   "points": [
+    1,
+    2,
+    4,
+    8,
+    16
+   ],
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Now"
+    },
+    {
+     "label": "+10y"
+    },
+    {
+     "label": "+20y"
+    },
+    {
+     "label": "+30y"
+    },
+    {
+     "label": "+40y"
+    }
+   ],
+   "label": "Illustrative · small things compound",
+   "track": "LESSONS",
+   "s": 451.88,
+   "e": 454.71,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "line",
+   "title": "THINK *LONG TERM*",
+   "points": [
+    1,
+    2,
+    4,
+    8,
+    16
+   ],
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Now"
+    },
+    {
+     "label": "+10y"
+    },
+    {
+     "label": "+20y"
+    },
+    {
+     "label": "+30y"
+    },
+    {
+     "label": "+40y"
+    }
+   ],
+   "label": "Illustrative · small things compound",
+   "track": "LESSONS",
+   "s": 454.71,
+   "e": 457.54,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "BOTH *DIRECTIONS*",
+   "items": [
+    {
+     "label": "Small investments · grow for you",
+     "tag": "good"
+    },
+    {
+     "label": "Small debts · grow against you",
+     "tag": "bad"
+    }
+   ],
+   "track": "LESSONS",
+   "s": 457.54,
+   "e": 460.03
+  },
+  {
+   "kind": "compare",
+   "title": "BOTH *DIRECTIONS*",
+   "items": [
+    {
+     "label": "Small investments · grow for you",
+     "tag": "good"
+    },
+    {
+     "label": "Small debts · grow against you",
+     "tag": "bad"
+    }
+   ],
+   "track": "LESSONS",
+   "s": 460.03,
+   "e": 462.51,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "BOTH *DIRECTIONS*",
+   "items": [
+    {
+     "label": "Small investments · grow for you",
+     "tag": "good"
+    },
+    {
+     "label": "Small debts · grow against you",
+     "tag": "bad"
+    }
+   ],
+   "track": "LESSONS",
+   "s": 462.51,
+   "e": 465.0,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "BOTH *DIRECTIONS*",
+   "items": [
+    {
+     "label": "Small investments · grow for you",
+     "tag": "good"
+    },
+    {
+     "label": "Small debts · grow against you",
+     "tag": "bad"
+    }
+   ],
+   "track": "LESSONS",
+   "s": 465.0,
+   "e": 467.48,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "WHICH HURTS *MOST?*",
+   "sub": "Tell me in the comments 👇",
+   "hold": 7,
+   "s": 467.48,
+   "e": 482.12
+  }
+ ],
+ "captions": [
+  {
+   "t": "One man sold his share of Apple for eight hundred dollars. Another paid for two pizzas with what later became a billion dollars. Today, the most expensive money mistakes in history.",
+   "s": 0.05,
+   "e": 10.71
+  },
+  {
+   "t": "Seven real stories. Seven decisions that looked totally reasonable at the time, made by smart people. And at the end, the one lesson that connects all of them, and that you can use with your own money.",
+   "s": 10.91,
+   "e": 22.57
+  },
+  {
+   "t": "Some of these mistakes cost millions. Some cost billions. One of them cost a company its entire existence. Let's start with the one most people have never heard of.",
+   "s": 22.77,
+   "e": 32.57
+  },
+  {
+   "t": "And number five is the one that hurts the most, because they had it in their hands.",
+   "s": 33.52,
+   "e": 37.9
+  },
+  {
+   "t": "Mistake number one. Apple's forgotten founder.",
+   "s": 38.4,
+   "e": 41.3
+  },
+  {
+   "t": "In nineteen seventy-six, Apple had three founders. Steve Jobs, Steve Wozniak… and Ronald Wayne, who owned ten percent of the company.",
+   "s": 42.25,
+   "e": 51.35
+  },
+  {
+   "t": "Wayne was the adult in the room. He was in his forties, he wrote Apple's first partnership agreement, and he even drew the company's very first logo.",
+   "s": 51.55,
+   "e": 60.34
+  },
+  {
+   "t": "Just twelve days after signing the founding agreement, Wayne sold his ten percent for eight hundred dollars. Later, he accepted another fifteen hundred to give up any future claim.",
+   "s": 60.54,
+   "e": 71.08
+  },
+  {
+   "t": "Twenty-three hundred dollars in total. For a tenth of what would become one of the most valuable companies on Earth.",
+   "s": 71.28,
+   "e": 77.31
+  },
+  {
+   "t": "He was worried about being personally on the hook for the company's debts. Older, with more to lose, it felt like the safe move.",
+   "s": 77.51,
+   "e": 84.75
+  },
+  {
+   "t": "Because Apple was a partnership at the time, each partner could be personally responsible for its debts. If the company failed, he could lose his house. Jobs and Wozniak had almost nothing to lose. He did.",
+   "s": 84.95,
+   "e": 98.18
+  },
+  {
+   "t": "Fortune has estimated that a ten percent stake would be worth hundreds of billions of dollars today. Wayne has said he doesn't regret it.",
+   "s": 98.38,
+   "e": 105.71
+  },
+  {
+   "t": "The lesson here isn't simple. He avoided a real risk. But he also gave up the biggest upside in business history.",
+   "s": 106.66,
+   "e": 113.56
+  },
+  {
+   "t": "Think about it. Would you risk everything you own on two young guys building computers in a garage? Most people wouldn't. That's what makes this story so painful.",
+   "s": 113.76,
+   "e": 123.07
+  },
+  {
+   "t": "Mistake number two. The billion-dollar pizza.",
+   "s": 123.57,
+   "e": 126.53
+  },
+  {
+   "t": "On May twenty-second, twenty ten, a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two Papa John's pizzas.",
+   "s": 127.48,
+   "e": 135.12
+  },
+  {
+   "t": "At the time, those pizzas were worth around thirty to forty dollars. It was one of the first real purchases ever made with bitcoin.",
+   "s": 135.32,
+   "e": 142.94
+  },
+  {
+   "t": "But by twenty twenty-five, reports put those ten thousand bitcoin at over one billion dollars.",
+   "s": 143.14,
+   "e": 148.26
+  },
+  {
+   "t": "In fairness, nobody knew. And now May twenty-second is celebrated every year as Bitcoin Pizza Day.",
+   "s": 149.21,
+   "e": 155.4
+  },
+  {
+   "t": "In later interviews, he has said he doesn't regret it. In a way, that pizza helped prove bitcoin could actually be used as money.",
+   "s": 155.6,
+   "e": 163.37
+  },
+  {
+   "t": "And Laszlo wasn't the only one. Back then, people spent bitcoin on all kinds of things, because nobody imagined what it would become.",
+   "s": 163.57,
+   "e": 171.57
+  },
+  {
+   "t": "Mistake number three. The hard drive in the trash.",
+   "s": 172.07,
+   "e": 175.25
+  },
+  {
+   "t": "In twenty thirteen, a man in Newport, Wales, named James Howells says he threw away an old hard drive. On it were the keys to around eight thousand bitcoin he had mined years before.",
+   "s": 176.2,
+   "e": 186.91
+  },
+  {
+   "t": "He says he had two identical hard drives. One was empty. The other had the bitcoin. He threw away the wrong one.",
+   "s": 187.11,
+   "e": 194.39
+  },
+  {
+   "t": "The drive ended up in a landfill. For years, he asked the local council to let him dig it up. The answer was no, and courts sided with the council.",
+   "s": 194.59,
+   "e": 203.38
+  },
+  {
+   "t": "At a hundred thousand dollars per bitcoin, a level it passed in late twenty twenty-four, eight thousand bitcoin would be worth around eight hundred million dollars.",
+   "s": 203.58,
+   "e": 212.36
+  },
+  {
+   "t": "He even proposed paying for the search himself, with machines and experts, and sharing part of the money with the city. It didn't change the outcome.",
+   "s": 213.31,
+   "e": 221.45
+  },
+  {
+   "t": "The lesson: if something might be valuable, back it up. Twice.",
+   "s": 221.65,
+   "e": 226.05
+  },
+  {
+   "t": "Mistake number four. Blockbuster and Netflix.",
+   "s": 226.55,
+   "e": 229.94
+  },
+  {
+   "t": "In two thousand, a small company that mailed DVDs went to Blockbuster with an offer. Buy us for fifty million dollars. That company was Netflix.",
+   "s": 230.89,
+   "e": 239.9
+  },
+  {
+   "t": "Netflix was losing money and needed help. Their idea: Netflix would run Blockbuster's online business, and Blockbuster would promote Netflix in its stores.",
+   "s": 240.1,
+   "e": 250.04
+  },
+  {
+   "t": "According to Netflix co-founder Marc Randolph, Blockbuster's executives basically laughed them out of the room.",
+   "s": 250.24,
+   "e": 256.57
+  },
+  {
+   "t": "At the time, Blockbuster had thousands of stores and a business that made huge money from late fees. Mailing DVDs looked like a tiny niche.",
+   "s": 256.77,
+   "e": 265.66
+  },
+  {
+   "t": "Ten years later, Blockbuster filed for bankruptcy. And Netflix became one of the biggest entertainment companies in the world.",
+   "s": 265.86,
+   "e": 273.33
+  },
+  {
+   "t": "Then streaming arrived. Netflix moved first. Blockbuster tried to catch up, but by then it was too late.",
+   "s": 273.53,
+   "e": 280.43
+  },
+  {
+   "t": "The lesson: the thing that looks small and silly today can be the thing that replaces you tomorrow.",
+   "s": 280.63,
+   "e": 286.02
+  },
+  {
+   "t": "Mistake number five. The one that hurts the most. Kodak.",
+   "s": 286.52,
+   "e": 290.6
+  },
+  {
+   "t": "In nineteen seventy-five, a Kodak engineer named Steven Sasson built one of the first digital cameras. Inside Kodak.",
+   "s": 291.55,
+   "e": 299.33
+  },
+  {
+   "t": "That first camera was the size of a toaster, recorded black and white images, and took about twenty-three seconds to save a single photo onto a cassette tape.",
+   "s": 299.53,
+   "e": 309.37
+  },
+  {
+   "t": "But Kodak made huge money selling film. A camera that didn't need film was a threat to its own business. So it didn't push it hard enough.",
+   "s": 309.57,
+   "e": 318.17
+  },
+  {
+   "t": "Business experts even have a name for this: the innovator's dilemma. Successful companies often ignore new ideas that threaten what already makes them money.",
+   "s": 318.37,
+   "e": 327.62
+  },
+  {
+   "t": "Digital photography took over the world anyway. And in January twenty twelve, Kodak filed for bankruptcy protection.",
+   "s": 327.82,
+   "e": 335.1
+  },
+  {
+   "t": "They had the future in their hands. And let someone else take it.",
+   "s": 335.3,
+   "e": 338.69
+  },
+  {
+   "t": "Mistake number six. The band nobody wanted.",
+   "s": 339.19,
+   "e": 342.29
+  },
+  {
+   "t": "On New Year's Day nineteen sixty-two, a young band from Liverpool auditioned for Decca Records in London. Decca said no.",
+   "s": 343.24,
+   "e": 350.48
+  },
+  {
+   "t": "That band was The Beatles. They signed with another label that year, and became one of the best-selling music acts of all time.",
+   "s": 350.68,
+   "e": 357.48
+  },
+  {
+   "t": "The label that signed them was EMI's Parlophone, with producer George Martin. The rest is history.",
+   "s": 358.43,
+   "e": 364.31
+  },
+  {
+   "t": "The famous quote often linked to that day is that guitar groups were on their way out. Whatever was said exactly, it's one of the most famous rejections in history.",
+   "s": 364.51,
+   "e": 373.43
+  },
+  {
+   "t": "And Decca learned. A year later, they signed another young band, partly on the advice of George Harrison. That band was The Rolling Stones.",
+   "s": 373.63,
+   "e": 382.05
+  },
+  {
+   "t": "And mistake number seven. The speech that sank a company.",
+   "s": 382.55,
+   "e": 385.98
+  },
+  {
+   "t": "In nineteen ninety-one, Gerald Ratner ran a huge British jewelry chain. At a business conference, he joked that some of his own products were total crap.",
+   "s": 386.93,
+   "e": 396.33
+  },
+  {
+   "t": "The newspapers loved it. Customers didn't. The company's value collapsed, and the episode is widely reported to have wiped around five hundred million pounds off it.",
+   "s": 396.53,
+   "e": 406.65
+  },
+  {
+   "t": "He thought it was a funny line for an audience of business people. But the whole country heard it, including the customers who had bought those products.",
+   "s": 407.6,
+   "e": 415.6
+  },
+  {
+   "t": "Today, a business gaffe like that is still called doing a Ratner.",
+   "s": 415.8,
+   "e": 419.26
+  },
+  {
+   "t": "The lesson: what you say about your own product matters. Customers are always listening.",
+   "s": 419.46,
+   "e": 424.64
+  },
+  {
+   "t": "So what connects all seven?",
+   "s": 425.14,
+   "e": 426.54
+  },
+  {
+   "t": "Almost none of these people were stupid. Most of them made a choice that felt safe or obvious at the time.",
+   "s": 427.49,
+   "e": 433.55
+  },
+  {
+   "t": "The real mistakes were underestimating how much something could grow, and protecting the present instead of preparing for the future.",
+   "s": 433.75,
+   "e": 440.45
+  },
+  {
+   "t": "Apple, bitcoin and Netflix grew far beyond what anyone imagined. Kodak and Blockbuster protected what they had and lost everything.",
+   "s": 440.65,
+   "e": 448.9
+  },
+  {
+   "t": "And for your own money, the lesson is simple: think long term. Small things can grow into very big things. In both directions.",
+   "s": 449.1,
+   "e": 457.39
+  },
+  {
+   "t": "Investing a little regularly, for decades, can grow far more than you expect. And small bad habits, like high interest debt, can grow just as fast against you.",
+   "s": 457.59,
+   "e": 467.33
+  },
+  {
+   "t": "Which of these mistakes would hurt you the most? Tell me in the comments. And subscribe so you don't make the next one.",
+   "s": 467.53,
+   "e": 474.02
+  }
+ ],
+ "voice": "money/audio/m-2026-12-07-largo-voz.wav",
+ "total": 482.12,
+ "brand": "MONEY DECODED"
+}

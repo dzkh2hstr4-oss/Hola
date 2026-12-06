@@ -1,0 +1,180 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "SOLD FOR *$800*",
+   "icon": "🍎",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 1.95
+  },
+  {
+   "kind": "pie",
+   "title": "HIS *SHARE*",
+   "value": 10,
+   "decimals": 0,
+   "label": "of Apple",
+   "bg": "neon",
+   "s": 1.95,
+   "e": 3.89
+  },
+  {
+   "kind": "timeline",
+   "title": "1976",
+   "items": [
+    {
+     "label": "Day 1",
+     "display": "signs"
+    },
+    {
+     "label": "Day 12",
+     "display": "sells"
+    }
+   ],
+   "source": "Wikipedia / Fortune",
+   "bg": "grid",
+   "s": 3.89,
+   "e": 7.1
+  },
+  {
+   "kind": "timeline",
+   "title": "1976",
+   "items": [
+    {
+     "label": "Day 1",
+     "display": "signs"
+    },
+    {
+     "label": "Day 12",
+     "display": "sells"
+    }
+   ],
+   "source": "Wikipedia / Fortune",
+   "bg": "grid",
+   "s": 7.1,
+   "e": 10.3,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "receipt",
+   "title": "WHAT HE *GOT*",
+   "items": [
+    {
+     "label": "Stake",
+     "price": "$800"
+    },
+    {
+     "label": "Give up claims",
+     "price": "$1,500"
+    }
+   ],
+   "total": "$2,300",
+   "bg": "blueprint",
+   "s": 10.3,
+   "e": 12.49
+  },
+  {
+   "kind": "receipt",
+   "title": "WHAT HE *GOT*",
+   "items": [
+    {
+     "label": "Stake",
+     "price": "$800"
+    },
+    {
+     "label": "Give up claims",
+     "price": "$1,500"
+    }
+   ],
+   "total": "$2,300",
+   "bg": "blueprint",
+   "s": 12.49,
+   "e": 14.68,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 400,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Estimated value (Fortune, 2025)",
+   "title": "UP TO",
+   "source": "Fortune",
+   "bg": "stripes",
+   "s": 14.68,
+   "e": 17.09
+  },
+  {
+   "kind": "stat",
+   "value": 400,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Estimated value (Fortune, 2025)",
+   "title": "UP TO",
+   "source": "Fortune",
+   "bg": "stripes",
+   "s": 17.09,
+   "e": 19.51,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "WOULD *YOU* SELL?",
+   "bg": "neon",
+   "s": 19.51,
+   "e": 23.55
+  }
+ ],
+ "captions": [
+  {
+   "t": "Apple had a third founder. He sold his ten percent for eight hundred dollars.",
+   "s": 0.05,
+   "e": 3.74
+  },
+  {
+   "t": "His name is Ronald Wayne. In nineteen seventy-six, twelve days after signing Apple's founding agreement, he sold out.",
+   "s": 3.94,
+   "e": 10.15
+  },
+  {
+   "t": "He later took fifteen hundred dollars more to give up any claim. Twenty-three hundred in total.",
+   "s": 10.35,
+   "e": 14.53
+  },
+  {
+   "t": "Fortune estimated that stake could be worth hundreds of billions today. He says he doesn't regret it.",
+   "s": 14.73,
+   "e": 19.36
+  },
+  {
+   "t": "Would you have sold? Tell me in the comments. Follow for more.",
+   "s": 19.56,
+   "e": 22.8
+  }
+ ],
+ "voice": "money/audio/m-2026-12-07-s1-voz.wav",
+ "total": 23.55,
+ "brand": "MONEY DECODED"
+}

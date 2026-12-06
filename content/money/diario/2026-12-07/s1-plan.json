@@ -1,0 +1,84 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:investigations@0",
+ "lines": [
+  {
+   "t": "Apple had a third founder. He sold his ten percent for eight hundred dollars.",
+   "kind": "hook",
+   "title": "SOLD FOR *$800*",
+   "icon": "🍎",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "SOLD FOR *$800*",
+     "icon": "🍎"
+    },
+    {
+     "kind": "pie",
+     "title": "HIS *SHARE*",
+     "value": 10,
+     "decimals": 0,
+     "label": "of Apple"
+    }
+   ]
+  },
+  {
+   "t": "His name is Ronald Wayne. In nineteen seventy-six, twelve days after signing Apple's founding agreement, he sold out.",
+   "kind": "timeline",
+   "title": "1976",
+   "items": [
+    {
+     "label": "Day 1",
+     "display": "signs"
+    },
+    {
+     "label": "Day 12",
+     "display": "sells"
+    }
+   ],
+   "source": "Wikipedia / Fortune",
+   "bg": "grid"
+  },
+  {
+   "t": "He later took fifteen hundred dollars more to give up any claim. Twenty-three hundred in total.",
+   "kind": "receipt",
+   "title": "WHAT HE *GOT*",
+   "items": [
+    {
+     "label": "Stake",
+     "price": "$800"
+    },
+    {
+     "label": "Give up claims",
+     "price": "$1,500"
+    }
+   ],
+   "total": "$2,300",
+   "bg": "blueprint"
+  },
+  {
+   "t": "Fortune estimated that stake could be worth hundreds of billions today. He says he doesn't regret it.",
+   "kind": "stat",
+   "value": 400,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Estimated value (Fortune, 2025)",
+   "title": "UP TO",
+   "source": "Fortune",
+   "bg": "stripes"
+  },
+  {
+   "t": "Would you have sold? Tell me in the comments. Follow for more.",
+   "kind": "outro",
+   "title": "WOULD *YOU* SELL?",
+   "bg": "neon"
+  }
+ ]
+}

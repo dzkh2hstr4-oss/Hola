@@ -5,6 +5,7 @@
 |---|---|
 | 25-nov | 7 Black Friday tricks (anchoring, charm pricing, decoy, scarcity, BNPL, free shipping, doorbusters) |
 | 27-nov | How credit card companies make money (interest, swipe fees, fees, pain of paying, rewards, playbook) |
+| 7-dic | The 7 most expensive money mistakes (Ronald Wayne, Bitcoin pizza, Howells hard drive, Blockbuster/Netflix, Kodak, Decca/Beatles, Ratner) |
 | 5-dic | Why is everything so expensive? 5 reasons (CPI 9.1%, Pew +21.8%, M2, supply chains, energy/war, shrinkflation/greedflation, disinflation vs deflation, tips) |
 | 3-dic | How billionaires pay $0 tax: buy, borrow, die (ProPublica IRS files, step-up in basis, Buffett NYT 2011, lessons) |
 | 1-dic | How subscriptions trap you (C+R $86 vs $219, free trials, price creep, gym study AER 2006, roach motel, Amazon Iliad $2.5B, click-to-cancel vacated, playbook) |
@@ -20,10 +21,11 @@
 - 4-dic: IKEA effect (63%) · slow music in supermarkets (Milliman 1982) · credit card vs cash (MIT Celtics auction)
 - 5-dic: 40-year inflation high (9.1%) · $100 in 2020 = $122 · why prices stay high after inflation falls
 - 6-dic: lottery winners 70% broke myth (NEFE, Florida study) · anchoring with SSN digits (Ariely 2003) · 50/30/20 rule
+- 7-dic: Ronald Wayne $800 Apple stake · Bitcoin pizza · Blockbuster vs Netflix $50M
 
 ## Ideas pendientes
 Largos: the psychology of supermarkets · how banks create money · why houses are so
-expensive · how much $100 was worth in 1980 vs today · the most expensive financial mistakes in history · lottery winners who went broke
+expensive · how much $100 was worth in 1980 vs today · lottery winners who went broke
 (solo casos documentados) · how airlines price tickets.
 Shorts: latte factor myth · inflation calculator · subscription traps ·
 the 50/30/20 rule.

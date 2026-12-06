@@ -1,0 +1,910 @@
+{
+ "vertical": false,
+ "voice": "en-US-AndrewNeural",
+ "rate": "-9%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "lines": [
+  {
+   "t": "One man sold his share of Apple for eight hundred dollars. Another paid for two pizzas with what later became a billion dollars. Today, the most expensive money mistakes in history.",
+   "kind": "hook",
+   "title": "THE MOST EXPENSIVE *MISTAKES*",
+   "icon": "💸",
+   "bg": "neon",
+   "mus": "track:the_descent@4",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "THE MOST EXPENSIVE *MISTAKES*",
+     "icon": "💸"
+    },
+    {
+     "kind": "prices",
+     "items": [
+      {
+       "label": "Sold for",
+       "price": "$800"
+      },
+      {
+       "label": "Worth today (reported)",
+       "price": "$300B+"
+      }
+     ],
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "t": "Seven real stories. Seven decisions that looked totally reasonable at the time, made by smart people. And at the end, the one lesson that connects all of them, and that you can use with your own money.",
+   "kind": "list",
+   "title": "7 REAL *STORIES*",
+   "items": [
+    {
+     "label": "Apple's forgotten founder"
+    },
+    {
+     "label": "The billion-dollar pizza"
+    },
+    {
+     "label": "The hard drive in the trash"
+    },
+    {
+     "label": "Blockbuster and Netflix"
+    },
+    {
+     "label": "The band nobody wanted"
+    },
+    {
+     "label": "Kodak's own invention"
+    },
+    {
+     "label": "The speech that sank a company"
+    }
+   ]
+  },
+  {
+   "t": "Some of these mistakes cost millions. Some cost billions. One of them cost a company its entire existence. Let's start with the one most people have never heard of.",
+   "kind": "stack",
+   "title": "MILLIONS TO *BILLIONS*",
+   "value": 400,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 0,
+   "label": "The biggest one (estimated)",
+   "hold": 1.0
+  },
+  {
+   "t": "And number five is the one that hurts the most, because they had it in their hands.",
+   "kind": "big",
+   "title": "NUMBER 5 *HURTS*",
+   "icon": "🤦",
+   "beats": [
+    {
+     "kind": "meter",
+     "title": "HOW PAINFUL",
+     "value": 98,
+     "label": "MISTAKE #5"
+    },
+    {
+     "kind": "big",
+     "title": "NUMBER 5 *HURTS*",
+     "icon": "🤦"
+    }
+   ]
+  },
+  {
+   "t": "Mistake number one. Apple's forgotten founder.",
+   "kind": "chapter",
+   "label": "MISTAKE 1",
+   "title": "APPLE'S *THIRD FOUNDER*",
+   "bg": "grid",
+   "mus": "track:investigations@0",
+   "track": "1 · APPLE",
+   "hold": 1.0
+  },
+  {
+   "t": "In nineteen seventy-six, Apple had three founders. Steve Jobs, Steve Wozniak… and Ronald Wayne, who owned ten percent of the company.",
+   "kind": "people",
+   "title": "THREE *FOUNDERS*",
+   "value": 3,
+   "points": [
+    3
+   ],
+   "icon": "🧑",
+   "track": "1 · APPLE",
+   "beats": [
+    {
+     "kind": "people",
+     "title": "THREE *FOUNDERS*",
+     "value": 3,
+     "points": [
+      3
+     ],
+     "icon": "🧑"
+    },
+    {
+     "kind": "pie",
+     "title": "WAYNE'S *SHARE*",
+     "value": 10,
+     "decimals": 0,
+     "label": "of Apple"
+    }
+   ]
+  },
+  {
+   "t": "Wayne was the adult in the room. He was in his forties, he wrote Apple's first partnership agreement, and he even drew the company's very first logo.",
+   "kind": "list",
+   "title": "WHO WAS *WAYNE?*",
+   "items": [
+    {
+     "label": "In his forties"
+    },
+    {
+     "label": "Wrote the agreement"
+    },
+    {
+     "label": "Drew the first logo"
+    }
+   ],
+   "track": "1 · APPLE"
+  },
+  {
+   "t": "Just twelve days after signing the founding agreement, Wayne sold his ten percent for eight hundred dollars. Later, he accepted another fifteen hundred to give up any future claim.",
+   "kind": "receipt",
+   "title": "WHAT HE *GOT*",
+   "items": [
+    {
+     "label": "Sold 10% stake",
+     "price": "$800"
+    },
+    {
+     "label": "Later, to give up claims",
+     "price": "$1,500"
+    }
+   ],
+   "total": "$2,300",
+   "source": "Wikipedia / Fortune",
+   "track": "1 · APPLE"
+  },
+  {
+   "t": "Twenty-three hundred dollars in total. For a tenth of what would become one of the most valuable companies on Earth.",
+   "kind": "jar",
+   "title": "$2,300 *TOTAL*",
+   "value": 2300,
+   "points": [
+    2300
+   ],
+   "decimals": 0,
+   "prefix": "$",
+   "track": "1 · APPLE"
+  },
+  {
+   "t": "He was worried about being personally on the hook for the company's debts. Older, with more to lose, it felt like the safe move.",
+   "kind": "big",
+   "title": "IT FELT *SAFE*",
+   "icon": "🛡️",
+   "track": "1 · APPLE"
+  },
+  {
+   "t": "Because Apple was a partnership at the time, each partner could be personally responsible for its debts. If the company failed, he could lose his house. Jobs and Wozniak had almost nothing to lose. He did.",
+   "kind": "compare",
+   "title": "WHO HAD MORE *TO LOSE*",
+   "items": [
+    {
+     "label": "Jobs & Wozniak · little to lose",
+     "tag": "good"
+    },
+    {
+     "label": "Wayne · house and savings",
+     "tag": "bad"
+    }
+   ],
+   "track": "1 · APPLE"
+  },
+  {
+   "t": "Fortune has estimated that a ten percent stake would be worth hundreds of billions of dollars today. Wayne has said he doesn't regret it.",
+   "kind": "stat",
+   "value": 400,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Estimated value today (Fortune, 2025)",
+   "title": "UP TO",
+   "source": "Fortune, 2025",
+   "track": "1 · APPLE",
+   "hold": 1.0
+  },
+  {
+   "t": "The lesson here isn't simple. He avoided a real risk. But he also gave up the biggest upside in business history.",
+   "kind": "compare",
+   "title": "RISK VS *UPSIDE*",
+   "items": [
+    {
+     "label": "Avoided personal debt risk",
+     "tag": "good"
+    },
+    {
+     "label": "Gave up 10% of Apple",
+     "tag": "bad"
+    }
+   ],
+   "track": "1 · APPLE"
+  },
+  {
+   "t": "Think about it. Would you risk everything you own on two young guys building computers in a garage? Most people wouldn't. That's what makes this story so painful.",
+   "kind": "big",
+   "title": "WOULD *YOU* RISK IT?",
+   "icon": "🤔",
+   "track": "1 · APPLE"
+  },
+  {
+   "t": "Mistake number two. The billion-dollar pizza.",
+   "kind": "chapter",
+   "label": "MISTAKE 2",
+   "title": "THE BILLION-DOLLAR *PIZZA*",
+   "bg": "stripes",
+   "mus": "track:crypto@0",
+   "track": "2 · PIZZA",
+   "hold": 1.0
+  },
+  {
+   "t": "On May twenty-second, twenty ten, a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two Papa John's pizzas.",
+   "kind": "timeline",
+   "title": "MAY 22, *2010*",
+   "items": [
+    {
+     "label": "Offer",
+     "display": "10,000 BTC"
+    },
+    {
+     "label": "Deal",
+     "display": "2 pizzas"
+    }
+   ],
+   "source": "Bitcoin Magazine / CoinDesk",
+   "track": "2 · PIZZA"
+  },
+  {
+   "t": "At the time, those pizzas were worth around thirty to forty dollars. It was one of the first real purchases ever made with bitcoin.",
+   "kind": "prices",
+   "items": [
+    {
+     "label": "10,000 BTC in 2010",
+     "price": "≈$41"
+    },
+    {
+     "label": "2 pizzas",
+     "price": "≈$30–41"
+    }
+   ],
+   "track": "2 · PIZZA"
+  },
+  {
+   "t": "But by twenty twenty-five, reports put those ten thousand bitcoin at over one billion dollars.",
+   "kind": "stat",
+   "value": 1.1,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "10,000 BTC in 2025 (reported)",
+   "title": "THE MOST EXPENSIVE *PIZZA*",
+   "source": "Decrypt, 2025",
+   "track": "2 · PIZZA",
+   "beats": [
+    {
+     "kind": "stat",
+     "value": 1.1,
+     "decimals": 1,
+     "prefix": "$",
+     "suffix": "B",
+     "label": "10,000 BTC in 2025 (reported)",
+     "title": "THE MOST EXPENSIVE *PIZZA*",
+     "source": "Decrypt, 2025"
+    },
+    {
+     "kind": "line",
+     "title": "SAME 10,000 *COINS*",
+     "points": [
+      0,
+      1,
+      10,
+      100,
+      1100
+     ],
+     "prefix": "$",
+     "suffix": "M",
+     "decimals": 0,
+     "items": [
+      {
+       "label": "2010"
+      },
+      {
+       "label": "2013"
+      },
+      {
+       "label": "2017"
+      },
+      {
+       "label": "2020"
+      },
+      {
+       "label": "2025"
+      }
+     ],
+     "label": "Approximate value, log-like jumps · illustrative"
+    }
+   ],
+   "hold": 1.0
+  },
+  {
+   "t": "In fairness, nobody knew. And now May twenty-second is celebrated every year as Bitcoin Pizza Day.",
+   "kind": "big",
+   "title": "BITCOIN *PIZZA DAY*",
+   "icon": "🍕",
+   "track": "2 · PIZZA"
+  },
+  {
+   "t": "In later interviews, he has said he doesn't regret it. In a way, that pizza helped prove bitcoin could actually be used as money.",
+   "kind": "big",
+   "title": "NO *REGRETS*",
+   "icon": "🍕",
+   "track": "2 · PIZZA"
+  },
+  {
+   "t": "And Laszlo wasn't the only one. Back then, people spent bitcoin on all kinds of things, because nobody imagined what it would become.",
+   "kind": "people",
+   "title": "HE WASN'T *ALONE*",
+   "value": 50,
+   "points": [
+    50
+   ],
+   "icon": "🧑",
+   "track": "2 · PIZZA"
+  },
+  {
+   "t": "Mistake number three. The hard drive in the trash.",
+   "kind": "chapter",
+   "label": "MISTAKE 3",
+   "title": "THE HARD DRIVE IN *THE TRASH*",
+   "bg": "neon",
+   "mus": "track:darkest_child@0",
+   "track": "3 · HARD DRIVE",
+   "hold": 1.0
+  },
+  {
+   "t": "In twenty thirteen, a man in Newport, Wales, named James Howells says he threw away an old hard drive. On it were the keys to around eight thousand bitcoin he had mined years before.",
+   "kind": "phone",
+   "title": "WRONG *DRIVE*",
+   "items": [
+    {
+     "label": "Old hard drive → trash",
+     "tag": "🗑️"
+    },
+    {
+     "label": "≈8,000 bitcoin inside",
+     "tag": "₿"
+    }
+   ],
+   "track": "3 · HARD DRIVE"
+  },
+  {
+   "t": "He says he had two identical hard drives. One was empty. The other had the bitcoin. He threw away the wrong one.",
+   "kind": "compare",
+   "title": "TWO *IDENTICAL* DRIVES",
+   "items": [
+    {
+     "label": "Drive 1 · empty",
+     "tag": "good"
+    },
+    {
+     "label": "Drive 2 · ≈8,000 BTC",
+     "tag": "bad"
+    }
+   ],
+   "track": "3 · HARD DRIVE"
+  },
+  {
+   "t": "The drive ended up in a landfill. For years, he asked the local council to let him dig it up. The answer was no, and courts sided with the council.",
+   "kind": "timeline",
+   "title": "THE *FIGHT*",
+   "items": [
+    {
+     "label": "2013",
+     "display": "thrown away"
+    },
+    {
+     "label": "Years",
+     "display": "requests"
+    },
+    {
+     "label": "Court",
+     "display": "no dig"
+    }
+   ],
+   "track": "3 · HARD DRIVE"
+  },
+  {
+   "t": "At a hundred thousand dollars per bitcoin, a level it passed in late twenty twenty-four, eight thousand bitcoin would be worth around eight hundred million dollars.",
+   "kind": "stack",
+   "title": "IN THE *LANDFILL*",
+   "value": 800,
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 0,
+   "label": "8,000 BTC × $100,000 (example)",
+   "track": "3 · HARD DRIVE",
+   "hold": 1.0
+  },
+  {
+   "t": "He even proposed paying for the search himself, with machines and experts, and sharing part of the money with the city. It didn't change the outcome.",
+   "kind": "list",
+   "title": "HIS *OFFER*",
+   "items": [
+    {
+     "label": "Pay for the dig himself"
+    },
+    {
+     "label": "Use experts and machines"
+    },
+    {
+     "label": "Share part with the city"
+    }
+   ],
+   "track": "3 · HARD DRIVE"
+  },
+  {
+   "t": "The lesson: if something might be valuable, back it up. Twice.",
+   "kind": "big",
+   "title": "BACK IT *UP*",
+   "icon": "💾",
+   "track": "3 · HARD DRIVE"
+  },
+  {
+   "t": "Mistake number four. Blockbuster and Netflix.",
+   "kind": "chapter",
+   "label": "MISTAKE 4",
+   "title": "BLOCKBUSTER *SAYS NO*",
+   "bg": "blueprint",
+   "mus": "track:echoes_of_time@20",
+   "track": "4 · BLOCKBUSTER",
+   "hold": 1.0
+  },
+  {
+   "t": "In two thousand, a small company that mailed DVDs went to Blockbuster with an offer. Buy us for fifty million dollars. That company was Netflix.",
+   "kind": "receipt",
+   "title": "THE *OFFER*",
+   "items": [
+    {
+     "label": "Netflix asking price",
+     "price": "$50M"
+    }
+   ],
+   "total": "Year 2000",
+   "source": "Netflix co-founder Marc Randolph",
+   "track": "4 · BLOCKBUSTER"
+  },
+  {
+   "t": "Netflix was losing money and needed help. Their idea: Netflix would run Blockbuster's online business, and Blockbuster would promote Netflix in its stores.",
+   "kind": "list",
+   "title": "THE *PITCH*",
+   "items": [
+    {
+     "label": "Netflix runs online"
+    },
+    {
+     "label": "Blockbuster runs stores"
+    },
+    {
+     "label": "Price: $50 million"
+    }
+   ],
+   "track": "4 · BLOCKBUSTER"
+  },
+  {
+   "t": "According to Netflix co-founder Marc Randolph, Blockbuster's executives basically laughed them out of the room.",
+   "kind": "big",
+   "title": "THEY *LAUGHED*",
+   "icon": "😂",
+   "track": "4 · BLOCKBUSTER"
+  },
+  {
+   "t": "At the time, Blockbuster had thousands of stores and a business that made huge money from late fees. Mailing DVDs looked like a tiny niche.",
+   "kind": "bars",
+   "title": "2000: *THE GIANT*",
+   "items": [
+    {
+     "label": "Blockbuster",
+     "value": 100,
+     "display": "thousands of stores"
+    },
+    {
+     "label": "Netflix",
+     "value": 3,
+     "display": "small DVD mailer"
+    }
+   ],
+   "pick": 0,
+   "track": "4 · BLOCKBUSTER"
+  },
+  {
+   "t": "Ten years later, Blockbuster filed for bankruptcy. And Netflix became one of the biggest entertainment companies in the world.",
+   "kind": "bars",
+   "title": "WHAT *HAPPENED NEXT*",
+   "items": [
+    {
+     "label": "Blockbuster",
+     "value": 5,
+     "display": "bankrupt (2010)"
+    },
+    {
+     "label": "Netflix",
+     "value": 100,
+     "display": "global giant"
+    }
+   ],
+   "pick": 1,
+   "track": "4 · BLOCKBUSTER"
+  },
+  {
+   "t": "Then streaming arrived. Netflix moved first. Blockbuster tried to catch up, but by then it was too late.",
+   "kind": "timeline",
+   "title": "THE *SWITCH*",
+   "items": [
+    {
+     "label": "DVD by mail",
+     "display": "Netflix"
+    },
+    {
+     "label": "Streaming",
+     "display": "Netflix first"
+    },
+    {
+     "label": "Stores",
+     "display": "closing"
+    }
+   ],
+   "track": "4 · BLOCKBUSTER"
+  },
+  {
+   "t": "The lesson: the thing that looks small and silly today can be the thing that replaces you tomorrow.",
+   "kind": "compare",
+   "title": "DON'T *LAUGH*",
+   "items": [
+    {
+     "label": "Small and silly today",
+     "tag": "good"
+    },
+    {
+     "label": "Replaces you tomorrow",
+     "tag": "bad"
+    }
+   ],
+   "track": "4 · BLOCKBUSTER"
+  },
+  {
+   "t": "Mistake number five. The one that hurts the most. Kodak.",
+   "kind": "chapter",
+   "label": "MISTAKE 5",
+   "title": "KODAK'S OWN *INVENTION*",
+   "bg": "dots",
+   "mus": "track:mistake_the_getaway@0",
+   "track": "5 · KODAK",
+   "hold": 1.0
+  },
+  {
+   "t": "In nineteen seventy-five, a Kodak engineer named Steven Sasson built one of the first digital cameras. Inside Kodak.",
+   "kind": "timeline",
+   "title": "KODAK *INVENTS*",
+   "items": [
+    {
+     "label": "1975",
+     "display": "digital camera"
+    },
+    {
+     "label": "Inventor",
+     "display": "Steven Sasson"
+    }
+   ],
+   "track": "5 · KODAK"
+  },
+  {
+   "t": "That first camera was the size of a toaster, recorded black and white images, and took about twenty-three seconds to save a single photo onto a cassette tape.",
+   "kind": "timer",
+   "title": "23 SECONDS *PER PHOTO*",
+   "label": "1975 PROTOTYPE",
+   "track": "5 · KODAK"
+  },
+  {
+   "t": "But Kodak made huge money selling film. A camera that didn't need film was a threat to its own business. So it didn't push it hard enough.",
+   "kind": "compare",
+   "title": "THE *DILEMMA*",
+   "items": [
+    {
+     "label": "Film · huge profits",
+     "tag": "good"
+    },
+    {
+     "label": "Digital · kills film",
+     "tag": "bad"
+    }
+   ],
+   "track": "5 · KODAK"
+  },
+  {
+   "t": "Business experts even have a name for this: the innovator's dilemma. Successful companies often ignore new ideas that threaten what already makes them money.",
+   "kind": "big",
+   "title": "THE INNOVATOR'S *DILEMMA*",
+   "icon": "📚",
+   "track": "5 · KODAK"
+  },
+  {
+   "t": "Digital photography took over the world anyway. And in January twenty twelve, Kodak filed for bankruptcy protection.",
+   "kind": "timeline",
+   "title": "THE *ENDING*",
+   "items": [
+    {
+     "label": "1975",
+     "display": "invents it"
+    },
+    {
+     "label": "2000s",
+     "display": "digital wins"
+    },
+    {
+     "label": "2012",
+     "display": "bankruptcy"
+    }
+   ],
+   "track": "5 · KODAK"
+  },
+  {
+   "t": "They had the future in their hands. And let someone else take it.",
+   "kind": "big",
+   "title": "THEY *HAD IT*",
+   "icon": "📷",
+   "track": "5 · KODAK"
+  },
+  {
+   "t": "Mistake number six. The band nobody wanted.",
+   "kind": "chapter",
+   "label": "MISTAKE 6",
+   "title": "THE BAND *NOBODY WANTED*",
+   "bg": "rays",
+   "mus": "track:five_armies@14",
+   "track": "6 · BEATLES",
+   "hold": 1.0
+  },
+  {
+   "t": "On New Year's Day nineteen sixty-two, a young band from Liverpool auditioned for Decca Records in London. Decca said no.",
+   "kind": "big",
+   "title": "DECCA *SAYS NO*",
+   "icon": "🎸",
+   "track": "6 · BEATLES"
+  },
+  {
+   "t": "That band was The Beatles. They signed with another label that year, and became one of the best-selling music acts of all time.",
+   "kind": "stat",
+   "value": 1962,
+   "label": "The year Decca rejected The Beatles",
+   "title": "THE *BEATLES*",
+   "track": "6 · BEATLES",
+   "hold": 1.0
+  },
+  {
+   "t": "The label that signed them was EMI's Parlophone, with producer George Martin. The rest is history.",
+   "kind": "big",
+   "title": "PARLOPHONE *SAYS YES*",
+   "icon": "✅",
+   "track": "6 · BEATLES"
+  },
+  {
+   "t": "The famous quote often linked to that day is that guitar groups were on their way out. Whatever was said exactly, it's one of the most famous rejections in history.",
+   "kind": "phone",
+   "title": "THE *REJECTION*",
+   "items": [
+    {
+     "label": "Guitar groups are on the way out",
+     "tag": "🎸"
+    },
+    {
+     "label": "Thanks, but no thanks",
+     "tag": "❌"
+    }
+   ],
+   "track": "6 · BEATLES"
+  },
+  {
+   "t": "And Decca learned. A year later, they signed another young band, partly on the advice of George Harrison. That band was The Rolling Stones.",
+   "kind": "timeline",
+   "title": "DECCA'S *SECOND CHANCE*",
+   "items": [
+    {
+     "label": "1962",
+     "display": "no to Beatles"
+    },
+    {
+     "label": "1963",
+     "display": "yes to Stones"
+    }
+   ],
+   "track": "6 · BEATLES"
+  },
+  {
+   "t": "And mistake number seven. The speech that sank a company.",
+   "kind": "chapter",
+   "label": "MISTAKE 7",
+   "title": "THE *SPEECH*",
+   "bg": "grid",
+   "mus": "track:volatile_reaction@17",
+   "track": "7 · RATNER",
+   "hold": 1.0
+  },
+  {
+   "t": "In nineteen ninety-one, Gerald Ratner ran a huge British jewelry chain. At a business conference, he joked that some of his own products were total crap.",
+   "kind": "big",
+   "title": "\"TOTAL *CRAP*\"",
+   "icon": "🎤",
+   "track": "7 · RATNER"
+  },
+  {
+   "t": "The newspapers loved it. Customers didn't. The company's value collapsed, and the episode is widely reported to have wiped around five hundred million pounds off it.",
+   "kind": "stack",
+   "title": "WIPED *OUT*",
+   "value": 500,
+   "prefix": "£",
+   "suffix": "M",
+   "decimals": 0,
+   "label": "Widely reported loss in value",
+   "track": "7 · RATNER",
+   "hold": 1.0
+  },
+  {
+   "t": "He thought it was a funny line for an audience of business people. But the whole country heard it, including the customers who had bought those products.",
+   "kind": "phone",
+   "title": "IT WENT *EVERYWHERE*",
+   "items": [
+    {
+     "label": "Newspapers: Ratner's joke",
+     "tag": "📰"
+    },
+    {
+     "label": "Customers: never again",
+     "tag": "😠"
+    }
+   ],
+   "track": "7 · RATNER"
+  },
+  {
+   "t": "Today, a business gaffe like that is still called doing a Ratner.",
+   "kind": "big",
+   "title": "DOING A *RATNER*",
+   "icon": "🤐",
+   "track": "7 · RATNER"
+  },
+  {
+   "t": "The lesson: what you say about your own product matters. Customers are always listening.",
+   "kind": "big",
+   "title": "CUSTOMERS ARE *LISTENING*",
+   "icon": "👂",
+   "track": "7 · RATNER"
+  },
+  {
+   "t": "So what connects all seven?",
+   "kind": "chapter",
+   "label": "THE LESSON",
+   "title": "WHAT CONNECTS *THEM*",
+   "bg": "neon",
+   "mus": "track:hitman@40",
+   "track": "LESSONS",
+   "hold": 1.0
+  },
+  {
+   "t": "Almost none of these people were stupid. Most of them made a choice that felt safe or obvious at the time.",
+   "kind": "list",
+   "title": "NOT *STUPID*",
+   "items": [
+    {
+     "label": "Wayne avoided risk"
+    },
+    {
+     "label": "Kodak protected film"
+    },
+    {
+     "label": "Blockbuster trusted its model"
+    }
+   ],
+   "track": "LESSONS"
+  },
+  {
+   "t": "The real mistakes were underestimating how much something could grow, and protecting the present instead of preparing for the future.",
+   "kind": "compare",
+   "title": "THE REAL *MISTAKE*",
+   "items": [
+    {
+     "label": "Protect the present",
+     "tag": "bad"
+    },
+    {
+     "label": "Prepare for the future",
+     "tag": "good"
+    }
+   ],
+   "track": "LESSONS"
+  },
+  {
+   "t": "Apple, bitcoin and Netflix grew far beyond what anyone imagined. Kodak and Blockbuster protected what they had and lost everything.",
+   "kind": "bars",
+   "title": "GROWTH *VS* PROTECTION",
+   "items": [
+    {
+     "label": "Underestimated growth",
+     "value": 4,
+     "display": "Apple · Bitcoin · Netflix"
+    },
+    {
+     "label": "Protected the past",
+     "value": 2,
+     "display": "Kodak · Blockbuster"
+    }
+   ],
+   "pick": 0,
+   "track": "LESSONS"
+  },
+  {
+   "t": "And for your own money, the lesson is simple: think long term. Small things can grow into very big things. In both directions.",
+   "kind": "line",
+   "title": "THINK *LONG TERM*",
+   "points": [
+    1,
+    2,
+    4,
+    8,
+    16
+   ],
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Now"
+    },
+    {
+     "label": "+10y"
+    },
+    {
+     "label": "+20y"
+    },
+    {
+     "label": "+30y"
+    },
+    {
+     "label": "+40y"
+    }
+   ],
+   "label": "Illustrative · small things compound",
+   "track": "LESSONS"
+  },
+  {
+   "t": "Investing a little regularly, for decades, can grow far more than you expect. And small bad habits, like high interest debt, can grow just as fast against you.",
+   "kind": "compare",
+   "title": "BOTH *DIRECTIONS*",
+   "items": [
+    {
+     "label": "Small investments · grow for you",
+     "tag": "good"
+    },
+    {
+     "label": "Small debts · grow against you",
+     "tag": "bad"
+    }
+   ],
+   "track": "LESSONS"
+  },
+  {
+   "t": "Which of these mistakes would hurt you the most? Tell me in the comments. And subscribe so you don't make the next one.",
+   "kind": "outro",
+   "title": "WHICH HURTS *MOST?*",
+   "sub": "Tell me in the comments 👇",
+   "hold": 7
+  }
+ ]
+}
