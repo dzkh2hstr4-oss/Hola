@@ -684,12 +684,11 @@
   },
   {
    "t": "That band was The Beatles. They signed with another label that year, and became one of the best-selling music acts of all time.",
-   "kind": "stat",
-   "value": 1962,
-   "label": "The year Decca rejected The Beatles",
-   "title": "THE *BEATLES*",
+   "kind": "big",
+   "title": "1962: THE *BEATLES*",
    "track": "6 · BEATLES",
-   "hold": 1.0
+   "hold": 1.0,
+   "icon": "🎶"
   },
   {
    "t": "The label that signed them was EMI's Parlophone, with producer George Martin. The rest is history.",
