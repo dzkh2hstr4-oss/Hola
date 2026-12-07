@@ -52,11 +52,11 @@ def read_wav(p):
     return np.frombuffer(out, dtype=np.float32).copy()
 
 
-def tts(text, model, cache_dir):
-    h = hashlib.md5((VOICE + f"|rb{PITCH}|" + text).encode()).hexdigest()[:12]
+def tts(text, model, cache_dir, monster=False):
+    h = hashlib.md5((VOICE + f"|rb{PITCH}|{monster}|" + text).encode()).hexdigest()[:12]
     raw = os.path.join(cache_dir, f"k_{h}.wav")
     if not os.path.exists(raw):
-        a, sr = voice_model().create(text, voice=VOICE, speed=0.86, lang="es")
+        a, sr = voice_model().create(text, voice=VOICE, speed=0.78 if monster else 0.86, lang="es")
         tmp = raw + ".tmp.wav"
         with wave.open(tmp, "wb") as w:
             w.setnchannels(1)
@@ -65,7 +65,9 @@ def tts(text, model, cache_dir):
             w.writeframes((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes())
         # deeper, close and a little roomy, like a late-night narrator
         sh("ffmpeg", "-v", "error", "-y", "-i", tmp, "-af",
-           f"rubberband=pitch={PITCH}:formant=preserved:pitchq=quality,bass=g=2.5:f=140,deesser=i=0.4,acompressor=threshold=0.1:ratio=3:attack=5:release=120,aecho=0.8:0.35:35|80:0.10|0.05,highpass=f=60",
+           ("rubberband=pitch=0.72:formant=shifted:pitchq=quality,tremolo=f=7:d=0.25,aecho=0.8:0.7:60|130|260:0.5|0.35|0.2,lowpass=f=3200,highpass=f=80,volume=1.3"
+            if monster else
+            f"rubberband=pitch={PITCH}:formant=preserved:pitchq=quality,bass=g=2.5:f=140,deesser=i=0.4,acompressor=threshold=0.1:ratio=3:attack=5:release=120,aecho=0.8:0.35:35|80:0.10|0.05,highpass=f=60"),
            "-ar", str(SR), "-ac", "1", raw)
         os.remove(tmp)
     a = read_wav(raw)
@@ -207,7 +209,43 @@ def sfx(name):
         s = R.standard_normal(len(t))
         s = lp_fast(s, 1800) - lp_fast(s, 300)
         return s * np.sin(np.pi * t / t[-1]) ** 2 * 0.5
+    if name == "scratch":
+        t = t_(1.8)
+        s = R.standard_normal(len(t))
+        s = lp_fast(s, 2500) - lp_fast(s, 400)
+        return s * (0.4 + 0.6 * np.abs(np.sin(2 * np.pi * 1.6 * t))) * np.sin(np.pi * t / t[-1]) * 0.8
+    if name == "tentknock":
+        out = np.zeros(int(1.6 * SR))
+        for i in range(3):
+            k = thump(95, 0.3, 0.5) * 0.8
+            st = int(i * 0.5 * SR)
+            out[st:st + len(k)] += k
+        return lp_fast(out, 900) * 1.4
+    if name == "snow":
+        out = np.zeros(int(3.2 * SR))
+        for i in range(5):
+            L = int(0.22 * SR)
+            c = R.standard_normal(L) * (R.random(L) > 0.6) * np.exp(-np.arange(L) / SR * 14)
+            c = c - lp_fast(c, 500)
+            st = int(i * 0.62 * SR)
+            out[st:st + L] += c * 0.9
+        return out
+    if name == "zip":
+        t = t_(1.1)
+        s = R.standard_normal(len(t)) * (np.sin(2 * np.pi * 38 * t) > 0.2)
+        return (s - lp_fast(s, 1200)) * np.sin(np.pi * t / t[-1]) * 0.6
     raise ValueError("sfx desconocido: " + name)
+
+
+def wind(n):
+    """Howling mountain wind: band-passed noise with slow gusts and a whistle."""
+    t = np.arange(n) / SR
+    s = R.standard_normal(n)
+    s = lp_fast(s, 700) - lp_fast(s, 120)
+    gust = 0.55 + 0.45 * np.sin(2 * np.pi * 0.09 * t) * np.sin(2 * np.pi * 0.031 * t + 1)
+    whistle = np.sin(2 * np.pi * np.cumsum(520 + 120 * np.sin(2 * np.pi * 0.07 * t)) / SR) * 0.12 * np.clip(gust - 0.6, 0, 1)
+    out = s * 6 * gust + whistle
+    return out * np.minimum(1, t / 2) * np.minimum(1, (t[-1] - t) / 2)
 
 
 def drone(n, swell_at):
@@ -325,14 +363,32 @@ def main():
     os.makedirs(cache, exist_ok=True)
     model = voice_model()
 
+    keyed = {}
+    for key, prompt in story.get("images", {}).items():
+        try:
+            keyed[key] = gen_image(prompt, a.id)
+        except Exception as e:
+            print("  sin cuota para", key, "->", str(e)[:60])
+
+    def img_for(im):
+        if "p" in im:
+            return gen_image(im["p"], a.id, im.get("seed", 11))
+        if im["k"] in keyed:
+            return keyed[im["k"]]
+        if not keyed:
+            raise SystemExit("No se ha podido generar ninguna imagen (cuota de Hugging Face agotada).")
+        return next(iter(keyed.values()))
+
     cur = 0.0
     shots, words, lines, events, voice_parts = [], [], [], [], []
     for sh_ in story["shots"]:
         s0 = cur
         line_starts = []
         for txt in sh_.get("lines", []):
+            monster = txt.startswith("@")
+            txt = txt.lstrip("@")
             spoken = txt.replace("*", "")
-            audio = tts(spoken, model, cache)
+            audio = tts(spoken, model, cache, monster)
             d = len(audio) / SR
             voice_parts.append((cur, audio))
             line_starts.append(cur)
@@ -350,7 +406,7 @@ def main():
                 acc += wts[i]
                 we_t = cur + d * acc / tot
                 acc += pauses[i] if i < len(ws) - 1 else 0
-                words.append({"w": w, "s": round(ws_t * FPS), "e": round(we_t * FPS), "k": k, "line": li})
+                words.append({"w": w, "s": round(ws_t * FPS), "e": round(we_t * FPS), "k": k, "line": li, "m": monster})
             lines.append({"s": round(cur * FPS), "e": round((cur + d) * FPS)})
             cur += d + GAP + (0.25 if txt.rstrip().endswith(("…", "?")) else 0)
         if not sh_.get("lines"):
@@ -365,8 +421,8 @@ def main():
         shots.append({
             "start": start_f,
             "dur": max(1, round(cur * FPS) - start_f),
-            "scene": sh_["scene"],
-            "cam": sh_["cam"],
+            "scene": sh_.get("scene", "bedroom"),
+            "cam": sh_.get("cam", "bedroom.top"),
             "params": sh_.get("params", {}),
             "overlay": sh_.get("overlay"),
             "rings": sh_.get("rings"),
@@ -374,7 +430,7 @@ def main():
             "flash": sh_.get("flash", False),
             "tags": sh_.get("tags"),
             "lineStarts": [round(x * FPS) - start_f for x in line_starts],
-            "images": [{"src": gen_image(im["p"], a.id, im.get("seed", 11)), "m": im.get("m", "in"),
+            "images": [{"src": img_for(im), "m": im.get("m", "in"),
                         "start": round(line_starts[min(i, len(line_starts) - 1)] * FPS) - start_f}
                        for i, im in enumerate(sh_.get("img", []))] or None,
         })
@@ -384,6 +440,8 @@ def main():
             for k in ("a", "b"):
                 if ov[k].get("img"):
                     ov[k]["src"] = gen_image(ov[k]["img"], a.id)
+                if ov[k].get("k"):
+                    ov[k]["src"] = img_for(ov[k])
             shots[-1]["overlay"] = ov
         if sh_.get("cut", True) and len(shots) > 1:
             events.append((s0 - 0.05, "whoosh", 0.25))
@@ -397,7 +455,10 @@ def main():
         i = int(st * SR)
         mix[i:i + len(aud)] += aud * 1.0
     choice_t = next((s["start"] / FPS for s in shots if (s.get("overlay") or {}).get("type") == "choice"), cur)
-    mix += drone(n, choice_t) * 0.05
+    if story.get("ambient") == "wind":
+        mix += wind(n) * 0.09
+    else:
+        mix += drone(n, choice_t) * 0.05
     mix += music(n, choice_t) * 0.045
     for st, name, v in events:
         s = sfx(name) * 0.42 * v

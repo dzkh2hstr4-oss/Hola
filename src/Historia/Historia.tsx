@@ -16,7 +16,7 @@ for (const weight of ["600", "800"]) {
 }
 loadFont({ family: "Caveat", url: staticFile("fonts/caveat.woff2") });
 
-export type Word = { w: string; s: number; e: number; k?: boolean; line: number };
+export type Word = { w: string; s: number; e: number; k?: boolean; line: number; m?: boolean };
 export type Shot = {
   start: number;
   dur: number;
@@ -312,6 +312,8 @@ const Captions: React.FC<{ words: Word[]; lines: { s: number; e: number }[] }> =
                   padding: w.k ? "2px 14px" : 0,
                   borderRadius: 10,
                   textShadow: "0 3px 14px rgba(0,0,0,0.9), 0 0 3px rgba(0,0,0,0.9)",
+                  color: w.m ? "#ff5a5a" : undefined,
+                  fontStyle: w.m ? "italic" : undefined,
                 }}
               >
                 {w.w}

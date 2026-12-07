@@ -1,0 +1,299 @@
+{
+ "titulo": "La tienda en la nieve",
+ "gancho": "Voz imposible: tu amigo te llama desde fuera, pero está durmiendo a tu lado",
+ "ambient": "wind",
+ "images": {
+  "dentro": "inside a small camping tent at night in winter, two people in sleeping bags, a young man awake and scared looking up, his friend asleep next to him, a dim headlamp, the shadow of a large hand pressing against the tent fabric from outside",
+  "fuera": "a small orange camping tent alone on a snowy mountain at night, blizzard, moonlight, pine trees, a huge tall thin dark silhouette standing next to the tent, eerie, wide shot",
+  "tela": "close-up of orange tent fabric from inside at night, long thin fingers pushing the fabric inward from outside, lit by a headlamp, frost on the fabric",
+  "amigo": "close-up of a young man sleeping in a sleeping bag inside a tent at night, frost on the hood, peaceful face, dim headlamp light",
+  "shh": "inside a tent at night, a young man in a sleeping bag with eyes wide open, terrified, holding a finger to his lips saying shh, dim headlamp light",
+  "huellas": "top-down view at night of a small orange tent in deep snow, enormous strange footprints circling all around the tent, headlamp glow from inside, blizzard",
+  "cremallera": "close-up of a tent zipper slowly opening from outside at night, dark gap, snow blowing in, long pale fingers at the edge of the gap, headlamp light",
+  "criatura": "a tall emaciated pale creature with very long arms crouching at the entrance of a camping tent in the snow at night, face hidden in shadow, blizzard, horror"
+ },
+ "shots": [
+  {
+   "img": [
+    {
+     "k": "dentro",
+     "m": "in"
+    },
+    {
+     "k": "amigo",
+     "m": "in"
+    }
+   ],
+   "rings": {
+    "color": "white",
+    "x": 60,
+    "y": 30
+   },
+   "lines": [
+    "La voz de tu amigo te llama desde *fuera de la tienda.*",
+    "Pero tu amigo está *durmiendo a tu lado.*"
+   ],
+   "sfx": [
+    {
+     "n": "scratch",
+     "o": 0.1
+    },
+    {
+     "n": "hit",
+     "l": 1,
+     "o": 1.2
+    }
+   ]
+  },
+  {
+   "img": [
+    {
+     "k": "fuera",
+     "m": "out"
+    }
+   ],
+   "lines": [
+    "Estáis acampando a dos mil metros. Nieve hasta las rodillas.",
+    "Nadie en *kilómetros.*"
+   ]
+  },
+  {
+   "img": [
+    {
+     "k": "tela",
+     "m": "in"
+    }
+   ],
+   "shake": 0.5,
+   "lines": [
+    "Algo empieza a recorrer la tela de la tienda. *Despacio.*",
+    "Como si buscara *dónde estás.*"
+   ],
+   "sfx": [
+    {
+     "n": "scratch",
+     "o": 0.3
+    },
+    {
+     "n": "scratch",
+     "l": 1,
+     "o": 0.2
+    }
+   ]
+  },
+  {
+   "img": [
+    {
+     "k": "dentro",
+     "m": "shake"
+    }
+   ],
+   "rings": {
+    "color": "white",
+    "x": 55,
+    "y": 28
+   },
+   "lines": [
+    "Toc. Toc. Toc.",
+    "Justo a la altura de *tu cabeza.*"
+   ],
+   "sfx": [
+    {
+     "n": "tentknock",
+     "o": 0.0
+    }
+   ]
+  },
+  {
+   "img": [
+    {
+     "k": "fuera",
+     "m": "in"
+    }
+   ],
+   "rings": {
+    "color": "red",
+    "x": 50,
+    "y": 55,
+    "l": 1
+   },
+   "lines": [
+    "Y otra vez la voz, pegada a la tela:",
+    "@Abre… que me congelo. *Soy yo.*"
+   ],
+   "sfx": [
+    {
+     "n": "breath",
+     "l": 1,
+     "o": 0
+    }
+   ]
+  },
+  {
+   "img": [
+    {
+     "k": "amigo",
+     "m": "in"
+    }
+   ],
+   "lines": [
+    "Miras a tu amigo. Sigue dormido. Respirando.",
+    "Entonces… ¿*quién está fuera*?"
+   ],
+   "sfx": [
+    {
+     "n": "heart",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "img": [
+    {
+     "k": "shh",
+     "m": "in"
+    }
+   ],
+   "flash": true,
+   "lines": [
+    "De repente, abre los ojos. Te mira.",
+    "Y se lleva un dedo a los labios. *Shhh.*"
+   ],
+   "sfx": [
+    {
+     "n": "hit",
+     "o": 0.4
+    }
+   ]
+  },
+  {
+   "img": [
+    {
+     "k": "shh",
+     "m": "out"
+    }
+   ],
+   "lines": [
+    "Te susurra: «Lleva tres noches siguiéndonos.»",
+    "«Si le contestas… *sabe que estás dentro.*»"
+   ]
+  },
+  {
+   "img": [
+    {
+     "k": "huellas",
+     "m": "down"
+    }
+   ],
+   "lines": [
+    "Fuera, los pasos dan una vuelta entera a la tienda.",
+    "Y se paran *delante de la cremallera.*"
+   ],
+   "sfx": [
+    {
+     "n": "snow",
+     "o": 0
+    },
+    {
+     "n": "snow",
+     "l": 1,
+     "o": -0.8
+    }
+   ]
+  },
+  {
+   "img": [
+    {
+     "k": "cremallera",
+     "m": "in"
+    }
+   ],
+   "shake": 0.7,
+   "lines": [
+    "La cremallera empieza a bajar. *Un centímetro.*",
+    "*Otro.*"
+   ],
+   "sfx": [
+    {
+     "n": "zip",
+     "o": 1.6
+    },
+    {
+     "n": "zip",
+     "l": 1,
+     "o": 0
+    }
+   ]
+  },
+  {
+   "img": [
+    {
+     "k": "criatura",
+     "m": "in"
+    }
+   ],
+   "flash": true,
+   "lines": [
+    "Por la rendija ves una mano larguísima. *Blanca.*",
+    "Con *demasiados dedos.*"
+   ],
+   "sfx": [
+    {
+     "n": "hit",
+     "l": 1,
+     "o": 0.3
+    }
+   ]
+  },
+  {
+   "img": [
+    {
+     "k": "tela",
+     "m": "shake"
+    }
+   ],
+   "rings": {
+    "color": "red",
+    "x": 50,
+    "y": 50
+   },
+   "lines": [
+    "@Sé que estás despierto… *te oigo respirar.*"
+   ],
+   "sfx": [
+    {
+     "n": "breath",
+     "o": 0
+    }
+   ]
+  },
+  {
+   "img": [
+    {
+     "k": "dentro",
+     "m": "in"
+    }
+   ],
+   "overlay": {
+    "type": "choice",
+    "a": {
+     "text": "Sujetas la cremallera",
+     "k": "cremallera",
+     "l": 1
+    },
+    "b": {
+     "text": "No respiras",
+     "k": "shh",
+     "l": 2
+    }
+   },
+   "lines": [
+    "¿Qué haces?",
+    "La A: sujetas la cremallera con todas tus fuerzas.",
+    "O la B: haces caso a tu amigo y *no respiras.*",
+    "Sígueme para ver cómo sigue."
+   ],
+   "hold": 1.2
+  }
+ ]
+}
