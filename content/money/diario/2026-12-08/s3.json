@@ -1,0 +1,180 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "PAY *LATER?*",
+   "icon": "🛍️",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 1.63
+  },
+  {
+   "kind": "timeline",
+   "title": "4 PAYMENTS",
+   "items": [
+    {
+     "label": "Today",
+     "display": "$25"
+    },
+    {
+     "label": "2 wks",
+     "display": "$25"
+    },
+    {
+     "label": "4 wks",
+     "display": "$25"
+    },
+    {
+     "label": "6 wks",
+     "display": "$25"
+    }
+   ],
+   "bg": "neon",
+   "s": 1.63,
+   "e": 3.26
+  },
+  {
+   "kind": "people",
+   "title": "PAID *LATE*",
+   "value": 41,
+   "points": [
+    41
+   ],
+   "icon": "🧑",
+   "source": "LendingTree, 2025",
+   "bg": "grid",
+   "s": 3.26,
+   "e": 6.4
+  },
+  {
+   "kind": "people",
+   "title": "PAID *LATE*",
+   "value": 41,
+   "points": [
+    41
+   ],
+   "icon": "🧑",
+   "source": "LendingTree, 2025",
+   "bg": "grid",
+   "s": 6.4,
+   "e": 9.54,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "LATE *PAYMENTS*",
+   "items": [
+    {
+     "label": "2024",
+     "value": 34,
+     "display": "34%"
+    },
+    {
+     "label": "2025",
+     "value": 41,
+     "display": "41%"
+    }
+   ],
+   "pick": 1,
+   "source": "LendingTree",
+   "bg": "blueprint",
+   "s": 9.54,
+   "e": 12.0
+  },
+  {
+   "kind": "phone",
+   "title": "IT ADDS *UP*",
+   "items": [
+    {
+     "label": "Groceries · 4 payments",
+     "tag": "🛒"
+    },
+    {
+     "label": "Shoes · 4 payments",
+     "tag": "👟"
+    },
+    {
+     "label": "Headphones · 4 payments",
+     "tag": "🎧"
+    }
+   ],
+   "bg": "stripes",
+   "s": 12.0,
+   "e": 14.94
+  },
+  {
+   "kind": "phone",
+   "title": "IT ADDS *UP*",
+   "items": [
+    {
+     "label": "Groceries · 4 payments",
+     "tag": "🛒"
+    },
+    {
+     "label": "Shoes · 4 payments",
+     "tag": "👟"
+    },
+    {
+     "label": "Headphones · 4 payments",
+     "tag": "🎧"
+    }
+   ],
+   "bg": "stripes",
+   "s": 14.94,
+   "e": 17.87,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "TRACK *EVERY DATE*",
+   "bg": "neon",
+   "s": 17.87,
+   "e": 22.12
+  }
+ ],
+ "captions": [
+  {
+   "t": "Buy now, pay later feels free. Until you miss a payment.",
+   "s": 0.05,
+   "e": 3.11
+  },
+  {
+   "t": "In a LendingTree survey from twenty twenty-five, forty-one percent of buy now, pay later users said they paid late in the past year.",
+   "s": 3.31,
+   "e": 9.39
+  },
+  {
+   "t": "That was up from thirty-four percent the year before.",
+   "s": 9.59,
+   "e": 11.85
+  },
+  {
+   "t": "And many people use it for small things, like groceries. Several small loans at once are easy to lose track of.",
+   "s": 12.05,
+   "e": 17.72
+  },
+  {
+   "t": "If you use it, put every due date in your calendar. Follow for more.",
+   "s": 17.92,
+   "e": 21.37
+  }
+ ],
+ "voice": "money/audio/m-2026-12-08-s3-voz.wav",
+ "total": 22.12,
+ "brand": "MONEY DECODED"
+}

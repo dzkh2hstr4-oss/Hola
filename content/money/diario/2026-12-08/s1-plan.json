@@ -1,0 +1,87 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:investigations@0",
+ "lines": [
+  {
+   "t": "Costco price tags have a secret code. And once you know it, you'll shop differently.",
+   "kind": "hook",
+   "title": "COSTCO'S *SECRET CODE*",
+   "icon": "🏷️",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "COSTCO'S *SECRET CODE*",
+     "icon": "🏷️"
+    },
+    {
+     "kind": "receipt",
+     "title": "SAME ITEM",
+     "items": [
+      {
+       "label": "Regular",
+       "price": "$14.99"
+      },
+      {
+       "label": "Markdown",
+       "price": "$11.97",
+       "tag": "good"
+      }
+     ],
+     "total": "Example"
+    }
+   ]
+  },
+  {
+   "t": "According to shoppers and many reports, a price ending in ninety-nine cents is usually the regular price.",
+   "kind": "big",
+   "title": ".99 = *REGULAR*",
+   "icon": "🏷️",
+   "bg": "grid"
+  },
+  {
+   "t": "A price ending in ninety-seven cents usually means a markdown. The warehouse wants it gone.",
+   "kind": "compare",
+   "title": "THE *ENDINGS*",
+   "items": [
+    {
+     "label": ".99 · regular price",
+     "tag": "bad"
+    },
+    {
+     "label": ".97 · markdown",
+     "tag": "good"
+    }
+   ],
+   "bg": "blueprint"
+  },
+  {
+   "t": "And an asterisk in the corner? Shoppers call it the death star. It usually means the item won't be restocked.",
+   "kind": "phone",
+   "title": "THE *DEATH STAR*",
+   "items": [
+    {
+     "label": "* in the corner",
+     "tag": "⭐"
+    },
+    {
+     "label": "Won't be restocked (usually)",
+     "tag": "⚠️"
+    }
+   ],
+   "bg": "stripes"
+  },
+  {
+   "t": "Costco doesn't officially explain these codes. But if you see point nine seven and a star, it might be your last chance. Follow for more.",
+   "kind": "outro",
+   "title": "LAST *CHANCE*",
+   "bg": "neon"
+  }
+ ]
+}

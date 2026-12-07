@@ -22,6 +22,7 @@
 - 5-dic: 40-year inflation high (9.1%) · $100 in 2020 = $122 · why prices stay high after inflation falls
 - 6-dic: lottery winners 70% broke myth (NEFE, Florida study) · anchoring with SSN digits (Ariely 2003) · 50/30/20 rule
 - 7-dic: Ronald Wayne $800 Apple stake · Bitcoin pizza · Blockbuster vs Netflix $50M
+- 8-dic: Costco price codes (.97, asterisk) · new car depreciation (KBB ~20%) · BNPL late payments (LendingTree 41%)
 
 ## Ideas pendientes
 Largos: the psychology of supermarkets · how banks create money · why houses are so

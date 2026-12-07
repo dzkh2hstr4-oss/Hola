@@ -1,0 +1,106 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:volatile_reaction@17",
+ "lines": [
+  {
+   "t": "Buy now, pay later feels free. Until you miss a payment.",
+   "kind": "hook",
+   "title": "PAY *LATER?*",
+   "icon": "🛍️",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "PAY *LATER?*",
+     "icon": "🛍️"
+    },
+    {
+     "kind": "timeline",
+     "title": "4 PAYMENTS",
+     "items": [
+      {
+       "label": "Today",
+       "display": "$25"
+      },
+      {
+       "label": "2 wks",
+       "display": "$25"
+      },
+      {
+       "label": "4 wks",
+       "display": "$25"
+      },
+      {
+       "label": "6 wks",
+       "display": "$25"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "In a LendingTree survey from twenty twenty-five, forty-one percent of buy now, pay later users said they paid late in the past year.",
+   "kind": "people",
+   "title": "PAID *LATE*",
+   "value": 41,
+   "points": [
+    41
+   ],
+   "icon": "🧑",
+   "source": "LendingTree, 2025",
+   "bg": "grid"
+  },
+  {
+   "t": "That was up from thirty-four percent the year before.",
+   "kind": "bars",
+   "title": "LATE *PAYMENTS*",
+   "items": [
+    {
+     "label": "2024",
+     "value": 34,
+     "display": "34%"
+    },
+    {
+     "label": "2025",
+     "value": 41,
+     "display": "41%"
+    }
+   ],
+   "pick": 1,
+   "source": "LendingTree",
+   "bg": "blueprint"
+  },
+  {
+   "t": "And many people use it for small things, like groceries. Several small loans at once are easy to lose track of.",
+   "kind": "phone",
+   "title": "IT ADDS *UP*",
+   "items": [
+    {
+     "label": "Groceries · 4 payments",
+     "tag": "🛒"
+    },
+    {
+     "label": "Shoes · 4 payments",
+     "tag": "👟"
+    },
+    {
+     "label": "Headphones · 4 payments",
+     "tag": "🎧"
+    }
+   ],
+   "bg": "stripes"
+  },
+  {
+   "t": "If you use it, put every due date in your calendar. Follow for more.",
+   "kind": "outro",
+   "title": "TRACK *EVERY DATE*",
+   "bg": "neon"
+  }
+ ]
+}

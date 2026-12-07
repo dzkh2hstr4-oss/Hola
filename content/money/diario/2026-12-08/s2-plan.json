@@ -1,0 +1,104 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:darkest_child@0",
+ "lines": [
+  {
+   "t": "The second you drive a new car off the lot, it starts losing value. Fast.",
+   "kind": "hook",
+   "title": "YOUR CAR *SHRINKS*",
+   "icon": "🚗",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "YOUR CAR *SHRINKS*",
+     "icon": "🚗"
+    },
+    {
+     "kind": "meter",
+     "title": "VALUE",
+     "value": 80,
+     "label": "AFTER YEAR 1"
+    }
+   ]
+  },
+  {
+   "t": "Kelley Blue Book says most new cars lose about twenty percent of their value in the first year. Other estimates say around sixteen.",
+   "kind": "pie",
+   "title": "YEAR *ONE*",
+   "value": 20,
+   "decimals": 0,
+   "label": "value lost (about)",
+   "source": "Kelley Blue Book",
+   "bg": "grid"
+  },
+  {
+   "t": "On a forty thousand dollar car, that's about eight thousand dollars gone in twelve months. Just an example.",
+   "kind": "receipt",
+   "title": "$40,000 *CAR*",
+   "items": [
+    {
+     "label": "Price",
+     "price": "$40,000"
+    },
+    {
+     "label": "After 1 year (−20%)",
+     "price": "$32,000",
+     "tag": "bad"
+    }
+   ],
+   "total": "−$8,000 (example)",
+   "bg": "blueprint"
+  },
+  {
+   "t": "And after five years, KBB says cars can lose close to sixty percent of what you paid.",
+   "kind": "line",
+   "title": "5 YEARS *LATER*",
+   "points": [
+    100,
+    80,
+    70,
+    60,
+    50,
+    42
+   ],
+   "suffix": "%",
+   "decimals": 0,
+   "items": [
+    {
+     "label": "New"
+    },
+    {
+     "label": "1y"
+    },
+    {
+     "label": "2y"
+    },
+    {
+     "label": "3y"
+    },
+    {
+     "label": "4y"
+    },
+    {
+     "label": "5y"
+    }
+   ],
+   "label": "Approximate value left · varies by model",
+   "source": "Kelley Blue Book",
+   "bg": "stripes"
+  },
+  {
+   "t": "That's why many people buy a car that's a couple of years old. Let someone else pay the drop. Follow for more.",
+   "kind": "outro",
+   "title": "LET SOMEONE *ELSE* PAY",
+   "bg": "neon"
+  }
+ ]
+}

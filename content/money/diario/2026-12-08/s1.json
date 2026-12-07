@@ -1,0 +1,177 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "COSTCO'S *SECRET CODE*",
+   "icon": "🏷️",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 2.21
+  },
+  {
+   "kind": "receipt",
+   "title": "SAME ITEM",
+   "items": [
+    {
+     "label": "Regular",
+     "price": "$14.99"
+    },
+    {
+     "label": "Markdown",
+     "price": "$11.97",
+     "tag": "good"
+    }
+   ],
+   "total": "Example",
+   "bg": "neon",
+   "s": 2.21,
+   "e": 4.41
+  },
+  {
+   "kind": "big",
+   "title": ".99 = *REGULAR*",
+   "icon": "🏷️",
+   "bg": "grid",
+   "s": 4.41,
+   "e": 7.15
+  },
+  {
+   "kind": "big",
+   "title": ".99 = *REGULAR*",
+   "icon": "🏷️",
+   "bg": "grid",
+   "s": 7.15,
+   "e": 9.88,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "THE *ENDINGS*",
+   "items": [
+    {
+     "label": ".99 · regular price",
+     "tag": "bad"
+    },
+    {
+     "label": ".97 · markdown",
+     "tag": "good"
+    }
+   ],
+   "bg": "blueprint",
+   "s": 9.88,
+   "e": 12.22
+  },
+  {
+   "kind": "compare",
+   "title": "THE *ENDINGS*",
+   "items": [
+    {
+     "label": ".99 · regular price",
+     "tag": "bad"
+    },
+    {
+     "label": ".97 · markdown",
+     "tag": "good"
+    }
+   ],
+   "bg": "blueprint",
+   "s": 12.22,
+   "e": 14.56,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "THE *DEATH STAR*",
+   "items": [
+    {
+     "label": "* in the corner",
+     "tag": "⭐"
+    },
+    {
+     "label": "Won't be restocked (usually)",
+     "tag": "⚠️"
+    }
+   ],
+   "bg": "stripes",
+   "s": 14.56,
+   "e": 17.38
+  },
+  {
+   "kind": "phone",
+   "title": "THE *DEATH STAR*",
+   "items": [
+    {
+     "label": "* in the corner",
+     "tag": "⭐"
+    },
+    {
+     "label": "Won't be restocked (usually)",
+     "tag": "⚠️"
+    }
+   ],
+   "bg": "stripes",
+   "s": 17.38,
+   "e": 20.19,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "LAST *CHANCE*",
+   "bg": "neon",
+   "s": 20.19,
+   "e": 28.15
+  }
+ ],
+ "captions": [
+  {
+   "t": "Costco price tags have a secret code. And once you know it, you'll shop differently.",
+   "s": 0.05,
+   "e": 4.26
+  },
+  {
+   "t": "According to shoppers and many reports, a price ending in ninety-nine cents is usually the regular price.",
+   "s": 4.46,
+   "e": 9.73
+  },
+  {
+   "t": "A price ending in ninety-seven cents usually means a markdown. The warehouse wants it gone.",
+   "s": 9.93,
+   "e": 14.41
+  },
+  {
+   "t": "And an asterisk in the corner? Shoppers call it the death star. It usually means the item won't be restocked.",
+   "s": 14.61,
+   "e": 20.04
+  },
+  {
+   "t": "Costco doesn't officially explain these codes. But if you see point nine seven and a star, it might be your last chance. Follow for more.",
+   "s": 20.24,
+   "e": 27.4
+  }
+ ],
+ "voice": "money/audio/m-2026-12-08-s1-voz.wav",
+ "total": 28.15,
+ "brand": "MONEY DECODED"
+}
