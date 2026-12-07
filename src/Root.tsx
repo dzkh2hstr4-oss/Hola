@@ -1,4 +1,5 @@
 import { Composition } from "remotion";
+import { CORAZON_DURATION, CorazonRoto } from "./CorazonRoto/CorazonRoto";
 import { Anuncio, ANUNCIO_DURATION } from "./Anuncio/Anuncio";
 import { QP_DURATION, QuePrefieres } from "./QuePrefieres/QuePrefieres";
 import { defaultReelProps, Reel, ReelProps } from "./Reel/Reel";
@@ -10,6 +11,14 @@ import { Video2 } from "./Lumora/Video2";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="CorazonRoto"
+        component={CorazonRoto}
+        durationInFrames={CORAZON_DURATION}
+        fps={FPS}
+        width={W}
+        height={H}
+      />
       <Composition
         id="Reel2"
         component={Reel2}
