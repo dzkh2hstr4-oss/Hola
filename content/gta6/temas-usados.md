@@ -79,6 +79,11 @@
 | 6-dic-2026 | Qué haría con 1 millón | 1 millón en GTA 6 | img ue_safehouse, ue_cheetah, ue_squalo, vice_city_13 |
 | 6-dic-2026 | Brian vs Raúl (peor jefe) | ¿Quién es peor jefe? | img brian_heder_*, raul_bautista_* |
 | 6-dic-2026 | 4 cosas mejores que GTA 5 | Mejor que GTA 5 | img aerial, jason_and_lucia_14, d_trunk, a_mar |
+| 7-dic-2026 | Zoom: ¿adivinas qué es? (piscina, yate, gasolinera) | Zoom total | img zoom_* + reveal |
+| 7-dic-2026 | 5 fondos de pantalla | Pon pausa y haz captura | img skyline_dusk, vice_city_15, music, leonida_keys_07, aerial |
+| 7-dic-2026 | Un golpe paso a paso | Paso a paso | d_raul, m_tienda2/3, d_persecucion, d_parking |
+| 7-dic-2026 | Día vs noche | Día contra noche | d_coche, a_playa, d_noche, a_club |
+| 7-dic-2026 | 4 coches de las imágenes oficiales | 4 coches | img ue_cheetah, vice_city_24, beachcar, ue_stock305 |
 
 ## Vídeos largos
 | Fecha | Tema | Formato |
