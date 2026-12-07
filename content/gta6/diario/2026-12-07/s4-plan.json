@@ -1,0 +1,123 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:funkorama@9",
+ "lines": [
+  {
+   "t": "Vice City de día contra Vice City de noche. ¿Cuál prefieres?",
+   "imgs": [
+    "vice_city_27"
+   ],
+   "title": [
+    [
+     "DÍA"
+    ],
+    [
+     "*VS NOCHE*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "De día: sol, palmeras y tráfico por todas partes.",
+   "imgs": [
+    "v:d_coche"
+   ],
+   "title": [
+    [
+     "DÍA"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 25
+  },
+  {
+   "t": "Playas llenas de gente tomando el sol.",
+   "imgs": [
+    "v:a_playa"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "De noche: neones, rascacielos iluminados…",
+   "imgs": [
+    "v:d_noche"
+   ],
+   "title": [
+    [
+     "*NOCHE*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "…y discotecas que no cierran nunca.",
+   "imgs": [
+    "v:a_club"
+   ],
+   "title": [],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "¿Día o noche? ¡Comenta!",
+   "imgs": [
+    "skyline_dusk"
+   ],
+   "title": [
+    [
+     "¿DÍA",
+     "O"
+    ],
+    [
+     "*NOCHE*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

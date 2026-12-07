@@ -1,0 +1,146 @@
+{
+ "rate": "+9%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:echoes_of_time@0",
+ "lines": [
+  {
+   "t": "Pon pausa y haz captura: los mejores fondos de pantalla de GTA 6.",
+   "imgs": [
+    "skyline_dusk"
+   ],
+   "title": [
+    [
+     "FONDOS",
+     "DE"
+    ],
+    [
+     "*PANTALLA*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Uno: Vice City al atardecer, con el cielo rosa.",
+   "imgs": [
+    "skyline_dusk"
+   ],
+   "title": [
+    [
+     "1"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Dos: los rascacielos y el puerto desde el agua.",
+   "imgs": [
+    "vice_city_15"
+   ],
+   "title": [
+    [
+     "2"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Tres: la ilustración de Jason y Lucía, puro estilo ochentero.",
+   "imgs": [
+    "music"
+   ],
+   "title": [
+    [
+     "3"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Cuatro: el fondo del mar en los Cayos.",
+   "imgs": [
+    "leonida_keys_07"
+   ],
+   "title": [
+    [
+     "4"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y cinco: Leonida desde el aire.",
+   "imgs": [
+    "aerial"
+   ],
+   "title": [
+    [
+     "5"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Cuál te pones de fondo? ¡Comenta!",
+   "imgs": [
+    "skyline_dusk"
+   ],
+   "title": [
+    [
+     "¿CUÁL",
+     "TE"
+    ],
+    [
+     "*PONES*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

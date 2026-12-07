@@ -1,0 +1,162 @@
+{
+ "rate": "+11%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:galactic_rap@0",
+ "lines": [
+  {
+   "t": "Zoom total a imágenes oficiales de GTA 6. ¿Adivinas qué es?",
+   "imgs": [
+    "zoom_vice_city_26"
+   ],
+   "title": [
+    [
+     "¿QUÉ"
+    ],
+    [
+     "*ES*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Uno. Agua azul y una forma rara…",
+   "imgs": [
+    "zoom_vice_city_26"
+   ],
+   "title": [
+    [
+     "1"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Es una piscina enorme, vista desde el aire, entre palmeras y hoteles.",
+   "imgs": [
+    "vice_city_26"
+   ],
+   "title": [
+    [
+     "*PISCINA*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 0,
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "t": "Dos. Metal brillante y una matrícula…",
+   "imgs": [
+    "zoom_vice_city_17"
+   ],
+   "title": [
+    [
+     "2"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Un yate de lujo, en plena persecución por los canales.",
+   "imgs": [
+    "vice_city_17"
+   ],
+   "title": [
+    [
+     "*YATE*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 0,
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "t": "Tres. Un neumático gigante en el cielo…",
+   "imgs": [
+    "zoom_vice_city_22"
+   ],
+   "title": [
+    [
+     "3"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "El cartel de un taller de neumáticos sobre una gasolinera de neón.",
+   "imgs": [
+    "vice_city_22"
+   ],
+   "title": [
+    [
+     "*GASOLINERA*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 0,
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "t": "¿Cuántas adivinaste? ¡Comenta!",
+   "imgs": [
+    "vice_city_19"
+   ],
+   "title": [
+    [
+     "¿CUÁNTAS"
+    ],
+    [
+     "*ADIVINASTE*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

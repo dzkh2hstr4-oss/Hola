@@ -1,0 +1,153 @@
+{
+ "rate": "+11%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:hitman@1",
+ "lines": [
+  {
+   "t": "Así es un golpe en GTA 6, paso a paso.",
+   "imgs": [
+    "v:m_tienda1"
+   ],
+   "title": [
+    [
+     "UN",
+     "GOLPE"
+    ],
+    [
+     "*PASO A PASO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true,
+   "clipFrom": 0
+  },
+  {
+   "t": "Paso uno: el plan, dentro del coche.",
+   "imgs": [
+    "v:d_raul"
+   ],
+   "title": [
+    [
+     "1"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Paso dos: entrar rápido, con la cara tapada.",
+   "imgs": [
+    "v:m_tienda2"
+   ],
+   "title": [
+    [
+     "2"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Paso tres: coger lo que hay y salir antes de que llegue la poli.",
+   "imgs": [
+    "v:m_tienda3"
+   ],
+   "title": [
+    [
+     "3"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Paso cuatro: la huida, con la policía embistiéndote.",
+   "imgs": [
+    "v:d_persecucion"
+   ],
+   "title": [
+    [
+     "4"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Y paso cinco: deshacerte del coche y cambiar de vehículo.",
+   "imgs": [
+    "v:d_parking"
+   ],
+   "title": [
+    [
+     "5"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 5
+  },
+  {
+   "t": "¿En qué paso te pillaría la poli a ti? ¡Comenta!",
+   "imgs": [
+    "v:m_poli_flip"
+   ],
+   "title": [
+    [
+     "¿DÓNDE",
+     "TE"
+    ],
+    [
+     "*PILLAN*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ],
+   "clipFrom": 0
+  }
+ ]
+}

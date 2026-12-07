@@ -1,0 +1,127 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:hot_pursuit@8",
+ "lines": [
+  {
+   "t": "Los cuatro coches que más llaman la atención en las imágenes oficiales de GTA 6.",
+   "imgs": [
+    "ue_cheetah"
+   ],
+   "title": [
+    [
+     "4"
+    ],
+    [
+     "*COCHES*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Uno: el deportivo clásico blanco con rayas rojas, frente a un edificio de lujo.",
+   "imgs": [
+    "ue_cheetah"
+   ],
+   "title": [
+    [
+     "1"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Dos: un muscle car tuneado en rosa, con su dueño sentado encima.",
+   "imgs": [
+    "vice_city_24"
+   ],
+   "title": [
+    [
+     "2"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Tres: un deportivo verde de época, aparcado en la playa.",
+   "imgs": [
+    "beachcar"
+   ],
+   "title": [
+    [
+     "3"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y cuatro: una furgoneta llena de grafitis, con Lucía y Jason posando.",
+   "imgs": [
+    "ue_stock305"
+   ],
+   "title": [
+    [
+     "4"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Cuál te llevarías? ¡Comenta!",
+   "imgs": [
+    "ue_cheetah"
+   ],
+   "title": [
+    [
+     "¿CUÁL",
+     "TE"
+    ],
+    [
+     "*LLEVAS*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}
