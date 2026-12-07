@@ -1,0 +1,439 @@
+{
+ "titulo": "La montaña de las cuatro tiendas",
+ "gancho": "Cada noche algo toca una tienda; el que contesta desaparece",
+ "clean": true,
+ "shots": [
+  {
+   "scene": "camp",
+   "cam": "camp.aerial",
+   "params": {
+    "lit": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "creature": [
+     -3.3,
+     0,
+     0.55
+    ],
+    "creatureRy": -2.64
+   },
+   "lines": [
+    "En esta montaña, cada noche algo *toca una tienda.*",
+    "Y el que contesta, *desaparece.*"
+   ]
+  },
+  {
+   "scene": "camp",
+   "cam": "camp.wide",
+   "params": {
+    "lit": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    "Estáis acampando a *dos mil metros.* Cuatro tiendas.",
+    "Tú estás en la *tres.*"
+   ]
+  },
+  {
+   "scene": "camp",
+   "cam": "camp.guide",
+   "params": {
+    "lit": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "people": [
+     {
+      "p": [
+       0.5,
+       0,
+       0.4
+      ],
+      "ry": 0.3,
+      "jacket": "#e0661e",
+      "hat": "#2b2b2b",
+      "wave": true
+     }
+    ]
+   },
+   "lines": [
+    "El guía os dio *una regla:*",
+    "si tocan tu tienda de noche, *no contestes. Nunca.*"
+   ]
+  },
+  {
+   "scene": "camp",
+   "cam": "camp.prints",
+   "params": {
+    "lit": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "prints": "anim"
+   },
+   "lines": [
+    "A las doce, algo cruje en la nieve.",
+    "Pasos lentos. *Alrededor de las tiendas.*"
+   ]
+  },
+  {
+   "scene": "camp",
+   "cam": "camp.creature",
+   "params": {
+    "lit": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "prints": true,
+    "creature": [
+     -3.3,
+     0,
+     0.55
+    ],
+    "creatureRy": -2.64
+   },
+   "lines": [
+    "Toc, toc. *En la uno.*",
+    "Y una voz: «Abre, *soy el guía.*»"
+   ]
+  },
+  {
+   "scene": "camp",
+   "cam": "camp.t1",
+   "params": {
+    "lit": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "open": [
+     1
+    ],
+    "prints": true
+   },
+   "lines": [
+    "El de la uno *abre la cremallera.*",
+    "Su luz *se apaga.* Ni un grito."
+   ]
+  },
+  {
+   "scene": "camp",
+   "cam": "camp.hat",
+   "params": {
+    "lit": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "open": [
+     1
+    ],
+    "prints": true,
+    "hat": [
+     -3.4,
+     0,
+     0.1
+    ]
+   },
+   "lines": [
+    "Solo queda su gorro *en la nieve.*"
+   ]
+  },
+  {
+   "scene": "tentin",
+   "cam": "tent.in",
+   "params": {
+    "sil": "creature",
+    "silX": 0.1
+   },
+   "lines": [
+    "A la una, pasos otra vez.",
+    "Y se paran *en la tuya.*"
+   ]
+  },
+  {
+   "scene": "tentin",
+   "cam": "tent.door",
+   "params": {
+    "sil": "creature",
+    "silX": 0.1,
+    "hand": true,
+    "press": true
+   },
+   "lines": [
+    "«¿Estás despierto? *Soy tu amigo,* el de la cuatro.»",
+    "«Tengo frío. *Déjame entrar.*»"
+   ]
+  },
+  {
+   "scene": "camp",
+   "cam": "camp.t2",
+   "params": {
+    "lit": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "open": [
+     1
+    ],
+    "prints": true,
+    "creature": [
+     -1.3,
+     0,
+     -3.3
+    ],
+    "creatureRy": -2.99
+   },
+   "lines": [
+    "Tú no contestas. Los pasos *se van a la dos.*",
+    "Y la dos *contesta.*"
+   ]
+  },
+  {
+   "scene": "camp",
+   "cam": "camp.t2",
+   "params": {
+    "lit": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "open": [
+     1,
+     1
+    ],
+    "prints": true
+   },
+   "lines": [
+    "Su luz *se apaga.*"
+   ]
+  },
+  {
+   "scene": "camp",
+   "cam": "camp.wide",
+   "params": {
+    "lit": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "open": [
+     1,
+     1
+    ],
+    "prints": true
+   },
+   "lines": [
+    "Quedáis *tú y la cuatro.*"
+   ]
+  },
+  {
+   "scene": "tentin",
+   "cam": "tent.phone",
+   "params": {
+    "phone": true
+   },
+   "overlay": {
+    "type": "phone",
+    "mode": "chat",
+    "title": "Marcos",
+    "sub": "tienda 4",
+    "avatar": "🧑",
+    "msgs": [
+     {
+      "text": "¿Estás bien?",
+      "me": true,
+      "l": 0,
+      "o": 0.9
+     },
+     {
+      "text": "Sí, estoy en mi tienda. No abras a nadie.",
+      "l": 1,
+      "o": 0.6
+     }
+    ]
+   },
+   "lines": [
+    "Le escribes a tu amigo: *«¿Estás bien?»*",
+    "Contesta al momento: «Sí, estoy en mi tienda. *No abras a nadie.*»"
+   ]
+  },
+  {
+   "scene": "camp",
+   "cam": "camp.t4",
+   "params": {
+    "lit": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "open": [
+     1,
+     1,
+     0,
+     1
+    ],
+    "prints": true
+   },
+   "lines": [
+    "Pero entonces lo ves: *su tienda está a oscuras.*",
+    "Y la cremallera, *abierta.*"
+   ]
+  },
+  {
+   "scene": "tentin",
+   "cam": "tent.door",
+   "params": {
+    "sil": "friend",
+    "silX": 0.15,
+    "hand": true
+   },
+   "lines": [
+    "Toc, toc. Otra vez *en la tuya.*",
+    "Es la voz de tu amigo: «Soy yo. Me he escapado. *Esa cosa tiene mi móvil.*»"
+   ]
+  },
+  {
+   "scene": "tentin",
+   "cam": "tent.phone",
+   "params": {
+    "phone": true,
+    "sil": "friend"
+   },
+   "overlay": {
+    "type": "phone",
+    "mode": "chat",
+    "title": "Marcos",
+    "sub": "tienda 4",
+    "avatar": "🧑",
+    "msgs": [
+     {
+      "text": "¿Estás bien?",
+      "me": true,
+      "l": 0,
+      "o": 0
+     },
+     {
+      "text": "Sí, estoy en mi tienda. No abras a nadie.",
+      "l": 0,
+      "o": 0
+     },
+     {
+      "text": "No abras. Está fuera contigo.",
+      "l": 1,
+      "o": 0.3
+     }
+    ]
+   },
+   "lines": [
+    "Y tu móvil vibra. Un mensaje *de su número:*",
+    "«No abras. *Está fuera contigo.*»"
+   ]
+  },
+  {
+   "scene": "camp",
+   "cam": "camp.you",
+   "params": {
+    "lit": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "open": [
+     1,
+     1,
+     0,
+     1
+    ],
+    "prints": true,
+    "people": [
+     {
+      "p": [
+       1.45,
+       0,
+       1.3
+      ],
+      "ry": 2.79,
+      "jacket": "#1b1b1f",
+      "hat": "#1b1b1f"
+     }
+    ]
+   },
+   "lines": [
+    "Uno de los dos *es la cosa.*",
+    "Y queda *una hora* para que amanezca."
+   ]
+  },
+  {
+   "scene": "camp",
+   "cam": "camp.t3",
+   "params": {
+    "lit": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "open": [
+     1,
+     1,
+     0,
+     1
+    ],
+    "prints": true
+   },
+   "overlay": {
+    "type": "choice",
+    "a": {
+     "text": "Abres la tienda",
+     "scene": "tentin",
+     "cam": "tent.door",
+     "params": {
+      "zipOpen": true,
+      "sil": "friend",
+      "silX": 0.1
+     },
+     "l": 1
+    },
+    "b": {
+     "text": "Te callas hasta que amanezca",
+     "scene": "tentin",
+     "cam": "tent.in",
+     "params": {
+      "lamp": 0.4,
+      "sil": "creature",
+      "silX": 0.1
+     },
+     "l": 2
+    }
+   },
+   "lines": [
+    "¿Qué haces?",
+    "La A: *abres la tienda.*",
+    "O la B: *te callas hasta que amanezca.*",
+    "Sígueme para ver cómo sigue."
+   ]
+  }
+ ]
+}

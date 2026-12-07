@@ -2,6 +2,7 @@
 // and of the shot time, so every frame renders deterministically.
 import React, { useMemo } from "react";
 import * as THREE from "three";
+import { Camp, SNOW_CAMS, TentIn } from "./snow";
 import { Arm, Ball, Box, Car, Cyl, Figure, Glow, Plant, rng, Shoe, Sleeper, StreetLamp, Tree, V3 } from "./kit";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -682,11 +683,14 @@ export const SCENES: Record<string, React.FC<SceneProps>> = {
   street: Street,
   facade: Facade,
   section: Section,
+  camp: Camp,
+  tentin: TentIn,
 };
 
 // Camera presets: [pos start, pos end, target start, target end, fov]
 type Cam = { p0: V3; p1: V3; t0: V3; t1?: V3; fov: number };
 export const CAMS: Record<string, Cam> = {
+  ...SNOW_CAMS,
   "section.front": { p0: [0.3, 3.1, 10.5], p1: [0, 3.0, 9.0], t0: [0, 2.9, -0.5], fov: 45 },
   "section.up": { p0: [-1.0, 4.9, 4.6], p1: [-0.6, 4.6, 3.9], t0: [-0.6, 3.4, -0.6], fov: 48 },
   "section.feet": { p0: [-2.2, 4.3, 3.0], p1: [-1.7, 4.1, 2.6], t0: [-0.9, 3.3, -0.5], fov: 50 },

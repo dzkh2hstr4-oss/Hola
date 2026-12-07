@@ -388,7 +388,7 @@ def main():
             monster = txt.startswith("@")
             txt = txt.lstrip("@")
             spoken = txt.replace("*", "")
-            audio = tts(spoken, model, cache, monster)
+            audio = tts(spoken, model, cache, monster and not story.get("clean"))
             d = len(audio) / SR
             voice_parts.append((cur, audio))
             line_starts.append(cur)
@@ -406,7 +406,7 @@ def main():
                 acc += wts[i]
                 we_t = cur + d * acc / tot
                 acc += pauses[i] if i < len(ws) - 1 else 0
-                words.append({"w": w, "s": round(ws_t * FPS), "e": round(we_t * FPS), "k": k, "line": li, "m": monster})
+                words.append({"w": w, "s": round(ws_t * FPS), "e": round(we_t * FPS), "k": k, "line": li, "m": monster and not story.get("clean")})
             lines.append({"s": round(cur * FPS), "e": round((cur + d) * FPS)})
             cur += d + GAP + (0.25 if txt.rstrip().endswith(("…", "?")) else 0)
         if not sh_.get("lines"):
@@ -443,7 +443,7 @@ def main():
                 if ov[k].get("k"):
                     ov[k]["src"] = img_for(ov[k])
             shots[-1]["overlay"] = ov
-        if sh_.get("cut", True) and len(shots) > 1:
+        if sh_.get("cut", True) and len(shots) > 1 and not story.get("clean"):
             events.append((s0 - 0.05, "whoosh", 0.25))
     cur += 0.6
     total = round(cur * FPS)
@@ -455,11 +455,13 @@ def main():
         i = int(st * SR)
         mix[i:i + len(aud)] += aud * 1.0
     choice_t = next((s["start"] / FPS for s in shots if (s.get("overlay") or {}).get("type") == "choice"), cur)
-    if story.get("ambient") == "wind":
+    if story.get("clean"):
+        events = []
+    elif story.get("ambient") == "wind":
         mix += wind(n) * 0.09
     else:
         mix += drone(n, choice_t) * 0.05
-    mix += music(n, choice_t) * 0.045
+    mix += music(n, choice_t) * (0.03 if story.get("clean") else 0.045)
     for st, name, v in events:
         s = sfx(name) * 0.42 * v
         i = max(0, int(st * SR))
