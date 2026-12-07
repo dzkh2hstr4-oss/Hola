@@ -103,7 +103,7 @@
     }
    ],
    "s": 18.77,
-   "e": 22.66,
+   "e": 22.91,
    "full": true
   },
   {
@@ -129,8 +129,8 @@
    "emojis": [
     "👇"
    ],
-   "s": 22.66,
-   "e": 26.99,
+   "s": 22.91,
+   "e": 27.24,
    "full": true
   }
  ],
@@ -161,20 +161,20 @@
    "e": 18.69
   },
   {
-   "t": "Y gasolineras con un donut gigante encima, que parecen sacadas de los ochenta.",
+   "t": "Y gasolineras con un neumático gigante encima, que parecen sacadas de los ochenta.",
    "s": 18.77,
-   "e": 22.58
+   "e": 22.83
   },
   {
    "t": "¿Con quién te irías de fiesta en Vice City? ¡Comenta!",
-   "s": 22.66,
-   "e": 25.71
+   "s": 22.91,
+   "e": 25.96
   }
  ],
  "voice": "gta6/audio/voz-2026-12-01-s1.mp3",
  "music": "gta6/audio/musica1.wav",
  "musicVolume": 0,
- "total": 26.99,
+ "total": 27.24,
  "clipLen": {
   "q_salte": 12.6,
   "c_brian1": 14.5,
@@ -231,6 +231,7 @@
   "a_gym": 3.3,
   "d_ropa": 16.0,
   "d_tiro2": 28.0,
+  "d_perro_l": 9.0,
   "d_mesa": 20.0,
   "a_coche": 6.0,
   "m_poli_flip": 6.0,
