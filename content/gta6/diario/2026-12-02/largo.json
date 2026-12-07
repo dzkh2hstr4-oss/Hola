@@ -297,9 +297,9 @@
     "img:vice_city_22"
    ],
    "label": "#6",
-   "title": "EL DONUT",
+   "title": "EL NEUMÁTICO",
    "s": 196.72,
-   "e": 204.82
+   "e": 205.92
   },
   {
    "kind": "clip",
@@ -308,8 +308,8 @@
    ],
    "label": "#5",
    "title": "EL COCHE ROSA",
-   "s": 204.82,
-   "e": 211.81
+   "s": 205.92,
+   "e": 212.91
   },
   {
    "kind": "clip",
@@ -319,8 +319,8 @@
    ],
    "label": "DETALLE EXTRA",
    "title": "LOS TATUAJES",
-   "s": 211.81,
-   "e": 219.09
+   "s": 212.91,
+   "e": 220.19
   },
   {
    "kind": "clip",
@@ -330,8 +330,8 @@
    ],
    "label": "#4",
    "title": "DESDE EL AIRE",
-   "s": 219.09,
-   "e": 228.33
+   "s": 220.19,
+   "e": 229.43
   },
   {
    "kind": "chapter",
@@ -341,8 +341,8 @@
    "label": "PARTE 5",
    "title": "FUERA DE LA CIUDAD",
    "mus": "track:the_descent@4",
-   "s": 228.33,
-   "e": 231.24
+   "s": 229.43,
+   "e": 232.35
   },
   {
    "kind": "clip",
@@ -351,8 +351,8 @@
    ],
    "label": "#3",
    "title": "EL CAIMÁN",
-   "s": 231.24,
-   "e": 239.04
+   "s": 232.35,
+   "e": 240.15
   },
   {
    "kind": "cards",
@@ -368,8 +368,8 @@
     "TALLER",
     "PLAYA"
    ],
-   "s": 239.04,
-   "e": 247.23
+   "s": 240.15,
+   "e": 248.33
   },
   {
    "kind": "clip",
@@ -378,8 +378,8 @@
    ],
    "label": "#2",
    "title": "BAJO EL AGUA",
-   "s": 247.23,
-   "e": 256.83
+   "s": 248.33,
+   "e": 257.93
   },
   {
    "kind": "chapter",
@@ -389,8 +389,8 @@
    "label": "#1",
    "title": "EL DETALLE Nº 1",
    "mus": "track:five_armies@14",
-   "s": 256.83,
-   "e": 258.53
+   "s": 257.93,
+   "e": 259.63
   },
   {
    "kind": "clip",
@@ -399,8 +399,8 @@
    ],
    "label": "#1",
    "title": "EL HOMBRE QUE SE TAPA",
-   "s": 258.53,
-   "e": 265.68
+   "s": 259.63,
+   "e": 266.78
   },
   {
    "kind": "clip",
@@ -409,8 +409,8 @@
    ],
    "label": "DETALLE EXTRA",
    "title": "LOS SECUNDARIOS",
-   "s": 265.68,
-   "e": 277.89
+   "s": 266.78,
+   "e": 278.99
   },
   {
    "kind": "panel",
@@ -420,8 +420,8 @@
    "label": "#1",
    "title": "¿QUIÉN ES?",
    "sub": "Rockstar no lo ha dicho",
-   "s": 277.89,
-   "e": 287.8
+   "s": 278.99,
+   "e": 288.9
   },
   {
    "kind": "list",
@@ -437,8 +437,8 @@
     "Fiestas",
     "Peligro"
    ],
-   "s": 287.8,
-   "e": 295.08
+   "s": 288.9,
+   "e": 296.18
   },
   {
    "kind": "outro",
@@ -448,8 +448,8 @@
    "title": "¿QUÉ SE TE PASÓ?",
    "sub": "Te leo en comentarios 👇",
    "mus": "track:hitman@40",
-   "s": 295.08,
-   "e": 307.26
+   "s": 296.18,
+   "e": 308.36
   }
  ],
  "captions": [
@@ -584,78 +584,78 @@
    "e": 196.54
   },
   {
-   "t": "Número seis. Una gasolinera con un donut gigante encima. Un guiño a la estética de las carreteras americanas de siempre.",
+   "t": "Número seis. Una gasolinera de neón con un cartel de neumáticos gigante encima. Un guiño a la estética de las carreteras americanas de siempre.",
    "s": 196.77,
-   "e": 204.64
+   "e": 205.74
   },
   {
    "t": "Número cinco. Un coche tuneado en rosa, aparcado delante de los rascacielos, y su dueño posando encima.",
-   "s": 204.87,
-   "e": 211.63
+   "s": 205.97,
+   "e": 212.73
   },
   {
    "t": "Y gente con tatuajes hasta en la cara, posando como una banda. Cada personaje de fondo parece tener su propia historia.",
-   "s": 211.86,
-   "e": 218.91
+   "s": 212.96,
+   "e": 220.01
   },
   {
    "t": "Número cuatro. Vista desde arriba: piscinas con forma curiosa, palmeras y hoteles. La ciudad se ve enorme incluso desde el aire.",
-   "s": 219.14,
-   "e": 228.15
+   "s": 220.24,
+   "e": 229.25
   },
   {
    "t": "Pero Leonida es mucho más que Vice City.",
-   "s": 228.73,
-   "e": 230.74
+   "s": 229.83,
+   "e": 231.85
   },
   {
    "t": "Número tres. En los pantanos de Grassrivers, de noche, un caimán enorme junto a una barca, y dos hombres con linternas.",
-   "s": 231.29,
-   "e": 238.86
+   "s": 232.4,
+   "e": 239.97
   },
   {
    "t": "También hay casas de madera sobre pilotes, junto al agua, como en los Cayos de verdad. Y talleres al aire libre llenos de coches de carreras.",
-   "s": 239.09,
-   "e": 247.05
+   "s": 240.2,
+   "e": 248.15
   },
   {
    "t": "Número dos. Bajo el agua, en los Cayos de Leonida: un buceador entre peces y corales. Todo apunta a que se podrá explorar el fondo del mar.",
-   "s": 247.28,
-   "e": 256.65
+   "s": 248.38,
+   "e": 257.75
   },
   {
    "t": "Y número uno.",
-   "s": 257.23,
-   "e": 258.03
+   "s": 258.33,
+   "e": 259.13
   },
   {
    "t": "Un hombre que se tapa la cara con la mano, mirando directamente a cámara. Anillos en los dedos, gorra de camuflaje.",
-   "s": 258.58,
-   "e": 265.5
+   "s": 259.68,
+   "e": 266.6
   },
   {
    "t": "Y fíjate en otra imagen: dos hombres en un coche, uno mayor con una pistola en la mano y el otro mirando hacia atrás, nervioso. Muchos fans creen que todos estos personajes secundarios tendrán su propia historia.",
-   "s": 265.73,
-   "e": 277.71
+   "s": 266.83,
+   "e": 278.81
   },
   {
    "t": "Rockstar no ha dicho quién es. Puede ser un personaje importante… o simplemente un vecino de Vice City. Pero en una imagen oficial nada está puesto al azar.",
-   "s": 277.94,
-   "e": 287.62
+   "s": 279.04,
+   "e": 288.72
   },
   {
    "t": "Si lo piensas, estas imágenes cuentan la historia completa antes de jugar: cárcel, amor, huidas, fiestas y peligro.",
-   "s": 287.85,
-   "e": 294.9
+   "s": 288.95,
+   "e": 296.0
   },
   {
    "t": "¿Qué detalle se te había pasado? ¿Y quién crees que es el hombre de la mano en la cara? Te leo en comentarios. Y suscríbete, que vienen más vídeos de GTA 6.",
-   "s": 295.13,
-   "e": 305.58
+   "s": 296.23,
+   "e": 306.68
   }
  ],
  "voice": "gta6/audio/largo-2026-12-02-voz.wav",
- "total": 307.26,
+ "total": 308.36,
  "clipLen": {
   "q_salte": 12.6,
   "c_brian1": 14.5,
@@ -712,6 +712,7 @@
   "a_gym": 3.3,
   "d_ropa": 16.0,
   "d_tiro2": 28.0,
+  "d_perro_l": 9.0,
   "d_mesa": 20.0,
   "a_coche": 6.0,
   "m_poli_flip": 6.0,

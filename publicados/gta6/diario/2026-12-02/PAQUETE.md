@@ -23,7 +23,7 @@ Lanchas, policía y helicóptero entre casas de lujo 🚤 ¿Lancha o coche? 👇
 🎵 "Volatile Reaction" Kevin MacLeod (incompetech.com) · CC BY 4.0
 **Descarga:** https://raw.githubusercontent.com/dzkh2hstr4-oss/Hola/claude/sleepy-ride-dp3vka/publicados/gta6/diario/2026-12-02/s3.mp4
 
-## 19:00 — largo.mp4 · 20 detalles de las imágenes oficiales (5:07)
+## 19:00 — largo.mp4 · 20 detalles de las imágenes oficiales (5:08)
 **Título:** Analizo las IMÁGENES OFICIALES de GTA 6: 20 detalles que NO viste 🔍
 **Miniatura:** https://raw.githubusercontent.com/dzkh2hstr4-oss/Hola/claude/sleepy-ride-dp3vka/publicados/gta6/diario/2026-12-02/miniatura.jpg
 **Descripción:**
@@ -35,8 +35,8 @@ He analizado con lupa las imágenes oficiales de GTA 6: la portada, Jason y Luc�
 1:05 Jason y Lucía
 2:09 Jason Duval
 3:01 Vice City
-3:48 Fuera de la ciudad
-4:16 El detalle nº 1
+3:49 Fuera de la ciudad
+4:17 El detalle nº 1
 
 Vídeo de fan, no oficial. Imágenes oficiales de Rockstar Games usadas para comentario y análisis. Datos de personajes: web oficial de Rockstar.
 
