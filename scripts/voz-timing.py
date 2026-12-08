@@ -13,11 +13,20 @@ ap = argparse.ArgumentParser()
 ap.add_argument('script'); ap.add_argument('dir'); ap.add_argument('out')
 ap.add_argument('--gap', type=float, default=0.3); ap.add_argument('--lead', type=float, default=0.5)
 ap.add_argument('--tail', type=float, default=2.5); ap.add_argument('--pause', default='')
+ap.add_argument('--whisper', default='', help='faster-whisper model dir: real word timestamps when the word count matches')
 a = ap.parse_args()
 extra = {int(k): float(v) for k, v in (p.split(':') for p in a.pause.split(',') if p)}
 lines = [l.strip() for l in open(a.script, encoding='utf8') if l.strip()]
 pub = a.dir.split('public/', 1)[1]
 t, out = a.lead, []
+W = None
+if a.whisper:
+    from faster_whisper import WhisperModel; import soundfile as sf
+    W = WhisperModel(a.whisper, device='cpu', compute_type='int8')
+def heard(wav):
+    x = subprocess.run(['ffmpeg', '-v', 'error', '-i', wav, '-ar', '16000', '-ac', '1', '-f', 'f32le', '-'], capture_output=True).stdout
+    import numpy as np; segs, _ = W.transcribe(np.frombuffer(x, dtype=np.float32), language='es', word_timestamps=True)
+    return [w for s in segs for w in s.words]
 for i, text in enumerate(lines, 1):
     t += extra.get(i, 0)
     wav = f'{a.dir}/l{i}.wav'
@@ -38,6 +47,11 @@ for i, text in enumerate(lines, 1):
     for s, (s0, e0) in zip(sents, segs):
         ws = s.split(); k = [len(w) + 2 + (4 if w[-1] in ',.' else 0) for w in ws]; tot = sum(k); acc = s0
         for w, kk in zip(ws, k): d = (e0 - s0) * kk / tot; words.append({'w': w, 's': round(t + acc, 3), 'e': round(t + acc + d, 3)}); acc += d
+    if W:
+        hw = heard(wav); print('   heard:', ' '.join(w.word.strip() for w in hw))
+        if len(hw) == len(words):
+            for w, h in zip(words, hw): w['s'], w['e'] = round(t + h.start, 3), round(t + h.end, 3)
+        else: print('   word count differs: spread by length')
     out.append({'file': f'{pub}/l{i}.wav', 'start': round(t, 3), 'dur': round(dur, 3), 'words': words})
     print(i, len(sents), len(segs), round(t, 2))
     t += dur + a.gap

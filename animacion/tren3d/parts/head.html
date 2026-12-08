@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>El tren de las 3:17 (3D)</title>
+<style>
+  html,body{margin:0;background:#000;display:grid;place-items:center;height:100vh}
+  canvas{height:min(100vh,177.7vw);width:auto}
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+/*THREE*/
+</script>
+<script>
+// "El tren de las 3:17", 3D version. A real 3D world (three.js, bundled inline: no files are
+// loaded) seen through a handheld camera, often in first person. draw(frame) sets every object
+// from the time alone, renders the 3D view, then lays the captions and the lens on top in 2D.
+const W = 1080, H = 1920, FPS = 30;
+const cv = document.getElementById('c');
+const ctx = cv.getContext('2d');
