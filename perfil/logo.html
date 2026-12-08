@@ -1,0 +1,21 @@
+<!DOCTYPE html><html><body style="margin:0;background:#000">
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#14201a"/><stop offset="1" stop-color="#050807"/></radialGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eafff2" stop-opacity=".55"/><stop offset="1" stop-color="#eafff2" stop-opacity="0"/></linearGradient>
+<radialGradient id="grass" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#5fae5a"/><stop offset=".7" stop-color="#2d6b32"/><stop offset="1" stop-color="#2d6b32" stop-opacity="0"/></radialGradient>
+<radialGradient id="red" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff3b3b"/><stop offset="1" stop-color="#ff0000" stop-opacity="0"/></radialGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<circle cx="512" cy="170" r="70" fill="url(#red)"/>
+<circle cx="512" cy="170" r="14" fill="#ff4a4a" filter="url(#glow)"/>
+<polygon points="440,230 584,230 820,760 204,760" fill="url(#beam)"/>
+<ellipse cx="512" cy="720" rx="360" ry="120" fill="url(#grass)"/>
+<ellipse cx="512" cy="720" rx="290" ry="92" fill="none" stroke="#f4fff6" stroke-width="12" filter="url(#glow)"/>
+<g fill="#0b0f0d">
+<ellipse cx="512" cy="735" rx="50" ry="12" opacity=".5"/>
+<circle cx="512" cy="520" r="34"/>
+<path d="M468 560 Q512 545 556 560 L566 660 L540 660 L536 735 L516 735 L512 670 L508 735 L488 735 L484 660 L458 660 Z"/>
+</g>
+</svg></body></html>
