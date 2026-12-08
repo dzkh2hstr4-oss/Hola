@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>¿Por qué duele ver a tu ex con otro?</title>
+<style>
+  html,body{margin:0;background:#1d1916;display:grid;place-items:center;height:100vh}
+  canvas{height:min(100vh,177.7vw);width:auto}
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// "¿Por qué duele ver a tu ex con otro?" — an anatomy sketchbook of a broken heart.
+// Every pixel is computed; nothing is loaded. draw(frame) is a pure function of the frame.
+// The narration is a separate recorded track muxed afterwards (see README.md); its word
+// timings are the data below, so the pictures, captions and score are cut to the voice.
+const W = 1080, H = 1920, FPS = 30, DUR = 57.6, FRAMES = Math.round(FPS * DUR);
+const cv = document.getElementById('c');
+cv.width = W; cv.height = H;
+let ctx = cv.getContext('2d');
+
+// LOOK — an anatomist's sketchbook: sepia ink that boils, cross-hatched shadow on warm
+// laid paper, and ONE colour that matters: the red of the heart, which also becomes the
+// red thread that ties every drawing on the page together. Ochre is the nervous system /
+// chemistry (secondary), slate blue is the clinic (tertiary, used thinly).
+const PAPER = '#efe5cf', INK = '#2b231d', RED = '#c3263a', OCHRE = '#c98a22', SLATE = '#3f5874',
+      SKIN = '#f0d2b2', SHADOW = 'rgba(60,35,20,0.16)';
+const LOOK = {
+  ground: 'paper', wobble: 1, boil: 4,
+  font: 'italic 700 {s}px "Bitstream Charter", "Caladea", Georgia, serif',
+  labelStyle: 'plain', guideColor: INK,
+};
+
+// ---------- math ----------
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const ease = t => { t = clamp(t); return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const back = t => { t = clamp(t); const c = 1.7; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+
+function hash2(a, b) {
+  let n = Math.imul(a | 0, 374761393) + Math.imul(b | 0, 668265263);
+  n = Math.imul(n ^ (n >>> 13), 1274126177);
+  return ((n ^ (n >>> 16)) >>> 0) / 4294967295;
+}
+function vnoise(x, y) {
+  const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi;
+  const u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf);
+  return lerp(lerp(hash2(xi, yi), hash2(xi + 1, yi), u), lerp(hash2(xi, yi + 1), hash2(xi + 1, yi + 1), u), v);
+}
+function rng(seed) { let a = seed | 0; return () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+
+// ---------- hand-drawn primitives ----------
+let BOIL = 0;          // changes every LOOK.boil frames -> "line boil" (0 = steady)
+let SHADOWING = false; // when true, primitives paint the drop shadow color
+
+function jit(x, y, seed, amp) {
+  const s = seed * 13.37;
+  return [
+    x + (vnoise(x * .012 + s, y * .012) - .5) * 2 * amp + (vnoise(x * .09 + s, y * .09 + 7) - .5) * amp * .6,
+    y + (vnoise(x * .012, y * .012 + s + 50) - .5) * 2 * amp + (vnoise(x * .09 + 3, y * .09 + s) - .5) * amp * .6,
+  ];
+}
+function resample(pts, step = 9, closed = false) {
+  const out = [], P = closed ? [...pts, pts[0]] : pts;
+  for (let i = 0; i < P.length - 1; i++) {
+    const [x0, y0] = P[i], [x1, y1] = P[i + 1], n = Math.max(1, Math.ceil(Math.hypot(x1 - x0, y1 - y0) / step));
+    for (let k = 0; k < n; k++) out.push([lerp(x0, x1, k / n), lerp(y0, y1, k / n)]);
+  }
+  if (!closed) out.push(P[P.length - 1]);
+  return out;
+}
+function tracePath(pts, closed) {
+  ctx.beginPath();
+  if (pts.length < 3) { ctx.moveTo(...pts[0]); pts.slice(1).forEach(p => ctx.lineTo(...p)); if (closed) ctx.closePath(); return; }
+  const P = closed ? [...pts, pts[0], pts[1]] : pts;
+  ctx.moveTo(...(closed ? [(P[0][0] + P[1][0]) / 2, (P[0][1] + P[1][1]) / 2] : P[0]));
+  for (let i = 1; i < P.length - 1; i++) ctx.quadraticCurveTo(P[i][0], P[i][1], (P[i][0] + P[i + 1][0]) / 2, (P[i][1] + P[i + 1][1]) / 2);
+  if (!closed) ctx.lineTo(...P[P.length - 1]); else ctx.closePath();
+}
+const J = (pts, seed, amp) => pts.map(([x, y]) => jit(x, y, BOIL + seed, amp * LOOK.wobble));
+
+function ink(pts, o = {}) {
+  const { w = 4, col = INK, closed = false, amp = 2, seed = 0, passes = LOOK.wobble ? 2 : 1, alpha = 1 } = o;   // 2 = pen, 1 = a steady line
+  ctx.save(); ctx.lineCap = ctx.lineJoin = 'round';
+  for (let p = 0; p < passes; p++) {
+    ctx.globalAlpha = alpha * (p ? .45 : 1);
+    ctx.strokeStyle = SHADOWING ? SHADOW : col;
+    ctx.lineWidth = w * (p ? .55 : 1);
+    tracePath(J(pts, seed + p * .41, amp * (p ? 1.4 : 1)), closed);
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+function fill(pts, col, o = {}) {
+  const { amp = 1.6, seed = 0, alpha = 1 } = o;
+  ctx.save(); ctx.globalAlpha = alpha; ctx.fillStyle = SHADOWING ? SHADOW : col;
+  tracePath(J(pts, seed + .2, amp), true); ctx.fill(); ctx.restore();
+}
+function hatch(pts, o = {}) {
+  if (SHADOWING) return;
+  const { angle = -0.9, gap = 11, col = INK, w = 1.6, alpha = .35, seed = 0 } = o;
+  const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+  const cx = (Math.min(...xs) + Math.max(...xs)) / 2, cy = (Math.min(...ys) + Math.max(...ys)) / 2;
+  const R = Math.hypot(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)) / 2 + 10;
+  ctx.save(); tracePath(J(pts, seed, 1.5), true); ctx.clip();
+  ctx.translate(cx, cy); ctx.rotate(angle);
+  ctx.strokeStyle = col; ctx.lineWidth = w; ctx.globalAlpha = alpha; ctx.lineCap = 'round';
+  for (let y = -R, i = 0; y < R; y += gap, i++) {
+    const a = hash2(i, BOIL + seed * 7) * 4 - 2, b = hash2(i + 99, BOIL + seed * 7) * 4 - 2;
+    ctx.beginPath(); ctx.moveTo(-R, y + a); ctx.quadraticCurveTo(0, y + (a + b), R, y + b); ctx.stroke();
+  }
+  ctx.restore();
+}
+function withShadow(fn, dx = 9, dy = 9) {
+  ctx.save(); ctx.translate(dx, dy); SHADOWING = true; fn(); SHADOWING = false; ctx.restore(); fn();
+}
+
+// shapes
+const circle = (cx, cy, r, ry = r, rot = 0) => {
+  const n = Math.max(20, Math.round(Math.max(r, ry) * .45)), out = [];
+  for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2, x = Math.cos(a) * r, y = Math.sin(a) * ry;
+    out.push([cx + x * Math.cos(rot) - y * Math.sin(rot), cy + x * Math.sin(rot) + y * Math.cos(rot)]); }
+  return out;
+};
+const rect = (x, y, w, h) => resample([[x, y], [x + w, y], [x + w, y + h], [x, y + h]], 12, true);
+const line = (x0, y0, x1, y1) => resample([[x0, y0], [x1, y1]], 10);
+const arc = (cx, cy, r, a0, a1, ry = r) => { const n = Math.max(8, Math.round(Math.abs(a1 - a0) * r / 9)), o = [];
+  for (let i = 0; i <= n; i++) { const a = lerp(a0, a1, i / n); o.push([cx + Math.cos(a) * r, cy + Math.sin(a) * ry]); } return o; };
+const roundRect = (x, y, w, h, r) => resample([
+  ...arc(x + w - r, y + r, r, -Math.PI / 2, 0), ...arc(x + w - r, y + h - r, r, 0, Math.PI / 2),
+  ...arc(x + r, y + h - r, r, Math.PI / 2, Math.PI), ...arc(x + r, y + r, r, Math.PI, Math.PI * 1.5)], 10, true);
+
+// labels, typed on; their look comes from LOOK.labelStyle and LOOK.font
+const FONT = LOOK.font;
+function label(text, x, y, o = {}) {
+  const { size = 40, bg = BLUE, fg = PAPER, p = 1, align = 'left', rot = LOOK.labelStyle === 'tag' ? -0.015 : 0, seed = 3, style = LOOK.labelStyle } = o;
+  if (p <= 0) return;
+  ctx.save(); ctx.font = FONT.replace('{s}', size);
+  const n = Math.round(text.length * clamp((p - .1) / .9)), shown = text.slice(0, n);
+  const full = ctx.measureText(text).width, padX = size * .45, h = size * 1.45;
+  const w = Math.max(size, ctx.measureText(shown).width) + padX * 2;
+  const x0 = align === 'center' ? x - (full + padX * 2) / 2 : align === 'right' ? x - w : x;
+  ctx.translate(x0 + w / 2, y); ctx.rotate(rot); ctx.translate(-(x0 + w / 2), -y);
+  const sc = easeOut(p * 3);
+  ctx.translate(x0, y); ctx.scale(1, sc); ctx.translate(-x0, -y);
+  if (style === 'tag') { const box = rect(x0, y - h / 2, w, h); withShadow(() => fill(box, bg, { seed }), 6, 6); }
+  else if (style === 'pill') { ctx.fillStyle = bg; ctx.beginPath(); ctx.roundRect(x0, y - h / 2, w, h, h / 2); ctx.fill(); }
+  else if (style === 'underline') { ctx.fillStyle = bg; ctx.fillRect(x0 + padX, y + size * .55, w - padX * 2, Math.max(2, size * .08)); }
+  ctx.fillStyle = style === 'plain' || style === 'underline' ? (o.fg || INK) : fg; ctx.textBaseline = 'middle';
+  ctx.fillText(shown, x0 + padX, y + 1);
+  ctx.restore();
+}
+function note(text, x, y, o = {}) { // plain handwritten-ish ink text
+  const { size = 26, col = INK, align = 'center', alpha = 1 } = o;
+  ctx.save(); ctx.globalAlpha = alpha; ctx.font = FONT.replace('{s}', size); ctx.fillStyle = col;
+  ctx.textAlign = align; ctx.textBaseline = 'middle'; ctx.fillText(text, x, y); ctx.restore();
+}
+
+
+// reveal a stroke progressively (0..1): hand-drawing a line onto the page
+function drawOn(pts, p, o = {}) {
+  const n = Math.max(2, Math.round(pts.length * clamp(p)));
+  if (p > 0) ink(pts.slice(0, n), o);
+}
+
+// ---------- illustration primitives (a second look; use these OR the ink ones, per concept) ----------
+// Picture-book shapes: outline in a darker tint of the fill (not black), inner shade, brush texture.
+const rgbOf = h => [1, 3, 5].map(i => parseInt(h.substr(i, 2), 16));
+const tint = (h, k) => `rgb(${rgbOf(h).map(v => Math.round(k < 1 ? v * k : v + (255 - v) * (k - 1))).join(',')})`; // k<1 darker, k>1 toward white
+const bbox = pts => { const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]); return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)]; };
+function shape(pts, col, o = {}) {
+  const { line = tint(col, .6), lw = 3.5, seed = 0, tex = true, shade = true, shadow = false, alpha = 1 } = o;
+  if (shadow) { ctx.save(); ctx.translate(8, 10); fill(pts, 'rgba(90,60,40,.12)', { seed, amp: 1 }); ctx.restore(); }
+  fill(pts, col, { seed, amp: 1, alpha });
+  if (tex || shade) {
+    const [x0, y0, x1, y1] = bbox(pts), bw = x1 - x0, bh = y1 - y0;
+    ctx.save(); tracePath(J(pts, seed + .2, 1), true); ctx.clip(); ctx.globalAlpha = alpha;
+    if (shade) { // darker rim toward bottom-right: fill dark, then the shape again nudged up-left
+      ctx.fillStyle = tint(col, .8); ctx.fillRect(x0 - 5, y0 - 5, bw + 10, bh + 10);
+      ctx.translate(-bw * .07, -bh * .09); fill(pts, col, { seed, amp: 1 }); ctx.translate(bw * .07, bh * .09);
+    }
+    if (tex) { // a few translucent lighter brush strokes
+      const r = rng((Math.abs(seed * 97) | 0) + 1); ctx.lineCap = 'round'; ctx.strokeStyle = tint(col, 1.35);
+      for (let i = 0; i < 10; i++) { ctx.globalAlpha = .1 + r() * .1; ctx.lineWidth = 6 + r() * 10; const y = y0 + r() * bh, x = x0 + r() * bw * .5;
+        ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + bw * (.2 + r() * .4), y - bh * .1 * r()); ctx.stroke(); }
+    }
+    ctx.restore();
+  }
+  if (lw) ink(pts, { closed: true, w: lw, col: line, seed, amp: 1, passes: 1, alpha });
+}
+function blush(x, y, rx, ry, a = .5) { // soft radial cheek / glow
+  ctx.save(); ctx.translate(x, y); ctx.scale(1, ry / rx); // gradient is built in the transformed space
+  const g = ctx.createRadialGradient(0, 0, 0, 0, 0, rx);
+  g.addColorStop(0, `rgba(236,130,115,${a})`); g.addColorStop(1, 'rgba(236,130,115,0)');
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, rx, 0, 7); ctx.fill(); ctx.restore();
+}
+
+// ---------- flat / blueprint primitives (the "cinematic flat" look; no outlines, value does the work) ----------
+function flatMass(pts, col, o = {}) {           // a flat shape with a shadow side, no outline
+  const { alpha = 1, shade = .18 } = o;
+  ctx.save(); ctx.globalAlpha = alpha; ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(...pts[0]); for (const p of pts.slice(1)) ctx.lineTo(...p); ctx.closePath(); ctx.fill();
+  if (shade) { const [x0, y0, x1, y1] = bbox(pts); ctx.clip(); ctx.fillStyle = `rgba(10,12,30,${shade})`; ctx.fillRect(x0 + (x1 - x0) * .7, y0, (x1 - x0) * .32, y1 - y0); }
+  ctx.restore();
+}
+function guide(pts, t0, t, o = {}) {            // dashed construction line that fades as the real thing fills in
+  const a = (o.alpha ?? .7) * (1 - prog(t, t0 + .25, t0 + .6)); if (a <= 0) return;
+  ctx.save(); ctx.globalAlpha = a; ctx.strokeStyle = o.col || LOOK.guideColor; ctx.lineWidth = 1.4 * PX; ctx.setLineDash([6 * PX, 5 * PX]);
+  ctx.beginPath(); ctx.moveTo(...pts[0]); for (const p of pts.slice(1)) ctx.lineTo(...p); if (o.closed !== false) ctx.closePath(); ctx.stroke(); ctx.restore();
+}
+function glow(x, y, r, rgb, a) {                 // soft light: rgb as [r, g, b]
+  ctx.save(); const g = ctx.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, `rgba(${rgb},${a})`); g.addColorStop(1, `rgba(${rgb},0)`); ctx.fillStyle = g; ctx.fillRect(x - r, y - r, 2 * r, 2 * r); ctx.restore();
+}
+
+// ---------- one world, many cameras ----------
+let PX = 1;                                      // world units per screen pixel under the current camera: multiply line widths by it
+function withCamera(cam, fn) {                   // cam = { cx, cy, k }: world point at the screen centre, and zoom
+  ctx.save(); ctx.translate(W / 2, H / 2); ctx.scale(cam.k, cam.k); ctx.translate(-cam.cx, -cam.cy); const px = PX; PX = 1 / cam.k;
+  fn(); PX = px; ctx.restore();
+}
+
+// ---------- layout registry: claim what must not collide (read by scripts/layout-check.mjs) ----------
+let LAYOUT = [];
+function claim(id, kind, x, y, w, h) {           // kind: 'text' | 'keep'; box in the current transform
+  const m = ctx.getTransform(), P = [[x, y], [x + w, y], [x, y + h], [x + w, y + h]].map(([a, c]) => [m.a * a + m.c * c + m.e, m.b * a + m.d * c + m.f]);
+  const xs = P.map(p => p[0]), ys = P.map(p => p[1]); LAYOUT.push({ id, kind, x: Math.min(...xs), y: Math.min(...ys), w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) });
+}
+function placeFree(w, h, candidates) {           // first candidate box [x, y] that overlaps nothing claimed so far this frame
+  const free = ([x, y]) => LAYOUT.every(o => x + w <= o.x || o.x + o.w <= x || y + h <= o.y || o.y + o.h <= y);
+  return candidates.find(free) || candidates[0];
+}
+
+
+
+// ---------- small helpers for this film ----------
+const mixHex = (a, b, k) => { const A = rgbOf(a), B = rgbOf(b); return `rgb(${A.map((v, i) => Math.round(lerp(v, B[i], clamp(k)))).join(',')})`; };
+const lerpCam = (a, b, e) => ({ cx: lerp(a.cx, b.cx, e), cy: lerp(a.cy, b.cy, e), k: Math.exp(lerp(Math.log(a.k), Math.log(b.k), e)) });
+const pulse = (t, a, len = .35) => (t >= a && t < a + len) ? Math.sin(prog(t, a, a + len) * Math.PI) : 0;
+const HAND = s => `italic 700 ${s}px "Bitstream Charter", "Caladea", Georgia, serif`;
+const BOLD = s => `900 ${s}px Inter, "Liberation Sans", Arial, sans-serif`;
+
+// hand-lettered annotation that writes itself on (p 0..1); claims its box
+function write(id, text, x, y, o = {}) {
+  const { size = 44, col = INK, p = 1, align = 'center', rot = 0, font = HAND, under = false } = o;
+  if (p <= 0) return;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
+  ctx.font = font(size); ctx.textAlign = align; ctx.textBaseline = 'middle'; ctx.fillStyle = col;
+  const full = ctx.measureText(text).width, n = Math.ceil(text.length * clamp(p * 1.15));
+  const x0 = align === 'center' ? -full / 2 : align === 'right' ? -full : 0;
+  ctx.textAlign = 'left'; ctx.fillText(text.slice(0, n), x0, 0);
+  if (under) drawOn(resample([[x0, size * .62], [x0 + full, size * .55]], 10), clamp(p * 1.15 - .15), { w: size * .07, col: under === true ? col : under, seed: 9 });
+  claim(id, 'text', x0 - 6, -size * .58, full + 12, size * 1.12);
+  ctx.restore();
+}
+function arrow(pts, p, o = {}) {
+  const { col = INK, w = 3.5, seed = 5 } = o; if (p <= 0) return;
+  const P = resample(pts, 8); drawOn(P, p, { w, col, seed });
+  if (p >= .98) { const [x1, y1] = P[P.length - 1], [x0, y0] = P[P.length - 4], a = Math.atan2(y1 - y0, x1 - x0);
+    ink([[x1 - Math.cos(a - .45) * 22, y1 - Math.sin(a - .45) * 22], [x1, y1], [x1 - Math.cos(a + .45) * 22, y1 - Math.sin(a + .45) * 22]], { w, col, seed }); }
+}
+function spline(P, closed = true, seg = 8) {
+  const n = P.length, get = i => closed ? P[(i + n) % n] : P[clamp(i, 0, n - 1)], out = [];
+  for (let i = 0; i < (closed ? n : n - 1); i++) { const p0 = get(i - 1), p1 = get(i), p2 = get(i + 1), p3 = get(i + 2);
+    for (let k = 0; k < seg; k++) { const u = k / seg, u2 = u * u, u3 = u2 * u;
+      out.push([0, 1].map(j => .5 * (2 * p1[j] + (-p0[j] + p2[j]) * u + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * u2 + (-p0[j] + 3 * p1[j] - 3 * p2[j] + p3[j]) * u3))); } }
+  if (!closed) out.push(P[n - 1]); return out;
+}
+const quad = (a, c, b, n = 24) => { const o = []; for (let i = 0; i <= n; i++) { const u = i / n; o.push([(1 - u) * (1 - u) * a[0] + 2 * u * (1 - u) * c[0] + u * u * b[0], (1 - u) * (1 - u) * a[1] + 2 * u * (1 - u) * c[1] + u * u * b[1]]); } return o; };
+
+// ---------- the voice (word timings of the recorded narration) ----------
+const WORDS = [[["Cuando",0.565,0.818],["ves",0.818,0.976],["a",0.976,1.071],["tu",1.071,1.197],["ex",1.197,1.323],["con",1.323,1.481],["otra",1.481,1.671],["persona,",1.671,2.113],["tu",2.113,2.24],["cerebro",2.24,2.524],["cree",2.524,2.714],["que",2.714,2.872],["te",2.872,2.998],["acaban",2.998,3.251],["de",3.251,3.377],["dar",3.377,3.535],["un",3.535,3.662],["golpe",3.662,3.883],["de",3.883,4.009],["verdad.",4.009,4.42]],[["En",5.1,5.25],["el",5.25,5.4],["año",5.4,5.588],["dos",5.588,5.776],["mil",5.776,5.964],["once,",5.964,6.378],["unos",6.378,6.603],["científicos",6.603,7.092],["metieron",7.092,7.468],["en",7.468,7.618],["un",7.618,7.769],["escáner",7.769,8.107],["a",8.107,8.22],["personas",8.22,8.596],["que",8.596,8.784],["acababan",8.784,9.16],["de",9.16,9.31],["sufrir",9.31,9.611],["una",9.611,9.799],["ruptura,",9.799,10.325],["y",10.325,10.438],["les",10.438,10.626],["enseñaron",10.626,11.04],["fotos",11.04,11.303],["de",11.303,11.453],["su",11.453,11.603],["ex.",11.603,11.942]],[["Se",12.637,12.77],["encendieron",12.77,13.2],["las",13.2,13.366],["mismas",13.366,13.631],["zonas",13.631,13.864],["del",13.864,14.029],["cerebro",14.029,14.328],["que",14.328,14.493],["se",14.493,14.626],["activan",14.626,14.924],["cuando",14.924,15.19],["algo",15.19,15.389],["te",15.389,15.521],["quema",15.521,15.753],["la",15.753,15.886],["piel.",15.886,16.251]],[["Y",16.94,17.044],["es",17.044,17.182],["que",17.182,17.354],["el",17.354,17.492],["amor",17.492,17.7],["activa",17.7,17.976],["el",17.976,18.114],["sistema",18.114,18.424],["de",18.424,18.562],["recompensa",18.562,18.977],["del",18.977,19.149],["cerebro,",19.149,19.632],["el",19.632,19.771],["mismo",19.771,20.012],["de",20.012,20.15],["las",20.15,20.323],["adicciones.",20.323,20.91]],[["Cuando",21.595,21.934],["lo",21.934,22.104],["pierdes,",22.104,22.697],["tu",22.697,22.866],["cerebro",22.866,23.248],["entra",23.248,23.544],["en",23.544,23.714],["algo",23.714,23.968],["parecido",23.968,24.391],["a",24.391,24.519],["una",24.519,24.73],["abstinencia.",24.73,25.493],["Y",25.493,25.622],["verle",25.622,25.922],["con",25.922,26.137],["otra",26.137,26.394],["persona",26.394,26.78],["es",26.78,26.952],["como",26.952,27.209],["ver",27.209,27.424],["a",27.424,27.553],["alguien",27.553,27.939],["más",27.939,28.153],["tomando",28.153,28.54],["tu",28.54,28.711],["dosis.",28.711,29.226]],[["Por",29.917,30.092],["eso",30.092,30.267],["sientes",30.267,30.583],["un",30.583,30.723],["nudo",30.723,30.933],["en",30.933,31.073],["el",31.073,31.213],["pecho.",31.213,31.634],["El",32.342,32.486],["estrés",32.486,32.775],["activa",32.775,33.064],["el",33.064,33.208],["nervio",33.208,33.497],["vago,",33.497,33.894],["que",33.894,34.075],["conecta",34.075,34.4],["tu",34.4,34.544],["cerebro",34.544,34.869],["con",34.869,35.05],["el",35.05,35.194],["corazón",35.194,35.519],["y",35.519,35.628],["el",35.628,35.772],["estómago.",35.772,36.314]],[["Y",36.973,37.073],["en",37.073,37.207],["casos",37.207,37.44],["extremos,",37.44,37.939],["el",37.939,38.072],["corazón",38.072,38.372],["se",38.372,38.505],["rompe",38.505,38.738],["de",38.738,38.872],["verdad.",38.872,39.305]],[["Se",39.726,39.882],["llama",39.882,40.153],["síndrome",40.153,40.542],["del",40.542,40.736],["corazón",40.736,41.085],["roto.",41.085,41.513],["Una",41.513,41.717],["descarga",41.717,42.125],["enorme",42.125,42.452],["de",42.452,42.615],["hormonas",42.615,43.023],["del",43.023,43.227],["estrés",43.227,43.554],["debilita",43.554,43.962],["el",43.962,44.126],["corazón",44.126,44.493],["de",44.493,44.656],["golpe,",44.656,45.146],["con",45.146,45.35],["síntomas",45.35,45.759],["parecidos",45.759,46.208],["a",46.208,46.33],["los",46.33,46.534],["de",46.534,46.698],["un",46.698,46.861],["infarto.",46.861,47.433]],[["La",48.107,48.232],["buena",48.232,48.451],["noticia",48.451,48.732],["es",48.732,48.857],["que",48.857,49.014],["el",49.014,49.139],["cerebro",49.139,49.42],["también",49.42,49.701],["se",49.701,49.826],["recupera.",49.826,50.295],["Cada",50.994,51.197],["día",51.197,51.366],["que",51.366,51.535],["pasa,",51.535,51.907],["esa",51.907,52.076],["adicción",52.076,52.414],["pierde",52.414,52.684],["fuerza.",52.684,53.123],["Aunque",53.816,54.132],["esa",54.132,54.329],["foto,",54.329,54.763],["todavía",54.763,55.118],["duela.",55.118,55.591]]];
+const norm = w => w.toLowerCase().replace(/[.,!?¿¡]/g, '');
+const wt = (li, word, nth = 0) => { const h = WORDS[li].filter(w => norm(w[0]) === word); if (!h[nth]) throw new Error('no word ' + word); return h[nth][1]; };
+const T = {
+  golpe: wt(0, 'golpe'), dos: wt(1, 'dos'), escaner: wt(1, 'escáner'), ruptura: wt(1, 'ruptura'), fotos: wt(1, 'fotos'),
+  encienden: wt(2, 'encendieron'), quema: wt(2, 'quema'),
+  amor: wt(3, 'amor'), recompensa: wt(3, 'recompensa'), adicciones: wt(3, 'adicciones'),
+  pierdes: wt(4, 'pierdes'), abstinencia: wt(4, 'abstinencia'), verle: wt(4, 'verle'), dosis: wt(4, 'dosis'),
+  nudo: wt(5, 'nudo'), estres: wt(5, 'estrés'), vago: wt(5, 'vago'), corazonF: wt(5, 'corazón'), estomago: wt(5, 'estómago'),
+  rompe: wt(6, 'rompe'), sindrome: wt(7, 'síndrome'), hormonas: wt(7, 'hormonas'), debilita: wt(7, 'debilita'), infarto: wt(7, 'infarto'),
+  buena: wt(8, 'buena'), recupera: wt(8, 'recupera'), cada: wt(8, 'cada'), fuerza: wt(8, 'fuerza'), foto: wt(8, 'foto'), duela: wt(8, 'duela'),
+};
+
+// ---------- storyboard: the single source of truth ----------
+// One world: a sketchbook page with seven drawings (cells), tied by one red thread.
+// Every cut is a quick pan along the thread that LANDS on the cut time; the score's
+// tempo map puts a downbeat (and a chord change to the tonic) on each of these.
+const PAN = .5;
+const CUTS = [4.72, 10.5, 21.32, 29.62, 36.70, 47.84];
+const PULL = 55.95;                                   // final pull-out: the whole page, the whole chain
+const CELL = { A: [-620, 0], B: [620, 0], C: [-620, 1400], E: [620, 1400], F: [-620, 2950], G: [620, 2950], H: [0, 4400] };
+const ORDER = ['A', 'B', 'C', 'E', 'F', 'G', 'H'];
+const base = (c, dy = -200, k = 1) => ({ cx: CELL[c][0], cy: CELL[c][1] + dy, k });
+const HERO_A = { x: -150, y: -110, r: 100 };            // the protagonist in cell A (local)
+const HEART_A = [CELL.A[0] + HERO_A.x - .55 * HERO_A.r, CELL.A[1] + HERO_A.y + 2.3 * HERO_A.r];
+
+const SHOTS = [
+  { cell: 'A', cam: t => lerpCam({ cx: CELL.A[0] + 40, cy: -200, k: 1.16 + .04 * prog(t, 0, 3) },
+                                 { cx: HEART_A[0], cy: HEART_A[1] + 30, k: 2.4 }, ease(prog(t, T.golpe - .95, T.golpe - .1))) },      // wide -> push into the heart
+  { cell: 'B', cam: t => ({ cx: CELL.B[0] - 50, cy: CELL.B[1] - 230, k: 1.1 + .08 * prog(t, CUTS[0], CUTS[1]) }) },                                                           // the scanner, slow push
+  { cell: 'C', cam: t => lerpCam({ cx: CELL.C[0] - 20, cy: CELL.C[1] - 260, k: 1.13 + .04 * prog(t, CUTS[1], T.amor) }, { cx: CELL.C[0] + 30, cy: CELL.C[1] - 120, k: 1.35 }, ease(prog(t, T.amor - .3, T.amor + .6))) },
+  { cell: 'E', cam: t => ({ cx: CELL.E[0] + 20, cy: CELL.E[1] - 190, k: 1.1 + .05 * prog(t, CUTS[2], CUTS[3]) }) },
+  { cell: 'F', cam: t => { const near = { cx: CELL.F[0] - 40, cy: CELL.F[1] - 240, k: 1.6 };
+      const e = ease(prog(t, T.nudo - .5, T.nudo + .2)) * (1 - ease(prog(t, T.estres - .2, T.estres + .5)));
+      return lerpCam({ cx: CELL.F[0] + 60, cy: CELL.F[1] - 200, k: 1.1 }, near, e); } },
+  { cell: 'G', cam: t => lerpCam(base('G', -470, 1.25), base('G', -60, 1.08), ease(prog(t, T.sindrome - .45, T.sindrome + .25))) },
+  { cell: 'H', cam: t => lerpCam({ cx: 0, cy: CELL.H[1] - 260, k: 1.13 + .05 * prog(t, CUTS[5], PULL) }, { cx: 0, cy: 1990, k: .335 }, ease(prog(t, PULL, PULL + 1.25))) },
+].map((s, i) => ({ ...s, from: i ? CUTS[i - 1] : 0, to: i < CUTS.length ? CUTS[i] : DUR }));
+
+function camAt(t) {
+  const i = SHOTS.findIndex(s => t >= s.from && t < s.to), s = SHOTS[i < 0 ? SHOTS.length - 1 : i];
+  const next = SHOTS[i + 1];
+  if (next && t > s.to - PAN) {                       // pan along the thread, arriving exactly on the cut
+    const e = ease(prog(t, s.to - PAN, s.to)), c = lerpCam(s.cam(s.to - PAN), next.cam(next.from), e);
+    c.k *= 1 - .22 * Math.sin(e * Math.PI);            // lift off the page a little mid-pan
+    return c;
+  }
+  return s.cam(t);
+}
+
+// pins the red thread runs through (world); segment i is sewn during the pan into shot i+1
+const PINS = [HEART_A, [150, -133], [-930, 650], [450, 700], [-675, 2700], [140, 2355], [0, 4110]];
+// every visible action with its sound, read by the scenes and by the score
+const EVENTS = [
+  [T.golpe, 'crack'], [T.golpe + .45, 'split'],
+  [CUTS[0] + .3, 'hum'], [T.ruptura, 'tick'], [T.fotos, 'pin'],
+  [T.encienden + .1, 'swell'], [T.quema, 'sizzle'], [T.recompensa, 'bells'], [T.adicciones, 'tick'],
+  [T.pierdes, 'snip'], [T.abstinencia, 'thud'], [T.verle + .75, 'plug'], [T.dosis, 'bells'],
+  [T.nudo, 'creak'], [T.estres, 'zap'], [T.estomago, 'thud'],
+  [T.rompe, 'alarm'], [T.sindrome + .8, 'pot'], [T.hormonas, 'fizz'], [T.debilita, 'thud'],
+  [T.duela - .75, 'twinge'],
+];
+for (let k = 0; k < 6; k++) EVENTS.push([CUTS[5] + .35 + k * .4, 'stitch']);
+const FLIPS = [0, .45, .85, 1.2, 1.5, 1.75, 1.95].map(d => T.cada + d);
+FLIPS.forEach(t => EVENTS.push([t, 'flip']));
+CUTS.forEach(c => EVENTS.push([c - PAN, 'pan']));
+EVENTS.push([PULL, 'pan']);
+
+// ---------- drawing pieces ----------
+function heartPts(s, balloon = 0) {
+  const o = [];
+  for (let i = 0; i < 64; i++) {
+    const a = i / 64 * Math.PI * 2; let x = 16 * Math.sin(a) ** 3, y = -(13 * Math.cos(a) - 5 * Math.cos(2 * a) - 2 * Math.cos(3 * a) - Math.cos(4 * a));
+    if (balloon > 0 && y > 0) { const k = y / 17; x *= 1 + balloon * .7 * Math.sin(clamp(k * 1.1) * Math.PI * .85); y += balloon * 2.5 * k; }
+    o.push([x * s / 16, y * s / 16]);
+  }
+  return o;
+}
+const CRACK = [[0, -5], [-1.7, -1.4], [1.3, 2.6], [-1.5, 6.4], [1.5, 10.2], [-.8, 13.8], [0, 17.2]];
+const crackOf = s => CRACK.map(([x, y]) => [x * s / 16, y * s / 16]);
+// the heart: the one red thing in the book
+function heart(id, x, y, s, o = {}) {
+  const { crack = 0, split = 0, gray = 0, stitch = 0, balloon = 0, seed = 1, beat = 1, shake = 0 } = o;
+  ctx.save(); ctx.translate(x + shake * Math.sin(BOIL * 2.7) * 6, y); ctx.scale(beat, beat);
+  claim(id, 'keep', -s * 1.05, -s * .82, s * 2.1, s * 1.95);
+  const pts = heartPts(s, balloon), col = mixHex(RED, '#b7aa98', gray);
+  const body = () => {
+    withShadow(() => fill(pts, col, { seed }), 7, 9);
+    ctx.save(); tracePath(pts, true); ctx.clip(); hatch(circle(s * .55, s * .45, s * .8), { angle: -.8, gap: 9, alpha: .3 + .15 * gray, seed }); ctx.restore();
+    ink(arc(-s * .45, -s * .22, s * .24, Math.PI * 1.08, Math.PI * 1.62), { w: Math.max(3, s * .045), col: 'rgba(255,246,230,.9)', seed: seed + 3, passes: 1 });
+    ink(pts, { w: 4.5, closed: true, seed });
+  };
+  const ck = crackOf(s);
+  if (split > 0) {
+    const d = split * s * .3;
+    for (const side of [-1, 1]) {
+      ctx.save(); ctx.translate(side * d, d * .25); ctx.rotate(side * split * .12);
+      ctx.beginPath(); ctx.moveTo(side * s * 3, -s * 3); ctx.lineTo(0, -s * 3); ck.forEach(p => ctx.lineTo(...p)); ctx.lineTo(0, s * 3); ctx.lineTo(side * s * 3, s * 3); ctx.closePath(); ctx.clip();
+      body(); ink(ck, { w: 4.5, seed: seed + 7 }); ctx.restore();
+    }
+  } else { body(); if (crack > 0) drawOn(resample(ck, 6), crack, { w: 5, seed: seed + 7 }); }
+  if (stitch > 0) {                                  // the red thread sews it back
+    const n = 6, c = tint(RED, .5);
+    for (let i = 0; i < n; i++) {
+      const p = clamp(stitch * n - i); if (p <= 0) break;
+      const yy = lerp(-s * .2, s * .9, (i + .5) / n), xx = lerp(0, 0, 0), L = s * .16;
+      drawOn([[xx - L, yy - L * .35], [xx + L, yy + L * .35]], p, { w: 5, col: c, seed: seed + i });
+      if (p > .5) drawOn([[xx + L, yy - L * .35], [xx - L, yy + L * .35]], (p - .5) * 2, { w: 5, col: c, seed: seed + i + 9 });
+    }
+  }
+  ctx.restore();
+}
+function smallHeart(x, y, s, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); const p = heartPts(s); fill(p, RED, { seed: 3 }); ink(p, { w: 2.5, closed: true, seed: 3 }); ctx.restore(); }
+
+// a person, as a portrait bust, front on. r = head radius. Drawn back to front.
+function person(id, cx, cy, r, o = {}) {
+  const { mood = 'calm', hair = 'short', hairCol = INK, shirt = '#a9bccf', lookX = 0, rot = 0, seed = 11 } = o;
+  ctx.save(); ctx.translate(cx, cy); ctx.rotate(rot);
+  if (hair === 'long') shape(resample([[-r * 1.05, -r * .2], [-r * 1.25, r * 1.9], [r * 1.25, r * 1.9], [r * 1.05, -r * .2], [0, -r * 1.15]], 8, true), hairCol, { seed, lw: 3, line: INK, tex: false });
+  const torso = resample([[-r * 2.1, r * 3.3], [-r * 1.95, r * 1.85], [-r * 1.2, r * 1.32], [0, r * 1.22], [r * 1.2, r * 1.32], [r * 1.95, r * 1.85], [r * 2.1, r * 3.3]], 9, true);
+  fill(torso, shirt, { seed }); hatch(resample([[r * .6, r * 1.4], [r * 1.95, r * 1.85], [r * 2.1, r * 3.3], [r * .9, r * 3.3]], 9, true), { gap: 9, alpha: .3, seed });
+  ink(torso.slice(0, -1), { w: 4, seed });
+  const neck = roundRect(-r * .34, r * .6, r * .68, r * .8, r * .2); fill(neck, tint(SKIN, .88), { seed });
+  ink([[-r * .34, r * .7], [-r * .34, r * 1.3]], { w: 3.5, seed }); ink([[r * .34, r * .7], [r * .34, r * 1.3]], { w: 3.5, seed });
+  for (const sx of [-1, 1]) { const e = circle(sx * r * .98, r * .1, r * .17, r * .24); fill(e, SKIN, { seed }); ink(e, { w: 3, closed: true, seed }); }
+  const head = circle(0, 0, r, r * 1.08); fill(head, SKIN, { seed }); hatch(circle(r * .7, r * .35, r * .55), { gap: 8, alpha: .18, seed }); ink(head, { w: 4, closed: true, seed });
+  // face
+  const ex = lookX * r * .18, ey = r * .08;
+  for (const sx of [-1, 1]) {
+    if (mood === 'shock') { ink(circle(sx * r * .36 + ex, ey, r * .12), { w: 3.5, closed: true, seed }); fill(circle(sx * r * .36 + ex * 1.3, ey, r * .05), INK); }
+    else fill(circle(sx * r * .36 + ex, ey, r * .085, r * .11), INK, { seed });
+    if (mood === 'sad' || mood === 'shock') ink([[sx * r * .58, -r * .3 + (mood === 'sad' ? r * .02 : -r * .08)], [sx * r * .18, -r * .22 - (mood === 'sad' ? r * .1 : 0)]], { w: 4, seed });
+    else ink(arc(sx * r * .36, -r * .2, r * .16, Math.PI * 1.15, Math.PI * 1.85), { w: 3.5, seed });
+  }
+  if (mood === 'happy') { blush(-r * .55, r * .38, r * .2, r * .12, .5); blush(r * .55, r * .38, r * .2, r * .12, .5); ink(arc(0, r * .3, r * .3, .25, Math.PI - .25), { w: 4, seed }); }
+  else if (mood === 'shock') fill(circle(0, r * .52, r * .11, r * .15), INK);
+  else if (mood === 'sad') ink(arc(0, r * .7, r * .26, Math.PI * 1.2, Math.PI * 1.8), { w: 4, seed });
+  else ink([[-r * .2, r * .5], [r * .2, r * .48]], { w: 4, seed });
+  ink(arc(0, r * .16, r * .1, Math.PI * .3, Math.PI * .9), { w: 3, seed });     // nose
+  // front hair
+  if (hair === 'short') { const cap = resample([[-r * 1.02, -r * .05], [-r * .95, -r * .7], [-r * .3, -r * 1.12], [r * .5, -r * 1.06], [r * 1.02, -r * .45], [r * 1.0, -r * .05], [r * .6, -r * .5], [-r * .1, -r * .62], [-r * .7, -r * .4]], 8, true);
+    shape(cap, hairCol, { seed, lw: 3, line: INK, tex: false }); }
+  else { const bang = resample([[-r * 1.0, -r * .05], [-r * .9, -r * .75], [-r * .2, -r * 1.12], [r * .6, -r * 1.02], [r * 1.02, -r * .3], [r * .95, r * .2], [r * .55, -r * .55], [-r * .2, -r * .5], [-r * .75, -r * .2]], 8, true);
+    shape(bang, hairCol, { seed, lw: 3, line: INK, tex: false }); }
+  claim(id, 'keep', -r * 1.1, -r * 1.15, r * 2.2, r * 2.4);
+  ctx.restore();
+}
+
+function polaroid(id, x, y, rot, sc = 1) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(sc, sc);
+  const fr = rect(-110, -130, 220, 260); withShadow(() => fill(fr, '#f8f3e8', { seed: 4 }), 6, 8); ink(fr, { w: 3, closed: true, seed: 4 });
+  const ph = rect(-92, -112, 184, 170); fill(ph, '#e9d3b8', { seed: 5 }); hatch(ph, { gap: 7, alpha: .18, seed: 5 }); ink(ph, { w: 2.5, closed: true, seed: 5 });
+  // the ex and the other one, cheek to cheek
+  person(id + ' ex', -28, -36, 30, { hair: 'long', hairCol: '#9c5a2e', shirt: '#e3c08f', mood: 'happy', rot: .18, seed: 21 });
+  person(id + ' otro', 34, -30, 31, { hairCol: '#5a5f66', shirt: '#b3aca0', mood: 'happy', rot: -.15, seed: 22 });
+  smallHeart(4, -92, 14);
+  ctx.font = HAND(26); ctx.fillStyle = INK; ctx.textAlign = 'center'; ctx.fillText('tu ex', 0, 98);
+  fill(rect(-45, -150, 90, 34), 'rgba(214,170,90,.55)', { seed: 8 });          // tape
+  ctx.restore();
+}
+function flame(x, y, s, t) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s * (1 + .06 * Math.sin(BOIL * 1.7)));
+  const outer = resample([[0, -150], [55, -60], [70, 20], [40, 85], [0, 100], [-40, 85], [-70, 20], [-45, -50], [-20, -100]], 8, true);
+  fill(outer, OCHRE, { seed: 31 }); fill(resample([[0, -40], [30, 20], [22, 70], [0, 82], [-22, 70], [-28, 20]], 8, true), '#f6d36b', { seed: 32 });
+  ink(outer, { w: 3.5, closed: true, seed: 31 });
+  const cnd = rect(-38, 100, 76, 140); fill(cnd, '#f3ead8', { seed: 33 }); hatch(rect(10, 100, 28, 140), { gap: 7, alpha: .3, seed: 33 }); ink(cnd, { w: 3.5, closed: true, seed: 33 });
+  ctx.restore();
+}
+const BRAIN = [[-230, 20], [-250, -90], [-150, -190], [-30, -190], [90, -200], [220, -140], [235, -30], [250, 60], [190, 110], [120, 115], [90, 160], [30, 160], [10, 130], [-60, 150], [-170, 140], [-210, 90]];
+const GYRI = [
+  [[-190, -40], [-150, -95], [-110, -30], [-70, -85], [-40, -120], [0, -60], [30, -115]],
+  [[-200, 40], [-160, 0], [-120, 60], [-80, 10], [-50, -20], [-20, 40], [20, 0], [60, -40], [90, 30], [140, -20]],
+  [[-150, 100], [-120, 70], [-80, 110], [-40, 80], [0, 50], [40, 100], [80, 70]],
+  [[60, -150], [80, -100], [130, -130], [160, -90], [190, -50], [160, 0], [200, 10]],
+  [[-90, -150], [-70, -120], [-30, -160], [0, -130]],
+];
+function brain(id, x, y, s) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  const stem = roundRect(60, 110, 48, 130, 20); fill(stem, '#e2c6b4', { seed: 41 }); ink(stem, { w: 3.5 / s, closed: true, seed: 41 });
+  const cb = circle(150, 122, 78, 50); fill(cb, '#e6c1b5', { seed: 42 }); hatch(cb, { gap: 7, angle: .3, alpha: .35, seed: 42 }); ink(cb, { w: 3.5 / s, closed: true, seed: 42 });
+  const out = spline(BRAIN, true, 7); withShadow(() => fill(out, '#f2d6cb', { seed: 43 }), 6, 8);
+  ctx.save(); tracePath(out, true); ctx.clip(); hatch(circle(90, 90, 170), { gap: 8, alpha: .25, seed: 43 }); ctx.restore();
+  GYRI.forEach((g, i) => ink(spline(g, false, 6), { w: 3.5 / s, seed: 44 + i, alpha: .85 }));
+  ink(out, { w: 4.5 / s, closed: true, seed: 43 });
+  claim(id, 'keep', -250, -205, 500, 450);
+  ctx.restore();
+}
+// red wash on a brain region (marker on paper)
+function wash(x, y, r, a) { if (a <= 0) return; ctx.save(); ctx.globalCompositeOperation = 'multiply'; glow(x, y, r, '215,40,60', .75 * a); ctx.restore(); }
+
+// ---------- the seven drawings (each in its own local coordinates) ----------
+const at = (cell, fn) => { ctx.save(); ctx.translate(...CELL[cell]); fn(); ctx.restore(); };
+
+function cellA(t) {
+  write('titulo1', '¿Por qué duele', 0, -640, { size: 70, p: prog(t, .05, .8) });
+  write('titulo2', 'ver a tu ex con otro?', 0, -560, { size: 70, p: prog(t, .4, 1.3), under: RED });
+  // across the room: the ex and the other one, close
+  const hop = k => Math.sin(t * 3 + k) * 3;
+  person('ex', 250, -250 + hop(0), 50, { hair: 'long', hairCol: '#9c5a2e', shirt: '#e3c08f', mood: 'happy', rot: .2, seed: 21 });
+  person('otro', 348, -240 + hop(1), 53, { hairCol: '#5a5f66', shirt: '#b3aca0', mood: 'happy', rot: -.17, seed: 22 });
+  for (let k = 0; k < 3; k++) { const p = (t * .35 + k / 3) % 1; smallHeart(300 + Math.sin(t * 2 + k * 2) * 26, -330 - p * 150, 14, Math.sin(p * Math.PI)); }
+  write('tu ex', 'tu ex', 190, -400, { size: 40, p: prog(t, 1.0, 1.5) });
+  write('otro', 'otro', 420, -400, { size: 40, p: prog(t, 1.4, 1.9) });
+  ink(resample([[90, -20], [520, -20]], 10), { w: 3, seed: 61, alpha: .6 });            // the table edge they lean on
+  // him, in front
+  const mood = t < 1.7 ? 'calm' : t < T.golpe ? 'sad' : 'shock';
+  person('él', HERO_A.x, HERO_A.y, HERO_A.r, { mood, lookX: 1.6, shirt: '#a9bccf', seed: 11 });
+  heart('su corazón', HEART_A[0] - CELL.A[0], HEART_A[1] - CELL.A[1], 40, { crack: prog(t, T.golpe, T.golpe + .15), split: back(prog(t, T.golpe + .45, T.golpe + .75)), seed: 2,
+    beat: 1 + .05 * Math.max(0, Math.sin(t * 9)) });
+}
+function cellB(t) {
+  const t0 = CUTS[0];
+  write('2011', '2011', -290, -610, { size: 120, p: prog(t, T.dos - .2, T.dos + .6), under: true });
+  // MRI ring (front half drawn after the patient so the bed goes INTO the bore)
+  const R = { x: 230, y: -250 }, ringO = circle(R.x, R.y, 165, 320), bore = circle(R.x, R.y, 70, 150);
+  withShadow(() => fill(ringO, '#d6dade', { seed: 51 }), 8, 10); hatch(ringO, { gap: 9, alpha: .22, seed: 51 });
+  fill(bore, '#4a4540', { seed: 52 }); ink(bore, { w: 3.5, closed: true, seed: 52 });
+  const slide = ease(prog(t, t0 + .2, T.escaner + .6));
+  const px = lerp(-360, 200, slide);
+  const bed = roundRect(-470, -150, 830, 34, 14); fill(bed, '#ece6da', { seed: 53 }); ink(bed, { w: 3.5, closed: true, seed: 53 });
+  ink(resample([[-430, -116], [-430, 120]], 10), { w: 4, seed: 54 }); ink(resample([[-160, -116], [-160, 120]], 10), { w: 4, seed: 55 });
+  ink(resample([[-500, 122], [520, 122]], 10), { w: 3, seed: 56, alpha: .7 });           // floor
+  // patient on the bed, head first into the bore
+  const body = roundRect(px - 360, -215, 330, 66, 30); fill(body, '#b9c6d4', { seed: 57 }); hatch(body, { gap: 8, alpha: .2, seed: 57 }); ink(body, { w: 3.5, closed: true, seed: 57 });
+  const hd = circle(px + 10, -190, 42, 40); fill(hd, SKIN, { seed: 58 }); ink(hd, { w: 3.5, closed: true, seed: 58 });
+  fill(circle(px - 395, -200, 24, 30), SKIN, { seed: 59 }); ink(circle(px - 395, -200, 24, 30), { w: 3, closed: true, seed: 59 });
+  // front half of the ring over the patient (left of centre, outside the bore): the bed goes INTO the tunnel
+  ctx.save(); ctx.beginPath(); ctx.rect(R.x - 400, R.y - 400, 400, 800);
+  ctx.moveTo(R.x + 70, R.y); ctx.ellipse(R.x, R.y, 70, 150, 0, 0, Math.PI * 2, true); ctx.clip('evenodd');
+  fill(ringO, '#d6dade', { seed: 51 }); hatch(ringO, { gap: 9, alpha: .22, seed: 51 });
+  ctx.restore();
+  ink(ringO, { w: 4.5, closed: true, seed: 51 }); ink(bore, { w: 3.5, closed: true, seed: 52 });
+  claim('escáner', 'keep', R.x - 170, R.y - 325, 340, 650);
+  write('escaner', 'escáner cerebral', -230, -430, { size: 40, p: prog(t, T.escaner - .1, T.escaner + .6) });
+  arrow([[-80, -415], [20, -420], [70, -380]], prog(t, T.escaner + .3, T.escaner + .7), { seed: 62 });
+  // recently dumped: a small broken heart over the patient
+  const hb = prog(t, T.ruptura, T.ruptura + .4);
+  if (hb > 0) { ctx.save(); ctx.translate(px - 200, -300 - 20 * easeOut(hb)); ctx.scale(easeOut(hb), easeOut(hb)); heart('roto', 0, 0, 30, { split: 1, seed: 6 }); ctx.restore(); }
+  write('ruptura', 'recién dejado', -150, 230, { size: 40, p: prog(t, T.ruptura - .1, T.ruptura + .7) });
+}
+function cellC(t) {
+  const out = 1 - prog(t, T.amor - .3, T.amor + .1);          // the photo/burn comparison clears for the reward path
+  brain('cerebro', 30, -190, 1.2);
+  const lit = prog(t, T.encienden, T.encienden + .5) * (.75 + .25 * Math.sin(t * 6));
+  wash(10, -215, 115, lit * out); wash(80, -360, 90, lit * out * .85);
+  // the photo of the ex and a burn, both pointing at the same spot
+  const pin = easeOut(prog(t, T.fotos - .05, T.fotos + .35));
+  if (pin > 0 && out > 0) { ctx.save(); ctx.globalAlpha = out; polaroid('foto', -310, -600 - (1 - pin) * 300, -.12, 1.05); ctx.restore(); }
+  arrow([[-240, -470], [-150, -380], [-30, -250]], prog(t, T.encienden + .2, T.encienden + .7) * (out > .99 ? 1 : 0), { col: RED, seed: 63 });
+  const fl = back(prog(t, T.quema - .1, T.quema + .35));
+  if (fl > 0 && out > 0) { ctx.save(); ctx.globalAlpha = out; flame(330, -610, .8 * fl, t); ctx.restore(); claim('vela', 'keep', 270, -740, 120, 340); }
+  arrow([[290, -470], [200, -390], [60, -250]], prog(t, T.quema + .2, T.quema + .6) * (out > .99 ? 1 : 0), { col: RED, seed: 64 });
+  if (out > 0) write('mismas', 'las mismas zonas', 30, 150, { size: 50, col: RED, p: prog(t, T.quema + .1, T.quema + .8) * out });
+  // reward circuit: dopamine path from the midbrain to the front of the brain
+  const path = [[80, 95], [20, 40], [-60, 0], [-140, -40], [-200, -60]].map(([x, y]) => [x * 1.2 + 30, y * 1.2 - 190]);
+  const dp = prog(t, T.amor, T.recompensa + .3);
+  if (dp > 0) {
+    const P = resample(path, 8);
+    drawOn(P, dp, { w: 9, col: OCHRE, seed: 65 });
+    if (dp >= 1) for (let k = 0; k < 7; k++) { const u = ((t * .5 + k / 7) % 1), i = Math.floor(u * (P.length - 1)); fill(circle(P[i][0], P[i][1], 9), '#f5d77a', { seed: k }); }
+    path.forEach(([x, y], i) => glow(x, y, 46, '230,170,50', .35 * dp));
+  }
+  write('recompensa', 'sistema de recompensa', 30, 150, { size: 50, col: OCHRE, p: prog(t, T.recompensa - .2, T.recompensa + .7) });
+  write('adicciones', '(el mismo de las adicciones)', 30, 215, { size: 38, p: prog(t, T.adicciones - .1, T.adicciones + .7) });
+}
+function cellE(t) {
+  // IV stand hanging from the red thread
+  ink(resample([[-170, -700], [-170, 300]], 10), { w: 5, seed: 71 });
+  ink(resample([[-260, 300], [-80, 300]], 10), { w: 5, seed: 72 });
+  ink(arc(-170, -690, 14, Math.PI, Math.PI * 2.4), { w: 4, seed: 73 });
+  const bag = roundRect(-245, -670, 150, 210, 40);
+  const level = lerp(.85, .55, prog(t, CUTS[2], CUTS[3]));
+  withShadow(() => fill(bag, '#f1ece2', { seed: 74 }), 6, 8);
+  ctx.save(); tracePath(bag, true); ctx.clip(); fill(rect(-260, -460 - 210 * level, 180, 260), '#d8475a', { seed: 75 }); ctx.restore();
+  ink(bag, { w: 4, closed: true, seed: 74 });
+  write('amor', 'amor', -170, -585, { size: 46, col: '#fbf3e6', p: 1 });
+  claim('bolsa', 'keep', -250, -675, 160, 220);
+  // the tube: plugged into his heart, then cut, then plugged into theirs
+  const H1 = [-200, 70], H2 = [255, -230];
+  const cut = prog(t, T.pierdes, T.pierdes + .2), move = ease(prog(t, T.verle, T.verle + .75));
+  const swing = Math.sin((t - T.pierdes) * 4) * 40 * Math.exp(-(t - T.pierdes) * 1.2) * (t > T.pierdes ? 1 : 0);
+  let end;
+  if (t < T.pierdes) end = [H1[0] + 20, H1[1] - 45];
+  else if (move <= 0) end = [lerp(-180, -110, cut) + swing, lerp(25, -150, cut)];
+  else end = [lerp(-110, H2[0] - 15, move), lerp(-150, H2[1] - 30, move)];
+  const ctrl = [lerp(-170, (end[0] - 170) / 2, .4), Math.max(end[1], -430) + 40];
+  const tube = quad([-170, -455], ctrl, end, 30);
+  ink(tube, { w: 7, col: 'rgba(200,60,80,.9)', seed: 76, passes: 1 });
+  const flowing = t < T.pierdes || move >= 1;
+  if (flowing) for (let k = 0; k < 3; k++) { const i = Math.floor(((t * .9 + k / 3) % 1) * tube.length); fill(circle(tube[i][0], tube[i][1], 8), RED, { seed: k }); }
+  const drain = prog(t, T.pierdes + .1, T.pierdes + 1.2);
+  heart('mi corazón', H1[0], H1[1], 120, { gray: drain * .9, split: 0, seed: 7, shake: t > T.pierdes + .3 ? .6 + .4 * pulse(t, T.abstinencia, .5) : 0,
+    beat: 1 + .04 * Math.max(0, Math.sin(t * 8)) * (1 - drain) });
+  // abstinencia stamp
+  const st = back(prog(t, T.abstinencia - .05, T.abstinencia + .25));
+  if (st > 0) { ctx.save(); ctx.translate(-200, 255); ctx.rotate(-.07); ctx.scale(st, st);
+    ink(rect(-195, -38, 390, 76), { w: 5, col: RED, closed: true, seed: 77 }); ctx.restore();
+    write('abstinencia', 'ABSTINENCIA', -200, 255, { size: 50, font: BOLD, col: RED, rot: -.07, p: st >= 1 ? 1 : 0 }); }
+  // the two of them, and the heart that now gets the dose
+  const them = easeOut(prog(t, T.verle - .25, T.verle + .3));
+  if (them > 0) {
+    ctx.save(); ctx.globalAlpha = them;
+    person('ex E', 205, 30, 44, { hair: 'long', hairCol: '#9c5a2e', shirt: '#e3c08f', mood: 'happy', rot: .18, seed: 21 });
+    person('otro E', 300, 38, 46, { hairCol: '#5a5f66', shirt: '#b3aca0', mood: 'happy', rot: -.15, seed: 22 });
+    heart('su corazón E', H2[0], H2[1], 60, { gray: 1 - prog(t, T.verle + .7, T.verle + 1.4), seed: 8, beat: 1 + .06 * Math.max(0, Math.sin(t * 8)) });
+    ctx.restore();
+    write('dosis', 'tu dosis', 330, -380, { size: 44, p: prog(t, T.dosis - .15, T.dosis + .5) });
+  }
+}
+function cellF(t) {
+  // anatomical figure, front on
+  const fig = spline([[-70, -455], [-210, -410], [-262, -260], [-272, 60], [-240, 330], [0, 336], [240, 330], [272, 60], [262, -260], [210, -410], [70, -455]], true, 7);
+  withShadow(() => fill(fig, '#eadbc4', { seed: 81 }), 7, 9); hatch(resample([[120, -420], [265, -250], [275, 60], [235, 330], [150, 330]], 10, true), { gap: 9, alpha: .22, seed: 81 });
+  ink(fig, { w: 4, closed: true, seed: 81 });
+  const neck = roundRect(-55, -520, 110, 80, 20); fill(neck, '#eadbc4', { seed: 82 }); ink([[-55, -510], [-60, -450]], { w: 4, seed: 82 }); ink([[55, -510], [60, -450]], { w: 4, seed: 82 });
+  const hd = circle(0, -610, 115, 125); fill(hd, '#eadbc4', { seed: 83 }); ink(hd, { w: 4, closed: true, seed: 83 });
+  brain('cerebro F', 0, -625, .34);
+  // stomach
+  const squeeze = 1 - .1 * pulse(t, T.estomago, .6);
+  const st = spline([[-20, -40], [60, -70], [120, -30], [110, 40], [30, 70], [-40, 50], [-70, 0]].map(([x, y]) => [x * squeeze + 10, y * squeeze + 20]), true, 7);
+  fill(st, '#e9b98d', { seed: 84 }); hatch(st, { gap: 8, alpha: .25, seed: 84 }); ink(st, { w: 3.5, closed: true, seed: 84 });
+  claim('estómago', 'keep', -70, -60, 200, 150);
+  // heart with a knot around it
+  const tight = prog(t, T.nudo, T.nudo + .7), beat = 1 + .07 * Math.max(0, Math.sin(t * (8 + 4 * tight)));
+  heart('corazón F', -55, -250, 62, { seed: 9, beat: beat * (1 - .08 * tight) });
+  const kn = prog(t, T.nudo - .3, T.nudo + .1);
+  if (kn > 0) {
+    const rr = lerp(125, 92, tight), ring = circle(-55, -245, rr, rr * .85);
+    drawOn(ring.concat([ring[0]]), kn, { w: 12, col: '#9a7b52', seed: 85 });
+    for (let i = 0; i < 26 * kn; i++) { const a = i / 26 * Math.PI * 2, x = -55 + Math.cos(a) * rr, y = -245 + Math.sin(a) * rr * .85;
+      ink([[x - 6, y - 6], [x + 6, y + 6]], { w: 3, seed: 86 + i, passes: 1 }); }
+    ink([[-55 + rr * .9, -245 - rr * .3], [-55 + rr + 60, -245 - rr * .5 - 30 * tight]], { w: 10, col: '#9a7b52', seed: 87 });
+    ink([[-55 + rr * .95, -245 - rr * .1], [-55 + rr + 70, -245 - 20 * tight]], { w: 10, col: '#9a7b52', seed: 88 });
+  }
+  // the vagus nerve: brainstem -> heart -> stomach, then a signal running down it
+  const NERVE = resample([[20, -560], [10, -500], [-15, -430], [-20, -360], [-50, -320], [-30, -200], [0, -120], [30, -60], [40, -10]], 7);
+  const nv = prog(t, T.estres, T.estres + 1.1);
+  if (nv > 0) {
+    drawOn(NERVE, nv, { w: 8, col: OCHRE, seed: 89 });
+    if (nv >= 1) { const i = Math.floor(((t * .8) % 1) * (NERVE.length - 1)); glow(NERVE[i][0], NERVE[i][1], 40, '245,200,80', .9); }
+  }
+  write('vago', 'nervio vago', 280, -470, { size: 46, col: OCHRE, p: prog(t, T.vago - .2, T.vago + .5) });
+  arrow([[230, -440], [150, -420], [40, -410]], prog(t, T.vago + .2, T.vago + .6), { col: OCHRE, seed: 90 });
+}
+function ecg(u, wild) {                          // u in seconds of trace
+  const p = ((u / .78) % 1 + 1) % 1; let y = 0;
+  if (p > .1 && p < .2) y -= Math.sin((p - .1) / .1 * Math.PI) * 10;
+  if (p > .36 && p < .39) y += (p - .36) / .03 * 14; else if (p >= .39 && p < .43) y = 14 - (p - .39) / .04 * 110; else if (p >= .43 && p < .47) y = -96 + (p - .43) / .04 * 120; else if (p >= .47 && p < .5) y = 24 - (p - .47) / .03 * 24;
+  if (p > .62 && p < .78) y -= Math.sin((p - .62) / .16 * Math.PI) * 20;
+  const n = Math.sin(u * 47) * 50 + Math.sin(u * 113 + 1) * 35 + Math.sin(u * 19) * 40;
+  return y * (1 - wild * .6) + n * wild;
+}
+function cellG(t) {
+  // ECG strip on pink graph paper, written by a moving pen
+  const X0 = -480, X1 = 480, Y = -560, t0 = CUTS[4], t1 = T.rompe + 1.0;
+  const strip = rect(-500, -690, 1000, 260); fill(strip, '#f6dcd6', { seed: 91 });
+  ctx.save(); ctx.beginPath(); ctx.rect(-500, -690, 1000, 260); ctx.clip(); ctx.strokeStyle = 'rgba(200,70,80,.28)'; ctx.lineWidth = 1.5;
+  for (let x = -500; x <= 500; x += 25) { ctx.lineWidth = x % 125 ? 1 : 2.5; ctx.beginPath(); ctx.moveTo(x, -690); ctx.lineTo(x, -430); ctx.stroke(); }
+  for (let y = -690; y <= -430; y += 25) { ctx.lineWidth = (y + 690) % 125 ? 1 : 2.5; ctx.beginPath(); ctx.moveTo(-500, y); ctx.lineTo(500, y); ctx.stroke(); }
+  ctx.restore(); ink(strip, { w: 3.5, closed: true, seed: 91 });
+  claim('ecg', 'keep', -500, -690, 1000, 260);
+  const pen = clamp((t - t0) / (t1 - t0));
+  const pts = []; for (let x = X0; x <= lerp(X0, X1, pen); x += 4) { const u = t0 + (x - X0) / (X1 - X0) * (t1 - t0); pts.push([x, Y + ecg(u, prog(u, T.rompe, T.rompe + .15))]); }
+  if (pts.length > 2) ink(pts, { w: 4, seed: 92, passes: 1, amp: .4 });
+  if (pen < 1 && pts.length) fill(circle(...pts[pts.length - 1], 9), INK);
+  const wild = t > T.rompe && t < T.sindrome;
+  if (wild && Math.floor(t * 6) % 2 === 0) write('alarma', '¡!', 430, -730, { size: 60, col: RED, font: BOLD });
+  // takotsubo: the heart balloons like a Japanese octopus pot (revealed as the camera tilts down)
+  if (t < T.sindrome - .1) return;
+  write('sindrome', 'síndrome del corazón roto', 0, -330, { size: 62, col: INK, under: RED, p: prog(t, T.sindrome - .1, T.sindrome + .9) });
+  const bal = ease(prog(t, T.debilita, T.debilita + .8)), shake = t > T.infarto - .1 && t < T.infarto + .8 ? 1 : 0;
+  heart('corazón G', -230, -20, 115, { balloon: bal, seed: 10, shake, beat: 1 + .05 * Math.max(0, Math.sin(t * 9)) * (1 - bal * .7) });
+  const pot = back(prog(t, T.sindrome + .7, T.sindrome + 1.1));
+  if (pot > 0) {
+    ctx.save(); ctx.translate(250, 20); ctx.scale(pot, pot);
+    const P = spline([[-34, -150], [-30, -105], [-95, -40], [-122, 40], [-90, 112], [0, 136], [90, 112], [122, 40], [95, -40], [30, -105], [34, -150]], true, 6);
+    withShadow(() => fill(P, '#c98b5e', { seed: 93 }), 7, 9); hatch(circle(70, 60, 110), { gap: 8, alpha: .3, seed: 93 }); ink(P, { w: 4, closed: true, seed: 93 });
+    ink(resample([[-40, -150], [40, -150]], 8), { w: 6, seed: 94 });
+    ink(quad([-10, -150], [-40, -220], [10, -230], 12).concat(quad([10, -230], [40, -235], [30, -205], 6)), { w: 6, col: '#8c4b5a', seed: 95 });   // a tentacle
+    claim('vasija', 'keep', -125, -235, 250, 375);
+    ctx.restore();
+    write('tako', 'takotsubo', 250, 230, { size: 48, font: BOLD, p: prog(t, T.sindrome + 1, T.sindrome + 1.6) });
+    write('tako2', 'vasija japonesa para pulpos', 250, 285, { size: 34, p: prog(t, T.sindrome + 1.3, T.sindrome + 2.2) });
+  }
+  arrow([[110, -120], [10, -170], [-90, -140]], prog(t, T.debilita + .5, T.debilita + .9), { seed: 96 });
+  // stress hormones pouring in
+  if (t > T.hormonas) for (let k = 0; k < 16; k++) { const p = ((t - T.hormonas) * .7 + k / 16) % 1, a = -2.6 + (k % 5) * .18;
+    const r = lerp(420, 60, p); fill(circle(-230 + Math.cos(a) * r, -20 + Math.sin(a) * r * .8, 9), OCHRE, { seed: k, alpha: Math.min(1, p * 4) * (1 - prog(t, T.infarto + 1, T.infarto + 1.3)) }); }
+  write('adrenalina', 'adrenalina', -360, -250, { size: 40, col: OCHRE, p: prog(t, T.hormonas + .2, T.hormonas + .8) });
+}
+function cellH(t) {
+  const st = prog(t, CUTS[5] + .3, CUTS[5] + 2.7);
+  const color = prog(t, T.recupera - .3, T.fuerza + .3), ache = pulse(t, T.duela - .75, .7);
+  // calendar: days tear off
+  const day = 1 + FLIPS.filter(f => t >= f).length * 4 + (t > FLIPS[FLIPS.length - 1] ? 2 : 0);
+  if (t > T.cada - .4) {
+    ctx.save(); ctx.translate(-330, -560);
+    const board = roundRect(-110, -130, 220, 250, 18); withShadow(() => fill(board, '#f8f2e6', { seed: 101 }), 6, 8); ink(board, { w: 4, closed: true, seed: 101 });
+    fill(rect(-110, -130, 220, 60), RED, { seed: 102 }); ink(rect(-110, -130, 220, 60), { w: 4, closed: true, seed: 102 });
+    for (const x of [-50, 50]) ink(circle(x, -132, 10), { w: 4, closed: true, seed: 103 });
+    ctx.font = BOLD(30); ctx.fillStyle = '#fbf3e6'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('DÍA', 0, -99);
+    ctx.font = HAND(120); ctx.fillStyle = INK; ctx.fillText(String(Math.min(day, 30)), 0, 30);
+    const last = FLIPS.filter(f => t >= f).pop();
+    if (last !== undefined && t - last < .35) { const u = (t - last) / .35; ctx.save(); ctx.translate(lerp(0, 140, u), lerp(10, 220, u * u)); ctx.rotate(u * 1.2); ctx.globalAlpha = 1 - u;
+      const pg = rect(-100, -60, 200, 170); fill(pg, '#f8f2e6', { seed: 104 }); ink(pg, { w: 3, closed: true, seed: 104 }); ctx.restore(); }
+    claim('calendario', 'keep', -115, -145, 230, 270);
+    ctx.restore();
+  }
+  // needle and thread sewing the heart back together
+  const s = 175, hx = 0, hy = -160;
+  heart('corazón H', hx, hy, s, { split: lerp(.85, 0, ease(st)), stitch: st, gray: .9 * (1 - color), seed: 12,
+    beat: (1 + .03 * Math.max(0, Math.sin(t * 6))) * (1 - .05 * ache) });
+  if (ache > 0) { ctx.save(); ctx.globalAlpha = ache; ink(circle(hx, hy + 20, s * 1.25, s * 1.1), { w: 4, col: RED, closed: true, seed: 105 }); ctx.restore(); }
+  if (st > 0 && st < 1) { const yy = hy + lerp(-s * .2, s * .9, st), nx = Math.sin(st * 6 * Math.PI) * s * .18;
+    ink([[nx - 40, yy - 60], [nx + 10, yy + 10]], { w: 5, col: '#8d8f95', seed: 106 }); }
+  write('recupera', 'se recupera', 0, 120, { size: 54, col: INK, under: RED, p: prog(t, T.recupera - .3, T.recupera + .6) });
+  // the photo turns up again
+  const ph = easeOut(prog(t, T.foto - .15, T.foto + .3));
+  if (ph > 0) polaroid('foto H', 330 + (1 - ph) * 500, -540, .14, .85);
+}
+const CELLS = { A: cellA, B: cellB, C: cellC, E: cellE, F: cellF, G: cellG, H: cellH };
+// what a drawing looks like before/after its own scene (the page keeps the drawing once made)
+const FREEZE = { A: CUTS[0] + .3, B: CUTS[1] + .3, C: CUTS[2] + .3, E: CUTS[3] + .3, F: CUTS[4] + .3, G: CUTS[5] + .3, H: DUR };
+const START = { A: 0, B: CUTS[0] - PAN, C: CUTS[1] - PAN, E: CUTS[2] - PAN, F: CUTS[3] - PAN, G: CUTS[4] - PAN, H: CUTS[5] - PAN };
+
+// ---------- the red thread ----------
+function thread(t) {
+  for (let i = 0; i < PINS.length - 1; i++) {
+    const c = CUTS[i], p = prog(t, c - PAN - .05, c + .05); if (p <= 0) break;
+    const a = PINS[i], b = PINS[i + 1], mid = [(a[0] + b[0]) / 2, Math.max(a[1], b[1]) + 260];
+    drawOn(quad(a, mid, b, 40), p, { w: 6 * Math.max(1, PX * .7), col: RED, seed: 120 + i });
+    fill(circle(b[0], b[1], 10 * Math.max(1, PX * .6)), tint(RED, .7), { seed: 130 + i, alpha: p >= 1 ? 1 : 0 });
+  }
+}
+
+// ---------- paper that belongs to the page (moves with the camera) ----------
+const TILE = 600, tile = document.createElement('canvas'); tile.width = tile.height = TILE;
+(() => { const p = tile.getContext('2d'), r = rng(7); p.fillStyle = PAPER; p.fillRect(0, 0, TILE, TILE);
+  for (let i = 0; i < 9000; i++) { p.fillStyle = r() < .5 ? 'rgba(90,70,50,0.06)' : 'rgba(255,255,255,0.09)'; p.fillRect(r() * TILE, r() * TILE, 1 + r() * 1.6, 1 + r() * 1.6); }
+  p.strokeStyle = 'rgba(120,95,70,0.07)'; p.lineWidth = 1;
+  for (let i = 0; i < 70; i++) { const x = r() * TILE, y = r() * TILE, a = r() * 6.28, l = 6 + r() * 22; p.beginPath(); p.moveTo(x, y); p.quadraticCurveTo(x + Math.cos(a) * l / 2 + 3, y + Math.sin(a) * l / 2, x + Math.cos(a) * l, y + Math.sin(a) * l); p.stroke(); }
+})();
+let PATTERN = null;
+const vignette = document.createElement('canvas'); vignette.width = W; vignette.height = H;
+(() => { const p = vignette.getContext('2d'), g = p.createRadialGradient(W / 2, H * .45, W * .45, W / 2, H * .45, H * .75);
+  g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(60,35,15,0.28)'); p.fillStyle = g; p.fillRect(0, 0, W, H); })();
+
+// ---------- captions (voice, word by word) and the pain gauge ----------
+const CHUNKS = (() => { const out = [];
+  WORDS.forEach(line => { let cur = []; line.forEach((w, i) => { cur.push(w); const len = cur.map(c => c[0]).join(' ').length;
+    if (i === line.length - 1 || /[.,]$/.test(w[0]) || cur.length >= 3 || len > 15) { out.push(cur); cur = []; } }); });
+  return out.map((c, i) => ({ words: c, s: c[0][1], e: Math.min(out[i + 1] ? out[i + 1][0][1] : c[c.length - 1][2] + .4, c[c.length - 1][2] + .45) }));
+})();
+function captions(t) {
+  const c = CHUNKS.find(k => t >= k.s && t < k.e); if (!c) return;
+  const size = 76, y = 1600; ctx.save(); ctx.font = BOLD(size); ctx.textBaseline = 'middle';
+  const words = c.words.map(w => w[0].replace(/[.,]$/, '').toUpperCase()), sp = ctx.measureText(' ').width * 2;
+  const ws = words.map(w => ctx.measureText(w).width), total = ws.reduce((a, b) => a + b, 0) + sp * (words.length - 1);
+  // wrap into at most two lines
+  let lines = [[0, words.length]]; if (total > 960) { let acc = 0, k = 0; while (k < words.length && acc + ws[k] < total / 2) acc += ws[k++] + sp; lines = [[0, Math.max(1, k)], [Math.max(1, k), words.length]]; }
+  const pop = easeOut(prog(t, c.s, c.s + .12)), lh = size * 1.12;
+  lines.forEach(([a, b], li) => {
+    const lw = ws.slice(a, b).reduce((x, y) => x + y, 0) + sp * (b - a - 1); let x = W / 2 - lw / 2; const yy = y + (li - (lines.length - 1) / 2) * lh + (1 - pop) * 14;
+    for (let k = a; k < b; k++) {
+      const w = c.words[k], on = t >= w[1] && t < (c.words[k + 1] ? c.words[k + 1][1] : c.e);
+      if (on) { fill(roundRect(x - 12, yy - size * .52, ws[k] + 24, size * 1.04, 10), RED, { seed: 140 + k, amp: 2 }); }
+      ctx.lineWidth = 12; ctx.strokeStyle = on ? 'rgba(0,0,0,0)' : PAPER; ctx.lineJoin = 'round'; ctx.strokeText(words[k], x, yy);
+      ctx.fillStyle = on ? '#fbf3e6' : INK; ctx.fillText(words[k], x, yy); x += ws[k] + sp;
+    }
+    claim('subtítulo ' + li, 'text', W / 2 - lw / 2 - 14, yy - size * .56, lw + 28, size * 1.12);
+  });
+  ctx.restore();
+}
+const PAIN = [[0, .12], [T.golpe, .7], [T.encienden, .8], [T.pierdes, .92], [T.rompe, 1], [T.recupera, .62], [T.fuerza + .3, .3], [T.foto + .1, .48], [T.duela + .6, .36]];
+function painAt(t) { for (let i = PAIN.length - 1; i >= 0; i--) if (t >= PAIN[i][0]) { const n = PAIN[i + 1]; return n ? lerp(PAIN[i][1], n[1], ease(prog(t, PAIN[i][0], Math.min(n[0], PAIN[i][0] + .6)))) : PAIN[i][1]; } return PAIN[0][1]; }
+function gauge(t, cam) {
+  let a = (1 - prog(t, PULL, PULL + .4)) * (1 - prog(cam.k, 1.4, 1.55));   // steps aside for close-ups,
+  for (const c of [...CUTS, PULL]) a *= 1 - Math.sin(prog(t, c - PAN - .1, c + .05) * Math.PI);  // pans and the final pull-out
+  if (a <= .05) return;
+  ctx.save(); ctx.globalAlpha = a; ctx.translate(800, 92);
+  const box = roundRect(0, -26, 220, 52, 26); fill(box, '#f6eedd', { seed: 150 });
+  ctx.save(); tracePath(box, true); ctx.clip(); fill(rect(0, -30, 220 * painAt(t), 60), RED, { seed: 151 }); hatch(rect(0, -30, 220 * painAt(t), 60), { gap: 8, alpha: .25, seed: 151 }); ctx.restore();
+  ink(box, { w: 4, closed: true, seed: 150 });
+  ctx.font = HAND(40); ctx.fillStyle = INK; ctx.textAlign = 'right'; ctx.textBaseline = 'middle'; ctx.fillText('dolor', -14, 0);
+  if (a > .3) claim('dolor', 'text', -120, -30, 345, 60);
+  ctx.restore();
+}
+
+// ---------- frame ----------
+function draw(frame) {
+  const t = frame / FPS;
+  BOIL = Math.floor(frame / LOOK.boil); LAYOUT = [];
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.filter = 'none'; ctx.globalAlpha = 1;
+  if (!PATTERN) PATTERN = ctx.createPattern(tile, 'repeat');
+  const cam = camAt(t);
+  withCamera(cam, () => {
+    ctx.fillStyle = PATTERN; ctx.fillRect(-1600, -1100, 3200, 6000);
+    const vw = W / 2 / cam.k + 650, vh = H / 2 / cam.k + 800;
+    const vis = c => Math.abs(CELL[c][0] - cam.cx) < vw && Math.abs(CELL[c][1] - cam.cy) < vh;
+    thread(t);
+    for (const c of ORDER) if (t >= START[c] && vis(c)) {
+      const live = t < PULL && SHOTS.some(s => s.cell === c && t >= s.from && t < s.to);
+      const n0 = LAYOUT.length;
+      at(c, () => CELLS[c](Math.min(t, FREEZE[c])));
+      if (!live) LAYOUT.length = n0;                  // only the drawing being explained claims layout
+    }
+  });
+  ctx.drawImage(vignette, 0, 0);
+  gauge(t, cam);
+  captions(t);
+  window.LAYOUT = LAYOUT;
+}
+window.draw = draw; window.FRAMES = FRAMES; window.FPS = FPS;
+window.CUES = [...CUTS, PULL];
+
+
+// ---------- score (Web Audio, written for this film) ----------
+// D minor, music box over a bowed pad, a heartbeat that comes and goes. Tempo map:
+// each section between cuts gets a whole number of beats near 84 BPM, so every cut
+// is a downbeat; each section walks to the dominant (A) and the cut arrives on the
+// tonic. The break: when the heart "breaks for real" everything stops but the pad.
+// The last section turns to D major (the heart is sewn back).
+const SEGS = [0, ...CUTS, PULL, DUR];
+const BEATS = [];
+SEGS.slice(0, -1).forEach((a, i) => { const d = SEGS[i + 1] - a, n = Math.max(3, Math.round(d / (60 / 84)));
+  for (let k = 0; k < n; k++) BEATS.push({ t: a + k * d / n, seg: i, k, n, len: d / n }); });
+window.SCORE = ac => {
+  const r = rng(99), SR = ac.sampleRate;
+  const master = ac.createGain(); master.gain.value = .55; master.connect(ac.destination);
+  const ir = ac.createBuffer(2, SR * 2.6, SR);
+  for (let c = 0; c < 2; c++) { const d = ir.getChannelData(c); for (let i = 0; i < d.length; i++) d[i] = (r() * 2 - 1) * Math.pow(1 - i / d.length, 3.2); }
+  const verb = ac.createConvolver(); verb.buffer = ir; const wet = ac.createGain(); wet.gain.value = .32; verb.connect(wet); wet.connect(master);
+  const dry = ac.createGain(); dry.connect(master); dry.connect(verb);
+  const nb = ac.createBuffer(1, SR * 2, SR), nd = nb.getChannelData(0); for (let i = 0; i < nd.length; i++) nd[i] = r() * 2 - 1;
+  const fq = m => 440 * Math.pow(2, (m - 69) / 12);
+  function tone(type, f, t, dur, v, { a = .005, dest = dry, f2 = null, filt = null } = {}) {
+    const o = ac.createOscillator(), g = ac.createGain(); o.type = type; o.frequency.setValueAtTime(f, t);
+    if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + dur * .6);
+    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + a); g.gain.exponentialRampToValueAtTime(.0001, t + dur);
+    let node = o; if (filt) { const bq = ac.createBiquadFilter(); bq.type = 'lowpass'; bq.frequency.value = filt; o.connect(bq); node = bq; }
+    node.connect(g); g.connect(dest); o.start(t); o.stop(t + dur + .05);
+  }
+  function noise(t, dur, v, type = 'bandpass', f = 2000, q = 1, { a = .003, f2 = null } = {}) {
+    const s = ac.createBufferSource(), bq = ac.createBiquadFilter(), g = ac.createGain(); s.buffer = nb;
+    bq.type = type; bq.frequency.setValueAtTime(f, t); if (f2) bq.frequency.exponentialRampToValueAtTime(f2, t + dur); bq.Q.value = q;
+    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + a); g.gain.exponentialRampToValueAtTime(.0001, t + dur);
+    s.connect(bq); bq.connect(g); g.connect(dry); s.start(t, r() * 1.5); s.stop(t + dur + .05);
+  }
+  const box = (m, t, v) => { tone('sine', fq(m), t, 1.6, v); tone('sine', fq(m) * 3.01, t, .5, v * .18); tone('sine', fq(m) * 5.4, t, .18, v * .07); };
+  const heartbeat = (t, v) => { tone('sine', 72, t, .22, v, { f2: 44 }); tone('sine', 64, t + .19, .2, v * .7, { f2: 40 }); };
+  const CH = { Dm: [62, 65, 69, 38], Bb: [58, 62, 65, 34], F: [60, 65, 69, 41], C: [60, 64, 67, 36], Gm: [58, 62, 67, 43], A: [61, 64, 69, 33], D: [62, 66, 69, 38] };
+  const PROG = [['Dm', 'Bb', 'F', 'C'], ['Dm', 'Bb', 'F', 'C'], ['Dm', 'Gm', 'Bb', 'C'], ['Dm', 'Bb', 'Gm', 'C'], ['Dm', 'Gm', 'Bb', 'F'], ['Dm', 'Bb', 'F', 'Gm'], ['Dm', 'F', 'C', 'Bb'], ['D', 'D', 'D', 'D']];
+  const LAYERS = [['pad', 'box', 'bass'], ['pad', 'box', 'bass', 'heart'], ['pad', 'box', 'bass', 'heart'], ['pad', 'box', 'bass', 'heart', 'hat'],
+                  ['pad', 'box', 'bass', 'heart', 'hat'], ['pad', 'box', 'bass', 'heart', 'hat'], ['pad', 'box', 'bass', 'heart'], ['pad', 'box', 'bass']];
+  const inBreak = t => t >= T.rompe + .1 && t < T.sindrome - .05;
+  const chordOf = B => { const bars = Math.ceil(B.n / 4), bar = Math.floor(B.k / 4);
+    if (B.seg === SEGS.length - 2) return 'D'; return bar === bars - 1 && bars > 1 ? 'A' : PROG[B.seg][bar % 4]; };
+  BEATS.forEach((B, i) => {
+    const L = LAYERS[B.seg], ch = CH[chordOf(B)], t = B.t, nb8 = B.len / 2, onBar = B.k % 4 === 0;
+    const brk = inBreak(t) || inBreak(t + B.len * .5);
+    if (L.includes('pad') && onBar) {
+      const dur = B.len * Math.min(4, B.n - B.k) + .5;
+      ch.slice(0, 3).forEach(m => [-.004, .004].forEach(d => tone('triangle', fq(m - 12) * (1 + d), t, dur, .024, { a: .6, filt: 1100 })));
+    }
+    if (brk) { if (onBar || B.k === 0) tone('sine', fq(50), t, B.len * 2, .05, { a: .3 }); return; }
+    if (L.includes('bass') && (onBar || B.k % 4 === 2)) tone('sine', fq(ch[3]), t, B.len * 1.8, B.k === 0 ? .1 : onBar ? .13 : .1, { a: .01 });
+    if (L.includes('box')) { const tones = [ch[0] + 12, ch[1] + 12, ch[2] + 12, ch[0] + 24], pat = [0, 2, 1, 2, 3, 2, 1, 2];
+      for (let e = 0; e < 2; e++) { const idx = pat[(B.k % 4) * 2 + e]; box(tones[idx], t + e * nb8, (e ? .045 : B.k === 0 ? .065 : .055) * (B.seg === 7 ? .8 : 1)); } }
+    if (L.includes('heart') && B.k % 2 === 0 && B.k > 0) heartbeat(t, B.seg === 4 ? .5 : B.seg === 6 ? .22 : .34);
+    if (L.includes('hat')) { noise(t + nb8, .05, .035, 'highpass', 7000, .7); if (B.seg === 5 && B.k % 2) noise(t, .06, .03, 'highpass', 7000, .7); }
+  });
+  // ECG beeps in the hospital until the heart breaks
+  for (let t = CUTS[4] + .15; t < T.rompe; t += .78) tone('sine', 1046, t, .14, .07, { a: .003 });
+  // sounds for every visible action
+  const SFX = {
+    crack: t => { noise(t, .18, .5, 'bandpass', 2600, .8); noise(t + .04, .12, .35, 'bandpass', 1400, 1.2); tone('sine', 90, t, .35, .35, { f2: 40 }); },
+    split: t => { noise(t, .3, .25, 'lowpass', 900, .7); tone('triangle', 220, t, .5, .08, { f2: 110 }); },
+    hum: t => { tone('sawtooth', 55, t, 4.5, .025, { a: 1.2, filt: 300 }); tone('sine', 110, t, 4.5, .02, { a: 1.2 }); },
+    tick: t => noise(t, .04, .22, 'bandpass', 3500, 2),
+    pin: t => { noise(t, .05, .3, 'bandpass', 4200, 3); tone('sine', 1800, t, .08, .05); },
+    swell: t => { tone('triangle', fq(74), t, 1.4, .05, { a: .6 }); tone('triangle', fq(77), t, 1.4, .04, { a: .7 }); },
+    sizzle: t => { for (let k = 0; k < 14; k++) noise(t + k * .045 + r() * .02, .04, .08 + r() * .08, 'highpass', 5000, 1); noise(t, .7, .07, 'highpass', 6000, .5, { a: .1 }); },
+    bells: t => [74, 78, 81, 86].forEach((m, k) => box(m, t + k * .09, .05)),
+    snip: t => { noise(t, .03, .4, 'bandpass', 5000, 4); noise(t + .09, .03, .35, 'bandpass', 4200, 4); },
+    thud: t => tone('sine', 70, t, .45, .4, { f2: 38 }),
+    plug: t => tone('sine', 520, t, .18, .18, { f2: 180 }),
+    creak: t => { const o = ac.createOscillator(), lfo = ac.createOscillator(), lg = ac.createGain(), g = ac.createGain(); o.type = 'sawtooth'; o.frequency.value = 85; lfo.frequency.value = 23; lg.gain.value = 30;
+      lfo.connect(lg); lg.connect(o.frequency); const bq = ac.createBiquadFilter(); bq.type = 'bandpass'; bq.frequency.value = 600; bq.Q.value = 3; o.connect(bq); bq.connect(g); g.connect(dry);
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.08, t + .2); g.gain.exponentialRampToValueAtTime(.0001, t + .9); o.start(t); lfo.start(t); o.stop(t + 1); lfo.stop(t + 1); },
+    zap: t => { tone('sawtooth', 1400, t, .35, .05, { f2: 300, filt: 3000 }); noise(t, .25, .06, 'bandpass', 3000, 2); },
+    alarm: t => { for (let k = 0; k < 6; k++) tone('square', k % 2 ? 880 : 988, t + k * .17, .14, .03, { filt: 2500 }); },
+    pot: t => { tone('sine', 196, t, .6, .2); noise(t, .2, .2, 'bandpass', 380, 6); },
+    fizz: t => { for (let k = 0; k < 18; k++) noise(t + k * .08 + r() * .03, .03, .05, 'bandpass', 3000 + r() * 4000, 3); },
+    stitch: t => { noise(t, .03, .14, 'bandpass', 2800, 3); tone('sine', fq(86), t + .02, .25, .025); },
+    flip: t => noise(t, .12, .12, 'bandpass', 1800, .6, { f2: 900 }),
+    twinge: t => { tone('sine', fq(81), t, 1, .05); tone('sine', fq(82), t, 1, .045); },
+    pan: t => noise(t, PAN + .05, .07, 'bandpass', 600, .8, { a: PAN * .75, f2: 2400 }),
+  };
+  EVENTS.forEach(([t, name]) => SFX[name] && SFX[name](t));
+  master.gain.setValueAtTime(.55, DUR - 1.2); master.gain.linearRampToValueAtTime(0, DUR);
+};
+
+// live preview when opened directly in a browser (render.mjs loads the page with ?render)
+if (!new URLSearchParams(location.search).has('render')) {
+  let start = performance.now();
+  const loop = () => { draw(Math.floor((performance.now() - start) / 1000 * FPS) % FRAMES); requestAnimationFrame(loop); };
+  loop();
+  addEventListener('click', () => { const ac = new AudioContext(); window.SCORE(ac); start = performance.now() + 50; }, { once: true });
+}
+</script>
+</body>
+</html>

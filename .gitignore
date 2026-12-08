@@ -8,3 +8,6 @@ out
 
 # daily build intermediates
 public/daily
+
+# intermediate renders of code-drawn animations
+animacion/*/out
