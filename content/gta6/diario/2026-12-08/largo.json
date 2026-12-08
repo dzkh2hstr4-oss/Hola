@@ -1,0 +1,838 @@
+{
+ "theme": "doc",
+ "scenes": [
+  {
+   "kind": "intro",
+   "clips": [
+    "d_final",
+    "m_poli_flip",
+    "d_ataque",
+    "d_trunk"
+   ],
+   "label": "TOP 10",
+   "title": "LOS MOMENTOS MÁS LOCOS",
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.7
+    }
+   ],
+   "mus": "track:hitman@1",
+   "s": 0.0,
+   "e": 14.45
+  },
+  {
+   "kind": "panel",
+   "clips": [
+    "img:extended"
+   ],
+   "label": "LAS REGLAS",
+   "title": "GAMEPLAY REAL",
+   "sub": "Tu ranking, en comentarios",
+   "s": 14.45,
+   "e": 21.94
+  },
+  {
+   "kind": "list",
+   "clips": [
+    "img:vice_city_19"
+   ],
+   "label": "CRITERIO",
+   "title": "CÓMO LOS ELEGÍ",
+   "items": [
+    "¿Sorprende?",
+    "¿Se ve increíble?",
+    "¿Dan ganas de jugar?"
+   ],
+   "s": 21.94,
+   "e": 31.55
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "d_trunk"
+   ],
+   "label": "#10",
+   "title": "EL CHAVAL DEL MALETERO",
+   "mus": "track:funkorama@9",
+   "s": 31.55,
+   "e": 35.53
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_trunk"
+   ],
+   "label": "#10",
+   "title": "EN DIRECTO",
+   "s": 35.53,
+   "e": 40.38
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_trunk"
+   ],
+   "label": "#10",
+   "title": "LA POLI DETRÁS",
+   "s": 40.38,
+   "e": 45.15
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_trunk"
+   ],
+   "label": "#10",
+   "title": "SÁTIRA",
+   "s": 45.15,
+   "e": 55.08
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "img:vice_city_22"
+   ],
+   "label": "#9",
+   "title": "LA GASOLINERA DE NEÓN",
+   "s": 55.08,
+   "e": 59.18
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_22"
+   ],
+   "label": "#9",
+   "title": "NEÓN",
+   "s": 59.18,
+   "e": 66.31
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_noche"
+   ],
+   "label": "#9",
+   "title": "PURA ESTÉTICA",
+   "s": 66.31,
+   "e": 68.95
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_callejera"
+   ],
+   "label": "#9",
+   "title": "PARA MIRAR",
+   "s": 68.95,
+   "e": 76.47
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "d_perro_l"
+   ],
+   "label": "#8",
+   "title": "EL PERRO",
+   "s": 76.47,
+   "e": 79.93
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_perro_l"
+   ],
+   "label": "#8",
+   "title": "BUENO, BUENO",
+   "s": 79.93,
+   "e": 86.93
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_perro_l"
+   ],
+   "label": "#8",
+   "title": "TE SIGUE",
+   "s": 86.93,
+   "e": 93.33
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_perro_l"
+   ],
+   "label": "#8",
+   "title": "EL DETALLE",
+   "s": 93.33,
+   "e": 100.58
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "d_ascensor2"
+   ],
+   "label": "#7",
+   "title": "EL ASCENSOR INCÓMODO",
+   "mus": "track:show_your_moves@15",
+   "s": 100.58,
+   "e": 104.67
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_ascensor2"
+   ],
+   "label": "#7",
+   "title": "SILENCIO",
+   "s": 104.67,
+   "e": 110.17
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_ascensor2"
+   ],
+   "label": "#7",
+   "title": "INCÓMODO",
+   "s": 110.17,
+   "e": 116.17
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_ascensor2"
+   ],
+   "label": "#7",
+   "title": "LO HEMOS VIVIDO",
+   "s": 116.17,
+   "e": 124.35
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "d_puerta_l"
+   ],
+   "label": "#6",
+   "title": "LA MIRILLA",
+   "s": 124.35,
+   "e": 127.97
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_puerta_l"
+   ],
+   "label": "#6",
+   "title": "LA MIRILLA",
+   "s": 127.97,
+   "e": 134.26
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "q_redada"
+   ],
+   "label": "#6",
+   "title": "¡ES LA POLI!",
+   "s": 134.26,
+   "e": 138.3
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_puerta_l"
+   ],
+   "label": "#6",
+   "title": "TENSIÓN",
+   "s": 138.3,
+   "e": 145.21
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "d_parking"
+   ],
+   "label": "#5",
+   "title": "EL COCHE ARDIENDO",
+   "mus": "track:volatile_reaction@17",
+   "s": 145.21,
+   "e": 149.1
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_parking"
+   ],
+   "label": "#5",
+   "title": "BORRAR PRUEBAS",
+   "s": 149.1,
+   "e": 153.32
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_parking"
+   ],
+   "label": "#5",
+   "title": "CAMBIO DE COCHE",
+   "s": 153.32,
+   "e": 158.6
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_parking"
+   ],
+   "label": "#5",
+   "title": "REALISMO",
+   "s": 158.6,
+   "e": 166.83
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "d_persecucion"
+   ],
+   "label": "#4",
+   "title": "LA PERSECUCIÓN",
+   "s": 166.83,
+   "e": 170.64
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_persecucion"
+   ],
+   "label": "#4",
+   "title": "EMBESTIDAS",
+   "s": 170.64,
+   "e": 176.29
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "m_poli_flip"
+   ],
+   "label": "#4",
+   "title": "VUELTA DE CAMPANA",
+   "s": 176.29,
+   "e": 179.56
+  },
+  {
+   "kind": "panel",
+   "clips": [
+    "m_poli_tiro"
+   ],
+   "label": "PAUSA",
+   "title": "EL TOP 3",
+   "sub": "Ahora viene lo mejor",
+   "s": 179.56,
+   "e": 190.49
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_persecucion"
+   ],
+   "label": "#4",
+   "title": "SIN RESPIRO",
+   "s": 190.49,
+   "e": 199.1
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "m_joya1"
+   ],
+   "label": "#3",
+   "title": "LA JOYERÍA",
+   "mus": "track:mistake_the_getaway@0",
+   "s": 199.1,
+   "e": 202.75
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "m_joya1"
+   ],
+   "label": "#3",
+   "title": "EL GOLPE",
+   "s": 202.75,
+   "e": 209.73
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "m_joya2"
+   ],
+   "label": "#3",
+   "title": "EN SEGUNDOS",
+   "s": 209.73,
+   "e": 214.45
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "m_joya2"
+   ],
+   "label": "#3",
+   "title": "EN EQUIPO",
+   "s": 214.45,
+   "e": 221.71
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "d_ataque"
+   ],
+   "label": "#2",
+   "title": "EL ASALTO A LA FIESTA",
+   "mus": "track:hot_pursuit@8",
+   "s": 221.71,
+   "e": 225.82
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_ataque"
+   ],
+   "label": "#2",
+   "title": "EL ASALTO",
+   "s": 225.82,
+   "e": 234.82
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_mensaje"
+   ],
+   "label": "#2",
+   "title": "POR TODAS PARTES",
+   "s": 234.82,
+   "e": 240.61
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_oficina"
+   ],
+   "label": "#2",
+   "title": "EL CONTRASTE",
+   "s": 240.61,
+   "e": 248.43
+  },
+  {
+   "kind": "chapter",
+   "clips": [
+    "d_final"
+   ],
+   "label": "#1",
+   "title": "EL FINAL DEL GAMEPLAY",
+   "mus": "track:five_armies@14",
+   "s": 248.43,
+   "e": 252.3
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_final"
+   ],
+   "label": "#1",
+   "title": "EL FINAL",
+   "s": 252.3,
+   "e": 258.54
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_final"
+   ],
+   "label": "#1",
+   "title": "CAOS TOTAL",
+   "s": 258.54,
+   "e": 264.72
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "q_gloria"
+   ],
+   "label": "#1",
+   "title": "DÍAS DE GLORIA",
+   "s": 264.72,
+   "e": 271.04
+  },
+  {
+   "kind": "clip",
+   "clips": [
+    "d_final"
+   ],
+   "label": "#1",
+   "title": "VICE CITY ENTERO",
+   "s": 271.04,
+   "e": 279.47
+  },
+  {
+   "kind": "cards",
+   "clips": [
+    "d_coche",
+    "a_kayak",
+    "a_gym"
+   ],
+   "label": "MENCIONES",
+   "title": "SE QUEDARON FUERA",
+   "items": [
+    "DESCAPOTABLE",
+    "KAYAK",
+    "GIMNASIO"
+   ],
+   "s": 279.47,
+   "e": 287.32
+  },
+  {
+   "kind": "outro",
+   "clips": [
+    "d_final"
+   ],
+   "title": "¿TU FAVORITO?",
+   "sub": "Te leo en comentarios 👇",
+   "mus": "track:hitman@40",
+   "s": 287.32,
+   "e": 299.09
+  }
+ ],
+ "captions": [
+  {
+   "t": "He vuelto a ver todo el gameplay oficial de GTA 6, de principio a fin, para elegir los diez momentos más locos. Del diez al uno. Algunos dan risa, otros dan miedo… y el número uno es pura película.",
+   "s": 0.05,
+   "e": 14.27
+  },
+  {
+   "t": "Todo es gameplay real, sin audio original. Y es mi ranking, así que al final me dices cuál pondrías tú arriba.",
+   "s": 14.5,
+   "e": 21.76
+  },
+  {
+   "t": "Para elegirlos he tenido en cuenta tres cosas: lo sorprendente que es, lo bien que se ve y las ganas que te da de jugarlo. Vamos con el número diez.",
+   "s": 21.99,
+   "e": 31.37
+  },
+  {
+   "t": "Número 10. El chaval del maletero.",
+   "s": 31.95,
+   "e": 35.03
+  },
+  {
+   "t": "Un chaval se mete en el maletero de un coche en marcha… y lo emite en directo con el móvil.",
+   "s": 35.58,
+   "e": 40.2
+  },
+  {
+   "t": "Y cuando la policía empieza a perseguirles, él sigue grabando, encantado.",
+   "s": 40.43,
+   "e": 44.97
+  },
+  {
+   "t": "Es una sátira perfecta de las redes sociales: aunque te estén persiguiendo, lo importante es que el directo no se corte. Muy Florida, muy GTA.",
+   "s": 45.2,
+   "e": 54.9
+  },
+  {
+   "t": "Número 9. La gasolinera de neón.",
+   "s": 55.48,
+   "e": 58.68
+  },
+  {
+   "t": "Una gasolinera de neón con un cartel de neumáticos gigante encima, de noche, con gente en bici y coches tuneados.",
+   "s": 59.23,
+   "e": 66.13
+  },
+  {
+   "t": "Parece sacada de una película de los ochenta.",
+   "s": 66.36,
+   "e": 68.77
+  },
+  {
+   "t": "No pasa nada especial, pero es de esos sitios en los que te paras solo para mirar. Y en GTA 6 hay muchos.",
+   "s": 69.0,
+   "e": 76.29
+  },
+  {
+   "t": "Número 8. El perro.",
+   "s": 76.87,
+   "e": 79.43
+  },
+  {
+   "t": "Un perro se lanza a por Jason nada más verle. Pero no para morderle: Jason se agacha y lo acaricia.",
+   "s": 79.98,
+   "e": 86.75
+  },
+  {
+   "t": "Y luego el perro le sigue por el pasillo. Un detalle pequeño que los fans llevaban años pidiendo.",
+   "s": 86.98,
+   "e": 93.15
+  },
+  {
+   "t": "Puede parecer una tontería, pero esos detalles hacen que el mundo se sienta vivo. Y por eso está en la lista.",
+   "s": 93.38,
+   "e": 100.4
+  },
+  {
+   "t": "Número 7. El ascensor incómodo.",
+   "s": 100.98,
+   "e": 104.17
+  },
+  {
+   "t": "Jason entra en un ascensor con una mujer con gafas de sol. Silencio total.",
+   "s": 104.72,
+   "e": 109.99
+  },
+  {
+   "t": "Nadie habla, nadie mira. El momento más incómodo… y más real del gameplay.",
+   "s": 110.22,
+   "e": 115.99
+  },
+  {
+   "t": "Y luego se abren las puertas y ella sale como si nada. Rockstar convirtió un ascensor en una escena que todo el mundo reconoce.",
+   "s": 116.22,
+   "e": 124.17
+  },
+  {
+   "t": "Número 6. La mirilla.",
+   "s": 124.75,
+   "e": 127.47
+  },
+  {
+   "t": "Jason llama a una puerta buscando a Raymond. Se abre la mirilla… y unos ojos le miran.",
+   "s": 128.02,
+   "e": 134.08
+  },
+  {
+   "t": "Y al momento, alguien grita que la policía está por todas partes.",
+   "s": 134.31,
+   "e": 138.12
+  },
+  {
+   "t": "La tensión de esos segundos, esperando delante de la puerta sin saber qué hay al otro lado, es de lo mejor del gameplay.",
+   "s": 138.35,
+   "e": 145.03
+  },
+  {
+   "t": "Número 5. El coche ardiendo.",
+   "s": 145.61,
+   "e": 148.6
+  },
+  {
+   "t": "Para borrar pruebas, el coche del golpe acaba ardiendo en un aparcamiento.",
+   "s": 149.15,
+   "e": 153.14
+  },
+  {
+   "t": "Fuego, humo… y cambio de vehículo. Así se hace en Vice City.",
+   "s": 153.37,
+   "e": 158.42
+  },
+  {
+   "t": "Y fíjate en el detalle: no basta con huir, hay que hacer desaparecer las pruebas. Eso le da un punto mucho más realista.",
+   "s": 158.65,
+   "e": 166.65
+  },
+  {
+   "t": "Número 4. La persecución.",
+   "s": 167.23,
+   "e": 170.14
+  },
+  {
+   "t": "Los coches patrulla embisten sin parar, y Jason dispara desde la ventanilla para quitárselos de encima.",
+   "s": 170.69,
+   "e": 176.11
+  },
+  {
+   "t": "Y algún coche de policía acaba volando por los aires.",
+   "s": 176.34,
+   "e": 179.38
+  },
+  {
+   "t": "Y antes de seguir: ¿te has fijado en que la mitad de esta lista son golpes y persecuciones? GTA 6 sabe perfectamente lo que queremos. Vamos al top tres.",
+   "s": 179.61,
+   "e": 190.31
+  },
+  {
+   "t": "Las persecuciones de GTA 6 se sienten pesadas, rápidas y peligrosas. Y la policía no te deja respirar ni un segundo.",
+   "s": 190.54,
+   "e": 198.92
+  },
+  {
+   "t": "Número 3. La joyería.",
+   "s": 199.5,
+   "e": 202.25
+  },
+  {
+   "t": "Jason y Lucía entran en una joyería con la cara tapada. Cristales rotos, clientes en el suelo.",
+   "s": 202.8,
+   "e": 209.55
+  },
+  {
+   "t": "En segundos, salen con el botín. Un golpe rapidísimo.",
+   "s": 209.78,
+   "e": 214.27
+  },
+  {
+   "t": "Lo mejor es cómo se coordinan Jason y Lucía: uno vigila, el otro recoge. Se nota que son un equipo.",
+   "s": 214.5,
+   "e": 221.53
+  },
+  {
+   "t": "Número 2. El asalto a la fiesta.",
+   "s": 222.11,
+   "e": 225.32
+  },
+  {
+   "t": "Una fiesta de lujo en lo alto de un rascacielos. De repente, se abre el ascensor: hombres con monos blancos, mascarillas y armas.",
+   "s": 225.87,
+   "e": 234.64
+  },
+  {
+   "t": "Lucía le escribe a Jason: hay tíos por todas partes. Y empieza el caos.",
+   "s": 234.87,
+   "e": 240.43
+  },
+  {
+   "t": "Y mientras tanto, el famoso al que tenían que proteger sigue arriba, sin enterarse de nada. El contraste es brutal.",
+   "s": 240.66,
+   "e": 248.25
+  },
+  {
+   "t": "Número 1. El final del gameplay.",
+   "s": 248.83,
+   "e": 251.8
+  },
+  {
+   "t": "Y el número uno. El cierre del gameplay: escenas locas de Vice City, una tras otra.",
+   "s": 252.35,
+   "e": 258.36
+  },
+  {
+   "t": "Fiestas en azoteas, barcos, discotecas, gente gritando… todo en pocos segundos.",
+   "s": 258.59,
+   "e": 264.54
+  },
+  {
+   "t": "Y de fondo, una frase que lo resume todo: puede que no lo parezca, pero estos son tus días de gloria.",
+   "s": 264.77,
+   "e": 270.86
+  },
+  {
+   "t": "Por eso es el número uno: en un minuto resume todo lo que es Vice City. Fiesta, peligro, caos… y belleza.",
+   "s": 271.09,
+   "e": 279.29
+  },
+  {
+   "t": "Menciones de honor que se quedaron fuera: el paseo en descapotable bajo el sol, el kayak entre rascacielos y el gimnasio de la playa.",
+   "s": 279.52,
+   "e": 287.14
+  },
+  {
+   "t": "Ese es mi top diez. ¿Cuál es tu momento favorito? Te leo en comentarios. Y suscríbete, que vienen más vídeos de GTA 6.",
+   "s": 287.37,
+   "e": 297.41
+  }
+ ],
+ "voice": "gta6/audio/largo-2026-12-08-voz.wav",
+ "total": 299.09,
+ "clipLen": {
+  "q_salte": 12.6,
+  "c_brian1": 14.5,
+  "d_ascensor3": 23.0,
+  "d_coche2": 40.0,
+  "d_parking": 34.0,
+  "d_carrusel": 73.0,
+  "c_callejon": 1.23,
+  "d_noche": 8.0,
+  "a_patinete": 3.5,
+  "d_coche": 50.0,
+  "c_entrada": 3.9,
+  "c_dentro": 2.47,
+  "d_grupo": 18.0,
+  "d_lucia": 26.0,
+  "d_raul": 35.0,
+  "q_redada": 5.8,
+  "d_tiro1": 17.0,
+  "a_hidro": 3.0,
+  "a_kayak": 2.0,
+  "d_ascensor": 21.0,
+  "a_selfie": 3.2,
+  "m_poli_tiro": 4.5,
+  "m_tienda1": 4.0,
+  "a_motocross": 4.2,
+  "q_prueba": 9.8,
+  "d_puerta_l": 20.0,
+  "d_huida": 27.0,
+  "d_cama": 15.0,
+  "a_jetski": 1.83,
+  "a_mar": 2.6,
+  "d_tele": 32.0,
+  "d_fiesta": 34.0,
+  "d_casa": 20.0,
+  "a_circuito": 5.3,
+  "d_final": 33.0,
+  "d_oficina": 36.0,
+  "d_pasillo": 14.0,
+  "d_monitores": 12.0,
+  "d_ascensor2": 15.0,
+  "d_mensaje": 16.0,
+  "q_gloria2": 6.8,
+  "d_torre": 7.0,
+  "d_llamada": 32.0,
+  "m_golpe2": 5.0,
+  "q_ernesto": 11.3,
+  "a_club": 4.0,
+  "q_trabajo": 12.8,
+  "m_golpe3": 7.0,
+  "q_ladrillos": 3.4,
+  "d_cochenoche_l": 14.0,
+  "d_persecucion": 30.0,
+  "d_callejera": 8.0,
+  "a_gym": 3.3,
+  "d_ropa": 16.0,
+  "d_tiro2": 28.0,
+  "d_perro_l": 9.0,
+  "d_mesa": 20.0,
+  "a_coche": 6.0,
+  "m_poli_flip": 6.0,
+  "d_titulo": 20.0,
+  "m_joya2": 6.6,
+  "d_redada": 18.0,
+  "d_discurso": 22.0,
+  "d_bolsa": 8.0,
+  "q_profesional": 11.4,
+  "m_tienda2": 6.0,
+  "m_joya1": 3.2,
+  "d_perro": 9.0,
+  "q_gloria": 16.0,
+  "m_tienda3": 3.0,
+  "m_furgon": 1.9,
+  "d_llegada": 8.0,
+  "d_ataque": 18.0,
+  "a_disco": 2.7,
+  "d_trunk": 19.0,
+  "m_golpe1": 6.0,
+  "d_cochenoche": 14.0,
+  "d_puerta": 20.0,
+  "d_azotea": 38.0,
+  "d_jet": 14.0,
+  "d_aeropuerto": 27.0,
+  "d_mesa2": 23.0,
+  "c_saludo": 2.47,
+  "d_tiro3": 42.0,
+  "q_trunk": 13.4,
+  "a_playa": 2.6,
+  "q_bajarte": 7.8,
+  "a_paracaidas": 9.7
+ },
+ "clipVolume": 0,
+ "brand": "GTA VI · TOP 10"
+}

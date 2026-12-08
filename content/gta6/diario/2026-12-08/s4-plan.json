@@ -1,0 +1,145 @@
+{
+ "rate": "+13%",
+ "pitch": "+4Hz",
+ "mic": true,
+ "music": "track:hitman@1",
+ "lines": [
+  {
+   "t": "Jason Duval en cinco datos. Rápido.",
+   "imgs": [
+    "jason_duval_17"
+   ],
+   "title": [
+    [
+     "JASON"
+    ],
+    [
+     "*EN 5 DATOS*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Uno: creció rodeado de estafadores.",
+   "imgs": [
+    "jason_duval_02"
+   ],
+   "title": [
+    [
+     "1"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Dos: pasó por el ejército.",
+   "imgs": [
+    "jason_duval_17"
+   ],
+   "title": [
+    [
+     "2"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Tres: trabaja para traficantes en los Cayos de Leonida.",
+   "imgs": [
+    "leonida_keys_07"
+   ],
+   "title": [
+    [
+     "3"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Cuatro: vive gratis en una casa de Brian, a cambio de cobrar deudas.",
+   "imgs": [
+    "brian_heder_03"
+   ],
+   "title": [
+    [
+     "4"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y cinco: solo quiere una vida tranquila. Spoiler: no la va a tener.",
+   "imgs": [
+    "jason_duval_12"
+   ],
+   "title": [
+    [
+     "5"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Te cae bien Jason? ¡Comenta!",
+   "imgs": [
+    "jason_duval_17"
+   ],
+   "title": [
+    [
+     "¿TE",
+     "CAE"
+    ],
+    [
+     "*BIEN*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

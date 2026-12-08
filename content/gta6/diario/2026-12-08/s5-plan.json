@@ -1,0 +1,145 @@
+{
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:show_your_moves@15",
+ "lines": [
+  {
+   "t": "Si GTA 6 fuera una película, este sería el reparto.",
+   "imgs": [
+    "keyart"
+   ],
+   "title": [
+    [
+     "EL"
+    ],
+    [
+     "*REPARTO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Los protagonistas: Jason y Lucía, la pareja contra el mundo.",
+   "imgs": [
+    "jason_and_lucia_17"
+   ],
+   "title": [
+    [
+     "PROTAS"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "El mentor que da miedo: Brian, el veterano de los Cayos.",
+   "imgs": [
+    "brian_heder_02"
+   ],
+   "title": [
+    [
+     "MENTOR"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "El jefe de la ciudad: Boobie Ike.",
+   "imgs": [
+    "boobie_ike_01"
+   ],
+   "title": [
+    [
+     "EL JEFE"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "El ladrón carismático: Raúl Bautista.",
+   "imgs": [
+    "raul_bautista_03"
+   ],
+   "title": [
+    [
+     "EL LADRÓN"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y el amigo paranoico que lo sabe todo: Cal.",
+   "imgs": [
+    "cal_hampton_01"
+   ],
+   "title": [
+    [
+     "EL PARANOICO"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Quién sería el villano? ¡Comenta!",
+   "imgs": [
+    "vice_city_16"
+   ],
+   "title": [
+    [
+     "¿Y",
+     "EL"
+    ],
+    [
+     "*VILLANO*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

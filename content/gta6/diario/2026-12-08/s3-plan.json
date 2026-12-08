@@ -1,0 +1,146 @@
+{
+ "rate": "+13%",
+ "pitch": "+4Hz",
+ "mic": true,
+ "music": "track:rocket@0",
+ "lines": [
+  {
+   "t": "Lucía Caminos en cinco datos. Rápido.",
+   "imgs": [
+    "lucia_caminos_14"
+   ],
+   "title": [
+    [
+     "LUCÍA"
+    ],
+    [
+     "*EN 5 DATOS*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Uno: es la primera protagonista mujer de la saga principal en la era moderna.",
+   "imgs": [
+    "lucia_caminos_13"
+   ],
+   "title": [
+    [
+     "1"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Dos: su padre le enseñó a pelear de niña.",
+   "imgs": [
+    "v:a_gym"
+   ],
+   "title": [
+    [
+     "2"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 0
+  },
+  {
+   "t": "Tres: estuvo en la penitenciaría de Leonida.",
+   "imgs": [
+    "lucia_caminos_05"
+   ],
+   "title": [
+    [
+     "3"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Cuatro: quiere una vida mejor, para ella y para su familia.",
+   "imgs": [
+    "lucia_caminos_02"
+   ],
+   "title": [
+    [
+     "4"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y cinco: forma pareja con Jason Duval.",
+   "imgs": [
+    "jason_and_lucia_14"
+   ],
+   "title": [
+    [
+     "5"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Lucía o Jason? ¡Comenta!",
+   "imgs": [
+    "lucia_caminos_14"
+   ],
+   "title": [
+    [
+     "¿LUCÍA",
+     "O"
+    ],
+    [
+     "*JASON*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

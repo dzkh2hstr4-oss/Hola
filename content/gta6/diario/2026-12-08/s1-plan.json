@@ -1,0 +1,160 @@
+{
+ "rate": "+12%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "music": "track:galactic_rap@0",
+ "lines": [
+  {
+   "t": "Verdadero o falso, parte dos. Personajes de GTA 6.",
+   "imgs": [
+    "keyart"
+   ],
+   "title": [
+    [
+     "¿V",
+     "O"
+    ],
+    [
+     "*F*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Uno: a Lucía le enseñó a pelear su padre. Verdadero.",
+   "imgs": [
+    "lucia_caminos_13"
+   ],
+   "title": [
+    [
+     "1"
+    ],
+    [
+     "*VERDADERO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Dos: Real Dimez son un trío. Falso: son un dúo, Bae-Luxe y Roxy.",
+   "imgs": [
+    "real_dimez_02"
+   ],
+   "title": [
+    [
+     "2"
+    ],
+    [
+     "*FALSO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Tres: Cal trabaja para Raúl. Falso: según Rockstar, trabaja para Brian.",
+   "imgs": [
+    "cal_hampton_01"
+   ],
+   "title": [
+    [
+     "3"
+    ],
+    [
+     "*FALSO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Cuatro: Boobie tiene un club, inmuebles y un estudio. Verdadero.",
+   "imgs": [
+    "boobie_ike_02"
+   ],
+   "title": [
+    [
+     "4"
+    ],
+    [
+     "*VERDADERO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Y cinco: Brian deja vivir a Jason gratis en una de sus casas. Verdadero.",
+   "imgs": [
+    "brian_heder_03"
+   ],
+   "title": [
+    [
+     "5"
+    ],
+    [
+     "*VERDADERO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "¿Cuántas acertaste? ¡Comenta!",
+   "imgs": [
+    "keyart"
+   ],
+   "title": [
+    [
+     "¿CUÁNTAS"
+    ],
+    [
+     "*ACERTASTE*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}

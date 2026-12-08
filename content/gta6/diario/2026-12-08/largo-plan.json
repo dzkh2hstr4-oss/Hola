@@ -1,0 +1,466 @@
+{
+ "theme": "doc",
+ "voice": "es-ES-AlvaroNeural",
+ "rate": "-6%",
+ "pitch": "+3Hz",
+ "mic": true,
+ "clipVolume": 0,
+ "brand": "GTA VI · TOP 10",
+ "lines": [
+  {
+   "t": "He vuelto a ver todo el gameplay oficial de GTA 6, de principio a fin, para elegir los diez momentos más locos. Del diez al uno. Algunos dan risa, otros dan miedo… y el número uno es pura película.",
+   "kind": "intro",
+   "clips": [
+    "d_final",
+    "m_poli_flip",
+    "d_ataque",
+    "d_trunk"
+   ],
+   "label": "TOP 10",
+   "title": "LOS MOMENTOS MÁS LOCOS",
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.7
+    }
+   ],
+   "mus": "track:hitman@1"
+  },
+  {
+   "t": "Todo es gameplay real, sin audio original. Y es mi ranking, así que al final me dices cuál pondrías tú arriba.",
+   "kind": "panel",
+   "clips": [
+    "img:extended"
+   ],
+   "label": "LAS REGLAS",
+   "title": "GAMEPLAY REAL",
+   "sub": "Tu ranking, en comentarios"
+  },
+  {
+   "t": "Para elegirlos he tenido en cuenta tres cosas: lo sorprendente que es, lo bien que se ve y las ganas que te da de jugarlo. Vamos con el número diez.",
+   "kind": "list",
+   "clips": [
+    "img:vice_city_19"
+   ],
+   "label": "CRITERIO",
+   "title": "CÓMO LOS ELEGÍ",
+   "items": [
+    "¿Sorprende?",
+    "¿Se ve increíble?",
+    "¿Dan ganas de jugar?"
+   ]
+  },
+  {
+   "t": "Número 10. El chaval del maletero.",
+   "kind": "chapter",
+   "clips": [
+    "d_trunk"
+   ],
+   "label": "#10",
+   "title": "EL CHAVAL DEL MALETERO",
+   "mus": "track:funkorama@9"
+  },
+  {
+   "t": "Un chaval se mete en el maletero de un coche en marcha… y lo emite en directo con el móvil.",
+   "kind": "clip",
+   "clips": [
+    "d_trunk"
+   ],
+   "label": "#10",
+   "title": "EN DIRECTO"
+  },
+  {
+   "t": "Y cuando la policía empieza a perseguirles, él sigue grabando, encantado.",
+   "kind": "clip",
+   "clips": [
+    "d_trunk"
+   ],
+   "label": "#10",
+   "title": "LA POLI DETRÁS"
+  },
+  {
+   "t": "Es una sátira perfecta de las redes sociales: aunque te estén persiguiendo, lo importante es que el directo no se corte. Muy Florida, muy GTA.",
+   "kind": "clip",
+   "clips": [
+    "d_trunk"
+   ],
+   "label": "#10",
+   "title": "SÁTIRA"
+  },
+  {
+   "t": "Número 9. La gasolinera de neón.",
+   "kind": "chapter",
+   "clips": [
+    "img:vice_city_22"
+   ],
+   "label": "#9",
+   "title": "LA GASOLINERA DE NEÓN"
+  },
+  {
+   "t": "Una gasolinera de neón con un cartel de neumáticos gigante encima, de noche, con gente en bici y coches tuneados.",
+   "kind": "clip",
+   "clips": [
+    "img:vice_city_22"
+   ],
+   "label": "#9",
+   "title": "NEÓN"
+  },
+  {
+   "t": "Parece sacada de una película de los ochenta.",
+   "kind": "clip",
+   "clips": [
+    "d_noche"
+   ],
+   "label": "#9",
+   "title": "PURA ESTÉTICA"
+  },
+  {
+   "t": "No pasa nada especial, pero es de esos sitios en los que te paras solo para mirar. Y en GTA 6 hay muchos.",
+   "kind": "clip",
+   "clips": [
+    "d_callejera"
+   ],
+   "label": "#9",
+   "title": "PARA MIRAR"
+  },
+  {
+   "t": "Número 8. El perro.",
+   "kind": "chapter",
+   "clips": [
+    "d_perro_l"
+   ],
+   "label": "#8",
+   "title": "EL PERRO"
+  },
+  {
+   "t": "Un perro se lanza a por Jason nada más verle. Pero no para morderle: Jason se agacha y lo acaricia.",
+   "kind": "clip",
+   "clips": [
+    "d_perro_l"
+   ],
+   "label": "#8",
+   "title": "BUENO, BUENO"
+  },
+  {
+   "t": "Y luego el perro le sigue por el pasillo. Un detalle pequeño que los fans llevaban años pidiendo.",
+   "kind": "clip",
+   "clips": [
+    "d_perro_l"
+   ],
+   "label": "#8",
+   "title": "TE SIGUE"
+  },
+  {
+   "t": "Puede parecer una tontería, pero esos detalles hacen que el mundo se sienta vivo. Y por eso está en la lista.",
+   "kind": "clip",
+   "clips": [
+    "d_perro_l"
+   ],
+   "label": "#8",
+   "title": "EL DETALLE"
+  },
+  {
+   "t": "Número 7. El ascensor incómodo.",
+   "kind": "chapter",
+   "clips": [
+    "d_ascensor2"
+   ],
+   "label": "#7",
+   "title": "EL ASCENSOR INCÓMODO",
+   "mus": "track:show_your_moves@15"
+  },
+  {
+   "t": "Jason entra en un ascensor con una mujer con gafas de sol. Silencio total.",
+   "kind": "clip",
+   "clips": [
+    "d_ascensor2"
+   ],
+   "label": "#7",
+   "title": "SILENCIO"
+  },
+  {
+   "t": "Nadie habla, nadie mira. El momento más incómodo… y más real del gameplay.",
+   "kind": "clip",
+   "clips": [
+    "d_ascensor2"
+   ],
+   "label": "#7",
+   "title": "INCÓMODO"
+  },
+  {
+   "t": "Y luego se abren las puertas y ella sale como si nada. Rockstar convirtió un ascensor en una escena que todo el mundo reconoce.",
+   "kind": "clip",
+   "clips": [
+    "d_ascensor2"
+   ],
+   "label": "#7",
+   "title": "LO HEMOS VIVIDO"
+  },
+  {
+   "t": "Número 6. La mirilla.",
+   "kind": "chapter",
+   "clips": [
+    "d_puerta_l"
+   ],
+   "label": "#6",
+   "title": "LA MIRILLA"
+  },
+  {
+   "t": "Jason llama a una puerta buscando a Raymond. Se abre la mirilla… y unos ojos le miran.",
+   "kind": "clip",
+   "clips": [
+    "d_puerta_l"
+   ],
+   "label": "#6",
+   "title": "LA MIRILLA"
+  },
+  {
+   "t": "Y al momento, alguien grita que la policía está por todas partes.",
+   "kind": "clip",
+   "clips": [
+    "q_redada"
+   ],
+   "label": "#6",
+   "title": "¡ES LA POLI!"
+  },
+  {
+   "t": "La tensión de esos segundos, esperando delante de la puerta sin saber qué hay al otro lado, es de lo mejor del gameplay.",
+   "kind": "clip",
+   "clips": [
+    "d_puerta_l"
+   ],
+   "label": "#6",
+   "title": "TENSIÓN"
+  },
+  {
+   "t": "Número 5. El coche ardiendo.",
+   "kind": "chapter",
+   "clips": [
+    "d_parking"
+   ],
+   "label": "#5",
+   "title": "EL COCHE ARDIENDO",
+   "mus": "track:volatile_reaction@17"
+  },
+  {
+   "t": "Para borrar pruebas, el coche del golpe acaba ardiendo en un aparcamiento.",
+   "kind": "clip",
+   "clips": [
+    "d_parking"
+   ],
+   "label": "#5",
+   "title": "BORRAR PRUEBAS"
+  },
+  {
+   "t": "Fuego, humo… y cambio de vehículo. Así se hace en Vice City.",
+   "kind": "clip",
+   "clips": [
+    "d_parking"
+   ],
+   "label": "#5",
+   "title": "CAMBIO DE COCHE"
+  },
+  {
+   "t": "Y fíjate en el detalle: no basta con huir, hay que hacer desaparecer las pruebas. Eso le da un punto mucho más realista.",
+   "kind": "clip",
+   "clips": [
+    "d_parking"
+   ],
+   "label": "#5",
+   "title": "REALISMO"
+  },
+  {
+   "t": "Número 4. La persecución.",
+   "kind": "chapter",
+   "clips": [
+    "d_persecucion"
+   ],
+   "label": "#4",
+   "title": "LA PERSECUCIÓN"
+  },
+  {
+   "t": "Los coches patrulla embisten sin parar, y Jason dispara desde la ventanilla para quitárselos de encima.",
+   "kind": "clip",
+   "clips": [
+    "d_persecucion"
+   ],
+   "label": "#4",
+   "title": "EMBESTIDAS"
+  },
+  {
+   "t": "Y algún coche de policía acaba volando por los aires.",
+   "kind": "clip",
+   "clips": [
+    "m_poli_flip"
+   ],
+   "label": "#4",
+   "title": "VUELTA DE CAMPANA"
+  },
+  {
+   "t": "Y antes de seguir: ¿te has fijado en que la mitad de esta lista son golpes y persecuciones? GTA 6 sabe perfectamente lo que queremos. Vamos al top tres.",
+   "kind": "panel",
+   "clips": [
+    "m_poli_tiro"
+   ],
+   "label": "PAUSA",
+   "title": "EL TOP 3",
+   "sub": "Ahora viene lo mejor"
+  },
+  {
+   "t": "Las persecuciones de GTA 6 se sienten pesadas, rápidas y peligrosas. Y la policía no te deja respirar ni un segundo.",
+   "kind": "clip",
+   "clips": [
+    "d_persecucion"
+   ],
+   "label": "#4",
+   "title": "SIN RESPIRO"
+  },
+  {
+   "t": "Número 3. La joyería.",
+   "kind": "chapter",
+   "clips": [
+    "m_joya1"
+   ],
+   "label": "#3",
+   "title": "LA JOYERÍA",
+   "mus": "track:mistake_the_getaway@0"
+  },
+  {
+   "t": "Jason y Lucía entran en una joyería con la cara tapada. Cristales rotos, clientes en el suelo.",
+   "kind": "clip",
+   "clips": [
+    "m_joya1"
+   ],
+   "label": "#3",
+   "title": "EL GOLPE"
+  },
+  {
+   "t": "En segundos, salen con el botín. Un golpe rapidísimo.",
+   "kind": "clip",
+   "clips": [
+    "m_joya2"
+   ],
+   "label": "#3",
+   "title": "EN SEGUNDOS"
+  },
+  {
+   "t": "Lo mejor es cómo se coordinan Jason y Lucía: uno vigila, el otro recoge. Se nota que son un equipo.",
+   "kind": "clip",
+   "clips": [
+    "m_joya2"
+   ],
+   "label": "#3",
+   "title": "EN EQUIPO"
+  },
+  {
+   "t": "Número 2. El asalto a la fiesta.",
+   "kind": "chapter",
+   "clips": [
+    "d_ataque"
+   ],
+   "label": "#2",
+   "title": "EL ASALTO A LA FIESTA",
+   "mus": "track:hot_pursuit@8"
+  },
+  {
+   "t": "Una fiesta de lujo en lo alto de un rascacielos. De repente, se abre el ascensor: hombres con monos blancos, mascarillas y armas.",
+   "kind": "clip",
+   "clips": [
+    "d_ataque"
+   ],
+   "label": "#2",
+   "title": "EL ASALTO"
+  },
+  {
+   "t": "Lucía le escribe a Jason: hay tíos por todas partes. Y empieza el caos.",
+   "kind": "clip",
+   "clips": [
+    "d_mensaje"
+   ],
+   "label": "#2",
+   "title": "POR TODAS PARTES"
+  },
+  {
+   "t": "Y mientras tanto, el famoso al que tenían que proteger sigue arriba, sin enterarse de nada. El contraste es brutal.",
+   "kind": "clip",
+   "clips": [
+    "d_oficina"
+   ],
+   "label": "#2",
+   "title": "EL CONTRASTE"
+  },
+  {
+   "t": "Número 1. El final del gameplay.",
+   "kind": "chapter",
+   "clips": [
+    "d_final"
+   ],
+   "label": "#1",
+   "title": "EL FINAL DEL GAMEPLAY",
+   "mus": "track:five_armies@14"
+  },
+  {
+   "t": "Y el número uno. El cierre del gameplay: escenas locas de Vice City, una tras otra.",
+   "kind": "clip",
+   "clips": [
+    "d_final"
+   ],
+   "label": "#1",
+   "title": "EL FINAL"
+  },
+  {
+   "t": "Fiestas en azoteas, barcos, discotecas, gente gritando… todo en pocos segundos.",
+   "kind": "clip",
+   "clips": [
+    "d_final"
+   ],
+   "label": "#1",
+   "title": "CAOS TOTAL"
+  },
+  {
+   "t": "Y de fondo, una frase que lo resume todo: puede que no lo parezca, pero estos son tus días de gloria.",
+   "kind": "clip",
+   "clips": [
+    "q_gloria"
+   ],
+   "label": "#1",
+   "title": "DÍAS DE GLORIA"
+  },
+  {
+   "t": "Por eso es el número uno: en un minuto resume todo lo que es Vice City. Fiesta, peligro, caos… y belleza.",
+   "kind": "clip",
+   "clips": [
+    "d_final"
+   ],
+   "label": "#1",
+   "title": "VICE CITY ENTERO"
+  },
+  {
+   "t": "Menciones de honor que se quedaron fuera: el paseo en descapotable bajo el sol, el kayak entre rascacielos y el gimnasio de la playa.",
+   "kind": "cards",
+   "clips": [
+    "d_coche",
+    "a_kayak",
+    "a_gym"
+   ],
+   "label": "MENCIONES",
+   "title": "SE QUEDARON FUERA",
+   "items": [
+    "DESCAPOTABLE",
+    "KAYAK",
+    "GIMNASIO"
+   ]
+  },
+  {
+   "t": "Ese es mi top diez. ¿Cuál es tu momento favorito? Te leo en comentarios. Y suscríbete, que vienen más vídeos de GTA 6.",
+   "kind": "outro",
+   "clips": [
+    "d_final"
+   ],
+   "title": "¿TU FAVORITO?",
+   "sub": "Te leo en comentarios 👇",
+   "mus": "track:hitman@40"
+  }
+ ]
+}

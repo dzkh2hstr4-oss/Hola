@@ -1,0 +1,146 @@
+{
+ "rate": "+8%",
+ "pitch": "+2Hz",
+ "mic": true,
+ "music": "track:investigations@0",
+ "lines": [
+  {
+   "t": "¿Sabes qué personaje de GTA 6 dice cada frase? Escucha.",
+   "imgs": [
+    "vice_city_19"
+   ],
+   "title": [
+    [
+     "¿QUIÉN",
+     "LO"
+    ],
+    [
+     "*DICE*?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "voz/impacto.wav",
+     "at": 0,
+     "v": 0.6
+    }
+   ],
+   "hook": true
+  },
+  {
+   "t": "Siempre hay algún imprevisto. Un profesional se adapta.",
+   "quote": true,
+   "voice": "es-CL-LorenzoNeural",
+   "rate": "-4%",
+   "pitch": "-6Hz",
+   "imgs": [
+    "v:q_profesional"
+   ],
+   "title": [],
+   "sfx": [],
+   "clipFrom": 0
+  },
+  {
+   "t": "Es Raúl Bautista, el atracador.",
+   "imgs": [
+    "raul_bautista_03"
+   ],
+   "title": [
+    [
+     "*RAÚL*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Tienes que saber cuándo bajarte, Jason.",
+   "quote": true,
+   "voice": "es-MX-JorgeNeural",
+   "rate": "-10%",
+   "pitch": "-10Hz",
+   "imgs": [
+    "v:q_bajarte"
+   ],
+   "title": [],
+   "sfx": [],
+   "clipFrom": 0
+  },
+  {
+   "t": "Es Brian Heder, en la azotea.",
+   "imgs": [
+    "brian_heder_02"
+   ],
+   "title": [
+    [
+     "*BRIAN*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "t": "Mis amigos del grupo especial van de camino.",
+   "quote": true,
+   "voice": "es-MX-JorgeNeural",
+   "rate": "-4%",
+   "pitch": "-6Hz",
+   "imgs": [
+    "v:q_ernesto"
+   ],
+   "title": [],
+   "sfx": [],
+   "clipFrom": 0
+  },
+  {
+   "t": "Y este es Ernesto, al teléfono en pleno golpe.",
+   "imgs": [
+    "v:q_ernesto"
+   ],
+   "title": [
+    [
+     "*ERNESTO*"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.28
+    }
+   ],
+   "clipFrom": 6
+  },
+  {
+   "t": "¿Las acertaste todas? ¡Comenta!",
+   "imgs": [
+    "vice_city_19"
+   ],
+   "title": [
+    [
+     "¿TODAS?"
+    ]
+   ],
+   "sfx": [
+    {
+     "f": "wyr/sfx/ding.wav",
+     "at": 1.6,
+     "v": 0.45
+    }
+   ],
+   "emojis": [
+    "👇"
+   ]
+  }
+ ]
+}
