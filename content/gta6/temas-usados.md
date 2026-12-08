@@ -110,3 +110,4 @@ la redada · la azotea · el discurso · las bolsas de dinero.
 Largos: personajes explicados uno a uno · el mapa de Leonida región por región · guía para empezar (consejos) ·
 los mejores vehículos · todos los golpes/atracos vistos · ranking de personajes ·
 teorías del final · cosas que hacer en Vice City · comparativa día/noche.
+| 2026-12-08 | s1 verdadero/falso 2 · s2 ¿quién lo dice? · s3 Lucía 5 datos · s4 Jason 5 datos · s5 reparto de película · LARGO Top 10 momentos más locos |
