@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "javascript-animation": {
+      "commit": "060f7467a6e5ae5b57c90c9cb1b3508c13b88e49",
+      "computedHash": "8cf58410b8ebc1434f20b775472f6f785ff24e03153f63ff1d4271005ca8f2ac",
+      "skillPath": "skills/javascript-animation/SKILL.md",
+      "source": "iart-ai/javascript-animation-skills",
+      "sourceType": "github"
+    },
+    "soundtrack": {
+      "commit": "060f7467a6e5ae5b57c90c9cb1b3508c13b88e49",
+      "computedHash": "e4e45a3dbd48f597ae348dbc5b1c21029d75dd9f0bf684055adb29a340717bb8",
+      "skillPath": "skills/soundtrack/SKILL.md",
+      "source": "iart-ai/javascript-animation-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
