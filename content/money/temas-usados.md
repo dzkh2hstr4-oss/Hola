@@ -5,6 +5,7 @@
 |---|---|
 | 25-nov | 7 Black Friday tricks (anchoring, charm pricing, decoy, scarcity, BNPL, free shipping, doorbusters) |
 | 27-nov | How credit card companies make money (interest, swipe fees, fees, pain of paying, rewards, playbook) |
+| 9-dic | 7 supermarket tricks (POPAI 76%, decompression zone, cart/Goldman/Lindstrom, milk at the back, slotting allowances, CR store brands 27%, Milliman 38.2%, French/German wine, end caps, Target pregnancy, 5 defenses) |
 | 7-dic | The 7 most expensive money mistakes (Ronald Wayne, Bitcoin pizza, Howells hard drive, Blockbuster/Netflix, Kodak, Decca/Beatles, Ratner) |
 | 5-dic | Why is everything so expensive? 5 reasons (CPI 9.1%, Pew +21.8%, M2, supply chains, energy/war, shrinkflation/greedflation, disinflation vs deflation, tips) |
 | 3-dic | How billionaires pay $0 tax: buy, borrow, die (ProPublica IRS files, step-up in basis, Buffett NYT 2011, lessons) |
@@ -22,10 +23,11 @@
 - 5-dic: 40-year inflation high (9.1%) · $100 in 2020 = $122 · why prices stay high after inflation falls
 - 6-dic: lottery winners 70% broke myth (NEFE, Florida study) · anchoring with SSN digits (Ariely 2003) · 50/30/20 rule
 - 7-dic: Ronald Wayne $800 Apple stake · Bitcoin pizza · Blockbuster vs Netflix $50M
+- 9-dic: milk at the back of the store · French music sells French wine (Nature 1997) · Target pregnancy prediction (NYT 2012)
 - 8-dic: Costco price codes (.97, asterisk) · new car depreciation (KBB ~20%) · BNPL late payments (LendingTree 41%)
 
 ## Ideas pendientes
-Largos: the psychology of supermarkets · how banks create money · why houses are so
+Largos: how banks create money · why houses are so
 expensive · how much $100 was worth in 1980 vs today · lottery winners who went broke
 (solo casos documentados) · how airlines price tickets.
 Shorts: latte factor myth · inflation calculator · subscription traps ·

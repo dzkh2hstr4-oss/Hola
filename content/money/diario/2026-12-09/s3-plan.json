@@ -1,0 +1,79 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:darkest_child@0",
+ "lines": [
+  {
+   "t": "A store figured out a teenager was pregnant before her own father did.",
+   "kind": "hook",
+   "title": "THE STORE *KNEW FIRST*",
+   "icon": "🎯",
+   "bg": "casino",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "THE STORE *KNEW FIRST*",
+     "icon": "🎯"
+    },
+    {
+     "kind": "meter",
+     "title": "CREEPY LEVEL",
+     "value": 99,
+     "label": "MAX"
+    }
+   ]
+  },
+  {
+   "t": "In twenty twelve, the New York Times reported that Target used shopping data to predict which customers were likely pregnant.",
+   "kind": "big",
+   "title": "TARGET'S *SCORE*",
+   "icon": "📊",
+   "source": "The New York Times Magazine, 2012",
+   "bg": "grid"
+  },
+  {
+   "t": "About twenty-five products were the signal. Things like unscented lotion and certain vitamin supplements.",
+   "kind": "list",
+   "title": "THE *SIGNALS*",
+   "items": [
+    {
+     "label": "Unscented lotion"
+    },
+    {
+     "label": "Calcium, magnesium, zinc"
+    },
+    {
+     "label": "≈25 products"
+    }
+   ],
+   "bg": "dots"
+  },
+  {
+   "t": "According to the article, a dad stormed into a store, angry that his teen daughter got baby coupons. Days later, he called back to apologize. She was pregnant.",
+   "kind": "phone",
+   "title": "AN ANGRY *DAD*",
+   "items": [
+    {
+     "label": "Why is my daughter getting baby coupons?!",
+     "tag": "😡"
+    },
+    {
+     "label": "A few days later: she was pregnant",
+     "tag": "😳"
+    }
+   ],
+   "bg": "neon"
+  },
+  {
+   "t": "Your loyalty card isn't just points. It's data. Follow for more.",
+   "kind": "outro",
+   "title": "POINTS = *DATA*",
+   "bg": "casino"
+  }
+ ]
+}

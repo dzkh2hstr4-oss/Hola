@@ -1,0 +1,207 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "WHY IS MILK *IN THE BACK?*",
+   "icon": "🥛",
+   "bg": "neon",
+   "s": 0.0,
+   "e": 1.42
+  },
+  {
+   "kind": "phone",
+   "title": "EVERY STORE",
+   "items": [
+    {
+     "label": "Milk → back corner",
+     "tag": "🥛"
+    }
+   ],
+   "bg": "neon",
+   "s": 1.42,
+   "e": 2.84
+  },
+  {
+   "kind": "list",
+   "title": "THE *OFFICIAL* REASON",
+   "items": [
+    {
+     "label": "Needs refrigeration"
+    },
+    {
+     "label": "Coolers in the back"
+    },
+    {
+     "label": "Trucks unload there"
+    }
+   ],
+   "bg": "grid",
+   "s": 2.84,
+   "e": 5.72
+  },
+  {
+   "kind": "list",
+   "title": "THE *OFFICIAL* REASON",
+   "items": [
+    {
+     "label": "Needs refrigeration"
+    },
+    {
+     "label": "Coolers in the back"
+    },
+    {
+     "label": "Trucks unload there"
+    }
+   ],
+   "bg": "grid",
+   "s": 5.72,
+   "e": 8.61,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "line",
+   "title": "YOUR *WALK*",
+   "points": [
+    0,
+    60,
+    180,
+    400
+   ],
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Door"
+    },
+    {
+     "label": "Aisle 3"
+    },
+    {
+     "label": "Aisle 7"
+    },
+    {
+     "label": "Milk"
+    }
+   ],
+   "label": "Illustrative · products you pass",
+   "bg": "blueprint",
+   "s": 8.61,
+   "e": 10.87
+  },
+  {
+   "kind": "line",
+   "title": "YOUR *WALK*",
+   "points": [
+    0,
+    60,
+    180,
+    400
+   ],
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Door"
+    },
+    {
+     "label": "Aisle 3"
+    },
+    {
+     "label": "Aisle 7"
+    },
+    {
+     "label": "Milk"
+    }
+   ],
+   "label": "Illustrative · products you pass",
+   "bg": "blueprint",
+   "s": 10.87,
+   "e": 13.13,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "people",
+   "title": "DECIDED *IN-STORE*",
+   "value": 76,
+   "points": [
+    76
+   ],
+   "icon": "🧑",
+   "source": "POPAI, 2012",
+   "bg": "dots",
+   "s": 13.13,
+   "e": 16.1
+  },
+  {
+   "kind": "people",
+   "title": "DECIDED *IN-STORE*",
+   "value": 76,
+   "points": [
+    76
+   ],
+   "icon": "🧑",
+   "source": "POPAI, 2012",
+   "bg": "dots",
+   "s": 16.1,
+   "e": 19.07,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "GO *STRAIGHT* THERE",
+   "bg": "neon",
+   "s": 19.07,
+   "e": 24.69
+  }
+ ],
+ "captions": [
+  {
+   "t": "Why is the milk always in the very back of the supermarket?",
+   "s": 0.05,
+   "e": 2.69
+  },
+  {
+   "t": "Stores say part of it is practical. Milk needs big coolers, and the coolers and delivery doors are in the back.",
+   "s": 2.89,
+   "e": 8.46
+  },
+  {
+   "t": "But here's the side effect. To grab one carton, you walk past hundreds of other products.",
+   "s": 8.66,
+   "e": 12.98
+  },
+  {
+   "t": "And it adds up. In one big industry study, seventy-six percent of purchase decisions were made inside the store.",
+   "s": 13.18,
+   "e": 18.92
+  },
+  {
+   "t": "So next time, go straight for the milk and don't look around. Follow for more supermarket tricks.",
+   "s": 19.12,
+   "e": 23.94
+  }
+ ],
+ "voice": "money/audio/m-2026-12-09-s1-voz.wav",
+ "total": 24.69,
+ "brand": "MONEY DECODED"
+}

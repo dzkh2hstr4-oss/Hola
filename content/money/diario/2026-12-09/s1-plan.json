@@ -1,0 +1,99 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:investigations@0",
+ "lines": [
+  {
+   "t": "Why is the milk always in the very back of the supermarket?",
+   "kind": "hook",
+   "title": "WHY IS MILK *IN THE BACK?*",
+   "icon": "🥛",
+   "bg": "neon",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "WHY IS MILK *IN THE BACK?*",
+     "icon": "🥛"
+    },
+    {
+     "kind": "phone",
+     "title": "EVERY STORE",
+     "items": [
+      {
+       "label": "Milk → back corner",
+       "tag": "🥛"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Stores say part of it is practical. Milk needs big coolers, and the coolers and delivery doors are in the back.",
+   "kind": "list",
+   "title": "THE *OFFICIAL* REASON",
+   "items": [
+    {
+     "label": "Needs refrigeration"
+    },
+    {
+     "label": "Coolers in the back"
+    },
+    {
+     "label": "Trucks unload there"
+    }
+   ],
+   "bg": "grid"
+  },
+  {
+   "t": "But here's the side effect. To grab one carton, you walk past hundreds of other products.",
+   "kind": "line",
+   "title": "YOUR *WALK*",
+   "points": [
+    0,
+    60,
+    180,
+    400
+   ],
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Door"
+    },
+    {
+     "label": "Aisle 3"
+    },
+    {
+     "label": "Aisle 7"
+    },
+    {
+     "label": "Milk"
+    }
+   ],
+   "label": "Illustrative · products you pass",
+   "bg": "blueprint"
+  },
+  {
+   "t": "And it adds up. In one big industry study, seventy-six percent of purchase decisions were made inside the store.",
+   "kind": "people",
+   "title": "DECIDED *IN-STORE*",
+   "value": 76,
+   "points": [
+    76
+   ],
+   "icon": "🧑",
+   "source": "POPAI, 2012",
+   "bg": "dots"
+  },
+  {
+   "t": "So next time, go straight for the milk and don't look around. Follow for more supermarket tricks.",
+   "kind": "outro",
+   "title": "GO *STRAIGHT* THERE",
+   "bg": "neon"
+  }
+ ]
+}

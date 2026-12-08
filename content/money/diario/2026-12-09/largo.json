@@ -1,0 +1,3949 @@
+{
+ "vertical": false,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "THE SUPERMARKET *TRAP*",
+   "icon": "🛒",
+   "bg": "neon",
+   "mus": "track:the_descent@4",
+   "s": 0.0,
+   "e": 3.72
+  },
+  {
+   "kind": "receipt",
+   "title": "YOU CAME FOR",
+   "items": [
+    {
+     "label": "Milk",
+     "price": "$3.99"
+    },
+    {
+     "label": "Everything else",
+     "price": "$36.01",
+     "tag": "bad"
+    }
+   ],
+   "total": "$40.00 (example)",
+   "bg": "neon",
+   "s": 3.72,
+   "e": 7.44
+  },
+  {
+   "kind": "people",
+   "title": "DECIDED *IN-STORE*",
+   "value": 76,
+   "points": [
+    76
+   ],
+   "icon": "🧑",
+   "s": 7.44,
+   "e": 9.57
+  },
+  {
+   "kind": "people",
+   "title": "DECIDED *IN-STORE*",
+   "value": 76,
+   "points": [
+    76
+   ],
+   "icon": "🧑",
+   "s": 9.57,
+   "e": 11.7,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 76,
+   "suffix": "%",
+   "decimals": 0,
+   "label": "Purchase decisions made in-store",
+   "title": "POPAI 2012",
+   "source": "POPAI, 2012",
+   "s": 11.7,
+   "e": 13.83
+  },
+  {
+   "kind": "stat",
+   "value": 76,
+   "suffix": "%",
+   "decimals": 0,
+   "label": "Purchase decisions made in-store",
+   "title": "POPAI 2012",
+   "source": "POPAI, 2012",
+   "s": 13.83,
+   "e": 15.96,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "7 REAL *TRICKS*",
+   "items": [
+    {
+     "label": "The entrance"
+    },
+    {
+     "label": "The cart"
+    },
+    {
+     "label": "The milk"
+    },
+    {
+     "label": "Eye level"
+    },
+    {
+     "label": "The music"
+    },
+    {
+     "label": "The displays"
+    },
+    {
+     "label": "Your data"
+    }
+   ],
+   "s": 15.96,
+   "e": 18.27
+  },
+  {
+   "kind": "list",
+   "title": "7 REAL *TRICKS*",
+   "items": [
+    {
+     "label": "The entrance"
+    },
+    {
+     "label": "The cart"
+    },
+    {
+     "label": "The milk"
+    },
+    {
+     "label": "Eye level"
+    },
+    {
+     "label": "The music"
+    },
+    {
+     "label": "The displays"
+    },
+    {
+     "label": "Your data"
+    }
+   ],
+   "s": 18.27,
+   "e": 20.57,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "7 REAL *TRICKS*",
+   "items": [
+    {
+     "label": "The entrance"
+    },
+    {
+     "label": "The cart"
+    },
+    {
+     "label": "The milk"
+    },
+    {
+     "label": "Eye level"
+    },
+    {
+     "label": "The music"
+    },
+    {
+     "label": "The displays"
+    },
+    {
+     "label": "Your data"
+    }
+   ],
+   "s": 20.57,
+   "e": 22.88,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "meter",
+   "title": "CREEPY LEVEL",
+   "value": 97,
+   "label": "TRICK #7",
+   "s": 22.88,
+   "e": 25.12
+  },
+  {
+   "kind": "meter",
+   "title": "CREEPY LEVEL",
+   "value": 97,
+   "label": "TRICK #7",
+   "s": 25.12,
+   "e": 27.35,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "TRICK 7 IS *CREEPY*",
+   "icon": "👀",
+   "s": 27.35,
+   "e": 29.58
+  },
+  {
+   "kind": "big",
+   "title": "TRICK 7 IS *CREEPY*",
+   "icon": "👀",
+   "s": 29.58,
+   "e": 31.81,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "jar",
+   "title": "5 *DEFENSES*",
+   "value": 5,
+   "points": [
+    5
+   ],
+   "decimals": 0,
+   "hold": 0.6,
+   "s": 31.81,
+   "e": 34.89
+  },
+  {
+   "kind": "jar",
+   "title": "5 *DEFENSES*",
+   "value": 5,
+   "points": [
+    5
+   ],
+   "decimals": 0,
+   "hold": 0.6,
+   "s": 34.89,
+   "e": 37.97,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "TRICK 1",
+   "title": "THE *DECOMPRESSION* ZONE",
+   "bg": "grid",
+   "mus": "track:investigations@0",
+   "track": "1 · ENTRANCE",
+   "hold": 1.0,
+   "s": 37.97,
+   "e": 41.27
+  },
+  {
+   "kind": "big",
+   "title": "WHY WE *BUY*",
+   "icon": "📘",
+   "source": "Paco Underhill, Why We Buy (1999)",
+   "track": "1 · ENTRANCE",
+   "s": 41.27,
+   "e": 44.57
+  },
+  {
+   "kind": "big",
+   "title": "WHY WE *BUY*",
+   "icon": "📘",
+   "source": "Paco Underhill, Why We Buy (1999)",
+   "track": "1 · ENTRANCE",
+   "s": 44.57,
+   "e": 47.87,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "FIRST *SECONDS*",
+   "items": [
+    {
+     "label": "Door",
+     "display": "street mode"
+    },
+    {
+     "label": "Few steps",
+     "display": "adjusting"
+    },
+    {
+     "label": "Aisles",
+     "display": "shopping mode"
+    }
+   ],
+   "track": "1 · ENTRANCE",
+   "s": 47.87,
+   "e": 50.58
+  },
+  {
+   "kind": "timeline",
+   "title": "FIRST *SECONDS*",
+   "items": [
+    {
+     "label": "Door",
+     "display": "street mode"
+    },
+    {
+     "label": "Few steps",
+     "display": "adjusting"
+    },
+    {
+     "label": "Aisles",
+     "display": "shopping mode"
+    }
+   ],
+   "track": "1 · ENTRANCE",
+   "s": 50.58,
+   "e": 53.3,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "FIRST *SECONDS*",
+   "items": [
+    {
+     "label": "Door",
+     "display": "street mode"
+    },
+    {
+     "label": "Few steps",
+     "display": "adjusting"
+    },
+    {
+     "label": "Aisles",
+     "display": "shopping mode"
+    }
+   ],
+   "track": "1 · ENTRANCE",
+   "s": 53.3,
+   "e": 56.01,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "THE *FIRST FEW FEET*",
+   "items": [
+    {
+     "label": "Right at the door · ignored",
+     "tag": "bad"
+    },
+    {
+     "label": "A few steps in · noticed",
+     "tag": "good"
+    }
+   ],
+   "track": "1 · ENTRANCE",
+   "s": 56.01,
+   "e": 58.77
+  },
+  {
+   "kind": "compare",
+   "title": "THE *FIRST FEW FEET*",
+   "items": [
+    {
+     "label": "Right at the door · ignored",
+     "tag": "bad"
+    },
+    {
+     "label": "A few steps in · noticed",
+     "tag": "good"
+    }
+   ],
+   "track": "1 · ENTRANCE",
+   "s": 58.77,
+   "e": 61.52,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "THE *FIRST FEW FEET*",
+   "items": [
+    {
+     "label": "Right at the door · ignored",
+     "tag": "bad"
+    },
+    {
+     "label": "A few steps in · noticed",
+     "tag": "good"
+    }
+   ],
+   "track": "1 · ENTRANCE",
+   "s": 61.52,
+   "e": 64.28,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "WHAT GREETS *YOU*",
+   "items": [
+    {
+     "label": "Flowers 💐"
+    },
+    {
+     "label": "Fruit and vegetables 🍎"
+    },
+    {
+     "label": "Fresh bread 🥖"
+    }
+   ],
+   "track": "1 · ENTRANCE",
+   "s": 64.28,
+   "e": 67.06
+  },
+  {
+   "kind": "list",
+   "title": "WHAT GREETS *YOU*",
+   "items": [
+    {
+     "label": "Flowers 💐"
+    },
+    {
+     "label": "Fruit and vegetables 🍎"
+    },
+    {
+     "label": "Fresh bread 🥖"
+    }
+   ],
+   "track": "1 · ENTRANCE",
+   "s": 67.06,
+   "e": 69.85,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "WHAT GREETS *YOU*",
+   "items": [
+    {
+     "label": "Flowers 💐"
+    },
+    {
+     "label": "Fruit and vegetables 🍎"
+    },
+    {
+     "label": "Fresh bread 🥖"
+    }
+   ],
+   "track": "1 · ENTRANCE",
+   "s": 69.85,
+   "e": 72.63,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "meter",
+   "title": "MOOD *SET*",
+   "value": 80,
+   "label": "RELAXED",
+   "track": "1 · ENTRANCE",
+   "s": 72.63,
+   "e": 75.11
+  },
+  {
+   "kind": "meter",
+   "title": "MOOD *SET*",
+   "value": 80,
+   "label": "RELAXED",
+   "track": "1 · ENTRANCE",
+   "s": 75.11,
+   "e": 77.59,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "meter",
+   "title": "MOOD *SET*",
+   "value": 80,
+   "label": "RELAXED",
+   "track": "1 · ENTRANCE",
+   "s": 77.59,
+   "e": 80.08,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "meter",
+   "title": "MOOD *SET*",
+   "value": 80,
+   "label": "RELAXED",
+   "track": "1 · ENTRANCE",
+   "s": 80.08,
+   "e": 82.56,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timer",
+   "title": "MORE TIME",
+   "label": "MORE SPENDING",
+   "track": "1 · ENTRANCE",
+   "s": 82.56,
+   "e": 85.72
+  },
+  {
+   "kind": "big",
+   "title": "TIME = *MONEY*",
+   "icon": "⏱️",
+   "track": "1 · ENTRANCE",
+   "s": 85.72,
+   "e": 88.87
+  },
+  {
+   "kind": "chapter",
+   "label": "TRICK 2",
+   "title": "THE *SHOPPING CART*",
+   "bg": "stripes",
+   "mus": "track:crypto@0",
+   "track": "2 · THE CART",
+   "hold": 1.0,
+   "s": 88.87,
+   "e": 92.08
+  },
+  {
+   "kind": "timeline",
+   "title": "1937 · *OKLAHOMA*",
+   "items": [
+    {
+     "label": "1937",
+     "display": "first cart"
+    },
+    {
+     "label": "Inventor",
+     "display": "Sylvan Goldman"
+    }
+   ],
+   "source": "Smithsonian",
+   "track": "2 · THE CART",
+   "s": 92.08,
+   "e": 94.53
+  },
+  {
+   "kind": "timeline",
+   "title": "1937 · *OKLAHOMA*",
+   "items": [
+    {
+     "label": "1937",
+     "display": "first cart"
+    },
+    {
+     "label": "Inventor",
+     "display": "Sylvan Goldman"
+    }
+   ],
+   "source": "Smithsonian",
+   "track": "2 · THE CART",
+   "s": 94.53,
+   "e": 96.97,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "1937 · *OKLAHOMA*",
+   "items": [
+    {
+     "label": "1937",
+     "display": "first cart"
+    },
+    {
+     "label": "Inventor",
+     "display": "Sylvan Goldman"
+    }
+   ],
+   "source": "Smithsonian",
+   "track": "2 · THE CART",
+   "s": 96.97,
+   "e": 99.42,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "THE *PROBLEM*",
+   "items": [
+    {
+     "label": "Heavy basket · stop buying",
+     "tag": "bad"
+    },
+    {
+     "label": "Wheels · keep going",
+     "tag": "good"
+    }
+   ],
+   "track": "2 · THE CART",
+   "s": 99.42,
+   "e": 102.14
+  },
+  {
+   "kind": "compare",
+   "title": "THE *PROBLEM*",
+   "items": [
+    {
+     "label": "Heavy basket · stop buying",
+     "tag": "bad"
+    },
+    {
+     "label": "Wheels · keep going",
+     "tag": "good"
+    }
+   ],
+   "track": "2 · THE CART",
+   "s": 102.14,
+   "e": 104.86,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "people",
+   "title": "FAKE *SHOPPERS*",
+   "value": 12,
+   "points": [
+    12
+   ],
+   "icon": "🧑",
+   "track": "2 · THE CART",
+   "s": 104.86,
+   "e": 107.7
+  },
+  {
+   "kind": "people",
+   "title": "FAKE *SHOPPERS*",
+   "value": 12,
+   "points": [
+    12
+   ],
+   "icon": "🧑",
+   "track": "2 · THE CART",
+   "s": 107.7,
+   "e": 110.54,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "people",
+   "title": "FAKE *SHOPPERS*",
+   "value": 12,
+   "points": [
+    12
+   ],
+   "icon": "🧑",
+   "track": "2 · THE CART",
+   "s": 110.54,
+   "e": 113.38,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "title": "NO MORE *LIMIT*",
+   "value": 100,
+   "suffix": "%",
+   "decimals": 0,
+   "label": "Of your capacity, freed",
+   "track": "2 · THE CART",
+   "s": 113.38,
+   "e": 115.7
+  },
+  {
+   "kind": "stack",
+   "title": "NO MORE *LIMIT*",
+   "value": 100,
+   "suffix": "%",
+   "decimals": 0,
+   "label": "Of your capacity, freed",
+   "track": "2 · THE CART",
+   "s": 115.7,
+   "e": 118.02,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "title": "NO MORE *LIMIT*",
+   "value": 100,
+   "suffix": "%",
+   "decimals": 0,
+   "label": "Of your capacity, freed",
+   "track": "2 · THE CART",
+   "s": 118.02,
+   "e": 120.34,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 40,
+   "suffix": "%",
+   "decimals": 0,
+   "label": "Claim reported by Martin Lindstrom",
+   "title": "DOUBLE CART",
+   "source": "Martin Lindstrom, Harvard Business Review, 2011",
+   "track": "2 · THE CART",
+   "s": 120.34,
+   "e": 123.03
+  },
+  {
+   "kind": "stat",
+   "value": 40,
+   "suffix": "%",
+   "decimals": 0,
+   "label": "Claim reported by Martin Lindstrom",
+   "title": "DOUBLE CART",
+   "source": "Martin Lindstrom, Harvard Business Review, 2011",
+   "track": "2 · THE CART",
+   "s": 123.03,
+   "e": 125.71,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 40,
+   "suffix": "%",
+   "decimals": 0,
+   "label": "Claim reported by Martin Lindstrom",
+   "title": "DOUBLE CART",
+   "source": "Martin Lindstrom, Harvard Business Review, 2011",
+   "track": "2 · THE CART",
+   "s": 125.71,
+   "e": 128.4,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 40,
+   "suffix": "%",
+   "decimals": 0,
+   "label": "Claim reported by Martin Lindstrom",
+   "title": "DOUBLE CART",
+   "source": "Martin Lindstrom, Harvard Business Review, 2011",
+   "track": "2 · THE CART",
+   "s": 128.4,
+   "e": 131.08,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "HALF *EMPTY*",
+   "items": [
+    {
+     "label": "Big cart · looks empty",
+     "tag": "bad"
+    },
+    {
+     "label": "Small basket · looks full",
+     "tag": "good"
+    }
+   ],
+   "track": "2 · THE CART",
+   "s": 131.08,
+   "e": 134.11
+  },
+  {
+   "kind": "compare",
+   "title": "HALF *EMPTY*",
+   "items": [
+    {
+     "label": "Big cart · looks empty",
+     "tag": "bad"
+    },
+    {
+     "label": "Small basket · looks full",
+     "tag": "good"
+    }
+   ],
+   "track": "2 · THE CART",
+   "s": 134.11,
+   "e": 137.14,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "HALF *EMPTY*",
+   "items": [
+    {
+     "label": "Big cart · looks empty",
+     "tag": "bad"
+    },
+    {
+     "label": "Small basket · looks full",
+     "tag": "good"
+    }
+   ],
+   "track": "2 · THE CART",
+   "s": 137.14,
+   "e": 140.17,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "TAKE A *BASKET*",
+   "icon": "🧺",
+   "track": "2 · THE CART",
+   "s": 140.17,
+   "e": 142.47
+  },
+  {
+   "kind": "big",
+   "title": "TAKE A *BASKET*",
+   "icon": "🧺",
+   "track": "2 · THE CART",
+   "s": 142.47,
+   "e": 144.77,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "TAKE A *BASKET*",
+   "icon": "🧺",
+   "track": "2 · THE CART",
+   "s": 144.77,
+   "e": 147.07,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "TRICK 3",
+   "title": "THE MILK *AT THE BACK*",
+   "bg": "neon",
+   "mus": "track:darkest_child@0",
+   "track": "3 · MILK",
+   "hold": 1.0,
+   "s": 147.07,
+   "e": 149.39
+  },
+  {
+   "kind": "chapter",
+   "label": "TRICK 3",
+   "title": "THE MILK *AT THE BACK*",
+   "bg": "neon",
+   "track": "3 · MILK",
+   "hold": 1.0,
+   "s": 149.39,
+   "e": 151.71,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "WHAT YOU *BUY MOST*",
+   "items": [
+    {
+     "label": "Milk",
+     "value": 90,
+     "display": "near every trip"
+    },
+    {
+     "label": "Most other items",
+     "value": 30,
+     "display": "sometimes"
+    }
+   ],
+   "pick": 0,
+   "track": "3 · MILK",
+   "s": 151.71,
+   "e": 153.97
+  },
+  {
+   "kind": "bars",
+   "title": "WHAT YOU *BUY MOST*",
+   "items": [
+    {
+     "label": "Milk",
+     "value": 90,
+     "display": "near every trip"
+    },
+    {
+     "label": "Most other items",
+     "value": 30,
+     "display": "sometimes"
+    }
+   ],
+   "pick": 0,
+   "track": "3 · MILK",
+   "s": 153.97,
+   "e": 156.24,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "WHAT YOU *BUY MOST*",
+   "items": [
+    {
+     "label": "Milk",
+     "value": 90,
+     "display": "near every trip"
+    },
+    {
+     "label": "Most other items",
+     "value": 30,
+     "display": "sometimes"
+    }
+   ],
+   "pick": 0,
+   "track": "3 · MILK",
+   "s": 156.24,
+   "e": 158.5,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *OFFICIAL* REASON",
+   "items": [
+    {
+     "label": "Needs refrigeration"
+    },
+    {
+     "label": "Coolers in the back"
+    },
+    {
+     "label": "Trucks unload there"
+    }
+   ],
+   "track": "3 · MILK",
+   "s": 158.5,
+   "e": 161.22
+  },
+  {
+   "kind": "list",
+   "title": "THE *OFFICIAL* REASON",
+   "items": [
+    {
+     "label": "Needs refrigeration"
+    },
+    {
+     "label": "Coolers in the back"
+    },
+    {
+     "label": "Trucks unload there"
+    }
+   ],
+   "track": "3 · MILK",
+   "s": 161.22,
+   "e": 163.94,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *OFFICIAL* REASON",
+   "items": [
+    {
+     "label": "Needs refrigeration"
+    },
+    {
+     "label": "Coolers in the back"
+    },
+    {
+     "label": "Trucks unload there"
+    }
+   ],
+   "track": "3 · MILK",
+   "s": 163.94,
+   "e": 166.66,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "line",
+   "title": "YOUR *WALK*",
+   "points": [
+    0,
+    40,
+    120,
+    260,
+    400
+   ],
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Door"
+    },
+    {
+     "label": "Aisle 2"
+    },
+    {
+     "label": "Aisle 5"
+    },
+    {
+     "label": "Aisle 9"
+    },
+    {
+     "label": "Milk"
+    }
+   ],
+   "label": "Illustrative · products you pass",
+   "track": "3 · MILK",
+   "s": 166.66,
+   "e": 169.37
+  },
+  {
+   "kind": "line",
+   "title": "YOUR *WALK*",
+   "points": [
+    0,
+    40,
+    120,
+    260,
+    400
+   ],
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Door"
+    },
+    {
+     "label": "Aisle 2"
+    },
+    {
+     "label": "Aisle 5"
+    },
+    {
+     "label": "Aisle 9"
+    },
+    {
+     "label": "Milk"
+    }
+   ],
+   "label": "Illustrative · products you pass",
+   "track": "3 · MILK",
+   "s": 169.37,
+   "e": 172.08,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "SPREAD *OUT*",
+   "items": [
+    {
+     "label": "Milk → back corner",
+     "tag": "🥛"
+    },
+    {
+     "label": "Bread → other side",
+     "tag": "🍞"
+    },
+    {
+     "label": "Eggs → somewhere else",
+     "tag": "🥚"
+    }
+   ],
+   "track": "3 · MILK",
+   "s": 172.08,
+   "e": 175.13
+  },
+  {
+   "kind": "phone",
+   "title": "SPREAD *OUT*",
+   "items": [
+    {
+     "label": "Milk → back corner",
+     "tag": "🥛"
+    },
+    {
+     "label": "Bread → other side",
+     "tag": "🍞"
+    },
+    {
+     "label": "Eggs → somewhere else",
+     "tag": "🥚"
+    }
+   ],
+   "track": "3 · MILK",
+   "s": 175.13,
+   "e": 178.19,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "wheel",
+   "title": "EXTRA *STEPS*",
+   "label": "$",
+   "track": "3 · MILK",
+   "s": 178.19,
+   "e": 181.13
+  },
+  {
+   "kind": "wheel",
+   "title": "EXTRA *STEPS*",
+   "label": "$",
+   "track": "3 · MILK",
+   "s": 181.13,
+   "e": 184.07,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "THE GRUEN *TRANSFER*",
+   "icon": "🌀",
+   "track": "3 · MILK",
+   "s": 184.07,
+   "e": 186.64
+  },
+  {
+   "kind": "big",
+   "title": "THE GRUEN *TRANSFER*",
+   "icon": "🌀",
+   "track": "3 · MILK",
+   "s": 186.64,
+   "e": 189.22,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "THE GRUEN *TRANSFER*",
+   "icon": "🌀",
+   "track": "3 · MILK",
+   "s": 189.22,
+   "e": 191.79,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "TRICK 4",
+   "title": "EYE LEVEL = *BUY LEVEL*",
+   "bg": "blueprint",
+   "mus": "track:echoes_of_time@20",
+   "track": "4 · EYE LEVEL",
+   "hold": 1.0,
+   "s": 191.79,
+   "e": 193.76
+  },
+  {
+   "kind": "chapter",
+   "label": "TRICK 4",
+   "title": "EYE LEVEL = *BUY LEVEL*",
+   "bg": "blueprint",
+   "track": "4 · EYE LEVEL",
+   "hold": 1.0,
+   "s": 193.76,
+   "e": 195.73,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "meter",
+   "title": "EYE *LEVEL*",
+   "value": 90,
+   "label": "PRIME SPACE",
+   "track": "4 · EYE LEVEL",
+   "s": 195.73,
+   "e": 198.8
+  },
+  {
+   "kind": "meter",
+   "title": "EYE *LEVEL*",
+   "value": 90,
+   "label": "PRIME SPACE",
+   "track": "4 · EYE LEVEL",
+   "s": 198.8,
+   "e": 201.86,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "receipt",
+   "title": "PAYING FOR *SHELVES*",
+   "items": [
+    {
+     "label": "Slotting allowance",
+     "price": "$$$"
+    },
+    {
+     "label": "Better shelf spot",
+     "price": "✓",
+     "tag": "good"
+    }
+   ],
+   "total": "FTC report, 2003",
+   "source": "Federal Trade Commission, 2003",
+   "track": "4 · EYE LEVEL",
+   "s": 201.86,
+   "e": 204.79
+  },
+  {
+   "kind": "receipt",
+   "title": "PAYING FOR *SHELVES*",
+   "items": [
+    {
+     "label": "Slotting allowance",
+     "price": "$$$"
+    },
+    {
+     "label": "Better shelf spot",
+     "price": "✓",
+     "tag": "good"
+    }
+   ],
+   "total": "FTC report, 2003",
+   "source": "Federal Trade Commission, 2003",
+   "track": "4 · EYE LEVEL",
+   "s": 204.79,
+   "e": 207.72,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "receipt",
+   "title": "PAYING FOR *SHELVES*",
+   "items": [
+    {
+     "label": "Slotting allowance",
+     "price": "$$$"
+    },
+    {
+     "label": "Better shelf spot",
+     "price": "✓",
+     "tag": "good"
+    }
+   ],
+   "total": "FTC report, 2003",
+   "source": "Federal Trade Commission, 2003",
+   "track": "4 · EYE LEVEL",
+   "s": 207.72,
+   "e": 210.65,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "receipt",
+   "title": "PAYING FOR *SHELVES*",
+   "items": [
+    {
+     "label": "Slotting allowance",
+     "price": "$$$"
+    },
+    {
+     "label": "Better shelf spot",
+     "price": "✓",
+     "tag": "good"
+    }
+   ],
+   "total": "FTC report, 2003",
+   "source": "Federal Trade Commission, 2003",
+   "track": "4 · EYE LEVEL",
+   "s": 210.65,
+   "e": 213.58,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "WHERE THE *CHEAP STUFF* IS",
+   "items": [
+    {
+     "label": "Top shelf",
+     "value": 40,
+     "display": "reach up"
+    },
+    {
+     "label": "Eye level",
+     "value": 100,
+     "display": "pricey brands"
+    },
+    {
+     "label": "Bottom shelf",
+     "value": 45,
+     "display": "bend down"
+    }
+   ],
+   "pick": 1,
+   "track": "4 · EYE LEVEL",
+   "s": 213.58,
+   "e": 215.85
+  },
+  {
+   "kind": "bars",
+   "title": "WHERE THE *CHEAP STUFF* IS",
+   "items": [
+    {
+     "label": "Top shelf",
+     "value": 40,
+     "display": "reach up"
+    },
+    {
+     "label": "Eye level",
+     "value": 100,
+     "display": "pricey brands"
+    },
+    {
+     "label": "Bottom shelf",
+     "value": 45,
+     "display": "bend down"
+    }
+   ],
+   "pick": 1,
+   "track": "4 · EYE LEVEL",
+   "s": 215.85,
+   "e": 218.11,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "WHERE THE *CHEAP STUFF* IS",
+   "items": [
+    {
+     "label": "Top shelf",
+     "value": 40,
+     "display": "reach up"
+    },
+    {
+     "label": "Eye level",
+     "value": 100,
+     "display": "pricey brands"
+    },
+    {
+     "label": "Bottom shelf",
+     "value": 45,
+     "display": "bend down"
+    }
+   ],
+   "pick": 1,
+   "track": "4 · EYE LEVEL",
+   "s": 218.11,
+   "e": 220.38,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "LOOK *UP & DOWN*",
+   "items": [
+    {
+     "label": "Eye level · what they want",
+     "tag": "bad"
+    },
+    {
+     "label": "Top or bottom · often cheaper",
+     "tag": "good"
+    }
+   ],
+   "track": "4 · EYE LEVEL",
+   "s": 220.38,
+   "e": 222.94
+  },
+  {
+   "kind": "compare",
+   "title": "LOOK *UP & DOWN*",
+   "items": [
+    {
+     "label": "Eye level · what they want",
+     "tag": "bad"
+    },
+    {
+     "label": "Top or bottom · often cheaper",
+     "tag": "good"
+    }
+   ],
+   "track": "4 · EYE LEVEL",
+   "s": 222.94,
+   "e": 225.49,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "LOOK *UP & DOWN*",
+   "items": [
+    {
+     "label": "Eye level · what they want",
+     "tag": "bad"
+    },
+    {
+     "label": "Top or bottom · often cheaper",
+     "tag": "good"
+    }
+   ],
+   "track": "4 · EYE LEVEL",
+   "s": 225.49,
+   "e": 228.05,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 27,
+   "suffix": "%",
+   "decimals": 0,
+   "label": "Average savings, store brands tested",
+   "title": "STORE BRANDS",
+   "source": "Consumer Reports, 2009",
+   "track": "4 · EYE LEVEL",
+   "s": 228.05,
+   "e": 230.68
+  },
+  {
+   "kind": "stat",
+   "value": 27,
+   "suffix": "%",
+   "decimals": 0,
+   "label": "Average savings, store brands tested",
+   "title": "STORE BRANDS",
+   "source": "Consumer Reports, 2009",
+   "track": "4 · EYE LEVEL",
+   "s": 230.68,
+   "e": 233.31,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "pie",
+   "title": "27% *CHEAPER*",
+   "value": 27,
+   "decimals": 0,
+   "label": "on average (CR 2009)",
+   "track": "4 · EYE LEVEL",
+   "s": 233.31,
+   "e": 235.94
+  },
+  {
+   "kind": "pie",
+   "title": "27% *CHEAPER*",
+   "value": 27,
+   "decimals": 0,
+   "label": "on average (CR 2009)",
+   "track": "4 · EYE LEVEL",
+   "s": 235.94,
+   "e": 238.57,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "JUST AS *GOOD?*",
+   "icon": "😋",
+   "track": "4 · EYE LEVEL",
+   "s": 238.57,
+   "e": 241.14
+  },
+  {
+   "kind": "big",
+   "title": "JUST AS *GOOD?*",
+   "icon": "😋",
+   "track": "4 · EYE LEVEL",
+   "s": 241.14,
+   "e": 243.71,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "TRICK 5",
+   "title": "THE *MUSIC*",
+   "bg": "dots",
+   "mus": "track:hitman@1",
+   "track": "5 · MUSIC",
+   "hold": 1.0,
+   "s": 243.71,
+   "e": 246.56
+  },
+  {
+   "kind": "chapter",
+   "label": "TRICK 5",
+   "title": "THE *MUSIC*",
+   "bg": "dots",
+   "track": "5 · MUSIC",
+   "hold": 1.0,
+   "s": 246.56,
+   "e": 249.4,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *EXPERIMENT*",
+   "items": [
+    {
+     "label": "Fast",
+     "display": "≈108 bpm"
+    },
+    {
+     "label": "Slow",
+     "display": "≈60 bpm"
+    },
+    {
+     "label": "None",
+     "display": "silence"
+    }
+   ],
+   "source": "Milliman, Journal of Marketing, 1982",
+   "track": "5 · MUSIC",
+   "s": 249.4,
+   "e": 252.01
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *EXPERIMENT*",
+   "items": [
+    {
+     "label": "Fast",
+     "display": "≈108 bpm"
+    },
+    {
+     "label": "Slow",
+     "display": "≈60 bpm"
+    },
+    {
+     "label": "None",
+     "display": "silence"
+    }
+   ],
+   "source": "Milliman, Journal of Marketing, 1982",
+   "track": "5 · MUSIC",
+   "s": 252.01,
+   "e": 254.62,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *EXPERIMENT*",
+   "items": [
+    {
+     "label": "Fast",
+     "display": "≈108 bpm"
+    },
+    {
+     "label": "Slow",
+     "display": "≈60 bpm"
+    },
+    {
+     "label": "None",
+     "display": "silence"
+    }
+   ],
+   "source": "Milliman, Journal of Marketing, 1982",
+   "track": "5 · MUSIC",
+   "s": 254.62,
+   "e": 257.22,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *EXPERIMENT*",
+   "items": [
+    {
+     "label": "Fast",
+     "display": "≈108 bpm"
+    },
+    {
+     "label": "Slow",
+     "display": "≈60 bpm"
+    },
+    {
+     "label": "None",
+     "display": "silence"
+    }
+   ],
+   "source": "Milliman, Journal of Marketing, 1982",
+   "track": "5 · MUSIC",
+   "s": 257.22,
+   "e": 259.83,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": 38.2,
+   "suffix": "%",
+   "decimals": 1,
+   "label": "Higher sales: slow vs fast music",
+   "title": "SLOW MUSIC",
+   "source": "Milliman, 1982",
+   "track": "5 · MUSIC",
+   "s": 259.83,
+   "e": 261.73
+  },
+  {
+   "kind": "stat",
+   "value": 38.2,
+   "suffix": "%",
+   "decimals": 1,
+   "label": "Higher sales: slow vs fast music",
+   "title": "SLOW MUSIC",
+   "source": "Milliman, 1982",
+   "track": "5 · MUSIC",
+   "s": 261.73,
+   "e": 263.63,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timer",
+   "title": "SLOWER *STEPS*",
+   "label": "MORE TIME",
+   "track": "5 · MUSIC",
+   "s": 263.63,
+   "e": 265.52
+  },
+  {
+   "kind": "timer",
+   "title": "SLOWER *STEPS*",
+   "label": "MORE TIME",
+   "track": "5 · MUSIC",
+   "s": 265.52,
+   "e": 267.42,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "THE *IDEA*",
+   "items": [
+    {
+     "label": "Fast music · fast exit",
+     "tag": "bad"
+    },
+    {
+     "label": "Slow music · longer stay",
+     "tag": "good"
+    }
+   ],
+   "track": "5 · MUSIC",
+   "s": 267.42,
+   "e": 270.04
+  },
+  {
+   "kind": "compare",
+   "title": "THE *IDEA*",
+   "items": [
+    {
+     "label": "Fast music · fast exit",
+     "tag": "bad"
+    },
+    {
+     "label": "Slow music · longer stay",
+     "tag": "good"
+    }
+   ],
+   "track": "5 · MUSIC",
+   "s": 270.04,
+   "e": 272.67,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "THE *IDEA*",
+   "items": [
+    {
+     "label": "Fast music · fast exit",
+     "tag": "bad"
+    },
+    {
+     "label": "Slow music · longer stay",
+     "tag": "good"
+    }
+   ],
+   "track": "5 · MUSIC",
+   "s": 272.67,
+   "e": 275.29,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "FRENCH VS *GERMAN*",
+   "icon": "🍷",
+   "source": "North, Hargreaves & McKendrick, Nature, 1997",
+   "track": "5 · MUSIC",
+   "s": 275.29,
+   "e": 278.34
+  },
+  {
+   "kind": "big",
+   "title": "FRENCH VS *GERMAN*",
+   "icon": "🍷",
+   "source": "North, Hargreaves & McKendrick, Nature, 1997",
+   "track": "5 · MUSIC",
+   "s": 278.34,
+   "e": 281.39,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "FRENCH VS *GERMAN*",
+   "icon": "🍷",
+   "source": "North, Hargreaves & McKendrick, Nature, 1997",
+   "track": "5 · MUSIC",
+   "s": 281.39,
+   "e": 284.44,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "FRENCH *MUSIC*",
+   "items": [
+    {
+     "label": "French wine",
+     "value": 40,
+     "display": "40"
+    },
+    {
+     "label": "German wine",
+     "value": 8,
+     "display": "8"
+    }
+   ],
+   "pick": 0,
+   "source": "Nature, 1997",
+   "track": "5 · MUSIC",
+   "s": 284.44,
+   "e": 287.3
+  },
+  {
+   "kind": "bars",
+   "title": "FRENCH *MUSIC*",
+   "items": [
+    {
+     "label": "French wine",
+     "value": 40,
+     "display": "40"
+    },
+    {
+     "label": "German wine",
+     "value": 8,
+     "display": "8"
+    }
+   ],
+   "pick": 0,
+   "source": "Nature, 1997",
+   "track": "5 · MUSIC",
+   "s": 287.3,
+   "e": 290.16,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "GERMAN *MUSIC*",
+   "items": [
+    {
+     "label": "French wine",
+     "value": 12,
+     "display": "12"
+    },
+    {
+     "label": "German wine",
+     "value": 22,
+     "display": "22"
+    }
+   ],
+   "pick": 1,
+   "source": "Nature, 1997",
+   "track": "5 · MUSIC",
+   "s": 290.16,
+   "e": 292.68
+  },
+  {
+   "kind": "bars",
+   "title": "GERMAN *MUSIC*",
+   "items": [
+    {
+     "label": "French wine",
+     "value": 12,
+     "display": "12"
+    },
+    {
+     "label": "German wine",
+     "value": 22,
+     "display": "22"
+    }
+   ],
+   "pick": 1,
+   "source": "Nature, 1997",
+   "track": "5 · MUSIC",
+   "s": 292.68,
+   "e": 295.19,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "\"NOT ME\"",
+   "items": [
+    {
+     "label": "Did the music affect you?",
+     "tag": "🎵"
+    },
+    {
+     "label": "Most: \"No.\"",
+     "tag": "🙅"
+    }
+   ],
+   "track": "5 · MUSIC",
+   "s": 295.19,
+   "e": 298.36
+  },
+  {
+   "kind": "phone",
+   "title": "\"NOT ME\"",
+   "items": [
+    {
+     "label": "Did the music affect you?",
+     "tag": "🎵"
+    },
+    {
+     "label": "Most: \"No.\"",
+     "tag": "🙅"
+    }
+   ],
+   "track": "5 · MUSIC",
+   "s": 298.36,
+   "e": 301.53,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "YOU *DON'T NOTICE*",
+   "icon": "🫥",
+   "track": "5 · MUSIC",
+   "s": 301.53,
+   "e": 303.5
+  },
+  {
+   "kind": "big",
+   "title": "YOU *DON'T NOTICE*",
+   "icon": "🫥",
+   "track": "5 · MUSIC",
+   "s": 303.5,
+   "e": 305.46,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "TRICK 6",
+   "title": "THE *END CAPS*",
+   "bg": "waves",
+   "mus": "track:mistake_the_getaway@0",
+   "track": "6 · DISPLAYS",
+   "hold": 1.0,
+   "s": 305.46,
+   "e": 307.78
+  },
+  {
+   "kind": "chapter",
+   "label": "TRICK 6",
+   "title": "THE *END CAPS*",
+   "bg": "waves",
+   "track": "6 · DISPLAYS",
+   "hold": 1.0,
+   "s": 307.78,
+   "e": 310.11,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "slot",
+   "title": "IT LOOKS *LIKE A DEAL*",
+   "symbols": [
+    "🏷️",
+    "🏷️",
+    "🏷️"
+   ],
+   "label": "END CAP",
+   "track": "6 · DISPLAYS",
+   "s": 310.11,
+   "e": 312.66
+  },
+  {
+   "kind": "slot",
+   "title": "IT LOOKS *LIKE A DEAL*",
+   "symbols": [
+    "🏷️",
+    "🏷️",
+    "🏷️"
+   ],
+   "label": "END CAP",
+   "track": "6 · DISPLAYS",
+   "s": 312.66,
+   "e": 315.21,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "slot",
+   "title": "IT LOOKS *LIKE A DEAL*",
+   "symbols": [
+    "🏷️",
+    "🏷️",
+    "🏷️"
+   ],
+   "label": "END CAP",
+   "track": "6 · DISPLAYS",
+   "s": 315.21,
+   "e": 317.76,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "DISPLAY ≠ *DISCOUNT*",
+   "items": [
+    {
+     "label": "On a display",
+     "tag": "good"
+    },
+    {
+     "label": "Same regular price",
+     "tag": "bad"
+    }
+   ],
+   "track": "6 · DISPLAYS",
+   "s": 317.76,
+   "e": 320.22
+  },
+  {
+   "kind": "compare",
+   "title": "DISPLAY ≠ *DISCOUNT*",
+   "items": [
+    {
+     "label": "On a display",
+     "tag": "good"
+    },
+    {
+     "label": "Same regular price",
+     "tag": "bad"
+    }
+   ],
+   "track": "6 · DISPLAYS",
+   "s": 320.22,
+   "e": 322.68,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "DISPLAY ≠ *DISCOUNT*",
+   "items": [
+    {
+     "label": "On a display",
+     "tag": "good"
+    },
+    {
+     "label": "Same regular price",
+     "tag": "bad"
+    }
+   ],
+   "track": "6 · DISPLAYS",
+   "s": 322.68,
+   "e": 325.14,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "pie",
+   "title": "1 IN *6*",
+   "value": 17,
+   "decimals": 0,
+   "label": "Brand purchases with a display present",
+   "source": "POPAI, 2012",
+   "track": "6 · DISPLAYS",
+   "s": 325.14,
+   "e": 327.75
+  },
+  {
+   "kind": "pie",
+   "title": "1 IN *6*",
+   "value": 17,
+   "decimals": 0,
+   "label": "Brand purchases with a display present",
+   "source": "POPAI, 2012",
+   "track": "6 · DISPLAYS",
+   "s": 327.75,
+   "e": 330.37,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "pie",
+   "title": "1 IN *6*",
+   "value": 17,
+   "decimals": 0,
+   "label": "Brand purchases with a display present",
+   "source": "POPAI, 2012",
+   "track": "6 · DISPLAYS",
+   "s": 330.37,
+   "e": 332.98,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "people",
+   "title": "SPENT *MORE*",
+   "value": 57,
+   "points": [
+    57
+   ],
+   "icon": "🧑",
+   "source": "POPAI, 2012",
+   "track": "6 · DISPLAYS",
+   "s": 332.98,
+   "e": 336.13
+  },
+  {
+   "kind": "people",
+   "title": "SPENT *MORE*",
+   "value": 57,
+   "points": [
+    57
+   ],
+   "icon": "🧑",
+   "source": "POPAI, 2012",
+   "track": "6 · DISPLAYS",
+   "s": 336.13,
+   "e": 339.28,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *CHECKOUT*",
+   "items": [
+    {
+     "label": "Candy 🍫"
+    },
+    {
+     "label": "Gum"
+    },
+    {
+     "label": "Cold drinks 🥤"
+    }
+   ],
+   "track": "6 · DISPLAYS",
+   "s": 339.28,
+   "e": 342.48
+  },
+  {
+   "kind": "list",
+   "title": "THE *CHECKOUT*",
+   "items": [
+    {
+     "label": "Candy 🍫"
+    },
+    {
+     "label": "Gum"
+    },
+    {
+     "label": "Cold drinks 🥤"
+    }
+   ],
+   "track": "6 · DISPLAYS",
+   "s": 342.48,
+   "e": 345.67,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *CHECKOUT*",
+   "items": [
+    {
+     "label": "Candy 🍫"
+    },
+    {
+     "label": "Gum"
+    },
+    {
+     "label": "Cold drinks 🥤"
+    }
+   ],
+   "track": "6 · DISPLAYS",
+   "s": 345.67,
+   "e": 348.87,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "line",
+   "title": "SMALL ADDS *ADD UP*",
+   "points": [
+    0,
+    104,
+    208,
+    312,
+    416
+   ],
+   "prefix": "$",
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Now"
+    },
+    {
+     "label": "1y"
+    },
+    {
+     "label": "2y"
+    },
+    {
+     "label": "3y"
+    },
+    {
+     "label": "4y"
+    }
+   ],
+   "label": "Example · $2 a week",
+   "track": "6 · DISPLAYS",
+   "s": 348.87,
+   "e": 351.23
+  },
+  {
+   "kind": "line",
+   "title": "SMALL ADDS *ADD UP*",
+   "points": [
+    0,
+    104,
+    208,
+    312,
+    416
+   ],
+   "prefix": "$",
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Now"
+    },
+    {
+     "label": "1y"
+    },
+    {
+     "label": "2y"
+    },
+    {
+     "label": "3y"
+    },
+    {
+     "label": "4y"
+    }
+   ],
+   "label": "Example · $2 a week",
+   "track": "6 · DISPLAYS",
+   "s": 351.23,
+   "e": 353.6,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "line",
+   "title": "SMALL ADDS *ADD UP*",
+   "points": [
+    0,
+    104,
+    208,
+    312,
+    416
+   ],
+   "prefix": "$",
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Now"
+    },
+    {
+     "label": "1y"
+    },
+    {
+     "label": "2y"
+    },
+    {
+     "label": "3y"
+    },
+    {
+     "label": "4y"
+    }
+   ],
+   "label": "Example · $2 a week",
+   "track": "6 · DISPLAYS",
+   "s": 353.6,
+   "e": 355.96,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "TRICK 7",
+   "title": "THEY *KNOW YOU*",
+   "bg": "casino",
+   "mus": "track:volatile_reaction@17",
+   "track": "7 · DATA",
+   "hold": 1.0,
+   "s": 355.96,
+   "e": 358.75
+  },
+  {
+   "kind": "chapter",
+   "label": "TRICK 7",
+   "title": "THEY *KNOW YOU*",
+   "bg": "casino",
+   "track": "7 · DATA",
+   "hold": 1.0,
+   "s": 358.75,
+   "e": 361.55,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "receipt",
+   "title": "THE *TRADE*",
+   "items": [
+    {
+     "label": "You get: points & coupons",
+     "price": "🎁",
+     "tag": "good"
+    },
+    {
+     "label": "They get: your full history",
+     "price": "📊",
+     "tag": "bad"
+    }
+   ],
+   "total": "Every visit",
+   "track": "7 · DATA",
+   "s": 361.55,
+   "e": 364.37
+  },
+  {
+   "kind": "receipt",
+   "title": "THE *TRADE*",
+   "items": [
+    {
+     "label": "You get: points & coupons",
+     "price": "🎁",
+     "tag": "good"
+    },
+    {
+     "label": "They get: your full history",
+     "price": "📊",
+     "tag": "bad"
+    }
+   ],
+   "total": "Every visit",
+   "track": "7 · DATA",
+   "s": 364.37,
+   "e": 367.2,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "receipt",
+   "title": "THE *TRADE*",
+   "items": [
+    {
+     "label": "You get: points & coupons",
+     "price": "🎁",
+     "tag": "good"
+    },
+    {
+     "label": "They get: your full history",
+     "price": "📊",
+     "tag": "bad"
+    }
+   ],
+   "total": "Every visit",
+   "track": "7 · DATA",
+   "s": 367.2,
+   "e": 370.02,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "TARGET *KNEW*",
+   "icon": "🎯",
+   "source": "Charles Duhigg, The New York Times Magazine, 2012",
+   "track": "7 · DATA",
+   "s": 370.02,
+   "e": 372.42
+  },
+  {
+   "kind": "big",
+   "title": "TARGET *KNEW*",
+   "icon": "🎯",
+   "source": "Charles Duhigg, The New York Times Magazine, 2012",
+   "track": "7 · DATA",
+   "s": 372.42,
+   "e": 374.81,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "TARGET *KNEW*",
+   "icon": "🎯",
+   "source": "Charles Duhigg, The New York Times Magazine, 2012",
+   "track": "7 · DATA",
+   "s": 374.81,
+   "e": 377.21,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *SIGNALS*",
+   "items": [
+    {
+     "label": "Unscented lotion"
+    },
+    {
+     "label": "Calcium, magnesium, zinc"
+    },
+    {
+     "label": "≈25 products total"
+    }
+   ],
+   "source": "The New York Times, 2012",
+   "track": "7 · DATA",
+   "s": 377.21,
+   "e": 380.45
+  },
+  {
+   "kind": "list",
+   "title": "THE *SIGNALS*",
+   "items": [
+    {
+     "label": "Unscented lotion"
+    },
+    {
+     "label": "Calcium, magnesium, zinc"
+    },
+    {
+     "label": "≈25 products total"
+    }
+   ],
+   "source": "The New York Times, 2012",
+   "track": "7 · DATA",
+   "s": 380.45,
+   "e": 383.68,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *SIGNALS*",
+   "items": [
+    {
+     "label": "Unscented lotion"
+    },
+    {
+     "label": "Calcium, magnesium, zinc"
+    },
+    {
+     "label": "≈25 products total"
+    }
+   ],
+   "source": "The New York Times, 2012",
+   "track": "7 · DATA",
+   "s": 383.68,
+   "e": 386.92,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *PREDICTION*",
+   "items": [
+    {
+     "label": "Buys lotion",
+     "display": "signal"
+    },
+    {
+     "label": "Buys vitamins",
+     "display": "signal"
+    },
+    {
+     "label": "Coupons",
+     "display": "baby items"
+    }
+   ],
+   "track": "7 · DATA",
+   "s": 386.92,
+   "e": 389.67
+  },
+  {
+   "kind": "timeline",
+   "title": "THE *PREDICTION*",
+   "items": [
+    {
+     "label": "Buys lotion",
+     "display": "signal"
+    },
+    {
+     "label": "Buys vitamins",
+     "display": "signal"
+    },
+    {
+     "label": "Coupons",
+     "display": "baby items"
+    }
+   ],
+   "track": "7 · DATA",
+   "s": 389.67,
+   "e": 392.41,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "AN ANGRY *DAD*",
+   "items": [
+    {
+     "label": "Why is my daughter getting baby coupons?!",
+     "tag": "😡"
+    }
+   ],
+   "track": "7 · DATA",
+   "s": 392.41,
+   "e": 395.23
+  },
+  {
+   "kind": "phone",
+   "title": "AN ANGRY *DAD*",
+   "items": [
+    {
+     "label": "Why is my daughter getting baby coupons?!",
+     "tag": "😡"
+    }
+   ],
+   "track": "7 · DATA",
+   "s": 395.23,
+   "e": 398.06,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "AN ANGRY *DAD*",
+   "items": [
+    {
+     "label": "Why is my daughter getting baby coupons?!",
+     "tag": "😡"
+    }
+   ],
+   "track": "7 · DATA",
+   "s": 398.06,
+   "e": 400.88,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "meter",
+   "title": "CREEPY LEVEL",
+   "value": 99,
+   "label": "MAX",
+   "track": "7 · DATA",
+   "s": 400.88,
+   "e": 403.06
+  },
+  {
+   "kind": "meter",
+   "title": "CREEPY LEVEL",
+   "value": 99,
+   "label": "MAX",
+   "track": "7 · DATA",
+   "s": 403.06,
+   "e": 405.25,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "THE STORE KNEW *FIRST*",
+   "icon": "😳",
+   "track": "7 · DATA",
+   "s": 405.25,
+   "e": 407.43
+  },
+  {
+   "kind": "big",
+   "title": "THE STORE KNEW *FIRST*",
+   "icon": "😳",
+   "track": "7 · DATA",
+   "s": 407.43,
+   "e": 409.61,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "KNOW THE *DEAL*",
+   "items": [
+    {
+     "label": "Real discounts",
+     "tag": "good"
+    },
+    {
+     "label": "Paid with your data",
+     "tag": "bad"
+    }
+   ],
+   "track": "7 · DATA",
+   "s": 409.61,
+   "e": 412.52
+  },
+  {
+   "kind": "compare",
+   "title": "KNOW THE *DEAL*",
+   "items": [
+    {
+     "label": "Real discounts",
+     "tag": "good"
+    },
+    {
+     "label": "Paid with your data",
+     "tag": "bad"
+    }
+   ],
+   "track": "7 · DATA",
+   "s": 412.52,
+   "e": 415.43,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "KNOW THE *DEAL*",
+   "items": [
+    {
+     "label": "Real discounts",
+     "tag": "good"
+    },
+    {
+     "label": "Paid with your data",
+     "tag": "bad"
+    }
+   ],
+   "track": "7 · DATA",
+   "s": 415.43,
+   "e": 418.34,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "label": "LESSONS",
+   "title": "YOUR *DEFENSES*",
+   "bg": "rays",
+   "mus": "track:five_armies@14",
+   "track": "YOUR DEFENSE",
+   "hold": 1.0,
+   "s": 418.34,
+   "e": 420.66
+  },
+  {
+   "kind": "chapter",
+   "label": "LESSONS",
+   "title": "YOUR *DEFENSES*",
+   "bg": "rays",
+   "track": "YOUR DEFENSE",
+   "hold": 1.0,
+   "s": 420.66,
+   "e": 422.98,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "slot",
+   "title": "DEFENSE *#1*",
+   "symbols": [
+    "📝",
+    "📝",
+    "📝"
+   ],
+   "label": "MAKE A LIST",
+   "track": "YOUR DEFENSE",
+   "s": 422.98,
+   "e": 425.49
+  },
+  {
+   "kind": "slot",
+   "title": "DEFENSE *#1*",
+   "symbols": [
+    "📝",
+    "📝",
+    "📝"
+   ],
+   "label": "MAKE A LIST",
+   "track": "YOUR DEFENSE",
+   "s": 425.49,
+   "e": 428.0,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "slot",
+   "title": "DEFENSE *#1*",
+   "symbols": [
+    "📝",
+    "📝",
+    "📝"
+   ],
+   "label": "MAKE A LIST",
+   "track": "YOUR DEFENSE",
+   "s": 428.0,
+   "e": 430.52,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "slot",
+   "title": "DEFENSE *#1*",
+   "symbols": [
+    "📝",
+    "📝",
+    "📝"
+   ],
+   "label": "MAKE A LIST",
+   "track": "YOUR DEFENSE",
+   "s": 430.52,
+   "e": 433.03,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "slot",
+   "title": "DEFENSE *#2*",
+   "symbols": [
+    "🧺",
+    "🧺",
+    "🧺"
+   ],
+   "label": "TAKE A BASKET",
+   "track": "YOUR DEFENSE",
+   "s": 433.03,
+   "e": 435.67
+  },
+  {
+   "kind": "slot",
+   "title": "DEFENSE *#2*",
+   "symbols": [
+    "🧺",
+    "🧺",
+    "🧺"
+   ],
+   "label": "TAKE A BASKET",
+   "track": "YOUR DEFENSE",
+   "s": 435.67,
+   "e": 438.32,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "prices",
+   "items": [
+    {
+     "label": "Big box · price per oz",
+     "price": "$0.21"
+    },
+    {
+     "label": "Small box · price per oz",
+     "price": "$0.29"
+    }
+   ],
+   "pick": 0,
+   "track": "YOUR DEFENSE",
+   "s": 438.32,
+   "e": 440.99
+  },
+  {
+   "kind": "prices",
+   "items": [
+    {
+     "label": "Big box · price per oz",
+     "price": "$0.21"
+    },
+    {
+     "label": "Small box · price per oz",
+     "price": "$0.29"
+    }
+   ],
+   "pick": 0,
+   "track": "YOUR DEFENSE",
+   "s": 440.99,
+   "e": 443.65,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "prices",
+   "items": [
+    {
+     "label": "Big box · price per oz",
+     "price": "$0.21"
+    },
+    {
+     "label": "Small box · price per oz",
+     "price": "$0.29"
+    }
+   ],
+   "pick": 0,
+   "track": "YOUR DEFENSE",
+   "s": 443.65,
+   "e": 446.31,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "prices",
+   "items": [
+    {
+     "label": "Big box · price per oz",
+     "price": "$0.21"
+    },
+    {
+     "label": "Small box · price per oz",
+     "price": "$0.29"
+    }
+   ],
+   "pick": 0,
+   "track": "YOUR DEFENSE",
+   "s": 446.31,
+   "e": 448.98,
+   "cont": 3,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "pie",
+   "title": "STORE *BRANDS*",
+   "value": 27,
+   "decimals": 0,
+   "label": "Avg. savings (CR 2009)",
+   "track": "YOUR DEFENSE",
+   "s": 448.98,
+   "e": 451.86
+  },
+  {
+   "kind": "pie",
+   "title": "STORE *BRANDS*",
+   "value": 27,
+   "decimals": 0,
+   "label": "Avg. savings (CR 2009)",
+   "track": "YOUR DEFENSE",
+   "s": 451.86,
+   "e": 454.75,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "pie",
+   "title": "STORE *BRANDS*",
+   "value": 27,
+   "decimals": 0,
+   "label": "Avg. savings (CR 2009)",
+   "track": "YOUR DEFENSE",
+   "s": 454.75,
+   "e": 457.63,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "DEFENSE *#5*",
+   "items": [
+    {
+     "label": "Special stand",
+     "tag": "bad"
+    },
+    {
+     "label": "Check the actual price",
+     "tag": "good"
+    }
+   ],
+   "track": "YOUR DEFENSE",
+   "s": 457.63,
+   "e": 460.19
+  },
+  {
+   "kind": "compare",
+   "title": "DEFENSE *#5*",
+   "items": [
+    {
+     "label": "Special stand",
+     "tag": "bad"
+    },
+    {
+     "label": "Check the actual price",
+     "tag": "good"
+    }
+   ],
+   "track": "YOUR DEFENSE",
+   "s": 460.19,
+   "e": 462.76,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "title": "DEFENSE *#5*",
+   "items": [
+    {
+     "label": "Special stand",
+     "tag": "bad"
+    },
+    {
+     "label": "Check the actual price",
+     "tag": "good"
+    }
+   ],
+   "track": "YOUR DEFENSE",
+   "s": 462.76,
+   "e": 465.32,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "jar",
+   "title": "$520 *A YEAR*",
+   "value": 520,
+   "points": [
+    520
+   ],
+   "prefix": "$",
+   "decimals": 0,
+   "track": "YOUR DEFENSE",
+   "s": 465.32,
+   "e": 467.9
+  },
+  {
+   "kind": "jar",
+   "title": "$520 *A YEAR*",
+   "value": 520,
+   "points": [
+    520
+   ],
+   "prefix": "$",
+   "decimals": 0,
+   "track": "YOUR DEFENSE",
+   "s": 467.9,
+   "e": 470.49,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "line",
+   "title": "$10 A WEEK *INVESTED*",
+   "points": [
+    0,
+    7,
+    21,
+    49
+   ],
+   "prefix": "$",
+   "suffix": "K",
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Now"
+    },
+    {
+     "label": "10y"
+    },
+    {
+     "label": "20y"
+    },
+    {
+     "label": "30y"
+    }
+   ],
+   "label": "Example · $520/yr at 7% a year",
+   "track": "YOUR DEFENSE",
+   "s": 470.49,
+   "e": 472.76
+  },
+  {
+   "kind": "line",
+   "title": "$10 A WEEK *INVESTED*",
+   "points": [
+    0,
+    7,
+    21,
+    49
+   ],
+   "prefix": "$",
+   "suffix": "K",
+   "decimals": 0,
+   "items": [
+    {
+     "label": "Now"
+    },
+    {
+     "label": "10y"
+    },
+    {
+     "label": "20y"
+    },
+    {
+     "label": "30y"
+    }
+   ],
+   "label": "Example · $520/yr at 7% a year",
+   "track": "YOUR DEFENSE",
+   "s": 472.76,
+   "e": 475.04,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "YOU KNOW *THE PLAYBOOK*",
+   "icon": "🧠",
+   "track": "YOUR DEFENSE",
+   "s": 475.04,
+   "e": 477.38
+  },
+  {
+   "kind": "big",
+   "title": "YOU KNOW *THE PLAYBOOK*",
+   "icon": "🧠",
+   "track": "YOUR DEFENSE",
+   "s": 477.38,
+   "e": 479.73,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "title": "YOU KNOW *THE PLAYBOOK*",
+   "icon": "🧠",
+   "track": "YOUR DEFENSE",
+   "s": 479.73,
+   "e": 482.07,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "WHICH TRICK *GOT YOU?*",
+   "sub": "Tell me in the comments 👇",
+   "hold": 7,
+   "s": 482.07,
+   "e": 497.64
+  }
+ ],
+ "captions": [
+  {
+   "t": "You walk into a supermarket for milk. You walk out with forty dollars of stuff you didn't plan to buy. That is not an accident.",
+   "s": 0.05,
+   "e": 7.29
+  },
+  {
+   "t": "In one large study, three out of four purchase decisions were made inside the store. Not at home. Not on a list. In the aisles.",
+   "s": 7.49,
+   "e": 15.81
+  },
+  {
+   "t": "Today, seven real tricks supermarkets use on your brain. Every one is backed by research or by the industry itself.",
+   "s": 16.01,
+   "e": 22.73
+  },
+  {
+   "t": "And trick number seven is the creepiest. A store figured out a teenager was pregnant before her own father did. Stay until the end for that one.",
+   "s": 22.93,
+   "e": 31.66
+  },
+  {
+   "t": "At the end, I'll also give you five simple defenses that can save you real money every single week.",
+   "s": 31.86,
+   "e": 37.47
+  },
+  {
+   "t": "Trick number one. The entrance.",
+   "s": 38.32,
+   "e": 40.37
+  },
+  {
+   "t": "Retail researcher Paco Underhill, in his book Why We Buy, described something he called the decompression zone.",
+   "s": 41.32,
+   "e": 47.72
+  },
+  {
+   "t": "When you walk through the door, your brain is still adjusting. You're slowing down, looking around, switching from street mode to shopping mode.",
+   "s": 47.92,
+   "e": 55.86
+  },
+  {
+   "t": "Underhill observed that shoppers tend to ignore much of what's placed right inside the entrance. So smart stores don't put important deals there.",
+   "s": 56.06,
+   "e": 64.13
+  },
+  {
+   "t": "Instead, many supermarkets greet you with color and smell. Fresh flowers, fruit, vegetables, sometimes a bakery.",
+   "s": 64.33,
+   "e": 72.48
+  },
+  {
+   "t": "It sets a mood. Fresh, healthy, abundant. And once you feel good about the store, you relax. And relaxed shoppers spend more time inside.",
+   "s": 72.68,
+   "e": 82.41
+  },
+  {
+   "t": "Remember this idea, because it comes back again and again: the longer you stay, the more you buy.",
+   "s": 82.61,
+   "e": 88.72
+  },
+  {
+   "t": "Trick number two. The cart.",
+   "s": 89.22,
+   "e": 91.18
+  },
+  {
+   "t": "The shopping cart was invented in nineteen thirty-seven by Sylvan Goldman, who owned a supermarket chain in Oklahoma City.",
+   "s": 92.13,
+   "e": 99.27
+  },
+  {
+   "t": "His problem was simple. Shoppers stopped buying when their baskets got too heavy to carry.",
+   "s": 99.47,
+   "e": 104.71
+  },
+  {
+   "t": "At first, people didn't want to use them. So, according to the story, he hired people to push carts around the store, to make it look normal.",
+   "s": 104.91,
+   "e": 113.23
+  },
+  {
+   "t": "It worked. The cart spread everywhere, because a cart removes the natural limit of what you can carry in your arms.",
+   "s": 113.43,
+   "e": 120.19
+  },
+  {
+   "t": "And carts have gotten bigger over the decades. Marketing consultant Martin Lindstrom wrote that a cart maker told him: double the cart, and people buy around forty percent more.",
+   "s": 120.39,
+   "e": 130.93
+  },
+  {
+   "t": "That number comes from the industry, not from a published study. But the logic is easy to feel. A half-empty cart looks sad. You want to fill it.",
+   "s": 131.13,
+   "e": 140.02
+  },
+  {
+   "t": "So here is the first defense, for free. If you only need a few things, grab a basket. Not a cart.",
+   "s": 140.22,
+   "e": 146.92
+  },
+  {
+   "t": "Trick number three. Why the milk is always at the back.",
+   "s": 147.42,
+   "e": 150.81
+  },
+  {
+   "t": "Milk is one of the things people buy most often. So where is it? Almost always in the far corner of the store.",
+   "s": 151.76,
+   "e": 158.35
+  },
+  {
+   "t": "Stores say part of the reason is practical. Milk needs cold storage, and the big coolers and delivery doors are usually in the back.",
+   "s": 158.55,
+   "e": 166.51
+  },
+  {
+   "t": "But look at the side effect. To grab one carton, you walk past hundreds of other products.",
+   "s": 166.71,
+   "e": 171.93
+  },
+  {
+   "t": "Bread, eggs, the basics, they're often spread out too. You can't do a quick in-and-out.",
+   "s": 172.13,
+   "e": 178.04
+  },
+  {
+   "t": "And remember trick one. Every extra step is extra time. Extra time is extra spending.",
+   "s": 178.24,
+   "e": 183.92
+  },
+  {
+   "t": "There's even a name for the moment you forget why you came in. It's often called the Gruen transfer, after mall architect Victor Gruen.",
+   "s": 184.12,
+   "e": 191.64
+  },
+  {
+   "t": "Trick number four. Eye level is buy level.",
+   "s": 192.14,
+   "e": 194.83
+  },
+  {
+   "t": "Shelf space is not neutral. The products at your eye level are the ones the store most wants you to grab.",
+   "s": 195.78,
+   "e": 201.71
+  },
+  {
+   "t": "And sometimes brands pay for that spot. In the grocery industry, these payments are called slotting allowances. The US Federal Trade Commission studied them in a report back in two thousand three.",
+   "s": 201.91,
+   "e": 213.43
+  },
+  {
+   "t": "The cheaper options? Often on the top shelf, or down near the floor, where you have to bend or reach.",
+   "s": 213.63,
+   "e": 220.23
+  },
+  {
+   "t": "Next time, try this. Look up. Then look down. The same kind of product can be a lot cheaper just one shelf away.",
+   "s": 220.43,
+   "e": 227.9
+  },
+  {
+   "t": "Consumer Reports has tested store brands many times. In two thousand nine, the store brand foods it tested cost on average twenty-seven percent less than the big names.",
+   "s": 228.1,
+   "e": 238.42
+  },
+  {
+   "t": "And in many of their taste tests, the store brands were rated just as good, or close.",
+   "s": 238.62,
+   "e": 243.56
+  },
+  {
+   "t": "Trick number five. The music. And this one is honestly wild.",
+   "s": 244.06,
+   "e": 248.5
+  },
+  {
+   "t": "In nineteen eighty-two, researcher Ronald Milliman tested music in a supermarket for nine weeks. Some days fast music, some days slow music, some days none.",
+   "s": 249.45,
+   "e": 259.68
+  },
+  {
+   "t": "With slow music, shoppers walked slower. And daily sales were about thirty-eight percent higher than on fast music days.",
+   "s": 259.88,
+   "e": 267.27
+  },
+  {
+   "t": "It was one store, decades ago. But the idea stuck in retail. Slower pace, more time, more stuff in the cart.",
+   "s": 267.47,
+   "e": 275.14
+  },
+  {
+   "t": "Then, in the nineteen nineties, British psychologists ran an even stranger test. They put French and German wines side by side in a supermarket.",
+   "s": 275.34,
+   "e": 284.29
+  },
+  {
+   "t": "On days they played French accordion music, French wine outsold German wine forty bottles to eight.",
+   "s": 284.49,
+   "e": 290.01
+  },
+  {
+   "t": "On days they played German beer hall music, German wine won, twenty-two to twelve.",
+   "s": 290.21,
+   "e": 295.04
+  },
+  {
+   "t": "And here's the crazy part. When shoppers were asked, most said the music hadn't influenced their choice at all.",
+   "s": 295.24,
+   "e": 301.38
+  },
+  {
+   "t": "That's the point of these tricks. They work best when you don't notice them.",
+   "s": 301.58,
+   "e": 305.31
+  },
+  {
+   "t": "Trick number six. The displays at the end of the aisle.",
+   "s": 305.81,
+   "e": 309.21
+  },
+  {
+   "t": "Those big displays at the end of each aisle are called end caps. They feel like a deal, just because the product is on a special stand.",
+   "s": 310.16,
+   "e": 317.61
+  },
+  {
+   "t": "But being on display doesn't always mean it's on sale. Sometimes it's the regular price, just in a more visible spot.",
+   "s": 317.81,
+   "e": 324.99
+  },
+  {
+   "t": "And displays work. In the POPAI study, nearly one in six brand purchases happened when a display for that brand was in the store.",
+   "s": 325.19,
+   "e": 332.83
+  },
+  {
+   "t": "The same study found that even after counting impulse buys, more than half of shoppers spent more than they planned.",
+   "s": 333.03,
+   "e": 339.13
+  },
+  {
+   "t": "Then there's the checkout. Candy, gum, magazines, drinks. You're standing still, bored, and a little tired from deciding things.",
+   "s": 339.33,
+   "e": 348.72
+  },
+  {
+   "t": "That's when small, cheap items are easiest to add. A dollar here, two dollars there. Every single week.",
+   "s": 348.92,
+   "e": 355.81
+  },
+  {
+   "t": "And now, trick number seven. The creepiest one. Your data.",
+   "s": 356.31,
+   "e": 360.65
+  },
+  {
+   "t": "Loyalty cards look like a gift. Points, coupons, member prices. But in exchange, the store gets a record of everything you buy.",
+   "s": 361.6,
+   "e": 369.87
+  },
+  {
+   "t": "In twenty twelve, the New York Times reported how Target used shopping data to predict which customers were likely pregnant.",
+   "s": 370.07,
+   "e": 377.06
+  },
+  {
+   "t": "A statistician found around twenty-five products that, bought together, signaled a pregnancy. Things like unscented lotion and certain vitamin supplements.",
+   "s": 377.26,
+   "e": 386.77
+  },
+  {
+   "t": "It could even estimate a due date, so Target could send baby coupons at just the right time.",
+   "s": 386.97,
+   "e": 392.26
+  },
+  {
+   "t": "According to the article, a father in Minneapolis walked into a Target, angry that his teenage daughter was getting coupons for baby clothes.",
+   "s": 392.46,
+   "e": 400.73
+  },
+  {
+   "t": "The manager apologized. A few days later, the father called back. His daughter was pregnant. The store had known before he did.",
+   "s": 400.93,
+   "e": 409.46
+  },
+  {
+   "t": "The lesson is not that loyalty cards are evil. The discounts can be real. Just know you're paying with your data, and the offers are designed for you.",
+   "s": 409.66,
+   "e": 418.19
+  },
+  {
+   "t": "So how do you fight back? Here are five simple defenses.",
+   "s": 418.69,
+   "e": 422.08
+  },
+  {
+   "t": "Defense one. Make a list at home, and stick to it. Remember, three out of four decisions get made inside the store. A list moves that decision back home.",
+   "s": 423.03,
+   "e": 432.88
+  },
+  {
+   "t": "Defense two. Take a basket when you can. Less space means fewer extras.",
+   "s": 433.08,
+   "e": 438.17
+  },
+  {
+   "t": "Defense three. Look up and down the shelf, and compare the unit price. That's the small price per ounce or per item on the shelf label. It tells you what's actually cheaper.",
+   "s": 438.37,
+   "e": 448.83
+  },
+  {
+   "t": "Defense four. Try store brands. In Consumer Reports tests, the savings were often big, and the quality was often close.",
+   "s": 449.03,
+   "e": 457.48
+  },
+  {
+   "t": "Defense five. Don't trust the display. A special stand is not the same as a special price. Check the tag.",
+   "s": 457.68,
+   "e": 465.17
+  },
+  {
+   "t": "If these five habits save you just ten dollars a week, that's over five hundred dollars a year.",
+   "s": 465.37,
+   "e": 470.34
+  },
+  {
+   "t": "And if you invested that every year, the example grows much bigger over time.",
+   "s": 470.54,
+   "e": 474.89
+  },
+  {
+   "t": "The supermarket is designed by experts. But now you know the playbook. And once you see it, you can't unsee it.",
+   "s": 475.09,
+   "e": 481.92
+  },
+  {
+   "t": "Which trick surprised you the most? Tell me in the comments. And subscribe, because next time we'll decode another money trap.",
+   "s": 482.12,
+   "e": 489.54
+  }
+ ],
+ "voice": "money/audio/m-2026-12-09-largo-voz.wav",
+ "total": 497.64,
+ "brand": "MONEY DECODED"
+}

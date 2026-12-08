@@ -1,0 +1,94 @@
+{
+ "vertical": true,
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "mic": true,
+ "brand": "MONEY DECODED",
+ "split": 3.0,
+ "music": "track:hitman@1",
+ "lines": [
+  {
+   "t": "Scientists made people buy French wine just by changing the music.",
+   "kind": "hook",
+   "title": "MUSIC *SELLS WINE*",
+   "icon": "🍷",
+   "bg": "rays",
+   "beats": [
+    {
+     "kind": "hook",
+     "title": "MUSIC *SELLS WINE*",
+     "icon": "🍷"
+    },
+    {
+     "kind": "compare",
+     "title": "SAME SHELF",
+     "items": [
+      {
+       "label": "French wine 🇫🇷",
+       "tag": "good"
+      },
+      {
+       "label": "German wine 🇩🇪",
+       "tag": "bad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "British psychologists put French and German wines side by side in a supermarket.",
+   "kind": "big",
+   "title": "THE *EXPERIMENT*",
+   "icon": "🧪",
+   "source": "North, Hargreaves & McKendrick, Nature, 1997",
+   "bg": "grid"
+  },
+  {
+   "t": "With French accordion music, French wine outsold German wine forty bottles to eight.",
+   "kind": "bars",
+   "title": "FRENCH *MUSIC*",
+   "items": [
+    {
+     "label": "French",
+     "value": 40,
+     "display": "40"
+    },
+    {
+     "label": "German",
+     "value": 8,
+     "display": "8"
+    }
+   ],
+   "pick": 0,
+   "source": "Nature, 1997",
+   "bg": "stripes"
+  },
+  {
+   "t": "With German beer hall music, German wine won, twenty-two to twelve.",
+   "kind": "bars",
+   "title": "GERMAN *MUSIC*",
+   "items": [
+    {
+     "label": "French",
+     "value": 12,
+     "display": "12"
+    },
+    {
+     "label": "German",
+     "value": 22,
+     "display": "22"
+    }
+   ],
+   "pick": 1,
+   "source": "Nature, 1997",
+   "bg": "blueprint"
+  },
+  {
+   "t": "And most shoppers said the music didn't affect them at all. Listen to what's playing next time you shop. Follow for more.",
+   "kind": "outro",
+   "title": "LISTEN *NEXT TIME*",
+   "bg": "rays"
+  }
+ ]
+}
