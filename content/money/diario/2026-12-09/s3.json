@@ -1,0 +1,196 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "THE STORE *KNEW FIRST*",
+   "icon": "🎯",
+   "bg": "casino",
+   "s": 0.0,
+   "e": 1.83
+  },
+  {
+   "kind": "meter",
+   "title": "CREEPY LEVEL",
+   "value": 99,
+   "label": "MAX",
+   "bg": "casino",
+   "s": 1.83,
+   "e": 3.66
+  },
+  {
+   "kind": "big",
+   "title": "TARGET'S *SCORE*",
+   "icon": "📊",
+   "source": "The New York Times Magazine, 2012",
+   "bg": "grid",
+   "s": 3.66,
+   "e": 6.69
+  },
+  {
+   "kind": "big",
+   "title": "TARGET'S *SCORE*",
+   "icon": "📊",
+   "source": "The New York Times Magazine, 2012",
+   "bg": "grid",
+   "s": 6.69,
+   "e": 9.72,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "title": "THE *SIGNALS*",
+   "items": [
+    {
+     "label": "Unscented lotion"
+    },
+    {
+     "label": "Calcium, magnesium, zinc"
+    },
+    {
+     "label": "≈25 products"
+    }
+   ],
+   "bg": "dots",
+   "s": 9.72,
+   "e": 12.35
+  },
+  {
+   "kind": "list",
+   "title": "THE *SIGNALS*",
+   "items": [
+    {
+     "label": "Unscented lotion"
+    },
+    {
+     "label": "Calcium, magnesium, zinc"
+    },
+    {
+     "label": "≈25 products"
+    }
+   ],
+   "bg": "dots",
+   "s": 12.35,
+   "e": 14.97,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "AN ANGRY *DAD*",
+   "items": [
+    {
+     "label": "Why is my daughter getting baby coupons?!",
+     "tag": "😡"
+    },
+    {
+     "label": "A few days later: she was pregnant",
+     "tag": "😳"
+    }
+   ],
+   "bg": "neon",
+   "s": 14.97,
+   "e": 18.02
+  },
+  {
+   "kind": "phone",
+   "title": "AN ANGRY *DAD*",
+   "items": [
+    {
+     "label": "Why is my daughter getting baby coupons?!",
+     "tag": "😡"
+    },
+    {
+     "label": "A few days later: she was pregnant",
+     "tag": "😳"
+    }
+   ],
+   "bg": "neon",
+   "s": 18.02,
+   "e": 21.07,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "phone",
+   "title": "AN ANGRY *DAD*",
+   "items": [
+    {
+     "label": "Why is my daughter getting baby coupons?!",
+     "tag": "😡"
+    },
+    {
+     "label": "A few days later: she was pregnant",
+     "tag": "😳"
+    }
+   ],
+   "bg": "neon",
+   "s": 21.07,
+   "e": 24.12,
+   "cont": 2,
+   "sfx": [
+    {
+     "f": "wyr/sfx/zap.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "POINTS = *DATA*",
+   "bg": "casino",
+   "s": 24.12,
+   "e": 28.82
+  }
+ ],
+ "captions": [
+  {
+   "t": "A store figured out a teenager was pregnant before her own father did.",
+   "s": 0.05,
+   "e": 3.51
+  },
+  {
+   "t": "In twenty twelve, the New York Times reported that Target used shopping data to predict which customers were likely pregnant.",
+   "s": 3.71,
+   "e": 9.57
+  },
+  {
+   "t": "About twenty-five products were the signal. Things like unscented lotion and certain vitamin supplements.",
+   "s": 9.77,
+   "e": 14.82
+  },
+  {
+   "t": "According to the article, a dad stormed into a store, angry that his teen daughter got baby coupons. Days later, he called back to apologize. She was pregnant.",
+   "s": 15.02,
+   "e": 23.97
+  },
+  {
+   "t": "Your loyalty card isn't just points. It's data. Follow for more.",
+   "s": 24.17,
+   "e": 28.07
+  }
+ ],
+ "voice": "money/audio/m-2026-12-09-s3-voz.wav",
+ "total": 28.82,
+ "brand": "MONEY DECODED"
+}

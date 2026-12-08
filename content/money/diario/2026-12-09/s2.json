@@ -1,0 +1,164 @@
+{
+ "vertical": true,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "MUSIC *SELLS WINE*",
+   "icon": "🍷",
+   "bg": "rays",
+   "s": 0.0,
+   "e": 1.66
+  },
+  {
+   "kind": "compare",
+   "title": "SAME SHELF",
+   "items": [
+    {
+     "label": "French wine 🇫🇷",
+     "tag": "good"
+    },
+    {
+     "label": "German wine 🇩🇪",
+     "tag": "bad"
+    }
+   ],
+   "bg": "rays",
+   "s": 1.66,
+   "e": 3.31
+  },
+  {
+   "kind": "big",
+   "title": "THE *EXPERIMENT*",
+   "icon": "🧪",
+   "source": "North, Hargreaves & McKendrick, Nature, 1997",
+   "bg": "grid",
+   "s": 3.31,
+   "e": 5.4
+  },
+  {
+   "kind": "big",
+   "title": "THE *EXPERIMENT*",
+   "icon": "🧪",
+   "source": "North, Hargreaves & McKendrick, Nature, 1997",
+   "bg": "grid",
+   "s": 5.4,
+   "e": 7.5,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "FRENCH *MUSIC*",
+   "items": [
+    {
+     "label": "French",
+     "value": 40,
+     "display": "40"
+    },
+    {
+     "label": "German",
+     "value": 8,
+     "display": "8"
+    }
+   ],
+   "pick": 0,
+   "source": "Nature, 1997",
+   "bg": "stripes",
+   "s": 7.5,
+   "e": 9.59
+  },
+  {
+   "kind": "bars",
+   "title": "FRENCH *MUSIC*",
+   "items": [
+    {
+     "label": "French",
+     "value": 40,
+     "display": "40"
+    },
+    {
+     "label": "German",
+     "value": 8,
+     "display": "8"
+    }
+   ],
+   "pick": 0,
+   "source": "Nature, 1997",
+   "bg": "stripes",
+   "s": 9.59,
+   "e": 11.67,
+   "cont": 1,
+   "sfx": [
+    {
+     "f": "wyr/sfx/whoosh.wav",
+     "at": 0,
+     "v": 0.24
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "GERMAN *MUSIC*",
+   "items": [
+    {
+     "label": "French",
+     "value": 12,
+     "display": "12"
+    },
+    {
+     "label": "German",
+     "value": 22,
+     "display": "22"
+    }
+   ],
+   "pick": 1,
+   "source": "Nature, 1997",
+   "bg": "blueprint",
+   "s": 11.67,
+   "e": 15.2
+  },
+  {
+   "kind": "outro",
+   "title": "LISTEN *NEXT TIME*",
+   "bg": "rays",
+   "s": 15.2,
+   "e": 21.61
+  }
+ ],
+ "captions": [
+  {
+   "t": "Scientists made people buy French wine just by changing the music.",
+   "s": 0.05,
+   "e": 3.16
+  },
+  {
+   "t": "British psychologists put French and German wines side by side in a supermarket.",
+   "s": 3.36,
+   "e": 7.35
+  },
+  {
+   "t": "With French accordion music, French wine outsold German wine forty bottles to eight.",
+   "s": 7.55,
+   "e": 11.52
+  },
+  {
+   "t": "With German beer hall music, German wine won, twenty-two to twelve.",
+   "s": 11.72,
+   "e": 15.05
+  },
+  {
+   "t": "And most shoppers said the music didn't affect them at all. Listen to what's playing next time you shop. Follow for more.",
+   "s": 15.25,
+   "e": 20.86
+  }
+ ],
+ "voice": "money/audio/m-2026-12-09-s2-voz.wav",
+ "total": 21.61,
+ "brand": "MONEY DECODED"
+}
