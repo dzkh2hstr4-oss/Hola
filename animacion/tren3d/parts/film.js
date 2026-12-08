@@ -30,7 +30,9 @@ const T = {
   movil: LS(14), numero: wt(14, 'número'), toca: wt(14, 'toca'), baja: wt(14, 'baja'),
   puerta: LS(15), abierta: wt(15, 'abierta'), final: LS(16),
 };
-T.off = DUR - 1.6;
+T.off = LS(17) - .3;                                    // the question: what do you do?
+T.puertaTren = wt(17, 'la'); T.subes = LS(18); T.ventanaO = wt(18, 'o'); T.entras = LS(19); T.lleva = wt(19, 'y');
+T.que = LS(20); T.qA = wt(20, 'la', 0); T.qB = wt(20, 'o'); T.sigueme = LS(21);
 
 // ---------- the world, in metres: the booth at the origin looking down -z, the track on a ledge up the mountain ----------
 const LEDGE = 16, TRACKZ = -104, RAIL = LEDGE + .25, TUNNEL = 140, CROSS = 0;
@@ -94,7 +96,7 @@ function digits(g, str, x, y, sz, col) {                      // 7-segment displ
     cx += w + th * 1.7;
   }
 }
-const CLOCKTX = ['3:16', '3:17'].map(s => canvasTex(256, 112, (g, w, h) => { g.fillStyle = '#050505'; g.fillRect(0, 0, w, h); g.shadowColor = '#ff2020'; g.shadowBlur = 14; digits(g, s, 40, 18, 76, '#ff3030'); }));
+const CLOCKTX = ['3:16', '3:17', '3:20'].map(s => canvasTex(256, 112, (g, w, h) => { g.fillStyle = '#050505'; g.fillRect(0, 0, w, h); g.shadowColor = '#ff2020'; g.shadowBlur = 14; digits(g, s, 40, 18, 76, '#ff3030'); }));
 const SIGN = canvasTex(512, 400, () => {});
 let signKey = '';
 function paintSign(t) {
@@ -397,7 +399,13 @@ const SHOTS = [
   S(T.movil - .08, t => ({ p: BOOTHEYE, l: [0, .9, -6], fov: 60, pov: 'booth', phone: true })),                                                  // your phone
   S(T.puerta - .08, t => ({ p: [lerp(-19, -22, prog(t, T.puerta, T.final)), 1.66, -2], l: [-30, 1.5, -2], fov: 58, pov: 'walk' })),                // you walk to the factory door
   S(T.final - .08, t => ({ p: [lerp(-22.4, -24.4, ease(prog(t, T.final, T.off))), 1.66, -2], l: [-30, 1.3, -2], fov: 58, pov: 'walk' })),          // you didn't open it
-  S(T.off, t => ({ black: true })),
+  S(T.off, t => ({ p: [.45, 1.45, -.45], l: [.75, 1.0, -1.15], fov: 34, pov: 'booth' })),                                                         // 3:20
+  S(T.puertaTren - .08, t => ({ p: [lerp(3.5, 2, prog(t, T.puertaTren, T.subes)), LEDGE + 2.0, TRACKZ + lerp(13, 9.5, prog(t, T.puertaTren, T.subes))], l: [0, LEDGE + 2.3, TRACKZ], fov: 50 })), // the door is still open
+  S(T.subes - .08, t => ({ p: [lerp(9, 6, ease(prog(t, T.subes, T.ventanaO))), LEDGE + 1.9, DOOR.z + lerp(6, 4.2, ease(prog(t, T.subes, T.ventanaO)))], l: [0, LEDGE + 2.3, TRACKZ + 1.6], fov: 50 })),      // if you get on
+  S(T.ventanaO - .08, t => ({ p: [lerp(-28, -8, prog(t, T.ventanaO, T.entras)), LEDGE + 3.4, TRACKZ + 12], l: [lerp(-22, -2, prog(t, T.ventanaO, T.entras)), LEDGE + 3.3, TRACKZ], fov: 48 })), // standing in a window
+  S(T.entras - .08, t => ({ p: [lerp(-18, -21.5, prog(t, T.entras, T.lleva)), 1.7, 2], l: [-30, 1.5, -2], fov: 48 })),                                             // if you go in
+  S(T.lleva - .08, t => ({ p: [lerp(-27.3, -28.5, ease(prog(t, T.lleva, T.que))), 1.73, -2], l: [-29.6, 1.715, -2], fov: 30 })),                                     // he has been waiting
+  S(T.que - .08, t => ({ p: [14, lerp(30, 44, prog(t, T.que, DUR)), lerp(42, 50, prog(t, T.que, DUR))], l: [-6, 8, -62], fov: 56, cards: true })),                  // what do you do?
 ].map((s, i, a) => ({ ...s, to: a[i + 1] ? a[i + 1].from : DUR }));
 const shotAt = t => SHOTS.find(s => t >= s.from && t < s.to) || SHOTS[SHOTS.length - 1];
 const EVENTS = [];
@@ -421,8 +429,8 @@ function world(t, shot, c) {
   TW.forEach(w => { const a = ONE[w.c + ',' + w.k], L = pass2 ? Math.max(a ? prog(t, a, a + .12) : 0, prog(t, T.todasV - .25, T.todasV)) : 0;
     w.m.material.emissiveIntensity = 1.6 * L; w.sil.visible = L > .5 && (!!a || t > T.alguienV - .4); anyLit = Math.max(anyLit, L); });
   trainIn.position.x = xh + carX0(2) + 10; trainIn.intensity = 30 * anyLit;
-  DOORS.forEach(D => { const open = D.c === 2 ? prog(t, T.antes - .2, T.antes + .5) * (1 - prog(t, DBL.board + .8, DBL.board + 1.6)) : 0;
-    D.d.position.x = carX0(D.c) + 10 + 1.45 * open; D.dark.material.emissiveIntensity = open * .7 + (t > T.todasV ? .8 : 0);
+  DOORS.forEach(D => { const open = D.c === 2 ? Math.max(prog(t, T.antes - .2, T.antes + .5) * (1 - prog(t, DBL.board + .8, DBL.board + 1.6)), prog(t, T.off, T.off + .8)) : 0;
+    D.d.position.x = carX0(D.c) + 10 + 1.45 * open; D.dark.material.emissiveIntensity = Math.min(.9, open * .35 + (t > T.todasV ? .55 : 0));
     D.dg.material.emissiveIntensity = t > T.todasV - .2 ? 1.2 : 0; });
   reflector.visible = !!shot.refl; door2Glass.visible = !shot.refl;
   // brake sparks
@@ -441,7 +449,7 @@ function world(t, shot, c) {
   lampL.intensity = out ? 0 : 160; lampB.material.uniforms.I.value = out ? 0 : .32; lampG.material.opacity = out ? 0 : 1; lampPool.material.opacity = out ? 0 : .3;
   let litW = 0; FWIN.forEach(w => { const off = lightsOff(w.i, FWIN.n), k = t < off ? 1 : 0; w.m.material.emissiveIntensity = 1.1 * k; litW += k; });
   factoryL.intensity = 120 * litW / FWIN.n;
-  BOOTH.userData.clock.material[4].map = CLOCKTX[t < T.diecisiete ? 0 : 1];
+  BOOTH.userData.clock.material[4].map = CLOCKTX[t < T.diecisiete ? 0 : t < T.off - .2 ? 1 : 2];
   BOOTH.userData.arms.visible = shot.pov === 'booth';
   paintSign(t);
   // the car
@@ -514,14 +522,45 @@ function lens(t, frame) {
   const f = flash(t); if (f > 0) { ctx.fillStyle = `rgba(190,210,255,${.35 * f})`; ctx.fillRect(0, 0, W, H); }
 }
 
+// ---------- the end: what do you do? two cards, A and B, as the narrator reads them ----------
+const THUMB = {};
+function thumb(key, tt, p, l, fov, pov) {     // a still of the world, rendered once and kept
+  if (THUMB[key]) return THUMB[key];
+  cam.fov = fov; cam.updateProjectionMatrix(); cam.position.set(...p); cam.lookAt(...l); cam.userData.span = 10;
+  world(tt, { pov }); R.render(scene, cam);
+  const c = document.createElement('canvas'); c.width = c.height = 330; const g = c.getContext('2d');
+  g.drawImage(R.domElement, 0, (H - W) / 2, W, W, 0, 0, 330, 330); return THUMB[key] = c;
+}
+function card(t, y, img, letter, lines, active, at) {
+  const a = easeOut(prog(t, at - .2, at + .25)); if (a <= 0) return;
+  const x = 46, w = W - 92, h = 370;
+  ctx.save(); ctx.globalAlpha = a; ctx.translate(0, (1 - a) * 40);
+  ctx.fillStyle = 'rgba(12,13,16,.92)'; ctx.beginPath(); ctx.roundRect(x, y, w, h, 34); ctx.fill();
+  ctx.lineWidth = active ? 8 : 3; ctx.strokeStyle = active ? '#e3262b' : 'rgba(255,255,255,.18)'; ctx.stroke();
+  ctx.save(); ctx.beginPath(); ctx.roundRect(x + 20, y + 20, 330, 330, 22); ctx.clip(); ctx.drawImage(img, x + 20, y + 20); ctx.restore();
+  ctx.fillStyle = '#e3262b'; ctx.font = '900 104px Inter, sans-serif'; ctx.textBaseline = 'top'; ctx.fillText(letter, x + 390, y + 34);
+  ctx.fillStyle = '#fff'; ctx.font = '800 60px Inter, sans-serif'; lines.forEach((l, i) => ctx.fillText(l, x + 390, y + 166 + i * 72));
+  ctx.restore(); claim('tarjeta ' + letter, 'keep', x, y, w, h);
+}
+function cards(t) {
+  const A = thumb('A', T.off + 4, [3, LEDGE + 2.6, TRACKZ + 14], [1, LEDGE + 3, TRACKZ], 46, null);
+  const B = thumb('B', T.final + 3, [-26.6, 1.7, -2], [-30, 1.45, -2], 52, 'walk');
+  const out = 1 - prog(t, T.sigueme - .1, T.sigueme + .5);
+  if (out <= 0) return;
+  ctx.save(); ctx.globalAlpha = out;
+  ctx.fillStyle = `rgba(0,0,0,${.35 * prog(t, T.qA - .3, T.qA + .2)})`; ctx.fillRect(0, 0, W, H);
+  card(t, 470, A, 'A', ['Subes', 'al tren'], t >= T.qA - .1 && t < T.qB - .1, T.qA);
+  card(t, 880, B, 'B', ['Entras en', 'la fábrica'], t >= T.qB - .1, T.qB);
+  ctx.restore();
+}
+
 // ---------- frame ----------
 const UP = V(0, 1, 0);
 function draw(frame) {
   const t = frame / FPS; LAYOUT = [];
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.filter = 'none';
   const shot = shotAt(t), c = shot.f(t);
-  if (c.black) { ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H); ctx.font = '700 66px Inter, sans-serif'; ctx.fillStyle = '#e9edf1'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    ctx.globalAlpha = prog(t, T.off + .3, T.off + .8); ctx.fillText('Continuará…', W / 2, H / 2); ctx.globalAlpha = 1; claim('fin', 'text', W / 2 - 220, H / 2 - 40, 440, 80); window.LAYOUT = LAYOUT; return; }
+    if (c.cards) { cards(-1); }                // make sure the two stills exist before this frame's world is set
   // handheld: a slow drift (more when it is you holding the camera), a step bob when you walk
   const hand = c.pov ? 1.8 : 1, k = 50 / c.fov;
   cam.fov = c.fov; cam.updateProjectionMatrix(); cam.position.set(...c.p);
@@ -541,6 +580,8 @@ function draw(frame) {
   }
   if (c.pov === 'booth' && !c.phone && c.l[2] < -5) glassDrops(t);
   lens(t, frame);
+  if (c.cards) cards(t);
+  if (t > DUR - 1.3) { ctx.fillStyle = `rgba(0,0,0,${prog(t, DUR - 1.3, DUR - .2)})`; ctx.fillRect(0, 0, W, H); }
   captions(t);
   window.LAYOUT = LAYOUT;
 }
@@ -550,4 +591,4 @@ EVENTS.push([1.1, 'thunder'], [T.ati + .3, 'thunder'], [T.suena, 'whistle']);
 for (let x = 0; x < 36; x++) EVENTS.push([lightsOff(x * 2, FWIN.n), x % 6 ? '' : 'clunk']);
 EVENTS.push([T.todas, 'clunk'], [TB, 'brake'], [T.abre, 'cardoor'], [DBL.out + .3, 'steps'], [T.gira, 'sting'], [T.ati, 'hit']);
 EVENTS.push([T.enciende + .6, 'click'], [T.otra1, 'click'], [T.otra2, 'click'], [T.todasV - .2, 'clickall']);
-EVENTS.push([T.movil, 'buzz'], [T.toca, 'msg'], [T.baja, 'msg'], [T.puerta + .5, 'creak'], [T.final + .9, 'hit'], [T.off, 'end']);
+EVENTS.push([T.movil, 'buzz'], [T.toca, 'msg'], [T.baja, 'msg'], [T.puerta + .5, 'creak'], [T.final + .9, 'hit'], [T.off, 'end'], [T.puertaTren, 'click'], [T.lleva, 'hit'], [T.que, 'sting'], [T.qA, 'msg'], [T.qB, 'msg']);

@@ -38,13 +38,13 @@ window.SCORE = ac => {
   const CH = [[45, 52, 57, 60], [41, 48, 53, 57], [38, 45, 50, 53], [40, 47, 52, 56], [45, 52, 57, 60], [41, 48, 53, 56], [44, 51, 56, 59]];
   const inPhone = t => t >= T.movil - .1;
   SEGS.slice(0, -1).forEach((a, i) => {
-    const d = SEGS[i + 1] - a; if (a >= T.off) return;
+    const d = SEGS[i + 1] - a;
     const ch = CH[i % CH.length], v = (a > T.suena ? .03 : .022) * (inPhone(a) ? .6 : 1);
     ch.forEach((m, j) => [-.003, .003].forEach(dt => tone(j === 0 ? 'sawtooth' : 'triangle', fq(m) * (1 + dt), a, d + 1.2, v * (j ? .6 : .8), { a: .25, filt: j === 0 ? 450 : 900, hold: Math.max(0, d - .3) })));
   });
   // the clock: tick on every beat (tock on the off-beat once the whistle has sounded)
   BEATS.forEach(B => {
-    if (B.t >= T.off) return;
+    if (B.t >= DUR - 1.5) return;
     const v = (B.t > T.suena ? .11 : .08) * (B.k === 0 ? 1.5 : 1);
     noise(B.t, .035, v, 'bandpass', 3800, 3); tone('sine', 1900, B.t, .03, v * .25);
     if (B.t > T.suena && B.len > .7) noise(B.t + B.len / 2, .03, v * .55, 'bandpass', 2600, 3);
