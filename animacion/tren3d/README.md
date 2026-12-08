@@ -1,13 +1,16 @@
 # El tren de las 3:17 (versión 3D)
 
-Esta es la versión 3D del corto de terror vertical (1080×1920, unos 82 s). Imita el aspecto del vídeo
+Esta es la versión 3D del corto de terror vertical (1080×1920, unos 110 s). Imita el aspecto del vídeo
 de referencia:
 
 - un mundo 3D de noche, con hierba, focos y conos de luz;
 - lluvia y niebla;
 - cámara al hombro, a menudo en primera persona: tus manos sobre la mesa de la garita, el cartel
   en la pared, el reloj, tu móvil y la linterna mientras caminas hacia la puerta;
-- subtítulos arriba que se escriben palabra a palabra.
+- subtítulos arriba que se escriben palabra a palabra;
+- un final de elección, como el de la referencia: qué arriesgas con cada opción, el reloj a las 3:20,
+  "¿Qué haces?" sobre un plano alto y dos tarjetas (A: subes al tren, B: entras en la fábrica) con
+  miniatura, letra roja y borde rojo en la opción que se lee. Cierra con "Sígueme para ver cómo sigue".
 
 Todo se genera con código. La escena es three.js, metido dentro de la propia página, así que no se
 carga ningún archivo. Los relieves, las texturas (hierba, carretera, cartel, reloj, pantalla del
@@ -38,4 +41,7 @@ y grave, con algo de sala.
 - `layout-check.mjs`: CLEAN.
 - `asset-audit.mjs`: la página no hace ninguna petición de red. Los avisos estáticos son código de
   cargadores (`fetch`, `URL`) que trae dentro three.js y que esta página nunca llama.
-- `sync-check.mjs`: los cortes caen en el tiempo fuerte de la música.
+- `sync-check.mjs`: 29 de 31 cortes caen en el tiempo fuerte. Los dos golpes que marca como STARTLE
+  (las luces que se apagan y "lleva toda la noche esperándote") son sustos buscados.
+- Para no rehacer los 30 min de render, `scripts/render-desde.mjs --from <frame>` renderiza solo el
+  final y luego se empalma con ffmpeg.
