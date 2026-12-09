@@ -3,3 +3,4 @@ dist/
 .env
 product/dist/
 __pycache__/
+.download-token
