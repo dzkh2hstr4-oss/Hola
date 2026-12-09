@@ -1,0 +1,17 @@
+{
+  "name": "nexora-ai-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NEXORA AI — static bilingual website (ES/EN) and Growth Kit product build.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs",
+    "serve": "node scripts/serve.mjs",
+    "kit": "python3 product/build_kit.py",
+    "test": "node scripts/build.mjs && node --test tests/site.test.mjs",
+    "test:kit": "python3 -m unittest discover -s tests -p 'test_*.py'"
+  }
+}
