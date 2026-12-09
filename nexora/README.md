@@ -93,3 +93,13 @@ Costes y servicios: `docs/03-costes-y-servicios.md` (≈ 72 € el primer año).
 ## Principios del proyecto
 
 Sin testimonios, clientes, estadísticas ni urgencias inventadas (hay un test que lo vigila); todos los ejemplos del producto están marcados como ficticios; los formularios piden el mínimo de datos y el consentimiento nunca viene premarcado.
+
+## Entrega del producto tras el pago (Stripe Payment Links)
+
+Stripe no entrega archivos. Por eso, si defines `DOWNLOAD_TOKEN` (y has ejecutado `npm run kit`), el build crea una página privada `/descarga-<TOKEN>/` con el ZIP del kit. Esa página no se enlaza, no aparece en el sitemap y lleva `noindex`.
+
+1. Genera un token aleatorio (12+ letras minúsculas y números) y ponlo en `.env` o en las variables de Netlify. No lo subas a Git.
+2. En Stripe → Payment Link → *Después del pago* → *No mostrar la página de confirmación*, pon `https://TU-WEB/descarga-<TOKEN>/`.
+3. Pon el enlace `https://buy.stripe.com/...` en `CHECKOUT_URL_GROWTH_KIT`.
+
+Es una protección sencilla (URL secreta): quien tenga el enlace puede descargar. Si cambias el token, el enlace antiguo deja de funcionar. Para más control en el futuro, usa la entrega de archivos de una plataforma como Lemon Squeezy o Gumroad, o una función serverless que verifique el pago.

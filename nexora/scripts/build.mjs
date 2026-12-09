@@ -18,7 +18,7 @@ if (existsSync(envFile)) {
 
 const { default: cfg } = await import('../site.config.mjs');
 const { ROUTES, url, layout } = await import('../src/render.mjs');
-const { pages, notFoundBody } = await import('../src/pages.mjs');
+const { pages, notFoundBody, downloadBody } = await import('../src/pages.mjs');
 const content = {
   es: (await import('../src/content/es.mjs')).default,
   en: (await import('../src/content/en.mjs')).default,
@@ -91,6 +91,22 @@ write('index.html', `<!DOCTYPE html>
 cpSync(join(ROOT, 'src/assets'), join(DIST, 'assets'), { recursive: true });
 cpSync(join(ROOT, 'static'), DIST, { recursive: true });
 
+// Private post-purchase download page: only when DOWNLOAD_TOKEN is set and the kit ZIP has been built.
+const DOWNLOAD_TOKEN = (process.env.DOWNLOAD_TOKEN || '').trim();
+const KIT_ZIP = join(ROOT, 'product/dist/NEXORA-Growth-Kit-v1.0.zip');
+const downloadDir = DOWNLOAD_TOKEN && /^[a-z0-9]{12,}$/.test(DOWNLOAD_TOKEN) && existsSync(KIT_ZIP) ? `descarga-${DOWNLOAD_TOKEN}` : '';
+if (DOWNLOAD_TOKEN && !downloadDir) console.warn('! DOWNLOAD_TOKEN set but invalid (min 12 lowercase letters/digits) or kit ZIP missing (run npm run kit): download page skipped');
+if (downloadDir) {
+  cpSync(KIT_ZIP, join(DIST, downloadDir, 'NEXORA-Growth-Kit-v1.0.zip'));
+  write(`${downloadDir}/index.html`, layout({
+    cfg, t: content.es, lang: 'es', routeKey: null,
+    title: 'NEXORA GROWTH KIT — Descarga / Download',
+    description: 'Descarga privada del NEXORA GROWTH KIT tras la compra. Private download of the NEXORA GROWTH KIT after purchase.',
+    body: downloadBody(`/${downloadDir}/NEXORA-Growth-Kit-v1.0.zip`),
+    noindex: true,
+  }));
+}
+
 // robots.txt + sitemap.xml
 write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /es/thanks/\nDisallow: /en/thanks/\n\nSitemap: ${cfg.siteUrl}/sitemap.xml\n`);
 const sitemapRoutes = Object.keys(ROUTES).filter((k) => k !== 'thanks');
@@ -145,7 +161,12 @@ write('_headers', `/*
 
 /downloads/*
   Cache-Control: public, max-age=3600
-`);
+${downloadDir ? `
+/${downloadDir}/*
+  X-Robots-Tag: noindex, nofollow
+  Referrer-Policy: no-referrer
+  Cache-Control: private, no-store
+` : ''}`);
 
 console.log(`✔ Built ${count} pages + 404 + root into ${DIST}`);
 console.log(`  Checkout: ${cfg.checkout.growthKit ? 'CONNECTED' : 'not connected (waitlist mode)'} · Site URL: ${cfg.siteUrl}`);

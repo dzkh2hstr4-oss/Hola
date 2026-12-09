@@ -42,7 +42,7 @@ export default {
     available: 'Available',
     preparing: 'In preparation',
     free: 'Free',
-    priceNote: 'Experimental launch price. VAT/sales tax for your country is calculated at checkout.',
+    priceNote: 'Experimental launch price. Taxes (VAT) included.',
     buy: 'Buy Growth Kit',
     notifyMe: 'Notify me at launch',
     checkoutNotReady:

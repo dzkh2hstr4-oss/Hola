@@ -135,6 +135,18 @@ test('checkout mode: buy button and Offer schema when CHECKOUT_URL_GROWTH_KIT is
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
+test('private download page: noindex, ZIP included, not in sitemap or robots', { skip: !existsSync(join(ROOT, 'product/dist/NEXORA-Growth-Kit-v1.0.zip')) && 'kit ZIP not built' }, () => {
+  const dir = build({ DOWNLOAD_TOKEN: 'testtoken1234abcd' });
+  try {
+    const page = readFileSync(join(dir, 'descarga-testtoken1234abcd/index.html'), 'utf8');
+    assert.match(page, /<meta name="robots" content="noindex">/);
+    assert.match(page, /href="\/descarga-testtoken1234abcd\/NEXORA-Growth-Kit-v1\.0\.zip" download/);
+    assert.ok(existsSync(join(dir, 'descarga-testtoken1234abcd/NEXORA-Growth-Kit-v1.0.zip')));
+    for (const f of ['sitemap.xml', 'robots.txt']) assert.ok(!readFileSync(join(dir, f), 'utf8').includes('descarga-'), f);
+    assert.match(readFileSync(join(dir, '_headers'), 'utf8'), /\/descarga-testtoken1234abcd\/\*\n  X-Robots-Tag: noindex/);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
 test('honest marketing: no countdowns, testimonials or income guarantees in the site copy', () => {
   const text = JSON.stringify([es, en]).toLowerCase();
   for (const bad of ['últimas unidades', 'only today', 'solo hoy', 'garantizamos ingresos', 'guaranteed income', '★★★★★']) {

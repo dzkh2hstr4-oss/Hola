@@ -373,3 +373,20 @@ export function notFoundBody(all) {
       </div>
     </section>`).join('\n');
 }
+
+export function downloadBody(file) {
+  // Private post-purchase download page (bilingual). Only built when DOWNLOAD_TOKEN is set; never linked or indexed.
+  const blocks = [
+    { lang: 'es', h: 'Gracias por tu compra', p: 'Tu pago se ha completado. Descarga aquí tu NEXORA GROWTH KIT. Recibirás también el recibo de Stripe por correo.', b: 'Descargar Growth Kit (ZIP)', n: 'Guarda el archivo en tu ordenador: este enlace es personal, no lo compartas. ¿Algún problema con la descarga? Escríbenos desde la página de contacto.', c: '/es/contact/', cl: 'Contacto' },
+    { lang: 'en', h: 'Thank you for your purchase', p: 'Your payment is complete. Download your NEXORA GROWTH KIT here. You will also receive the Stripe receipt by email.', b: 'Download Growth Kit (ZIP)', n: 'Save the file on your computer: this link is personal, please do not share it. Any problem with the download? Write to us from the contact page.', c: '/en/contact/', cl: 'Contact' },
+  ];
+  return blocks.map((x) => `
+    <section class="page-hero center-page" lang="${x.lang}">
+      <div class="container narrow center">
+        <h1>${esc(x.h)}</h1>
+        <p class="lead">${esc(x.p)}</p>
+        <p class="mt"><a class="btn btn-primary" href="${esc(file)}" download>${esc(x.b)}</a></p>
+        <p class="mt small">${esc(x.n)} <a href="${x.c}">${esc(x.cl)}</a></p>
+      </div>
+    </section>`).join('\n');
+}

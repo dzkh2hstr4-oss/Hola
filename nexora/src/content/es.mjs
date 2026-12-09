@@ -42,7 +42,7 @@ export default {
     available: 'Disponible',
     preparing: 'En preparación',
     free: 'Gratis',
-    priceNote: 'Precio experimental de lanzamiento. IVA según tu país, calculado en el pago.',
+    priceNote: 'Precio experimental de lanzamiento. Impuestos (IVA) incluidos.',
     buy: 'Comprar Growth Kit',
     notifyMe: 'Avísame del lanzamiento',
     checkoutNotReady:
