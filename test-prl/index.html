@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test PRL temes 3 i 4</title>
+<meta name="claude:search" content="Test interactiu tipus examen per estudiar Prevenció de Riscos Laborals, temes 3 i 4 de FOL/IPO: marc normatiu, drets i deures, EPI, senyalització, avaluació de riscos, organització de la prevenció i delegats de prevenció. Respons preguntes de quatre opcions, veus l'explicació a l'instant i fas un simulacre de 30 preguntes amb nota. Té l'estil dels senyals de seguretat, en groc, negre i blau.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: directe, d'entrenador d'estudi, ràpid de llegir al mòbil
+   IDEA: un plafó de senyalització de seguretat a l'obra
+   PICTURE: la mateixa targeta de pregunta, amb franja groga i negra a 45º
+   COLOUR and TYPE: groc senyal #ffcc00, negre #15140f, blau obligació #0a5cad, verd salvament #0f8a3c, vermell prohibició #c8102e; Archivo
+   LAYOUT: una sola columna estreta, marcador a dalt, pregunta, opcions, explicació */
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ee,#121210);--card:light-dark(#ffffff,#1d1c18);--ink:light-dark(#15140f,#f1efe6);--mute:light-dark(#5d5a50,#b3afa2);--line:light-dark(#dedad0,#34322b);--y:#ffcc00;--b:light-dark(#0a5cad,#5aa2ec);--g:light-dark(#0f8a3c,#4cc77a);--r:light-dark(#c8102e,#ff6b7d);--gs:light-dark(#e5f4ea,#16301f);--rs:light-dark(#fbe7ea,#3a1a1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+.hazard{height:14px;background:repeating-linear-gradient(-45deg,var(--y) 0 18px,#15140f 18px 36px)}
+.wrap{max-width:720px;margin:0 auto;padding:20px max(4vw,14px) 60px}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.05;margin:6px 0 4px;text-wrap:balance;font-weight:800}
+.sub{color:var(--mute);margin:0 0 16px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+button{font:inherit;color:inherit;cursor:pointer}
+.tab{min-height:44px;padding:8px 14px;border-radius:10px;border:2px solid var(--ink);background:transparent;font-weight:600}
+.tab[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tab:focus-visible,.opt:focus-visible,.go:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.score div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.score b{display:block;font-size:22px;line-height:1.1}
+.score span{font-size:13px;color:var(--mute)}
+.bar{height:8px;background:var(--line);border-radius:6px;overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;background:var(--b);width:0;transition:width .3s}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:14px;overflow:hidden}
+.card .in{padding:18px}
+.tag{display:inline-block;font-size:13px;font-weight:600;background:var(--y);color:#15140f;padding:2px 10px;border-radius:20px;margin-bottom:10px}
+.q{font-size:clamp(18px,4.4vw,21px);font-weight:600;line-height:1.35;margin:0 0 14px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;min-height:48px;padding:12px 14px;border-radius:10px;border:2px solid var(--line);background:transparent;display:flex;gap:10px;align-items:flex-start}
+.opt .l{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid currentColor;display:grid;place-items:center;font-size:13px;font-weight:800}
+.opt:hover:not(:disabled){border-color:var(--b)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--g);background:var(--gs)}
+.opt.ko{border-color:var(--r);background:var(--rs)}
+.exp{margin-top:14px;padding:12px 14px;border-radius:10px;border-left:6px solid var(--g);background:var(--gs)}
+.exp.bad{border-left-color:var(--r);background:var(--rs)}
+.exp b{display:block;margin-bottom:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.go{min-height:48px;padding:10px 20px;border-radius:10px;border:0;background:var(--ink);color:var(--bg);font-weight:800;flex:1}
+.go.alt{background:transparent;color:var(--ink);border:2px solid var(--line);flex:none}
+.hint{font-size:13px;color:var(--mute);margin-top:12px}
+.end h2{font-size:clamp(24px,6vw,34px);margin:0 0 6px;line-height:1.1}
+.big{font-size:clamp(56px,16vw,88px);font-weight:800;line-height:1}
+.pass{color:var(--g)}.fail{color:var(--r)}
+.miss{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.miss li{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:15px}
+.miss li em{display:block;font-style:normal;color:var(--g);font-weight:600}
+.sum section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.sum h3{margin:0 0 8px;font-size:18px}
+.sum ul{margin:0;padding-left:20px}.sum li{margin:3px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:6px 6px;text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute)}
+.mx td,.mx th{text-align:center;font-size:13px}
+.T{background:#fff7c2;color:#15140f}.TO{background:#ffe24d;color:#15140f}.MO{background:#f7b38f;color:#15140f}.I{background:#c9c9c9;color:#15140f}.IN{background:#e2433a;color:#fff}
+.hidden{display:none}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<div class="hazard"></div>
+<div class="wrap">
+  <h1>PRL, temes 3 i 4: test d'entrenament</h1>
+  <p class="sub">Basat en les diapositives de la professora i en el model d'examen. Encert +0,3 · errada −0,06 · en blanc 0.</p>
+
+  <div class="tabs" role="group" aria-label="Mode">
+    <button class="tab" id="t-sim" aria-pressed="true">Simulacre 30</button>
+    <button class="tab" id="t-all" aria-pressed="false">Pràctica (totes)</button>
+    <button class="tab" id="t-sum" aria-pressed="false">Resum ràpid</button>
+  </div>
+
+  <div id="quiz">
+    <div class="score">
+      <div><b id="s-n">0/30</b><span>pregunta</span></div>
+      <div><b id="s-ok" class="pass">0</b><span>encerts</span></div>
+      <div><b id="s-ko" class="fail">0</b><span>errades</span></div>
+      <div><b id="s-g">0,00</b><span>nota</span></div>
+    </div>
+    <div class="bar"><i id="prog"></i></div>
+    <div class="card"><div class="in" id="box"></div></div>
+  </div>
+
+  <div id="sum" class="sum hidden">
+    <section><h3>Lleis i normes</h3><ul>
+      <li><b>Llei 31/1995</b> de PRL. Va transposar la <b>Directiva marc 89/391/CEE</b>. També hi ha la Constitució del 1978.</li>
+      <li>Les normes de PRL són <b>dret necessari mínim indisponible</b>: es poden millorar, però no empitjorar.</li>
+      <li><b>RD 39/1997</b> serveis de prevenció · <b>485</b> senyalització · <b>486</b> llocs de treball · <b>487</b> càrregues · <b>488</b> pantalles · <b>664</b> agents biològics · <b>773</b> EPI.</li>
+      <li>Infraccions: <b>LISOS</b>.</li></ul></section>
+    <section><h3>Organismes</h3><ul>
+      <li>Internacionals: <b>OIT</b> i <b>Agència Europea</b> per a la Seguretat i Salut.</li>
+      <li><b>INSST</b>: estudia, investiga i assessora. <b>No</b> vigila ni sanciona.</li>
+      <li><b>ITSS</b> (Inspecció de Treball): vigila, controla i proposa la sanció. Qui sanciona és l'autoritat laboral. També elabora els informes d'accidents greus i mortals.</li></ul></section>
+    <section><h3>Sancions a l'empresa</h3>
+      <table><tr><th>Tipus</th><th>Quantia</th><th>Prescriu</th></tr>
+      <tr><td>Lleus</td><td>45 – 2.450 €</td><td>1 any</td></tr>
+      <tr><td>Greus</td><td>2.451 – 49.180 €</td><td>3 anys</td></tr>
+      <tr><td>Molt greus</td><td>49.181 – 983.736 €</td><td>5 anys</td></tr></table></section>
+    <section><h3>Matriu de risc</h3>
+      <table class="mx"><tr><th></th><th>Lleugerament danyós</th><th>Danyós</th><th>Extremadament danyós</th></tr>
+      <tr><th>Baixa</th><td class="T">Trivial</td><td class="TO">Tolerable</td><td class="MO">Moderat</td></tr>
+      <tr><th>Mitjana</th><td class="TO">Tolerable</td><td class="MO">Moderat</td><td class="I">Important</td></tr>
+      <tr><th>Alta</th><td class="MO">Moderat</td><td class="I">Important</td><td class="IN">Intolerable</td></tr></table>
+      <ul><li>Probabilitat alta: sempre o quasi sempre · mitjana: <b>algunes vegades</b> · baixa: rares vegades.</li>
+      <li>Trivial: no cal cap acció · Important: no començar fins que es redueixi · Intolerable: ni començar ni continuar; si no es pot reduir, es prohibeix.</li>
+      <li>Prioritats de la planificació: important 1, moderat 2, tolerable 3, trivial 4.</li></ul></section>
+    <section><h3>Delegats de prevenció (DP)</h3>
+      <table><tr><th>Treballadors</th><th>DP</th></tr>
+      <tr><td>1 – 30</td><td>1 (el delegat de personal)</td></tr>
+      <tr><td>31 – 49</td><td>1, elegit pels delegats de personal</td></tr>
+      <tr><td>50 – 100</td><td>2 + comitè (2+2)</td></tr>
+      <tr><td>101 – 500</td><td>3</td></tr><tr><td>501 – 1.000</td><td>4</td></tr>
+      <tr><td>1.001 – 2.000</td><td>5</td></tr><tr><td>2.001 – 3.000</td><td>6</td></tr>
+      <tr><td>3.001 – 4.000</td><td>7</td></tr><tr><td>4.001 o més</td><td>8</td></tr></table>
+      <ul><li>Comitè de seguretat i salut des de <b>50</b> treballadors, paritari: DP + el mateix nombre de representants de l'empresa.</li>
+      <li>Els DP els elegeixen els representants del personal, d'entre ells mateixos.</li></ul></section>
+    <section><h3>Organització i auditories</h3><ul>
+      <li>5 formes: l'empresari ho assumeix personalment · es designen treballadors · servei propi · servei aliè · servei mancomunat.</li>
+      <li>L'auditoria inicial es fa en els <b>12 primers mesos</b>. Després, cada <b>4 anys</b>, o cada <b>2</b> si l'activitat és perillosa. N'estan exemptes les empreses de fins a 50 treballadors sense activitats perilloses.</li>
+      <li>Nivells: bàsic (el mòdul IPO capacita per al bàsic) · intermedi (<b>300 h</b>) · superior.</li></ul></section>
+    <section><h3>Senyals en forma de panell</h3><ul>
+      <li><b>Prohibició</b>: vora i banda vermelles (35 %), pictograma negre.</li>
+      <li><b>Advertiment</b>: groc o ataronjat (50 %), pictograma negre.</li>
+      <li><b>Obligació</b>: blau (50 %), pictograma blanc.</li>
+      <li><b>Incendis</b>: vermell (50 %) · <b>Salvament</b>: verd (50 %), pictograma blanc.</li>
+      <li><b>Desnivells i obstacles</b>: franges grogues i negres a 45º.</li>
+      <li>Acústic d'evacuació: so continu · Olfactiu: olor afegida a gasos inodors (butà) · Tàctil: rugositats als envasos · Lluminós intermitent: més perill.</li></ul></section>
+  </div>
+</div>
+<script>
+{
+const Q=[
+// [tema, pregunta, [correcta, altres...], explicació]
+[3,"Quina és la llei principal de prevenció de riscos laborals?",["Llei 31/1995, de 8 de novembre","RD 39/1997, de 17 de gener","Llei 39/1995, de 8 de novembre","Constitució espanyola de 1978"],"La Llei 31/1995 és la Llei de PRL. El RD 39/1997 és el Reglament dels serveis de prevenció."],
+[3,"La Llei de prevenció de riscos laborals es va aprovar...",["Per transposar al dret intern la Directiva marc europea de 1989","Per complir un mandat de l'OIT","Per reunir en un text refós les normes anteriors","Per convertir-se en la principal llei orgànica de PRL"],"Transposa la Directiva marc 89/391/CEE."],
+[3,"El contingut de la Llei de PRL té el caràcter de dret...",["Necessari mínim indisponible","Necessari màxim disponible","Mínim disponible","Màxim indisponible"],"Mínim: es pot millorar (per exemple, en un conveni), però mai empitjorar."],
+[3,"Quin reial decret regula els equips de protecció individual (EPI)?",["RD 773/1997","RD 485/1997","RD 486/1997","RD 487/1997"],"773 EPI · 485 senyalització · 486 llocs de treball · 487 càrregues."],
+[3,"El RD 485/1997 regula...",["La senyalització de seguretat i salut en el treball","El treball amb pantalles de visualització","L'exposició a agents biològics","El reglament dels serveis de prevenció"],"485 = senyalització. Pantalles és el 488 i agents biològics el 664."],
+[3,"La manipulació manual de càrregues amb risc dorsolumbar la regula el...",["RD 487/1997","RD 488/1997","RD 664/1997","RD 773/1997"],"487 = càrregues."],
+[3,"Quin d'aquests és un organisme d'àmbit internacional?",["Agència Europea per a la Seguretat i Salut en el Treball","Institut Nacional de Seguretat i Salut en el Treball (INSST)","Inspecció de Treball i Seguretat Social","Comissió Nacional de Seguretat i Salut en el Treball"],"Els internacionals són l'OIT i l'Agència Europea. Els altres tres són nacionals."],
+[3,"Veritat o falsa: l'INSST té com a objectiu primordial vigilar i controlar que es compleixi la normativa de PRL.",["Falsa","Veritat"],"Qui vigila i controla és la Inspecció de Treball (ITSS). L'INSST estudia, investiga i assessora."],
+[3,"Quin òrgan vigila el compliment de la normativa i proposa sancions, però no les imposa?",["La Inspecció de Treball i Seguretat Social","L'INSST","La Fundació per a la Prevenció de Riscos Laborals","L'OIT"],"L'ITSS inicia el procés i proposa la sanció. Sanciona l'autoritat laboral."],
+[3,"Quin òrgan elabora informes sobre accidents laborals mortals, greus o molt greus?",["La Inspecció de Treball i Seguretat Social","L'Institut Nacional de Seguretat i Salut en el Treball","Els consells d'administració de les empreses","Els comitès d'empresa"],"Pregunta de l'examen model: la resposta és la Inspecció."],
+[3,"Assenyala la resposta correcta:",["És obligatori integrar l'activitat preventiva en totes les fases de l'activitat de l'empresa","El treballador està obligat a fer-se sempre la vigilància periòdica de la salut","S'ha d'adaptar la persona al lloc de treball","Els treballadors han de pagar una part del cost de les mesures de seguretat"],"Integrar la prevenció en totes les fases és un deure general de l'empresa. S'adapta el lloc a la persona, i no al revés."],
+[3,"Quin és un deure general de l'empresa?",["Assumir el cost de les mesures de seguretat i salut","Repercutir una part del cost dels EPI al treballador","Integrar la prevenció només en la fase inicial","Contractar sempre un servei de prevenció aliè"],"El cost el paga sempre l'empresa i no el pot repercutir al treballador."],
+[3,"Quin d'aquests és un deure de l'empresa respecte del centre de treball?",["Adoptar mesures per a situacions d'emergència","Formar i informar els treballadors","Vigilar periòdicament la salut dels treballadors","Donar especial protecció a col·lectius específics"],"Respecte del centre: pla de prevenció, recursos, emergències, documentació i coordinació entre empreses. Les altres opcions són deures respecte dels treballadors."],
+[3,"Quan concorren diverses empreses en un mateix centre de treball, l'empresa ha de...",["Coordinar-se amb les altres","Paralitzar l'activitat","Demanar permís a l'INSST","Fer una auditoria immediata"],"Coordinar-se és un deure respecte del centre de treball."],
+[3,"El treballador té dret a la formació. Quina obligació hi va associada?",["Utilitzar correctament les màquines, les eines i els equips de seguretat","Pagar els cursos de formació","Fer d'assessor del servei de prevenció","Signar el pla de prevenció"],"Dret a la formació ↔ obligació d'utilitzar correctament els equips."],
+[3,"Quina és una obligació del treballador?",["Informar immediatament el superior de qualsevol situació de risc per a la salut","Paralitzar sempre l'activitat davant de qualsevol dubte","Comprar-se els seus EPI","Elaborar l'avaluació de riscos"],"També ha de vetllar per la seva seguretat i la dels companys, i cooperar amb l'empresari."],
+[3,"El treballador té dret a paralitzar l'activitat quan hi ha...",["Un risc greu i imminent","Qualsevol risc trivial","Un risc tolerable","Una sanció de l'empresa"],"És un dret del treballador i també un deure de l'empresa."],
+[3,"Els reconeixements mèdics, en general, són...",["Voluntaris, excepte en uns quants casos","Sempre obligatoris","Obligatoris només per als menors","Obligatoris si ho decideix l'empresari"],"Són voluntaris. Només són obligatoris en casos excepcionals i amb l'informe previ dels representants dels treballadors."],
+[3,"Perquè un reconeixement mèdic sigui obligatori, cal...",["L'informe previ dels representants dels treballadors","L'autorització de la Inspecció de Treball","El permís de l'INSST","Res: l'empresari sempre el pot imposar"],"I ha de ser un dels casos previstos: imprescindible, perill per a ell o per a altres, o que ho digui una disposició legal."],
+[3,"Quin d'aquests NO és un cas d'obligatorietat del reconeixement mèdic?",["Que l'empresari vulgui saber si el treballador fa esport","Que sigui imprescindible per avaluar els efectes del treball sobre la salut","Que l'estat de salut del treballador pugui ser un perill per a altres persones","Que ho exigeixi una disposició legal"],"Només hi ha tres casos obligatoris, i el primer no n'és cap."],
+[3,"La vigilància de la salut ha de respectar...",["La intimitat i la confidencialitat del treballador","El dret de l'empresa a conèixer el diagnòstic","Només la voluntat del metge","La decisió del comitè d'empresa"],"Intimitat i confidencialitat: l'empresa no rep el diagnòstic, només si el treballador és apte o no."],
+[3,"Una treballadora embarassada té un lloc de treball que no es pot adaptar i no hi ha cap altre lloc compatible. Què passa?",["Passa a la suspensió del contracte per risc durant l'embaràs","L'acomiaden","Ha de fer vacances obligatòries","Continua igual, en el mateix lloc"],"L'ordre és: adaptar el lloc → canviar-la de lloc → suspensió per risc durant l'embaràs o la lactància."],
+[3,"En el cas dels treballadors contractats a través d'ETT, qui s'encarrega de la vigilància de la salut i de la formació?",["L'ETT","L'empresa usuària","L'INSST","El delegat de prevenció"],"L'empresa usuària és responsable de les condicions d'execució del treball. L'ETT forma i vigila la salut."],
+[3,"Quins treballadors han de tenir una protecció especial en matèria preventiva?",["Tots els de les altres opcions","Les treballadores embarassades","Els menors d'edat","Els treballadors contractats a través d'ETT"],"També els especialment sensibles: el personal inexpert, les persones amb immunodeficiències, etc."],
+[3,"Quin d'aquests NO és un treballador especialment sensible?",["Un treballador amb molts anys d'experiència i sense problemes de salut","Un treballador inexpert o sense formació","Un treballador amb immunodeficiències","Un treballador amb un tractament mèdic que el fa vulnerable"],"Els sensibles són el personal inexpert, les persones amb immunodeficiències, mala salut o tractament vulnerable, o amb la funció reproductora afectada."],
+[3,"La responsabilitat administrativa de l'empresari en PRL...",["Existeix per incomplir les normes, encara que no hi hagi hagut cap accident","Només existeix si hi ha hagut un accident","La imposen els tribunals penals","Només afecta els treballadors"],"N'hi ha prou amb incomplir la normativa."],
+[3,"Quina és la quantia d'una sanció molt greu a l'empresa?",["De 49.181 a 983.736 €","De 45 a 2.450 €","De 2.451 a 49.180 €","De 100.000 a 500.000 €"],"Lleus fins a 2.450 €, greus fins a 49.180 € i molt greus fins a 983.736 €."],
+[3,"Les infraccions greus prescriuen al cap de...",["3 anys","1 any","5 anys","6 mesos"],"Lleus 1 any, greus 3 i molt greus 5."],
+[3,"Quina llei regula les infraccions i sancions en l'ordre social?",["La LISOS","El Codi civil","L'Estatut dels treballadors","El RD 39/1997"],"LISOS: Llei d'infraccions i sancions en l'ordre social."],
+[3,"Qui imposa al treballador les sancions disciplinàries per incomplir les obligacions de PRL?",["L'empresari","La Inspecció de Treball","Els tribunals penals","L'INSST"],"Responsabilitat administrativa (disciplinària): amonestació, suspensió de sou i feina, acomiadament..."],
+[3,"La responsabilitat penal neix de...",["Cometre un delicte tipificat al Codi penal","Incomplir el conveni col·lectiu","Causar un dany sense delicte","No portar el casc una vegada"],"Comporta multes o presó i la jutgen els tribunals penals."],
+[3,"Quin d'aquests NO és un principi general de l'acció preventiva?",["Avaluar els riscos que es poden evitar, únicament","Evitar els riscos","Combatre els riscos en l'origen, preferiblement","Adaptar el treball a la persona"],"El principi correcte és avaluar els riscos que NO es puguin evitar."],
+[3,"Segons els principis de prevenció, els riscos s'han de combatre preferiblement...",["En l'origen","En el lloc de transmissió","En el receptor, amb EPI","Quan ja ha passat l'accident"],"En l'origen, i no en el lloc de transmissió o de recepció."],
+[3,"Quines mesures tenen prioritat?",["Les de protecció col·lectiva sobre les individuals","Les individuals sobre les col·lectives","Totes tenen la mateixa prioritat","Les que decideixi el treballador"],"Principi: anteposar la protecció col·lectiva a la individual."],
+[3,"Un altre principi de prevenció és...",["Substituir allò perillós per allò que comporti poc perill o cap","Comprar sempre EPI més cars","Reduir la plantilla","Evitar la formació"],"També: tenir en compte l'evolució de la tècnica, planificar i donar instruccions."],
+[3,"Quina tècnica de prevenció té com a objectiu principal evitar els accidents de treball?",["La seguretat en el treball","La higiene industrial","La medicina laboral","La psicosociologia"],"La seguretat evita accidents i, si es produeixen, en redueix les conseqüències."],
+[3,"Quina és la principal funció de la seguretat en el treball?",["Evitar que es produeixin accidents i, si es produeixen, atenuar-ne les conseqüències","Reduir i controlar les malalties professionals","Reduir i vigilar les males postures","Fer les revisions mèdiques"],"Pregunta de l'examen model."],
+[3,"Quina tècnica estudia els contaminants físics, químics i biològics per evitar malalties professionals?",["La higiene industrial","L'ergonomia","La seguretat en el treball","La psicosociologia aplicada"],"Higiene = contaminants → malalties professionals."],
+[3,"Quina tècnica adapta el lloc de treball a la persona (postures, cadira, pantalla)?",["L'ergonomia","La higiene industrial","La medicina laboral","La seguretat en el treball"],"L'ergonomia i la psicosociologia aplicada són una sola especialitat."],
+[3,"Els serveis de prevenció han de disposar de les especialitats de...",["Seguretat, higiene, ergonomia i psicosociologia, i medicina del treball, totes obligatòries","Només higiene industrial, i les altres són optatives","Només seguretat i medicina","Només la que triï l'empresari"],"A l'examen model sortia com a veritat o falsa i la resposta era Falsa: totes quatre són obligatòries."],
+[3,"Què és una mesura de protecció col·lectiva?",["La que protegeix simultàniament totes les persones exposades a un risc","La que protegeix només qui la porta","Un casc","Uns taps auditius"],"Exemples: baranes, xarxes, extracció localitzada."],
+[3,"Un EPI és...",["Qualsevol equip que el treballador porta posat o subjecta perquè el protegeixi d'un o diversos riscos","Qualsevol mesura que protegeix tot el grup","La roba de treball corrent","Un senyal de seguretat"],"També ho és qualsevol complement o accessori amb la mateixa finalitat."],
+[3,"Qui paga els EPI?",["L'empresari, que els ha de proporcionar gratis","El treballador","A mitges","La Seguretat Social"],"L'empresari també ha de vetllar pel seu ús, informar, donar instruccions per escrit i ensenyar a fer-los servir."],
+[3,"Quina és una obligació del treballador respecte dels EPI?",["Col·locar l'equip al lloc indicat després de fer-lo servir","Comprar-ne un de recanvi","Deixar-lo a un company","Reparar-lo ell mateix"],"També: utilitzar-los i cuidar-los bé, i informar de qualsevol defecte."],
+[3,"Quina característica han de tenir els EPI?",["Han d'estar homologats amb la marca CE i ser d'ús personal","Poden ser compartits sense problema","No cal que siguin compatibles entre si","Es poden fer servir per a qualsevol ús"],"A més, han de protegir eficaçment sense crear riscos nous i fer-se servir segons les instruccions del fabricant."],
+[3,"Quin d'aquests NO es considera un EPI?",["La roba de treball corrent i els uniformes","Uns taps auditius","Unes ulleres de protecció","Uns guants anti-tall"],"Tampoc no ho són el material d'esport, el d'autodefensa, els equips de socors ni els dels militars i policies."],
+[3,"Un senyal de prohibició té...",["Vores i banda vermelles (35 %) i pictograma negre","Fons blau i pictograma blanc","Fons groc i pictograma negre","Fons verd i pictograma blanc"],"Prohibició = vermell."],
+[3,"Un senyal d'advertiment té...",["Fons groc o ataronjat (50 %) i pictograma negre","Fons blau i pictograma blanc","Fons verd i pictograma blanc","Vores vermelles i pictograma negre"],"Advertiment = triangle groc."],
+[3,"Un senyal d'obligació té...",["Fons blau (50 %) i pictograma blanc","Fons groc i pictograma negre","Fons vermell i pictograma blanc","Fons verd i pictograma negre"],"Obligació = cercle blau, per exemple «ús obligatori del casc»."],
+[3,"Els senyals de salvament o situació de seguretat són de color...",["Verd","Vermell","Blau","Groc"],"Verd amb pictograma blanc, per exemple les sortides d'emergència i la farmaciola."],
+[3,"Com se senyalitzen els desnivells, els obstacles i els riscos de caiguda?",["Amb franges alternes grogues i negres a 45º","Amb franges vermelles i blanques","Amb un cercle blau","Amb un senyal verd"],"Franges grogues i negres inclinades a 45º."],
+[3,"Afegir una olor al gas butà, que és inodor, és un exemple de senyal...",["Olfactiu","Tàctil","Acústic","Gestual"],"Tàctil = rugositats als envasos de substàncies perilloses."],
+[3,"En cas d'evacuació, el senyal acústic ha de ser...",["Un so continu","Un so intermitent","Una veu humana","Un llum"],"El senyal pot ser intermitent, però el d'evacuació ha de ser sempre continu."],
+[3,"Si un senyal lluminós és intermitent, indica...",["Més grau de perill","Menys perill","Que està espatllat","Una sortida"],"Intermitent = més perill."],
+[4,"El pla de prevenció de riscos laborals és...",["Un document aprovat per l'empresa, que han de conèixer tots els treballadors i on s'estableix la seva política de PRL","Un informe de la Inspecció de Treball","Un contracte amb un servei aliè","Una sanció"],"La Llei obliga a tenir un sistema de gestió de la prevenció, que es concreta en el pla."],
+[4,"Què NO inclou el pla de prevenció?",["Les nòmines dels treballadors","Les dades de l'empresa i el procés productiu","L'organització de la prevenció","La revisió i actualització del pla"],"Inclou: dades, procés productiu, estructura, polítiques i objectius, organització de la prevenció, procediments i revisió."],
+[4,"Qui ha de fer l'avaluació de riscos?",["Personal especialitzat","Qualsevol treballador","El delegat de personal","La Inspecció de Treball"],"«L'ha de realitzar personal especialitzat»."],
+[4,"Quines són les dues fases de l'avaluació de riscos?",["Anàlisi de riscos i valoració de riscos","Planificació i auditoria","Formació i informació","Identificació i sanció"],"Anàlisi: identificar el perill, descriure'l i estimar el risc. Valoració: trivial, tolerable, moderat, important o intolerable."],
+[4,"Per estimar un risc es té en compte...",["La probabilitat i les conseqüències","Només el cost econòmic","Només el nombre de treballadors","L'opinió del treballador"],"També el nombre de treballadors exposats i el temps d'exposició."],
+[4,"Quan s'ha de fer l'avaluació de riscos?",["Al principi i després periòdicament (noves tecnologies, danys a la salut, nous treballadors...)","Només un cop, quan s'obre l'empresa","Només quan hi ha un accident","Quan ho demana un client"],"És inicial i periòdica."],
+[4,"Si després d'una anàlisi es considera que el dany passarà només algunes vegades, la probabilitat és...",["Mitjana","Alta","Baixa","Nul·la"],"Alta = sempre o quasi sempre · mitjana = algunes vegades · baixa = rares vegades."],
+[4,"Una intoxicació, tenint en compte la seva gravetat, es considera un risc...",["Extremadament danyós","Lleugerament danyós","Danyós","Moderat"],"Intoxicacions, amputacions i malalties mortals = extremadament danyós. Talls petits i irritacions = lleugerament danyós."],
+[4,"Probabilitat mitjana i conseqüències danyoses. Quin risc és?",["Moderat","Tolerable","Important","Intolerable"],"Mira la matriu del resum: mitjana + danyós = moderat."],
+[4,"Probabilitat baixa i conseqüències lleugerament danyoses. Quin risc és?",["Trivial","Tolerable","Moderat","Important"],"És la cantonada més suau de la matriu."],
+[4,"Probabilitat alta i conseqüències extremadament danyoses. Quin risc és?",["Intolerable","Important","Moderat","Tolerable"],"És la cantonada més greu de la matriu."],
+[4,"Probabilitat mitjana i conseqüències extremadament danyoses. Quin risc és?",["Important","Moderat","Intolerable","Tolerable"],"Mitjana + extremadament danyós = important."],
+[4,"Probabilitat baixa i conseqüències extremadament danyoses. Quin risc és?",["Moderat","Trivial","Important","Intolerable"],"Baixa + extremadament danyós = moderat."],
+[4,"Probabilitat alta i conseqüències danyoses. Quin risc és?",["Important","Moderat","Intolerable","Tolerable"],"Alta + danyós = important."],
+[4,"Probabilitat mitjana i conseqüències lleugerament danyoses. Quin risc és?",["Tolerable","Trivial","Moderat","Important"],"Mitjana + lleugerament danyós = tolerable."],
+[4,"Davant d'un risc intolerable...",["No s'ha de començar ni continuar el treball; si no es pot reduir el risc, es prohibeix el treball","Només cal fer comprovacions periòdiques","No cal cap acció específica","S'ha de reduir en un període determinat"],"Si no es pot reduir ni amb recursos il·limitats, es prohibeix el treball."],
+[4,"Davant d'un risc trivial...",["No cal cap acció específica","S'ha d'aturar el treball","S'ha de reduir el risc de seguida","S'ha de prohibir el treball"],"És el nivell més baix."],
+[4,"Davant d'un risc important...",["No s'ha de començar el treball fins que s'hagi reduït el risc","No cal cap acció","Només cal informar-ne","S'ha de tancar l'empresa"],"Si el treball ja s'està fent, s'ha de resoldre en menys temps que els riscos moderats."],
+[4,"La planificació de l'activitat preventiva ha d'indicar...",["El termini, les persones responsables i els recursos humans i materials","Només el pressupost","Només els noms dels delegats","Les sancions possibles"],"Planificar és descriure quines mesures preventives es prendran a l'empresa."],
+[4,"A la planificació, quin risc té la prioritat 1?",["El risc important","El risc trivial","El risc tolerable","El risc moderat"],"Important 1, moderat 2, tolerable 3, trivial 4."],
+[4,"Quina d'aquestes NO és una forma d'organitzar la prevenció a l'empresa?",["Delegar-la a la Inspecció de Treball","Que l'empresari l'assumeixi personalment","Concertar un servei de prevenció aliè","Constituir un servei de prevenció mancomunat"],"Les 5 formes són: l'empresari, treballadors designats, servei propi, servei aliè i servei mancomunat."],
+[4,"L'empresari NO podrà assumir personalment l'activitat preventiva si l'empresa té diversos centres de treball i...",["Té quinze treballadors","Té cinc treballadors","Té vuit treballadors","Té deu treballadors"],"Amb diversos centres el límit és de 10 treballadors, o fins a 25 si només hi ha un centre. Amb 15 ja no pot."],
+[4,"La primera auditoria s'ha de fer...",["Dins dels dotze mesos següents a disposar de la planificació","Dins dels sis mesos","Dins dels quinze mesos","Dins dels nou mesos"],"La inicial, en els 12 primers mesos."],
+[4,"Cada quant temps s'ha de repetir l'auditoria?",["Cada 4 anys, o cada 2 en activitats perilloses","Cada any","Cada 10 anys","No es repeteix mai"],"La periòdica és cada 4 anys, o cada 2 si l'activitat és perillosa."],
+[4,"Quines empreses s'han de sotmetre a una auditoria?",["Les que no hagin concertat el servei de prevenció amb una entitat especialitzada","Totes, sense excepció","Només les de més de 1.000 treballadors","Només les públiques"],"N'estan exemptes les de fins a 50 treballadors sense activitats especialment perilloses."],
+[4,"El nivell intermedi de qualificació en prevenció implica disposar d'una formació mínima de...",["Tres-centes hores","Cent hores","Dues-centes hores","Dues-centes cinquanta hores"],"Pregunta de l'examen model. El mòdul IPO capacita per al nivell bàsic."],
+[4,"El mòdul d'IPO capacita per a funcions de nivell...",["Bàsic","Intermedi","Superior","Cap"],"Els tres nivells són bàsic, intermedi i superior."],
+[4,"Qui elegeix els delegats de prevenció?",["Els representants del personal, entre ells mateixos","L'empresa, entre els treballadors","L'administració laboral","Tots els treballadors, entre ells mateixos"],"Pregunta de l'examen model."],
+[4,"En una empresa de 600 treballadors, quants delegats de prevenció hi ha?",["Quatre","Cinc","Sis","Tres"],"De 501 a 1.000 treballadors: 4 DP."],
+[4,"En una empresa de 250 treballadors, quants delegats de prevenció hi ha?",["Tres","Dos","Quatre","Un"],"De 101 a 500: 3 DP."],
+[4,"En una empresa de 75 treballadors, quants delegats de prevenció hi ha?",["Dos","Un","Tres","Cap"],"De 50 a 100: 2 DP."],
+[4,"En una empresa de 1.500 treballadors, quants delegats de prevenció hi ha?",["Cinc","Quatre","Sis","Tres"],"De 1.001 a 2.000: 5 DP."],
+[4,"En una empresa de 20 treballadors, el delegat de prevenció és...",["El delegat de personal","Un treballador designat per l'empresari","L'empresari","No n'hi ha cap"],"De 1 a 30 treballadors: 1 DP, que és el mateix delegat de personal."],
+[4,"A partir de quants treballadors és obligatori el comitè de seguretat i salut?",["50","30","100","250"],"Des de 50, i és paritari."],
+[4,"En una empresa de 300 treballadors, com està format el comitè de seguretat i salut?",["3 delegats de prevenció i 3 representants de l'empresa","3 delegats de prevenció sols","6 delegats de prevenció","2 delegats de prevenció i 2 representants de l'empresa"],"És paritari: tants representants de l'empresa com DP."],
+[4,"Quina és una competència dels delegats de prevenció?",["Vigilar i controlar que es compleixi la normativa de PRL","Imposar sancions a l'empresa","Fer l'avaluació de riscos","Pagar els EPI"],"També col·laboren amb la direcció, promouen la cooperació dels treballadors i han de ser consultats."],
+[4,"Quina és una facultat dels delegats de prevenció?",["Acompanyar els tècnics de prevenció i els inspectors","Acomiadar treballadors","Aprovar el pla de prevenció","Sancionar l'empresari"],"També poden visitar els llocs de treball, rebre informació i fer propostes a l'empresari."],
+[4,"En cas de risc greu i imminent, si l'empresari no dona instruccions, els delegats de prevenció poden...",["Proposar als representants dels treballadors que paralitzin l'activitat","Tancar l'empresa definitivament","Sancionar l'empresari","No poden fer res"],"Els representants dels treballadors poden acordar la paralització."]
+];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const fmt=n=>n.toFixed(2).replace('.',',');
+let mode='sim',queue=[],total=0,done=0,ok=0,ko=0,blank=0,misses=[],cur=null,answered=false;
+
+function start(m){
+  mode=m;ok=ko=blank=done=0;misses=[];
+  for(const [id,v] of [['t-sim','sim'],['t-all','all'],['t-sum','sum']])$(id).setAttribute('aria-pressed',m===v);
+  $('quiz').classList.toggle('hidden',m==='sum');$('sum').classList.toggle('hidden',m!=='sum');
+  if(m==='sum')return;
+  const idx=shuf(Q.map((_,i)=>i));
+  queue=m==='sim'?idx.slice(0,30):idx;total=queue.length;next();
+}
+function stats(){
+  const pos=mode==='all'?ok+(answered?0:1):done+(answered?0:1);
+  $('s-n').textContent=Math.min(pos,total)+'/'+total;
+  $('s-ok').textContent=ok;$('s-ko').textContent=ko;
+  $('s-g').textContent=fmt(mode==='sim'?ok*0.3-ko*0.06:(done?ok/done*10:0));
+  $('prog').style.width=((mode==='all'?ok:done)/total*100)+'%';
+}
+function next(){
+  if(!queue.length){cur=null;return end()}
+  cur=queue.shift();answered=false;
+  const [t,q,opts]=Q[cur];
+  const order=shuf(opts.map((o,i)=>i));
+  $('box').innerHTML=`<span class="tag">Tema ${t}</span><p class="q">${esc(q)}</p><div class="opts">${order.map((i,k)=>`<button class="opt" data-i="${i}"><span class="l">${'abcd'[k]}</span><span>${esc(opts[i])}</span></button>`).join('')}</div><div id="fb"></div>${mode==='sim'?'<div class="row" id="skip"><button class="go alt" id="blank">Deixar-la en blanc</button></div>':''}<p class="hint">${mode==='all'?'Les que fallis tornaran a sortir al final.':'Igual que a l\'examen: si dubtes entre dues, contesta.'}</p>`;
+  stats();
+}
+function answer(i){
+  if(answered)return;answered=true;done++;
+  const [t,q,opts,e]=Q[cur];const good=i===0;
+  if(i===-1){blank++}else if(good){ok++}else{ko++;misses.push(cur);if(mode==='all')queue.push(cur)}
+  if(i!==0&&mode==='sim'&&i===-1)misses.push(cur);
+  document.querySelectorAll('.opt').forEach(b=>{b.disabled=true;const v=+b.dataset.i;if(v===0)b.classList.add('ok');else if(v===i)b.classList.add('ko')});
+  const sk=$('skip');if(sk)sk.remove();
+  $('fb').innerHTML=`<div class="exp ${good?'':'bad'}"><b>${good?'Correcte!':(i===-1?'En blanc. La correcta era:':'Incorrecte. La correcta és:')}</b>${good?'':esc(opts[0])+'<br>'}${esc(e)}</div><div class="row"><button class="go" id="nx">${queue.length?'Següent':'Veure resultat'}</button></div>`;
+  stats();$('nx').focus();
+}
+function end(){
+  const g=ok*0.3-ko*0.06;
+  if(mode==='sim'){
+    const pass=g>=5;
+    $('box').innerHTML=`<div class="end"><h2>${pass?'Aprovat':'Encara no'}</h2><div class="big ${pass?'pass':'fail'}">${fmt(g)}</div><p>${ok} encerts · ${ko} errades · ${blank} en blanc. ${pass?'Molt bé! Fes-ne un altre per assegurar.':'Necessites uns 19 encerts. Repassa les que has fallat i torna-hi.'}</p>${misses.length?'<h3>Per repassar</h3><ul class="miss">'+misses.map(i=>`<li>${esc(Q[i][1])}<em>${esc(Q[i][2][0])}</em></li>`).join('')+'</ul>':''}<div class="row"><button class="go" id="again">Un altre simulacre</button><button class="go alt" id="tosum">Resum</button></div></div>`;
+  }else{
+    $('box').innerHTML=`<div class="end"><h2>Les has encertat totes!</h2><p>Has necessitat ${ok+ko} intents per a ${Q.length} preguntes (${ko} errades pel camí). Ara fes un simulacre de 30.</p><div class="row"><button class="go" id="again">Fer el simulacre</button></div></div>`;
+  }
+  $('prog').style.width='100%';
+}
+$('box').addEventListener('click',ev=>{
+  const b=ev.target.closest('button');if(!b)return;
+  if(b.classList.contains('opt'))answer(+b.dataset.i);
+  else if(b.id==='blank')answer(-1);
+  else if(b.id==='nx')next();
+  else if(b.id==='again')start('sim');
+  else if(b.id==='tosum')start('sum');
+});
+$('t-sim').onclick=()=>start('sim');$('t-all').onclick=()=>start('all');$('t-sum').onclick=()=>start('sum');
+start('sim');
+}
+</script>
+</body>
+</html>
