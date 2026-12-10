@@ -1,11 +1,13 @@
 import React from 'react';
-import { AbsoluteFill, Easing, Sequence, interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
+/* eslint-disable @typescript-eslint/no-explicit-any */
+import { AbsoluteFill, Audio, Easing, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import manifest from '../public/gen/manifest.json';
 import { BODY, C, GRAD, HEAD } from './theme';
 import { COPY, Lang } from './copy';
 
 // ---------- helpers ----------
-const ease = Easing.bezier(0.22, 1, 0.36, 1);
-const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
+export const ease = Easing.bezier(0.22, 1, 0.36, 1);
+export const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
 const useSpring = (delay = 0, damping = 14, mass = 0.6) => {
   const frame = useCurrentFrame();
@@ -13,7 +15,7 @@ const useSpring = (delay = 0, damping = 14, mass = 0.6) => {
   return spring({ frame: frame - delay, fps, config: { damping, mass, stiffness: 120 } });
 };
 
-const GradText: React.FC<{ children: React.ReactNode; style?: React.CSSProperties }> = ({ children, style }) => (
+export const GradText: React.FC<{ children: React.ReactNode; style?: React.CSSProperties }> = ({ children, style }) => (
   <span style={{ background: GRAD, WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent', ...style }}>{children}</span>
 );
 
@@ -38,7 +40,7 @@ const Scene: React.FC<{ dur: number; children: React.ReactNode }> = ({ dur, chil
 };
 
 // Big headline with word-by-word rise.
-const Headline: React.FC<{ text: string; delay?: number; size?: number; grad?: boolean; style?: React.CSSProperties }> = ({ text, delay = 0, size = 96, grad, style }) => {
+export const Headline: React.FC<{ text: string; delay?: number; size?: number; grad?: boolean; style?: React.CSSProperties }> = ({ text, delay = 0, size = 96, grad, style }) => {
   const f = useCurrentFrame();
   const words = text.split(' ');
   return (
@@ -55,7 +57,7 @@ const Headline: React.FC<{ text: string; delay?: number; size?: number; grad?: b
   );
 };
 
-const Glass: React.FC<{ children: React.ReactNode; style?: React.CSSProperties }> = ({ children, style }) => (
+export const Glass: React.FC<{ children: React.ReactNode; style?: React.CSSProperties }> = ({ children, style }) => (
   <div
     style={{
       background: 'linear-gradient(160deg, rgba(30,41,82,.78), rgba(17,24,39,.86))',
@@ -70,7 +72,7 @@ const Glass: React.FC<{ children: React.ReactNode; style?: React.CSSProperties }
 );
 
 // ---------- background ----------
-const Background: React.FC = () => {
+export const Background: React.FC = () => {
   const f = useCurrentFrame();
   const t = f / 30;
   return (
@@ -101,7 +103,7 @@ const Background: React.FC = () => {
 };
 
 // ---------- logo ----------
-const NLogo: React.FC<{ size: number; draw: number; glow?: number }> = ({ size, draw, glow = 0 }) => {
+export const NLogo: React.FC<{ size: number; draw: number; glow?: number }> = ({ size, draw, glow = 0 }) => {
   const len = 95;
   return (
     <svg width={size} height={size} viewBox="0 0 64 64" style={{ filter: `drop-shadow(0 0 ${30 * glow}px ${C.cyan}aa)` }}>
@@ -359,15 +361,33 @@ export const SCENES = [
   { C: S8Cta, d: 105 },
 ];
 export const TOTAL = SCENES.reduce((a, s) => a + s.d, 0);
+type PM = { scenes: { audio: string; lead: number; frames: number }[]; total: number; music: string };
+export const promoMeta = (lang: Lang): PM => (manifest as any)[lang === 'es' ? 'NexoraPromoES' : 'NexoraPromoEN'];
+
+// Extra sound effects inside each promo scene (frame offsets match the animations above).
+const PROMO_SFX: [number, string, number][][] = [
+  [[0, 'impact', 0.7], ...[0, 1, 2, 3, 4, 5].map((i) => [10 + i * 6, 'pop', 0.4] as [number, string, number])],
+  [[14, 'click', 0.5], [24, 'click', 0.5], [34, 'click', 0.5]],
+  [[20, 'impact', 0.6], [34, 'ding', 0.35]],
+  [0, 1, 2, 3, 4, 5].map((i) => [12 + i * 5, 'pop', 0.4] as [number, string, number]),
+  [[8, 'pop', 0.35], [15, 'pop', 0.35], [22, 'pop', 0.35], [72, 'click', 0.7], [78, 'ding', 0.35]],
+  [[4, 'pop', 0.4], [9, 'pop', 0.4], [14, 'pop', 0.4], [20, 'whoosh', 0.25]],
+  [[12, 'typing', 0.35], [40, 'typing', 0.35]],
+  [[18, 'ding', 0.45]],
+];
 
 export const Promo: React.FC<{ lang: Lang }> = ({ lang }) => {
   const t = COPY[lang];
   const f = useCurrentFrame();
+  const pm = promoMeta(lang);
   let from = 0;
   return (
     <AbsoluteFill style={{ fontFamily: BODY }}>
       <Background />
-      {SCENES.map(({ C: Comp, d }, i) => {
+      <Audio src={staticFile(pm.music)} volume={(fr) => interpolate(fr, [pm.total - 60, pm.total - 30], [0.16, 0.3], clamp)} />
+      {SCENES.map(({ C: Comp }, i) => {
+        const meta = pm.scenes[i];
+        const d = meta.frames;
         const start = from;
         from += d;
         return (
@@ -375,11 +395,20 @@ export const Promo: React.FC<{ lang: Lang }> = ({ lang }) => {
             <Scene dur={d}>
               <Comp t={t} />
             </Scene>
+            <Sequence from={meta.lead}>
+              <Audio src={staticFile(meta.audio)} />
+            </Sequence>
+            {i > 0 && (
+              <Sequence durationInFrames={30}><Audio src={staticFile('sfx/whoosh.wav')} volume={0.35} /></Sequence>
+            )}
+            {PROMO_SFX[i].map(([at, name, vol], k) => (
+              <Sequence key={k} from={at} durationInFrames={45}><Audio src={staticFile(`sfx/${name}.wav`)} volume={vol} /></Sequence>
+            ))}
           </Sequence>
         );
       })}
       {/* progress bar */}
-      <div style={{ position: 'absolute', left: 0, bottom: 0, height: 8, width: `${(f / TOTAL) * 100}%`, background: GRAD }} />
+      <div style={{ position: 'absolute', left: 0, bottom: 0, height: 8, width: `${(f / pm.total) * 100}%`, background: GRAD }} />
     </AbsoluteFill>
   );
 };

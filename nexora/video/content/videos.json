@@ -1,0 +1,742 @@
+{
+  "voice": "em_alex",
+  "speed": 1.08,
+  "videos": [
+    {
+      "id": "v01-visto",
+      "title": "3 mensajes para recuperar clientes",
+      "music": {
+        "bpm": 100,
+        "key": 57,
+        "prog": [
+          0,
+          5,
+          3,
+          4
+        ],
+        "mood": "chill"
+      },
+      "scenes": [
+        {
+          "type": "hook",
+          "say": "¿Un cliente te ha dejado en visto?",
+          "big": "¿Te han dejado en visto?",
+          "emoji": "👀"
+        },
+        {
+          "type": "bigtext",
+          "say": "No le escribas «¿Hola, sigues interesado?». Eso no funciona.",
+          "big": "¿Sigues interesado?",
+          "sub": "No funciona",
+          "bad": true
+        },
+        {
+          "type": "chat",
+          "say": "Día tres: aporta algo útil. Por ejemplo, una idea para su caso.",
+          "label": "Día 3",
+          "msgs": [
+            [
+              "me",
+              "Hola Laura, he pensado una idea para tu escaparate de Navidad. ¿Te la paso?"
+            ]
+          ]
+        },
+        {
+          "type": "chat",
+          "say": "Día siete: haz una pregunta fácil de responder.",
+          "label": "Día 7",
+          "msgs": [
+            [
+              "me",
+              "¿Prefieres que lo veamos el martes o el jueves?"
+            ]
+          ]
+        },
+        {
+          "type": "chat",
+          "say": "Día catorce: cierra con educación y deja la puerta abierta.",
+          "label": "Día 14",
+          "msgs": [
+            [
+              "me",
+              "No te escribo más para no molestar. Si en algún momento lo retomas, aquí estoy 🙂"
+            ]
+          ]
+        },
+        {
+          "type": "cta",
+          "say": "Tienes estas plantillas y muchas más en el Growth Kit. Demo gratis en el enlace de la bio.",
+          "tts": "Tienes estas plantillas y muchas más en el Grouz Kit. Demo gratis en el enlace de la bio.",
+          "line": "Mensajes listos para copiar"
+        }
+      ]
+    },
+    {
+      "id": "v02-prompt",
+      "title": "1 prompt, 30 ideas",
+      "music": {
+        "bpm": 118,
+        "key": 60,
+        "prog": [
+          0,
+          4,
+          5,
+          3
+        ],
+        "mood": "drive"
+      },
+      "scenes": [
+        {
+          "type": "hook",
+          "say": "Copia este prompt y tendrás treinta ideas de contenido en un minuto.",
+          "big": "1 prompt = 30 ideas",
+          "emoji": "🤖"
+        },
+        {
+          "type": "prompt",
+          "say": "Dile a la inteligencia artificial quién eres, a quién vendes y qué quieres conseguir.",
+          "text": "Actúa como experto en marketing. Tengo una peluquería de barrio. Mis clientes son familias de la zona. Dame 30 ideas de publicaciones para Instagram…"
+        },
+        {
+          "type": "list",
+          "say": "Y te devuelve ideas como estas: un antes y después, un consejo rápido, o presentar a tu equipo.",
+          "title": "Resultado",
+          "items": [
+            "Antes y después de un corte",
+            "Consejo: cómo cuidar el tinte",
+            "Conoce a nuestro equipo",
+            "Pregunta: ¿flequillo sí o no?"
+          ]
+        },
+        {
+          "type": "bigtext",
+          "say": "El truco es darle contexto. Sin contexto, la respuesta es genérica.",
+          "big": "Contexto = mejores ideas",
+          "sub": "Rol · Negocio · Cliente · Formato"
+        },
+        {
+          "type": "cta",
+          "say": "Tienes veinte prompts como este en el Growth Kit. Prueba la demo gratis, enlace en la bio.",
+          "tts": "Tienes veinte prompts como este en el Grouz Kit. Prueba la demo gratis, enlace en la bio.",
+          "line": "20 prompts originales"
+        }
+      ]
+    },
+    {
+      "id": "v03-error-cta",
+      "title": "El error que hace que nadie te compre",
+      "music": {
+        "bpm": 92,
+        "key": 55,
+        "prog": [
+          0,
+          3,
+          5,
+          4
+        ],
+        "mood": "dark"
+      },
+      "scenes": [
+        {
+          "type": "hook",
+          "say": "Este error hace que la gente vea tus publicaciones… y no haga nada.",
+          "big": "Te ven… y no hacen nada",
+          "emoji": "😶"
+        },
+        {
+          "type": "compare",
+          "say": "Publicas una foto bonita, pero no dices qué hacer después.",
+          "badTitle": "Sin llamada a la acción",
+          "bad": "Nuevo menú de otoño 🍂",
+          "goodTitle": "Con llamada a la acción",
+          "good": "Nuevo menú de otoño 🍂 Reserva por WhatsApp: escribe «MENÚ»",
+          "focus": "bad"
+        },
+        {
+          "type": "compare",
+          "say": "Añade una llamada a la acción clara: reserva, escribe, o pide información.",
+          "badTitle": "Sin llamada a la acción",
+          "bad": "Nuevo menú de otoño 🍂",
+          "goodTitle": "Con llamada a la acción",
+          "good": "Nuevo menú de otoño 🍂 Reserva por WhatsApp: escribe «MENÚ»",
+          "focus": "good"
+        },
+        {
+          "type": "list",
+          "say": "Una sola acción por publicación. Fácil y concreta.",
+          "title": "Ejemplos",
+          "items": [
+            "Escribe «INFO» por privado",
+            "Reserva en el enlace de la bio",
+            "Guarda este post para luego"
+          ]
+        },
+        {
+          "type": "cta",
+          "say": "En el Growth Kit tienes plantillas de publicaciones con su llamada a la acción. Demo gratis en la bio.",
+          "tts": "En el Grouz Kit tienes plantillas de publicaciones con su llamada a la acción. Demo gratis en la bio.",
+          "line": "Plantillas de publicaciones"
+        }
+      ]
+    },
+    {
+      "id": "v04-semana",
+      "title": "Qué publicar esta semana",
+      "music": {
+        "bpm": 110,
+        "key": 62,
+        "prog": [
+          0,
+          5,
+          4,
+          3
+        ],
+        "mood": "bright"
+      },
+      "scenes": [
+        {
+          "type": "hook",
+          "say": "¿No sabes qué publicar esta semana? Usa este esquema.",
+          "big": "¿Qué publico esta semana?",
+          "emoji": "📅"
+        },
+        {
+          "type": "calendar",
+          "say": "Lunes, un consejo útil. Miércoles, enseña tu trabajo. Viernes, algo personal o detrás de cámaras.",
+          "days": [
+            [
+              "L",
+              "Consejo útil"
+            ],
+            [
+              "M",
+              ""
+            ],
+            [
+              "X",
+              "Tu trabajo"
+            ],
+            [
+              "J",
+              ""
+            ],
+            [
+              "V",
+              "Detrás de cámaras"
+            ]
+          ]
+        },
+        {
+          "type": "bigtext",
+          "say": "Tres publicaciones bien pensadas valen más que siete improvisadas.",
+          "big": "3 pensadas > 7 improvisadas",
+          "sub": "Constancia sin agobio"
+        },
+        {
+          "type": "list",
+          "say": "Apúntalo todo en un calendario: tema, formato, día y estado.",
+          "title": "Tu calendario",
+          "items": [
+            "Tema",
+            "Formato: post, reel o historia",
+            "Día de publicación",
+            "Estado: idea · listo · publicado"
+          ]
+        },
+        {
+          "type": "cta",
+          "say": "El Growth Kit trae este calendario listo para rellenar. Demo gratis, enlace en la bio.",
+          "tts": "El Grouz Kit trae este calendario listo para rellenar. Demo gratis, enlace en la bio.",
+          "line": "Calendario de contenido"
+        }
+      ]
+    },
+    {
+      "id": "v05-frase",
+      "title": "Explica tu negocio en una frase",
+      "music": {
+        "bpm": 96,
+        "key": 58,
+        "prog": [
+          0,
+          4,
+          3,
+          4
+        ],
+        "mood": "chill"
+      },
+      "scenes": [
+        {
+          "type": "hook",
+          "say": "Si no puedes explicar tu negocio en una frase, tus clientes tampoco.",
+          "big": "Tu negocio en 1 frase",
+          "emoji": "💬"
+        },
+        {
+          "type": "formula",
+          "say": "Usa esta fórmula: ayudamos a… a conseguir… sin… gracias a…",
+          "parts": [
+            "Ayudamos a",
+            "___",
+            "a conseguir",
+            "___",
+            "sin",
+            "___"
+          ],
+          "fill": false
+        },
+        {
+          "type": "formula",
+          "say": "Por ejemplo: ayudamos a familias ocupadas a comer sano sin cocinar cada día, con menús semanales listos.",
+          "parts": [
+            "Ayudamos a",
+            "familias ocupadas",
+            "a conseguir",
+            "comer sano",
+            "sin",
+            "cocinar cada día"
+          ],
+          "fill": true
+        },
+        {
+          "type": "bigtext",
+          "say": "Ponla en tu biografía, en tu web y en tus mensajes.",
+          "big": "Bio · Web · Mensajes",
+          "sub": "Misma frase en todas partes"
+        },
+        {
+          "type": "cta",
+          "say": "Trabaja tu propuesta de valor paso a paso con el Growth Kit. Demo gratis en la bio.",
+          "tts": "Trabaja tu propuesta de valor paso a paso con el Grouz Kit. Demo gratis en la bio.",
+          "line": "Cliente ideal y oferta"
+        }
+      ]
+    },
+    {
+      "id": "v06-cabeza",
+      "title": "Deja de apuntar clientes en la cabeza",
+      "music": {
+        "bpm": 124,
+        "key": 56,
+        "prog": [
+          0,
+          5,
+          3,
+          4
+        ],
+        "mood": "drive"
+      },
+      "scenes": [
+        {
+          "type": "hook",
+          "say": "Si apuntas a tus clientes en la cabeza, se te van a escapar oportunidades.",
+          "big": "¿Tus clientes, en tu cabeza?",
+          "emoji": "🧠"
+        },
+        {
+          "type": "list",
+          "say": "Te pregunta alguien por Instagram, otro por WhatsApp, otro en la tienda… y a la semana ya no te acuerdas.",
+          "title": "Lo que pasa",
+          "items": [
+            "Instagram: «¿precio?»",
+            "WhatsApp: «¿tenéis hueco?»",
+            "En tienda: «ya te diré»"
+          ],
+          "bad": true
+        },
+        {
+          "type": "table",
+          "say": "Apunta cada contacto con su estado y la fecha del próximo seguimiento. Lo que está vencido, se marca en rojo.",
+          "rows": [
+            [
+              "Laura M.",
+              "Propuesta",
+              "Vencido"
+            ],
+            [
+              "Estudio Nube",
+              "Interesado",
+              "Hoy"
+            ],
+            [
+              "Marc R.",
+              "Nuevo",
+              "Viernes"
+            ]
+          ]
+        },
+        {
+          "type": "bigtext",
+          "say": "Cinco minutos al día y no se te olvida nadie.",
+          "big": "5 min al día",
+          "sub": "Y nadie se queda sin respuesta"
+        },
+        {
+          "type": "cta",
+          "say": "El Lead Tracker del Growth Kit lo hace por ti. Demo gratis en el enlace de la bio.",
+          "tts": "El Lid Tráquer del Grouz Kit lo hace por ti. Demo gratis en el enlace de la bio.",
+          "line": "Lead Tracker incluido"
+        }
+      ]
+    },
+    {
+      "id": "v07-numeros",
+      "title": "Los 4 números de cada lunes",
+      "music": {
+        "bpm": 105,
+        "key": 61,
+        "prog": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "mood": "bright"
+      },
+      "scenes": [
+        {
+          "type": "hook",
+          "say": "Los cuatro números que todo negocio pequeño debería mirar cada lunes.",
+          "big": "4 números cada lunes",
+          "emoji": "📊"
+        },
+        {
+          "type": "kpis",
+          "say": "Cuántas publicaciones hiciste, cuántas visitas tuviste, cuántas consultas recibiste, y cuántos clientes nuevos conseguiste.",
+          "items": [
+            [
+              "Publicaciones",
+              12
+            ],
+            [
+              "Visitas",
+              840
+            ],
+            [
+              "Consultas",
+              18
+            ],
+            [
+              "Clientes nuevos",
+              4
+            ]
+          ]
+        },
+        {
+          "type": "chart",
+          "say": "Así ves en qué paso se pierde la gente: si hay visitas pero no consultas, falla el mensaje.",
+          "steps": [
+            [
+              "Visitas",
+              100
+            ],
+            [
+              "Consultas",
+              38
+            ],
+            [
+              "Clientes",
+              14
+            ]
+          ]
+        },
+        {
+          "type": "bigtext",
+          "say": "No hace falta un programa caro. Basta con apuntarlo cada semana.",
+          "big": "Mídelo cada semana",
+          "sub": "Sin programas caros"
+        },
+        {
+          "type": "cta",
+          "say": "El Growth Kit trae un dashboard que hace los gráficos solo. Demo gratis en la bio.",
+          "tts": "El Grouz Kit trae un dashboard que hace los gráficos solo. Demo gratis en la bio.",
+          "line": "Dashboard automático"
+        }
+      ]
+    },
+    {
+      "id": "v08-crm",
+      "title": "No necesitas un CRM caro",
+      "music": {
+        "bpm": 88,
+        "key": 59,
+        "prog": [
+          0,
+          5,
+          3,
+          4
+        ],
+        "mood": "dark"
+      },
+      "scenes": [
+        {
+          "type": "hook",
+          "say": "Mito: necesitas un programa caro para organizar a tus clientes.",
+          "big": "«Necesito un CRM caro»",
+          "emoji": "💸"
+        },
+        {
+          "type": "compare",
+          "say": "Cuando empiezas, muchos programas son demasiado: mil funciones y una cuota cada mes.",
+          "badTitle": "Programa complejo",
+          "bad": "Muchas funciones que no usas · cuota mensual · curva de aprendizaje",
+          "goodTitle": "Hoja bien organizada",
+          "good": "Lo justo · pago único · la entiendes en 5 minutos",
+          "focus": "bad"
+        },
+        {
+          "type": "compare",
+          "say": "Una hoja de cálculo bien organizada te sirve para empezar.",
+          "badTitle": "Programa complejo",
+          "bad": "Muchas funciones que no usas · cuota mensual · curva de aprendizaje",
+          "goodTitle": "Hoja bien organizada",
+          "good": "Lo justo · pago único · la entiendes en 5 minutos",
+          "focus": "good"
+        },
+        {
+          "type": "bigtext",
+          "say": "Y cuando crezcas, ya sabrás exactamente qué necesitas.",
+          "big": "Empieza simple",
+          "sub": "Crece cuando lo necesites"
+        },
+        {
+          "type": "cta",
+          "say": "El Growth Kit funciona en Excel y Google Sheets. Pago único. Demo gratis en la bio.",
+          "tts": "El Grouz Kit funciona en Excel y Google Sheets. Pago único. Demo gratis en la bio.",
+          "line": "Excel · Google Sheets"
+        }
+      ]
+    },
+    {
+      "id": "v09-resena",
+      "title": "Responder a una reseña negativa",
+      "music": {
+        "bpm": 84,
+        "key": 53,
+        "prog": [
+          0,
+          3,
+          4,
+          3
+        ],
+        "mood": "chill"
+      },
+      "scenes": [
+        {
+          "type": "hook",
+          "say": "Te dejan una mala reseña. ¿Qué respondes?",
+          "big": "Una reseña de ⭐",
+          "emoji": "😬"
+        },
+        {
+          "type": "chat",
+          "say": "Primero: no te defiendas. Agradece y reconoce el problema.",
+          "label": "Reseña",
+          "msgs": [
+            [
+              "them",
+              "Esperé 40 minutos y nadie me avisó."
+            ],
+            [
+              "me",
+              "Gracias por contarlo, Marta. Tienes razón: debimos avisarte."
+            ]
+          ]
+        },
+        {
+          "type": "chat",
+          "say": "Segundo: explica qué vas a cambiar. Tercero: ofrece una solución por privado.",
+          "label": "Respuesta",
+          "msgs": [
+            [
+              "me",
+              "Desde esta semana avisamos por WhatsApp si hay retraso. Escríbenos por privado y lo compensamos 🙏"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "say": "Recuerda: esa respuesta la leen todos tus futuros clientes.",
+          "title": "3 claves",
+          "items": [
+            "Agradece y reconoce",
+            "Explica el cambio",
+            "Ofrece solución en privado"
+          ]
+        },
+        {
+          "type": "cta",
+          "say": "Tienes respuestas como esta listas para adaptar en el Growth Kit. Demo gratis en la bio.",
+          "tts": "Tienes respuestas como esta listas para adaptar en el Grouz Kit. Demo gratis en la bio.",
+          "line": "Respuestas a clientes"
+        }
+      ]
+    },
+    {
+      "id": "v10-rutina",
+      "title": "Rutina de marketing de 30 minutos",
+      "music": {
+        "bpm": 114,
+        "key": 63,
+        "prog": [
+          0,
+          4,
+          5,
+          3
+        ],
+        "mood": "bright"
+      },
+      "scenes": [
+        {
+          "type": "hook",
+          "say": "Tu marketing en treinta minutos a la semana. Así.",
+          "big": "Marketing en 30 min/semana",
+          "emoji": "⏱️"
+        },
+        {
+          "type": "timeline",
+          "say": "Lunes, diez minutos: revisa tus números y a quién tienes que escribir.",
+          "items": [
+            [
+              "Lunes",
+              "10 min",
+              "Números y seguimientos"
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "say": "Miércoles, quince minutos: prepara las publicaciones de la semana con ayuda de la inteligencia artificial.",
+          "items": [
+            [
+              "Lunes",
+              "10 min",
+              "Números y seguimientos"
+            ],
+            [
+              "Miércoles",
+              "15 min",
+              "Contenido con IA"
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "say": "Viernes, cinco minutos: apunta qué ha funcionado.",
+          "items": [
+            [
+              "Lunes",
+              "10 min",
+              "Números y seguimientos"
+            ],
+            [
+              "Miércoles",
+              "15 min",
+              "Contenido con IA"
+            ],
+            [
+              "Viernes",
+              "5 min",
+              "Qué ha funcionado"
+            ]
+          ]
+        },
+        {
+          "type": "cta",
+          "say": "El Growth Kit incluye esta rutina paso a paso. Demo gratis en el enlace de la bio.",
+          "tts": "El Grouz Kit incluye esta rutina paso a paso. Demo gratis en el enlace de la bio.",
+          "line": "Manual paso a paso"
+        }
+      ]
+    }
+  ],
+  "promos": {
+    "NexoraPromoES": {
+      "lang": "es",
+      "voice": "em_alex",
+      "music": {
+        "bpm": 112,
+        "key": 57,
+        "prog": [
+          0,
+          5,
+          3,
+          4
+        ],
+        "mood": "drive"
+      },
+      "lines": [
+        {
+          "say": "¿Tu negocio vive en veinte chats sin responder?"
+        },
+        {
+          "say": "Ideas sueltas. Clientes olvidados. Cero números."
+        },
+        {
+          "say": "Te presentamos NEXORA AI.",
+          "tts": "Te presentamos Nexora ei ai."
+        },
+        {
+          "say": "Seis módulos en un solo sistema: contenido, campañas, clientes, mensajes, oferta y resultados."
+        },
+        {
+          "say": "Apunta cada oportunidad y no vuelvas a olvidar un seguimiento."
+        },
+        {
+          "say": "Mira tus números de un vistazo, con gráficos que se hacen solos."
+        },
+        {
+          "say": "Y veinte prompts de inteligencia artificial, listos para copiar."
+        },
+        {
+          "say": "NEXORA Growth Kit. Trabaja con cabeza, crece más rápido. Demo gratis en el enlace de la bio.",
+          "tts": "Nexora Grouz Kit. Trabaja con cabeza, crece más rápido. Demo gratis en el enlace de la bio."
+        }
+      ]
+    },
+    "NexoraPromoEN": {
+      "lang": "en-us",
+      "voice": "am_michael",
+      "music": {
+        "bpm": 112,
+        "key": 57,
+        "prog": [
+          0,
+          5,
+          3,
+          4
+        ],
+        "mood": "drive"
+      },
+      "lines": [
+        {
+          "say": "Is your business living in twenty unanswered chats?"
+        },
+        {
+          "say": "Scattered ideas. Forgotten leads. Zero numbers."
+        },
+        {
+          "say": "Meet NEXORA AI.",
+          "tts": "Meet Nexora A I."
+        },
+        {
+          "say": "Six modules, one system: content, campaigns, leads, messages, offers and results."
+        },
+        {
+          "say": "Track every opportunity, and never miss a follow-up again."
+        },
+        {
+          "say": "See your numbers at a glance, with charts that build themselves."
+        },
+        {
+          "say": "Plus twenty AI prompts, ready to copy.",
+          "tts": "Plus twenty A I prompts, ready to copy."
+        },
+        {
+          "say": "NEXORA Growth Kit. Work smarter. Grow faster. Free demo, link in bio.",
+          "tts": "Nexora Growth Kit. Work smarter. Grow faster. Free demo, link in bio."
+        }
+      ]
+    }
+  }
+}
