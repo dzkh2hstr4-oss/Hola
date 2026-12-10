@@ -195,7 +195,9 @@ def make_sfx(out_dir):
     save('typing', x)
 
 
-def voice_line(tts, text, voice, speed, lang):
+def voice_line(tts, text, voice, speed, lang, existing=None):
+    if tts is None:
+        return sf.read(existing, dtype='float32')
     audio, sr = tts.create(text, voice=voice, speed=speed, lang=lang)
     audio = np.asarray(audio, dtype=np.float32)
     nz = np.where(np.abs(audio) > 0.01)[0]
@@ -209,13 +211,17 @@ PROMO_BASE = [90, 72, 75, 105, 120, 105, 78, 105]
 # ---------------- main ----------------
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--model', required=True)
-    ap.add_argument('--voices', required=True)
+    ap.add_argument('--model')
+    ap.add_argument('--voices')
     ap.add_argument('--only')
+    ap.add_argument('--skip-tts', action='store_true', help='reuse existing public/gen/<id>/sNN.wav (e.g. from voice_chatterbox.py)')
     args = ap.parse_args()
 
-    from kokoro_onnx import Kokoro
-    tts = Kokoro(args.model, args.voices)
+    if args.skip_tts:
+        tts = None
+    else:
+        from kokoro_onnx import Kokoro
+        tts = Kokoro(args.model, args.voices)
     cfg = json.load(open(os.path.join(ROOT, 'content/videos.json'), encoding='utf-8'))
     out_root = os.path.join(ROOT, 'public/gen')
     os.makedirs(out_root, exist_ok=True)
@@ -229,9 +235,10 @@ def main():
         d = os.path.join(out_root, v['id']); os.makedirs(d, exist_ok=True)
         scenes = []
         for si, s in enumerate(v['scenes']):
-            audio, sr = voice_line(tts, s.get('tts', s['say']), cfg['voice'], cfg['speed'], 'es')
             f = f's{si:02d}.wav'
-            sf.write(os.path.join(d, f), audio, sr)
+            audio, sr = voice_line(tts, s.get('tts', s['say']), cfg['voice'], cfg['speed'], 'es', os.path.join(d, f))
+            if tts is not None:
+                sf.write(os.path.join(d, f), audio, sr)
             voice_frames = math.ceil(len(audio) / sr * FPS)
             extra = 24 if s['type'] == 'cta' else 0
             scenes.append({'audio': f'gen/{v["id"]}/{f}', 'voiceFrames': voice_frames, 'lead': LEAD, 'frames': LEAD + voice_frames + TAIL + extra})
@@ -248,9 +255,10 @@ def main():
         d = os.path.join(out_root, pid); os.makedirs(d, exist_ok=True)
         scenes = []
         for si, line in enumerate(pv['lines']):
-            audio, sr = voice_line(tts, line.get('tts', line['say']), pv['voice'], cfg['speed'], pv['lang'])
             f = f's{si:02d}.wav'
-            sf.write(os.path.join(d, f), audio, sr)
+            audio, sr = voice_line(tts, line.get('tts', line['say']), pv['voice'], cfg['speed'], pv['lang'], os.path.join(d, f))
+            if tts is not None:
+                sf.write(os.path.join(d, f), audio, sr)
             voice_frames = math.ceil(len(audio) / sr * FPS)
             need = LEAD + voice_frames + TAIL + (30 if si == len(pv['lines']) - 1 else 0)
             scenes.append({'audio': f'gen/{pid}/{f}', 'voiceFrames': voice_frames, 'lead': LEAD, 'frames': max(PROMO_BASE[si], need)})
