@@ -23,6 +23,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--only')
     ap.add_argument('--takes', type=int, default=3)
+    ap.add_argument('--lines', help='comma list of id:scene to redo, e.g. v01-visto:5,NexoraPromoES:2')
     args = ap.parse_args()
     torch.set_num_threads(os.cpu_count() or 4)
 
@@ -44,6 +45,8 @@ def main():
     report = []
     for vid, i, text, lang in jobs:
         if args.only and vid != args.only:
+            continue
+        if args.lines and f'{vid}:{i}' not in args.lines.split(','):
             continue
         target = norm(text)
         best = (-1.0, None, '')
@@ -70,7 +73,13 @@ def main():
         sf.write(os.path.join(d, f's{i:02d}.wav'), a, tts.sr)
         report.append({'id': vid, 'scene': i, 'score': round(score, 3), 'text': text, 'heard': heard})
         print(f'{vid} s{i:02d} {score:.2f} | {heard}', flush=True)
-    json.dump(report, open(os.path.join(ROOT, 'public/gen/voice_report.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    rp = os.path.join(ROOT, 'public/gen/voice_report.json')
+    if args.lines and os.path.exists(rp):
+        old = {(r['id'], r['scene']): r for r in json.load(open(rp, encoding='utf-8'))}
+        for r in report:
+            old[(r['id'], r['scene'])] = r
+        report = list(old.values())
+    json.dump(report, open(rp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 
 if __name__ == '__main__':

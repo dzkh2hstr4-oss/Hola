@@ -70,8 +70,8 @@
         },
         {
           "type": "cta",
-          "say": "Tienes estas plantillas y muchas más en el Growth Kit. Demo gratis en el enlace de la bio.",
-          "tts": "Tienes estas plantillas, y muchas más, en el Grouz Kit. Demo gratis, en el enlace de la bio.",
+          "say": "Tienes estas plantillas y muchas más en el Growth Kit. Demo gratis en el enlace de mi perfil.",
+          "tts": "Tienes estas plantillas, y muchas más, en el Grouz Kit. Demo gratis, en el enlace de mi perfil.",
           "line": "Mensajes listos para copiar"
         }
       ]
@@ -125,8 +125,8 @@
         },
         {
           "type": "cta",
-          "say": "Tienes veinte prompts como este en el Growth Kit. Prueba la demo gratis, enlace en la bio.",
-          "tts": "Tienes veinte prompts como este, en el Grouz Kit. Prueba la demo gratis, enlace en la bio.",
+          "say": "Tienes veinte prompts como este en el Growth Kit. Prueba la demo gratis en el enlace de mi perfil.",
+          "tts": "Tienes veinte prompts como este, en el Grouz Kit. Prueba la demo gratis, en el enlace de mi perfil.",
           "line": "20 prompts originales"
         }
       ]
@@ -186,8 +186,8 @@
         },
         {
           "type": "cta",
-          "say": "En el Growth Kit tienes plantillas de publicaciones con su llamada a la acción. Demo gratis en la bio.",
-          "tts": "En el Grouz Kit, tienes plantillas de publicaciones, con su llamada a la acción. Demo gratis, en la bio.",
+          "say": "En el Growth Kit tienes plantillas de publicaciones con su llamada a la acción. Demo gratis en el enlace de mi perfil.",
+          "tts": "En el Grouz Kit, tienes plantillas de publicaciones, con su llamada a la acción. Demo gratis, en el enlace de mi perfil.",
           "line": "Plantillas de publicaciones"
         }
       ]
@@ -262,8 +262,8 @@
         },
         {
           "type": "cta",
-          "say": "El Growth Kit trae este calendario listo para rellenar. Demo gratis, enlace en la bio.",
-          "tts": "El Grouz Kit, trae este calendario listo para rellenar. Demo gratis, enlace en la bio.",
+          "say": "El Growth Kit trae este calendario listo para rellenar. Demo gratis en el enlace de mi perfil.",
+          "tts": "El Grouz Kit, trae este calendario listo para rellenar. Demo gratis, en el enlace de mi perfil.",
           "line": "Calendario de contenido"
         }
       ]
@@ -327,8 +327,8 @@
         },
         {
           "type": "cta",
-          "say": "Trabaja tu propuesta de valor paso a paso con el Growth Kit. Demo gratis en la bio.",
-          "tts": "Trabaja tu propuesta de valor, paso a paso, con el Grouz Kit. Demo gratis, en la bio.",
+          "say": "Trabaja tu propuesta de valor paso a paso con el Growth Kit. Demo gratis en el enlace de mi perfil.",
+          "tts": "Trabaja tu propuesta de valor, paso a paso, con el Grouz Kit. Demo gratis, en el enlace de mi perfil.",
           "line": "Cliente ideal y oferta"
         }
       ]
@@ -398,8 +398,8 @@
         },
         {
           "type": "cta",
-          "say": "El Lead Tracker del Growth Kit lo hace por ti. Demo gratis en el enlace de la bio.",
-          "tts": "El Lid Tráquer del Grouz Kit, lo hace por ti. Demo gratis, en el enlace de la bio.",
+          "say": "El Lead Tracker del Growth Kit lo hace por ti. Demo gratis en el enlace de mi perfil.",
+          "tts": "El Lid Tráquer del Grouz Kit, lo hace por ti. Demo gratis, en el enlace de mi perfil.",
           "line": "Lead Tracker incluido"
         }
       ]
@@ -477,8 +477,8 @@
         },
         {
           "type": "cta",
-          "say": "El Growth Kit trae un dashboard que hace los gráficos solo. Demo gratis en la bio.",
-          "tts": "El Grouz Kit, trae un dashboard, que hace los gráficos solo. Demo gratis, en la bio.",
+          "say": "El Growth Kit trae un dashboard que hace los gráficos solo. Demo gratis en el enlace de mi perfil.",
+          "tts": "El Grouz Kit, trae un dashboard, que hace los gráficos solo. Demo gratis, en el enlace de mi perfil.",
           "line": "Dashboard automático"
         }
       ]
@@ -534,8 +534,8 @@
         },
         {
           "type": "cta",
-          "say": "El Growth Kit funciona en Excel y Google Sheets. Pago único. Demo gratis en la bio.",
-          "tts": "El Grouz Kit, funciona en Excel, y en Google Sheets. Pago único. Demo gratis, en la bio.",
+          "say": "El Growth Kit funciona en Excel y Google Sheets. Pago único. Demo gratis en el enlace de mi perfil.",
+          "tts": "El Grouz Kit, funciona en Excel, y en Google Sheets. Pago único. Demo gratis, en el enlace de mi perfil.",
           "line": "Excel · Google Sheets"
         }
       ]
@@ -603,8 +603,8 @@
         },
         {
           "type": "cta",
-          "say": "Tienes respuestas como esta listas para adaptar en el Growth Kit. Demo gratis en la bio.",
-          "tts": "Tienes respuestas como esta, listas para adaptar, en el Grouz Kit. Demo gratis, en la bio.",
+          "say": "Tienes respuestas como esta listas para adaptar en el Growth Kit. Demo gratis en el enlace de mi perfil.",
+          "tts": "Tienes respuestas como esta, listas para adaptar, en el Grouz Kit. Demo gratis, en el enlace de mi perfil.",
           "line": "Respuestas a clientes"
         }
       ]
@@ -684,8 +684,8 @@
         },
         {
           "type": "cta",
-          "say": "El Growth Kit incluye esta rutina paso a paso. Demo gratis en el enlace de la bio.",
-          "tts": "El Grouz Kit, incluye esta rutina, paso a paso. Demo gratis, en el enlace de la bio.",
+          "say": "El Growth Kit incluye esta rutina paso a paso. Demo gratis en el enlace de mi perfil.",
+          "tts": "El Grouz Kit, incluye esta rutina, paso a paso. Demo gratis, en el enlace de mi perfil.",
           "line": "Manual paso a paso"
         }
       ]
@@ -717,7 +717,7 @@
         },
         {
           "say": "Te presentamos NEXORA AI.",
-          "tts": "Te presentamos, Nexora ei ai."
+          "tts": "Te presentamos, Nexora."
         },
         {
           "say": "Seis módulos en un solo sistema: contenido, campañas, clientes, mensajes, oferta y resultados.",
@@ -736,8 +736,8 @@
           "tts": "Y veinte prompts de inteligencia artificial, listos para copiar."
         },
         {
-          "say": "NEXORA Growth Kit. Trabaja con cabeza, crece más rápido. Demo gratis en el enlace de la bio.",
-          "tts": "Nexora Grouz Kit. Trabaja con cabeza, y crece más rápido. Demo gratis, en el enlace de la bio."
+          "say": "NEXORA Growth Kit. Trabaja con cabeza, crece más rápido. Demo gratis en el enlace de mi perfil.",
+          "tts": "Nexora Grouz Kit. Trabaja con cabeza, y crece más rápido. Demo gratis, en el enlace de mi perfil."
         }
       ]
     },
@@ -777,7 +777,7 @@
         },
         {
           "say": "Plus twenty AI prompts, ready to copy.",
-          "tts": "Plus twenty A I prompts, ready to copy."
+          "tts": "Plus twenty prompts for A I, ready to copy."
         },
         {
           "say": "NEXORA Growth Kit. Work smarter. Grow faster. Free demo, link in bio.",
