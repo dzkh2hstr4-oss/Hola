@@ -409,7 +409,7 @@ export const Short: React.FC<{ id: string }> = ({ id }) => {
   return (
     <AbsoluteFill style={{ fontFamily: BODY }}>
       <Background />
-      <Audio src={staticFile(m.music)} volume={(fr) => interpolate(fr, [m.total - 60, m.total - 30], [0.16, 0.3], clamp)} />
+      <Audio src={staticFile(m.music)} volume={(fr) => interpolate(fr, [m.total - 60, m.total - 30], [0.3, 0.5], clamp)} />
       <Brand />
       {v.scenes.map((s: Scene, i: number) => {
         const meta: Meta = m.scenes[i];

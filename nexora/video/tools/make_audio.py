@@ -7,6 +7,9 @@ Model files: https://github.com/thewh1teagle/kokoro-onnx (Apache-2.0). Music is 
 import argparse, json, math, os
 import numpy as np
 import soundfile as sf
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from music import make_track
 
 ROOT = os.path.join(os.path.dirname(__file__), '..')
 SR = 44100
@@ -205,6 +208,19 @@ def voice_line(tts, text, voice, speed, lang, existing=None):
     return audio / max(1e-6, np.abs(audio).max()) * 0.92, sr
 
 
+def duck_under_voice(music, scenes, depth=0.5):
+    """Music louder between lines, softer (smoothly) while the voice talks."""
+    g = np.ones(len(music), np.float32)
+    pos = 0
+    for s in scenes:
+        a = int((pos + s['lead']) / FPS * SR); b = int((pos + s['lead'] + s['voiceFrames']) / FPS * SR)
+        g[a:b] = depth
+        pos += s['frames']
+    k = int(0.15 * SR)
+    g = np.convolve(g, np.ones(k) / k, mode='same').astype(np.float32)
+    return music * g[:, None]
+
+
 PROMO_BASE = [90, 72, 75, 105, 120, 105, 78, 105]
 
 
@@ -243,8 +259,7 @@ def main():
             extra = 24 if s['type'] == 'cta' else 0
             scenes.append({'audio': f'gen/{v["id"]}/{f}', 'voiceFrames': voice_frames, 'lead': LEAD, 'frames': LEAD + voice_frames + TAIL + extra})
         total = sum(s['frames'] for s in scenes)
-        m = v['music']
-        music = make_music(total / FPS, m['bpm'], m['key'], m['prog'], m['mood'], seed=vi + 1)
+        music = duck_under_voice(make_track(total / FPS, v['music']['style'], v['music']['key'], seed=vi + 1), scenes)
         sf.write(os.path.join(d, 'music.wav'), music, SR)
         manifest[v['id']] = {'scenes': scenes, 'total': total, 'music': f'gen/{v["id"]}/music.wav'}
         print(f'{v["id"]}: {total / FPS:.1f}s')
@@ -263,8 +278,7 @@ def main():
             need = LEAD + voice_frames + TAIL + (30 if si == len(pv['lines']) - 1 else 0)
             scenes.append({'audio': f'gen/{pid}/{f}', 'voiceFrames': voice_frames, 'lead': LEAD, 'frames': max(PROMO_BASE[si], need)})
         total = sum(s['frames'] for s in scenes)
-        m = pv['music']
-        music = make_music(total / FPS, m['bpm'], m['key'], m['prog'], m['mood'], seed=99)
+        music = duck_under_voice(make_track(total / FPS, pv['music']['style'], pv['music']['key'], seed=99), scenes)
         sf.write(os.path.join(d, 'music.wav'), music, SR)
         manifest[pid] = {'scenes': scenes, 'total': total, 'music': f'gen/{pid}/music.wav'}
         print(f'{pid}: {total / FPS:.1f}s')

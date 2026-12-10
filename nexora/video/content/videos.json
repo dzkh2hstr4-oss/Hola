@@ -6,15 +6,8 @@
       "id": "v01-visto",
       "title": "3 mensajes para recuperar clientes",
       "music": {
-        "bpm": 100,
-        "key": 57,
-        "prog": [
-          0,
-          5,
-          3,
-          4
-        ],
-        "mood": "chill"
+        "style": "reggaeton",
+        "key": 57
       },
       "scenes": [
         {
@@ -80,15 +73,8 @@
       "id": "v02-prompt",
       "title": "1 prompt, 30 ideas",
       "music": {
-        "bpm": 118,
-        "key": 60,
-        "prog": [
-          0,
-          4,
-          5,
-          3
-        ],
-        "mood": "drive"
+        "style": "trap",
+        "key": 60
       },
       "scenes": [
         {
@@ -135,15 +121,8 @@
       "id": "v03-error-cta",
       "title": "El error que hace que nadie te compre",
       "music": {
-        "bpm": 92,
-        "key": 55,
-        "prog": [
-          0,
-          3,
-          5,
-          4
-        ],
-        "mood": "dark"
+        "style": "house",
+        "key": 55
       },
       "scenes": [
         {
@@ -196,15 +175,8 @@
       "id": "v04-semana",
       "title": "Qué publicar esta semana",
       "music": {
-        "bpm": 110,
-        "key": 62,
-        "prog": [
-          0,
-          5,
-          4,
-          3
-        ],
-        "mood": "bright"
+        "style": "pop",
+        "key": 62
       },
       "scenes": [
         {
@@ -272,15 +244,8 @@
       "id": "v05-frase",
       "title": "Explica tu negocio en una frase",
       "music": {
-        "bpm": 96,
-        "key": 58,
-        "prog": [
-          0,
-          4,
-          3,
-          4
-        ],
-        "mood": "chill"
+        "style": "lofi",
+        "key": 58
       },
       "scenes": [
         {
@@ -337,15 +302,8 @@
       "id": "v06-cabeza",
       "title": "Deja de apuntar clientes en la cabeza",
       "music": {
-        "bpm": 124,
-        "key": 56,
-        "prog": [
-          0,
-          5,
-          3,
-          4
-        ],
-        "mood": "drive"
+        "style": "phonk",
+        "key": 56
       },
       "scenes": [
         {
@@ -408,15 +366,8 @@
       "id": "v07-numeros",
       "title": "Los 4 números de cada lunes",
       "music": {
-        "bpm": 105,
-        "key": 61,
-        "prog": [
-          0,
-          3,
-          4,
-          5
-        ],
-        "mood": "bright"
+        "style": "synthwave",
+        "key": 61
       },
       "scenes": [
         {
@@ -487,15 +438,8 @@
       "id": "v08-crm",
       "title": "No necesitas un CRM caro",
       "music": {
-        "bpm": 88,
-        "key": 59,
-        "prog": [
-          0,
-          5,
-          3,
-          4
-        ],
-        "mood": "dark"
+        "style": "afro",
+        "key": 59
       },
       "scenes": [
         {
@@ -544,15 +488,8 @@
       "id": "v09-resena",
       "title": "Responder a una reseña negativa",
       "music": {
-        "bpm": 84,
-        "key": 53,
-        "prog": [
-          0,
-          3,
-          4,
-          3
-        ],
-        "mood": "chill"
+        "style": "lofi",
+        "key": 53
       },
       "scenes": [
         {
@@ -613,15 +550,8 @@
       "id": "v10-rutina",
       "title": "Rutina de marketing de 30 minutos",
       "music": {
-        "bpm": 114,
-        "key": 63,
-        "prog": [
-          0,
-          4,
-          5,
-          3
-        ],
-        "mood": "bright"
+        "style": "house",
+        "key": 63
       },
       "scenes": [
         {
@@ -696,15 +626,8 @@
       "lang": "es",
       "voice": "em_alex",
       "music": {
-        "bpm": 112,
-        "key": 57,
-        "prog": [
-          0,
-          5,
-          3,
-          4
-        ],
-        "mood": "drive"
+        "style": "trap",
+        "key": 57
       },
       "lines": [
         {
@@ -745,15 +668,8 @@
       "lang": "en-us",
       "voice": "am_michael",
       "music": {
-        "bpm": 112,
-        "key": 57,
-        "prog": [
-          0,
-          5,
-          3,
-          4
-        ],
-        "mood": "drive"
+        "style": "synthwave",
+        "key": 57
       },
       "lines": [
         {

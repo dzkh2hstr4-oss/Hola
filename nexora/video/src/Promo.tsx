@@ -384,7 +384,7 @@ export const Promo: React.FC<{ lang: Lang }> = ({ lang }) => {
   return (
     <AbsoluteFill style={{ fontFamily: BODY }}>
       <Background />
-      <Audio src={staticFile(pm.music)} volume={(fr) => interpolate(fr, [pm.total - 60, pm.total - 30], [0.16, 0.3], clamp)} />
+      <Audio src={staticFile(pm.music)} volume={(fr) => interpolate(fr, [pm.total - 60, pm.total - 30], [0.3, 0.5], clamp)} />
       {SCENES.map(({ C: Comp }, i) => {
         const meta = pm.scenes[i];
         const d = meta.frames;
