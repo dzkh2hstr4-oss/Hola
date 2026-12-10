@@ -21,14 +21,16 @@
           "type": "hook",
           "say": "¿Un cliente te ha dejado en visto?",
           "big": "¿Te han dejado en visto?",
-          "emoji": "👀"
+          "emoji": "👀",
+          "tts": "Oye, ¿un cliente te ha dejado en visto?"
         },
         {
           "type": "bigtext",
           "say": "No le escribas «¿Hola, sigues interesado?». Eso no funciona.",
           "big": "¿Sigues interesado?",
           "sub": "No funciona",
-          "bad": true
+          "bad": true,
+          "tts": "No le escribas, «hola, ¿sigues interesado?». Eso, no funciona."
         },
         {
           "type": "chat",
@@ -39,7 +41,8 @@
               "me",
               "Hola Laura, he pensado una idea para tu escaparate de Navidad. ¿Te la paso?"
             ]
-          ]
+          ],
+          "tts": "Día tres, aporta algo útil. Por ejemplo, una idea, para su caso."
         },
         {
           "type": "chat",
@@ -50,7 +53,8 @@
               "me",
               "¿Prefieres que lo veamos el martes o el jueves?"
             ]
-          ]
+          ],
+          "tts": "Día siete, haz una pregunta, fácil de responder."
         },
         {
           "type": "chat",
@@ -61,12 +65,13 @@
               "me",
               "No te escribo más para no molestar. Si en algún momento lo retomas, aquí estoy 🙂"
             ]
-          ]
+          ],
+          "tts": "Y día catorce, cierra con educación, y deja la puerta abierta."
         },
         {
           "type": "cta",
           "say": "Tienes estas plantillas y muchas más en el Growth Kit. Demo gratis en el enlace de la bio.",
-          "tts": "Tienes estas plantillas y muchas más en el Grouz Kit. Demo gratis en el enlace de la bio.",
+          "tts": "Tienes estas plantillas, y muchas más, en el Grouz Kit. Demo gratis, en el enlace de la bio.",
           "line": "Mensajes listos para copiar"
         }
       ]
@@ -90,12 +95,14 @@
           "type": "hook",
           "say": "Copia este prompt y tendrás treinta ideas de contenido en un minuto.",
           "big": "1 prompt = 30 ideas",
-          "emoji": "🤖"
+          "emoji": "🤖",
+          "tts": "Copia este prompt, y tendrás treinta ideas de contenido, en un minuto."
         },
         {
           "type": "prompt",
           "say": "Dile a la inteligencia artificial quién eres, a quién vendes y qué quieres conseguir.",
-          "text": "Actúa como experto en marketing. Tengo una peluquería de barrio. Mis clientes son familias de la zona. Dame 30 ideas de publicaciones para Instagram…"
+          "text": "Actúa como experto en marketing. Tengo una peluquería de barrio. Mis clientes son familias de la zona. Dame 30 ideas de publicaciones para Instagram…",
+          "tts": "Dile a la inteligencia artificial, quién eres, a quién vendes, y qué quieres conseguir."
         },
         {
           "type": "list",
@@ -106,18 +113,20 @@
             "Consejo: cómo cuidar el tinte",
             "Conoce a nuestro equipo",
             "Pregunta: ¿flequillo sí o no?"
-          ]
+          ],
+          "tts": "Y te devuelve ideas como estas. Un antes y después, un consejo rápido, o presentar a tu equipo."
         },
         {
           "type": "bigtext",
           "say": "El truco es darle contexto. Sin contexto, la respuesta es genérica.",
           "big": "Contexto = mejores ideas",
-          "sub": "Rol · Negocio · Cliente · Formato"
+          "sub": "Rol · Negocio · Cliente · Formato",
+          "tts": "El truco, es darle contexto. Sin contexto, la respuesta es genérica."
         },
         {
           "type": "cta",
           "say": "Tienes veinte prompts como este en el Growth Kit. Prueba la demo gratis, enlace en la bio.",
-          "tts": "Tienes veinte prompts como este en el Grouz Kit. Prueba la demo gratis, enlace en la bio.",
+          "tts": "Tienes veinte prompts como este, en el Grouz Kit. Prueba la demo gratis, enlace en la bio.",
           "line": "20 prompts originales"
         }
       ]
@@ -141,7 +150,8 @@
           "type": "hook",
           "say": "Este error hace que la gente vea tus publicaciones… y no haga nada.",
           "big": "Te ven… y no hacen nada",
-          "emoji": "😶"
+          "emoji": "😶",
+          "tts": "Este error, hace que la gente vea tus publicaciones, y no haga nada."
         },
         {
           "type": "compare",
@@ -150,7 +160,8 @@
           "bad": "Nuevo menú de otoño 🍂",
           "goodTitle": "Con llamada a la acción",
           "good": "Nuevo menú de otoño 🍂 Reserva por WhatsApp: escribe «MENÚ»",
-          "focus": "bad"
+          "focus": "bad",
+          "tts": "Publicas una foto bonita, pero, no dices qué hacer después."
         },
         {
           "type": "compare",
@@ -159,7 +170,8 @@
           "bad": "Nuevo menú de otoño 🍂",
           "goodTitle": "Con llamada a la acción",
           "good": "Nuevo menú de otoño 🍂 Reserva por WhatsApp: escribe «MENÚ»",
-          "focus": "good"
+          "focus": "good",
+          "tts": "Añade una llamada a la acción clara. Reserva, escribe, o pide información."
         },
         {
           "type": "list",
@@ -169,12 +181,13 @@
             "Escribe «INFO» por privado",
             "Reserva en el enlace de la bio",
             "Guarda este post para luego"
-          ]
+          ],
+          "tts": "Una sola acción, por publicación. Fácil, y concreta."
         },
         {
           "type": "cta",
           "say": "En el Growth Kit tienes plantillas de publicaciones con su llamada a la acción. Demo gratis en la bio.",
-          "tts": "En el Grouz Kit tienes plantillas de publicaciones con su llamada a la acción. Demo gratis en la bio.",
+          "tts": "En el Grouz Kit, tienes plantillas de publicaciones, con su llamada a la acción. Demo gratis, en la bio.",
           "line": "Plantillas de publicaciones"
         }
       ]
@@ -198,7 +211,8 @@
           "type": "hook",
           "say": "¿No sabes qué publicar esta semana? Usa este esquema.",
           "big": "¿Qué publico esta semana?",
-          "emoji": "📅"
+          "emoji": "📅",
+          "tts": "¿No sabes qué publicar esta semana? Vale, usa este esquema."
         },
         {
           "type": "calendar",
@@ -224,13 +238,15 @@
               "V",
               "Detrás de cámaras"
             ]
-          ]
+          ],
+          "tts": "Lunes, un consejo útil. Miércoles, enseña tu trabajo. Y viernes, algo personal, o detrás de cámaras."
         },
         {
           "type": "bigtext",
           "say": "Tres publicaciones bien pensadas valen más que siete improvisadas.",
           "big": "3 pensadas > 7 improvisadas",
-          "sub": "Constancia sin agobio"
+          "sub": "Constancia sin agobio",
+          "tts": "Tres publicaciones bien pensadas, valen más, que siete improvisadas."
         },
         {
           "type": "list",
@@ -241,12 +257,13 @@
             "Formato: post, reel o historia",
             "Día de publicación",
             "Estado: idea · listo · publicado"
-          ]
+          ],
+          "tts": "Apúntalo todo en un calendario. Tema, formato, día, y estado."
         },
         {
           "type": "cta",
           "say": "El Growth Kit trae este calendario listo para rellenar. Demo gratis, enlace en la bio.",
-          "tts": "El Grouz Kit trae este calendario listo para rellenar. Demo gratis, enlace en la bio.",
+          "tts": "El Grouz Kit, trae este calendario listo para rellenar. Demo gratis, enlace en la bio.",
           "line": "Calendario de contenido"
         }
       ]
@@ -270,7 +287,8 @@
           "type": "hook",
           "say": "Si no puedes explicar tu negocio en una frase, tus clientes tampoco.",
           "big": "Tu negocio en 1 frase",
-          "emoji": "💬"
+          "emoji": "💬",
+          "tts": "Si no puedes explicar tu negocio en una frase, tus clientes, tampoco."
         },
         {
           "type": "formula",
@@ -283,7 +301,8 @@
             "sin",
             "___"
           ],
-          "fill": false
+          "fill": false,
+          "tts": "Usa esta fórmula. Ayudamos a, tal, a conseguir, tal, sin, tal."
         },
         {
           "type": "formula",
@@ -296,18 +315,20 @@
             "sin",
             "cocinar cada día"
           ],
-          "fill": true
+          "fill": true,
+          "tts": "Por ejemplo. Ayudamos a familias ocupadas, a comer sano, sin cocinar cada día."
         },
         {
           "type": "bigtext",
           "say": "Ponla en tu biografía, en tu web y en tus mensajes.",
           "big": "Bio · Web · Mensajes",
-          "sub": "Misma frase en todas partes"
+          "sub": "Misma frase en todas partes",
+          "tts": "Ponla en tu biografía, en tu web, y en tus mensajes."
         },
         {
           "type": "cta",
           "say": "Trabaja tu propuesta de valor paso a paso con el Growth Kit. Demo gratis en la bio.",
-          "tts": "Trabaja tu propuesta de valor paso a paso con el Grouz Kit. Demo gratis en la bio.",
+          "tts": "Trabaja tu propuesta de valor, paso a paso, con el Grouz Kit. Demo gratis, en la bio.",
           "line": "Cliente ideal y oferta"
         }
       ]
@@ -331,7 +352,8 @@
           "type": "hook",
           "say": "Si apuntas a tus clientes en la cabeza, se te van a escapar oportunidades.",
           "big": "¿Tus clientes, en tu cabeza?",
-          "emoji": "🧠"
+          "emoji": "🧠",
+          "tts": "Si apuntas a tus clientes en la cabeza, se te van a escapar oportunidades."
         },
         {
           "type": "list",
@@ -342,7 +364,8 @@
             "WhatsApp: «¿tenéis hueco?»",
             "En tienda: «ya te diré»"
           ],
-          "bad": true
+          "bad": true,
+          "tts": "Te pregunta alguien por Instagram, otro por WhatsApp, otro en la tienda, y a la semana, ya no te acuerdas."
         },
         {
           "type": "table",
@@ -363,18 +386,20 @@
               "Nuevo",
               "Viernes"
             ]
-          ]
+          ],
+          "tts": "Apunta cada contacto, con su estado, y la fecha del próximo seguimiento. Lo que está vencido, se marca en rojo."
         },
         {
           "type": "bigtext",
           "say": "Cinco minutos al día y no se te olvida nadie.",
           "big": "5 min al día",
-          "sub": "Y nadie se queda sin respuesta"
+          "sub": "Y nadie se queda sin respuesta",
+          "tts": "Cinco minutos al día, y no se te olvida nadie."
         },
         {
           "type": "cta",
           "say": "El Lead Tracker del Growth Kit lo hace por ti. Demo gratis en el enlace de la bio.",
-          "tts": "El Lid Tráquer del Grouz Kit lo hace por ti. Demo gratis en el enlace de la bio.",
+          "tts": "El Lid Tráquer del Grouz Kit, lo hace por ti. Demo gratis, en el enlace de la bio.",
           "line": "Lead Tracker incluido"
         }
       ]
@@ -398,7 +423,8 @@
           "type": "hook",
           "say": "Los cuatro números que todo negocio pequeño debería mirar cada lunes.",
           "big": "4 números cada lunes",
-          "emoji": "📊"
+          "emoji": "📊",
+          "tts": "Los cuatro números, que todo negocio pequeño, debería mirar cada lunes."
         },
         {
           "type": "kpis",
@@ -420,7 +446,8 @@
               "Clientes nuevos",
               4
             ]
-          ]
+          ],
+          "tts": "Cuántas publicaciones hiciste, cuántas visitas tuviste, cuántas consultas recibiste, y cuántos clientes nuevos, conseguiste."
         },
         {
           "type": "chart",
@@ -438,18 +465,20 @@
               "Clientes",
               14
             ]
-          ]
+          ],
+          "tts": "Así ves en qué paso se pierde la gente. Si hay visitas, pero no consultas, falla el mensaje."
         },
         {
           "type": "bigtext",
           "say": "No hace falta un programa caro. Basta con apuntarlo cada semana.",
           "big": "Mídelo cada semana",
-          "sub": "Sin programas caros"
+          "sub": "Sin programas caros",
+          "tts": "No hace falta un programa caro. Basta, con apuntarlo cada semana."
         },
         {
           "type": "cta",
           "say": "El Growth Kit trae un dashboard que hace los gráficos solo. Demo gratis en la bio.",
-          "tts": "El Grouz Kit trae un dashboard que hace los gráficos solo. Demo gratis en la bio.",
+          "tts": "El Grouz Kit, trae un dashboard, que hace los gráficos solo. Demo gratis, en la bio.",
           "line": "Dashboard automático"
         }
       ]
@@ -473,7 +502,8 @@
           "type": "hook",
           "say": "Mito: necesitas un programa caro para organizar a tus clientes.",
           "big": "«Necesito un CRM caro»",
-          "emoji": "💸"
+          "emoji": "💸",
+          "tts": "Mito. Necesitas un programa caro, para organizar a tus clientes."
         },
         {
           "type": "compare",
@@ -482,7 +512,8 @@
           "bad": "Muchas funciones que no usas · cuota mensual · curva de aprendizaje",
           "goodTitle": "Hoja bien organizada",
           "good": "Lo justo · pago único · la entiendes en 5 minutos",
-          "focus": "bad"
+          "focus": "bad",
+          "tts": "Cuando empiezas, muchos programas son demasiado. Mil funciones, y una cuota, cada mes."
         },
         {
           "type": "compare",
@@ -491,18 +522,20 @@
           "bad": "Muchas funciones que no usas · cuota mensual · curva de aprendizaje",
           "goodTitle": "Hoja bien organizada",
           "good": "Lo justo · pago único · la entiendes en 5 minutos",
-          "focus": "good"
+          "focus": "good",
+          "tts": "Una hoja de cálculo bien organizada, te sirve para empezar."
         },
         {
           "type": "bigtext",
           "say": "Y cuando crezcas, ya sabrás exactamente qué necesitas.",
           "big": "Empieza simple",
-          "sub": "Crece cuando lo necesites"
+          "sub": "Crece cuando lo necesites",
+          "tts": "Y cuando crezcas, ya sabrás, exactamente, qué necesitas."
         },
         {
           "type": "cta",
           "say": "El Growth Kit funciona en Excel y Google Sheets. Pago único. Demo gratis en la bio.",
-          "tts": "El Grouz Kit funciona en Excel y Google Sheets. Pago único. Demo gratis en la bio.",
+          "tts": "El Grouz Kit, funciona en Excel, y en Google Sheets. Pago único. Demo gratis, en la bio.",
           "line": "Excel · Google Sheets"
         }
       ]
@@ -526,7 +559,8 @@
           "type": "hook",
           "say": "Te dejan una mala reseña. ¿Qué respondes?",
           "big": "Una reseña de ⭐",
-          "emoji": "😬"
+          "emoji": "😬",
+          "tts": "Te dejan una mala reseña. ¿Qué respondes?"
         },
         {
           "type": "chat",
@@ -541,7 +575,8 @@
               "me",
               "Gracias por contarlo, Marta. Tienes razón: debimos avisarte."
             ]
-          ]
+          ],
+          "tts": "Primero, no te defiendas. Agradece, y reconoce el problema."
         },
         {
           "type": "chat",
@@ -552,7 +587,8 @@
               "me",
               "Desde esta semana avisamos por WhatsApp si hay retraso. Escríbenos por privado y lo compensamos 🙏"
             ]
-          ]
+          ],
+          "tts": "Segundo, explica qué vas a cambiar. Y tercero, ofrece una solución, por privado."
         },
         {
           "type": "list",
@@ -562,12 +598,13 @@
             "Agradece y reconoce",
             "Explica el cambio",
             "Ofrece solución en privado"
-          ]
+          ],
+          "tts": "Recuerda, esa respuesta, la leen todos tus futuros clientes."
         },
         {
           "type": "cta",
           "say": "Tienes respuestas como esta listas para adaptar en el Growth Kit. Demo gratis en la bio.",
-          "tts": "Tienes respuestas como esta listas para adaptar en el Grouz Kit. Demo gratis en la bio.",
+          "tts": "Tienes respuestas como esta, listas para adaptar, en el Grouz Kit. Demo gratis, en la bio.",
           "line": "Respuestas a clientes"
         }
       ]
@@ -591,7 +628,8 @@
           "type": "hook",
           "say": "Tu marketing en treinta minutos a la semana. Así.",
           "big": "Marketing en 30 min/semana",
-          "emoji": "⏱️"
+          "emoji": "⏱️",
+          "tts": "Tu marketing, en treinta minutos a la semana. Así."
         },
         {
           "type": "timeline",
@@ -602,7 +640,8 @@
               "10 min",
               "Números y seguimientos"
             ]
-          ]
+          ],
+          "tts": "Lunes, diez minutos. Revisa tus números, y a quién tienes que escribir."
         },
         {
           "type": "timeline",
@@ -618,7 +657,8 @@
               "15 min",
               "Contenido con IA"
             ]
-          ]
+          ],
+          "tts": "Miércoles, quince minutos. Prepara las publicaciones de la semana, con ayuda de la inteligencia artificial."
         },
         {
           "type": "timeline",
@@ -639,12 +679,13 @@
               "5 min",
               "Qué ha funcionado"
             ]
-          ]
+          ],
+          "tts": "Viernes, cinco minutos. Apunta, qué ha funcionado."
         },
         {
           "type": "cta",
           "say": "El Growth Kit incluye esta rutina paso a paso. Demo gratis en el enlace de la bio.",
-          "tts": "El Grouz Kit incluye esta rutina paso a paso. Demo gratis en el enlace de la bio.",
+          "tts": "El Grouz Kit, incluye esta rutina, paso a paso. Demo gratis, en el enlace de la bio.",
           "line": "Manual paso a paso"
         }
       ]
@@ -667,30 +708,36 @@
       },
       "lines": [
         {
-          "say": "¿Tu negocio vive en veinte chats sin responder?"
+          "say": "¿Tu negocio vive en veinte chats sin responder?",
+          "tts": "¿Tu negocio, vive en veinte chats sin responder?"
         },
         {
-          "say": "Ideas sueltas. Clientes olvidados. Cero números."
+          "say": "Ideas sueltas. Clientes olvidados. Cero números.",
+          "tts": "Ideas sueltas. Clientes olvidados. Y cero números."
         },
         {
           "say": "Te presentamos NEXORA AI.",
-          "tts": "Te presentamos Nexora ei ai."
+          "tts": "Te presentamos, Nexora ei ai."
         },
         {
-          "say": "Seis módulos en un solo sistema: contenido, campañas, clientes, mensajes, oferta y resultados."
+          "say": "Seis módulos en un solo sistema: contenido, campañas, clientes, mensajes, oferta y resultados.",
+          "tts": "Seis módulos, en un solo sistema. Contenido, campañas, clientes, mensajes, oferta, y resultados."
         },
         {
-          "say": "Apunta cada oportunidad y no vuelvas a olvidar un seguimiento."
+          "say": "Apunta cada oportunidad y no vuelvas a olvidar un seguimiento.",
+          "tts": "Apunta cada oportunidad, y no vuelvas a olvidar, un seguimiento."
         },
         {
-          "say": "Mira tus números de un vistazo, con gráficos que se hacen solos."
+          "say": "Mira tus números de un vistazo, con gráficos que se hacen solos.",
+          "tts": "Mira tus números de un vistazo, con gráficos, que se hacen solos."
         },
         {
-          "say": "Y veinte prompts de inteligencia artificial, listos para copiar."
+          "say": "Y veinte prompts de inteligencia artificial, listos para copiar.",
+          "tts": "Y veinte prompts de inteligencia artificial, listos para copiar."
         },
         {
           "say": "NEXORA Growth Kit. Trabaja con cabeza, crece más rápido. Demo gratis en el enlace de la bio.",
-          "tts": "Nexora Grouz Kit. Trabaja con cabeza, crece más rápido. Demo gratis en el enlace de la bio."
+          "tts": "Nexora Grouz Kit. Trabaja con cabeza, y crece más rápido. Demo gratis, en el enlace de la bio."
         }
       ]
     },
