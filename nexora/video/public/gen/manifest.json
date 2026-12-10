@@ -3,9 +3,9 @@
   "scenes": [
    {
     "audio": "gen/v01-visto/s00.wav",
-    "voiceFrames": 59,
+    "voiceFrames": 62,
     "lead": 6,
-    "frames": 75
+    "frames": 78
    },
    {
     "audio": "gen/v01-visto/s01.wav",
@@ -15,462 +15,462 @@
    },
    {
     "audio": "gen/v01-visto/s02.wav",
-    "voiceFrames": 110,
+    "voiceFrames": 124,
     "lead": 6,
-    "frames": 126
+    "frames": 140
    },
    {
     "audio": "gen/v01-visto/s03.wav",
-    "voiceFrames": 83,
+    "voiceFrames": 88,
     "lead": 6,
-    "frames": 99
+    "frames": 104
    },
    {
     "audio": "gen/v01-visto/s04.wav",
-    "voiceFrames": 104,
+    "voiceFrames": 114,
     "lead": 6,
-    "frames": 120
+    "frames": 130
    },
    {
     "audio": "gen/v01-visto/s05.wav",
-    "voiceFrames": 153,
+    "voiceFrames": 165,
     "lead": 6,
-    "frames": 193
+    "frames": 205
    }
   ],
-  "total": 728,
+  "total": 772,
   "music": "gen/v01-visto/music.wav"
  },
  "v02-prompt": {
   "scenes": [
    {
     "audio": "gen/v02-prompt/s00.wav",
-    "voiceFrames": 114,
+    "voiceFrames": 117,
     "lead": 6,
-    "frames": 130
+    "frames": 133
    },
    {
     "audio": "gen/v02-prompt/s01.wav",
-    "voiceFrames": 136,
+    "voiceFrames": 127,
     "lead": 6,
-    "frames": 152
+    "frames": 143
    },
    {
     "audio": "gen/v02-prompt/s02.wav",
-    "voiceFrames": 163,
+    "voiceFrames": 172,
     "lead": 6,
-    "frames": 179
+    "frames": 188
    },
    {
     "audio": "gen/v02-prompt/s03.wav",
-    "voiceFrames": 118,
+    "voiceFrames": 126,
     "lead": 6,
-    "frames": 134
+    "frames": 142
    },
    {
     "audio": "gen/v02-prompt/s04.wav",
-    "voiceFrames": 144,
+    "voiceFrames": 187,
     "lead": 6,
-    "frames": 184
+    "frames": 227
    }
   ],
-  "total": 779,
+  "total": 833,
   "music": "gen/v02-prompt/music.wav"
  },
  "v03-error-cta": {
   "scenes": [
    {
     "audio": "gen/v03-error-cta/s00.wav",
-    "voiceFrames": 109,
+    "voiceFrames": 114,
     "lead": 6,
-    "frames": 125
+    "frames": 130
    },
    {
     "audio": "gen/v03-error-cta/s01.wav",
-    "voiceFrames": 94,
+    "voiceFrames": 97,
     "lead": 6,
-    "frames": 110
+    "frames": 113
    },
    {
     "audio": "gen/v03-error-cta/s02.wav",
+    "voiceFrames": 144,
+    "lead": 6,
+    "frames": 160
+   },
+   {
+    "audio": "gen/v03-error-cta/s03.wav",
     "voiceFrames": 127,
     "lead": 6,
     "frames": 143
    },
    {
-    "audio": "gen/v03-error-cta/s03.wav",
-    "voiceFrames": 89,
-    "lead": 6,
-    "frames": 105
-   },
-   {
     "audio": "gen/v03-error-cta/s04.wav",
-    "voiceFrames": 167,
+    "voiceFrames": 200,
     "lead": 6,
-    "frames": 207
+    "frames": 240
    }
   ],
-  "total": 690,
+  "total": 786,
   "music": "gen/v03-error-cta/music.wav"
  },
  "v04-semana": {
   "scenes": [
    {
     "audio": "gen/v04-semana/s00.wav",
-    "voiceFrames": 84,
+    "voiceFrames": 118,
     "lead": 6,
-    "frames": 100
+    "frames": 134
    },
    {
     "audio": "gen/v04-semana/s01.wav",
-    "voiceFrames": 173,
+    "voiceFrames": 194,
     "lead": 6,
-    "frames": 189
+    "frames": 210
    },
    {
     "audio": "gen/v04-semana/s02.wav",
-    "voiceFrames": 116,
+    "voiceFrames": 132,
     "lead": 6,
-    "frames": 132
+    "frames": 148
    },
    {
     "audio": "gen/v04-semana/s03.wav",
-    "voiceFrames": 106,
+    "voiceFrames": 122,
     "lead": 6,
-    "frames": 122
+    "frames": 138
    },
    {
     "audio": "gen/v04-semana/s04.wav",
-    "voiceFrames": 144,
+    "voiceFrames": 163,
     "lead": 6,
-    "frames": 184
+    "frames": 203
    }
   ],
-  "total": 727,
+  "total": 833,
   "music": "gen/v04-semana/music.wav"
  },
  "v05-frase": {
   "scenes": [
    {
     "audio": "gen/v05-frase/s00.wav",
-    "voiceFrames": 114,
+    "voiceFrames": 112,
     "lead": 6,
-    "frames": 130
+    "frames": 128
    },
    {
     "audio": "gen/v05-frase/s01.wav",
-    "voiceFrames": 101,
+    "voiceFrames": 139,
     "lead": 6,
-    "frames": 117
+    "frames": 155
    },
    {
     "audio": "gen/v05-frase/s02.wav",
-    "voiceFrames": 183,
+    "voiceFrames": 141,
     "lead": 6,
-    "frames": 199
+    "frames": 157
    },
    {
     "audio": "gen/v05-frase/s03.wav",
-    "voiceFrames": 86,
+    "voiceFrames": 119,
     "lead": 6,
-    "frames": 102
+    "frames": 135
    },
    {
     "audio": "gen/v05-frase/s04.wav",
-    "voiceFrames": 143,
+    "voiceFrames": 187,
     "lead": 6,
-    "frames": 183
+    "frames": 227
    }
   ],
-  "total": 731,
+  "total": 802,
   "music": "gen/v05-frase/music.wav"
  },
  "v06-cabeza": {
   "scenes": [
    {
     "audio": "gen/v06-cabeza/s00.wav",
-    "voiceFrames": 129,
+    "voiceFrames": 113,
     "lead": 6,
-    "frames": 145
+    "frames": 129
    },
    {
     "audio": "gen/v06-cabeza/s01.wav",
-    "voiceFrames": 171,
+    "voiceFrames": 163,
     "lead": 6,
-    "frames": 187
+    "frames": 179
    },
    {
     "audio": "gen/v06-cabeza/s02.wav",
-    "voiceFrames": 182,
+    "voiceFrames": 181,
     "lead": 6,
-    "frames": 198
+    "frames": 197
    },
    {
     "audio": "gen/v06-cabeza/s03.wav",
-    "voiceFrames": 84,
+    "voiceFrames": 78,
     "lead": 6,
-    "frames": 100
+    "frames": 94
    },
    {
     "audio": "gen/v06-cabeza/s04.wav",
-    "voiceFrames": 134,
+    "voiceFrames": 151,
     "lead": 6,
-    "frames": 174
+    "frames": 191
    }
   ],
-  "total": 804,
+  "total": 790,
   "music": "gen/v06-cabeza/music.wav"
  },
  "v07-numeros": {
   "scenes": [
    {
     "audio": "gen/v07-numeros/s00.wav",
-    "voiceFrames": 123,
+    "voiceFrames": 130,
     "lead": 6,
-    "frames": 139
+    "frames": 146
    },
    {
     "audio": "gen/v07-numeros/s01.wav",
-    "voiceFrames": 218,
+    "voiceFrames": 220,
     "lead": 6,
-    "frames": 234
+    "frames": 236
    },
    {
     "audio": "gen/v07-numeros/s02.wav",
-    "voiceFrames": 155,
+    "voiceFrames": 157,
     "lead": 6,
-    "frames": 171
+    "frames": 173
    },
    {
     "audio": "gen/v07-numeros/s03.wav",
-    "voiceFrames": 114,
+    "voiceFrames": 117,
     "lead": 6,
-    "frames": 130
+    "frames": 133
    },
    {
     "audio": "gen/v07-numeros/s04.wav",
-    "voiceFrames": 135,
+    "voiceFrames": 155,
     "lead": 6,
-    "frames": 175
+    "frames": 195
    }
   ],
-  "total": 849,
+  "total": 883,
   "music": "gen/v07-numeros/music.wav"
  },
  "v08-crm": {
   "scenes": [
    {
     "audio": "gen/v08-crm/s00.wav",
-    "voiceFrames": 107,
+    "voiceFrames": 113,
     "lead": 6,
-    "frames": 123
+    "frames": 129
    },
    {
     "audio": "gen/v08-crm/s01.wav",
-    "voiceFrames": 143,
+    "voiceFrames": 165,
     "lead": 6,
-    "frames": 159
+    "frames": 181
    },
    {
     "audio": "gen/v08-crm/s02.wav",
-    "voiceFrames": 100,
+    "voiceFrames": 104,
     "lead": 6,
-    "frames": 116
+    "frames": 120
    },
    {
     "audio": "gen/v08-crm/s03.wav",
-    "voiceFrames": 98,
+    "voiceFrames": 123,
     "lead": 6,
-    "frames": 114
+    "frames": 139
    },
    {
     "audio": "gen/v08-crm/s04.wav",
-    "voiceFrames": 137,
+    "voiceFrames": 179,
     "lead": 6,
-    "frames": 177
+    "frames": 219
    }
   ],
-  "total": 689,
+  "total": 788,
   "music": "gen/v08-crm/music.wav"
  },
  "v09-resena": {
   "scenes": [
    {
     "audio": "gen/v09-resena/s00.wav",
-    "voiceFrames": 75,
+    "voiceFrames": 71,
     "lead": 6,
-    "frames": 91
+    "frames": 87
    },
    {
     "audio": "gen/v09-resena/s01.wav",
-    "voiceFrames": 101,
+    "voiceFrames": 116,
     "lead": 6,
-    "frames": 117
+    "frames": 132
    },
    {
     "audio": "gen/v09-resena/s02.wav",
-    "voiceFrames": 131,
+    "voiceFrames": 142,
     "lead": 6,
-    "frames": 147
+    "frames": 158
    },
    {
     "audio": "gen/v09-resena/s03.wav",
-    "voiceFrames": 96,
+    "voiceFrames": 118,
     "lead": 6,
-    "frames": 112
+    "frames": 134
    },
    {
     "audio": "gen/v09-resena/s04.wav",
-    "voiceFrames": 144,
+    "voiceFrames": 176,
     "lead": 6,
-    "frames": 184
+    "frames": 216
    }
   ],
-  "total": 651,
+  "total": 727,
   "music": "gen/v09-resena/music.wav"
  },
  "v10-rutina": {
   "scenes": [
    {
     "audio": "gen/v10-rutina/s00.wav",
-    "voiceFrames": 85,
+    "voiceFrames": 84,
     "lead": 6,
-    "frames": 101
+    "frames": 100
    },
    {
     "audio": "gen/v10-rutina/s01.wav",
-    "voiceFrames": 115,
+    "voiceFrames": 131,
     "lead": 6,
-    "frames": 131
+    "frames": 147
    },
    {
     "audio": "gen/v10-rutina/s02.wav",
-    "voiceFrames": 181,
+    "voiceFrames": 183,
     "lead": 6,
-    "frames": 197
+    "frames": 199
    },
    {
     "audio": "gen/v10-rutina/s03.wav",
-    "voiceFrames": 81,
+    "voiceFrames": 111,
     "lead": 6,
-    "frames": 97
+    "frames": 127
    },
    {
     "audio": "gen/v10-rutina/s04.wav",
-    "voiceFrames": 144,
+    "voiceFrames": 167,
     "lead": 6,
-    "frames": 184
+    "frames": 207
    }
   ],
-  "total": 710,
+  "total": 780,
   "music": "gen/v10-rutina/music.wav"
  },
  "NexoraPromoES": {
   "scenes": [
    {
     "audio": "gen/NexoraPromoES/s00.wav",
-    "voiceFrames": 79,
+    "voiceFrames": 113,
     "lead": 6,
-    "frames": 95
+    "frames": 129
    },
    {
     "audio": "gen/NexoraPromoES/s01.wav",
-    "voiceFrames": 85,
+    "voiceFrames": 102,
     "lead": 6,
-    "frames": 101
+    "frames": 118
    },
    {
     "audio": "gen/NexoraPromoES/s02.wav",
-    "voiceFrames": 58,
+    "voiceFrames": 80,
     "lead": 6,
-    "frames": 75
+    "frames": 96
    },
    {
     "audio": "gen/NexoraPromoES/s03.wav",
-    "voiceFrames": 173,
+    "voiceFrames": 194,
     "lead": 6,
-    "frames": 189
+    "frames": 210
    },
    {
     "audio": "gen/NexoraPromoES/s04.wav",
-    "voiceFrames": 107,
+    "voiceFrames": 115,
     "lead": 6,
-    "frames": 123
+    "frames": 131
    },
    {
     "audio": "gen/NexoraPromoES/s05.wav",
-    "voiceFrames": 107,
+    "voiceFrames": 99,
     "lead": 6,
-    "frames": 123
+    "frames": 115
    },
    {
     "audio": "gen/NexoraPromoES/s06.wav",
-    "voiceFrames": 108,
+    "voiceFrames": 109,
     "lead": 6,
-    "frames": 124
+    "frames": 125
    },
    {
     "audio": "gen/NexoraPromoES/s07.wav",
-    "voiceFrames": 157,
+    "voiceFrames": 181,
     "lead": 6,
-    "frames": 203
+    "frames": 227
    }
   ],
-  "total": 1033,
+  "total": 1151,
   "music": "gen/NexoraPromoES/music.wav"
  },
  "NexoraPromoEN": {
   "scenes": [
    {
     "audio": "gen/NexoraPromoEN/s00.wav",
-    "voiceFrames": 83,
+    "voiceFrames": 81,
     "lead": 6,
-    "frames": 99
+    "frames": 97
    },
    {
     "audio": "gen/NexoraPromoEN/s01.wav",
-    "voiceFrames": 95,
+    "voiceFrames": 84,
     "lead": 6,
-    "frames": 111
+    "frames": 100
    },
    {
     "audio": "gen/NexoraPromoEN/s02.wav",
-    "voiceFrames": 40,
+    "voiceFrames": 39,
     "lead": 6,
     "frames": 75
    },
    {
     "audio": "gen/NexoraPromoEN/s03.wav",
-    "voiceFrames": 177,
+    "voiceFrames": 153,
     "lead": 6,
-    "frames": 193
+    "frames": 169
    },
    {
     "audio": "gen/NexoraPromoEN/s04.wav",
-    "voiceFrames": 102,
+    "voiceFrames": 97,
     "lead": 6,
     "frames": 120
    },
    {
     "audio": "gen/NexoraPromoEN/s05.wav",
-    "voiceFrames": 110,
+    "voiceFrames": 98,
     "lead": 6,
-    "frames": 126
+    "frames": 114
    },
    {
     "audio": "gen/NexoraPromoEN/s06.wav",
-    "voiceFrames": 77,
+    "voiceFrames": 73,
     "lead": 6,
-    "frames": 93
+    "frames": 89
    },
    {
     "audio": "gen/NexoraPromoEN/s07.wav",
-    "voiceFrames": 146,
+    "voiceFrames": 114,
     "lead": 6,
-    "frames": 192
+    "frames": 160
    }
   ],
-  "total": 1009,
+  "total": 924,
   "music": "gen/NexoraPromoEN/music.wav"
  }
 }
