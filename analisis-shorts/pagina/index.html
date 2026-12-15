@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Informe 3 Vidas: shorts virales</title>
+<meta name="claude:search" content="Informe estratégico para un canal de YouTube Shorts de historias reales animadas. Resume tres vídeos de referencia, diagnostica por qué los shorts se quedan en pocas visitas y propone una receta de guion, plan de publicación y métricas. Documento de lectura con tablas y pasos.">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e9eef0);--red:#e3120b;--slate:light-dark(#2e6f8e,#7fb6d1);--panel:light-dark(#e3ecf0,#1a2a32);--rule:light-dark(#d4d4d4,#2c3c44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px 60px}
+.tab{background:var(--red);color:#fff;display:inline-block;padding:6px 12px;font-weight:600;font-size:14px;margin-top:24px}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.1}
+h1{font-size:clamp(32px,6vw,50px);margin:14px 0 10px}
+h2{font-size:28px;margin:44px 0 12px;border-top:2px solid var(--ink);padding-top:14px}
+h3{font-size:21px;margin:26px 0 8px;color:var(--slate)}
+.lede{font-size:18px}
+.recipe{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;margin:26px 0;background:var(--rule)}
+.recipe div{background:var(--panel);padding:16px}
+.recipe b{display:block;font-family:"Source Serif 4",serif;font-size:20px;color:var(--red)}
+.recipe span{font-size:14px}
+.panel{background:var(--panel);padding:16px 18px;margin:16px 0}
+.warn{border-left:5px solid var(--red)}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid var(--rule)}
+th{font-weight:600}
+.big{font-family:"Source Serif 4",serif;font-size:40px;color:var(--red);line-height:1}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;margin:18px 0}
+li{margin:4px 0}
+.scroll{display:flex;gap:16px;overflow-x:auto;padding:10px 0;font-size:14px;border-bottom:1px solid var(--rule)}
+.scroll a{color:var(--slate);white-space:nowrap}
+.todo{counter-reset:n;list-style:none;padding:0}.todo li{counter-increment:n;padding:10px 0 10px 44px;position:relative;border-bottom:1px solid var(--rule)}
+.todo li::before{content:counter(n);position:absolute;left:0;top:8px;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:600}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:600;white-space:normal}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body><div class="wrap">
+<span class="tab">3 VIDAS · Informe</span>
+<h1>Gana el primer segundo: una historia imposible, un giro y un remate seco</h1>
+<p class="lede">Conclusión de los 3 vídeos de referencia (vistos segundo a segundo y transcritos enteros): lo que se viraliza es <b>la idea y el primer segundo</b>, no la edición. Publica <b>2 al día</b> con estilo propio. Y cuenta con que los Shorts pagan poco: sirven para crecer y monetizar rápido; el dinero grande llega con vídeos largos.</p>
+
+<div class="recipe">
+<div><b>0–2 s</b><span>Frase imposible. Sin saludo.</span></div>
+<div><b>2–30 s</b><span>Contexto mínimo y la situación empeora.</span></div>
+<div><b>30–42 s</b><span>Giro que nadie ve venir.</span></div>
+<div><b>42–50 s</b><span>Remate seco. Sin despedida.</span></div>
+</div>
+
+<nav class="scroll"><a href="#resumen">Resumen</a><a href="#videos">Los 3 vídeos</a><a href="#diagnostico">Diagnóstico</a><a href="#formato">Formato 3 Vidas</a><a href="#ideas">Ideas</a><a href="#produccion">Producción</a><a href="#plan">Plan</a><a href="#no">Qué evitar</a><a href="#hoy">Hoy</a></nav>
+
+<h2 id="resumen">Lo que tienes que saber</h2>
+<div class="stats">
+<div><div class="big">1 s</div>El gancho decide si deslizan. Frase imposible o pregunta que todos se han hecho.</div>
+<div><div class="big">2/día</div>Ritmo del canal que monetizó en 8 días. Repetir lo que funciona.</div>
+<div><div class="big">≈0,03 $</div>Lo que pagan los Shorts por cada 1.000 visitas. 10 M de visitas ≈ 200–600 $.</div>
+</div>
+<div class="panel warn"><b>Riesgo:</b> YouTube rechaza o desmonetiza el "contenido no auténtico / producido en masa" (IA repetitiva sin aporte propio). 3 VIDAS necesita voz, personaje/marca y estilo propios, y guiones con historia de verdad, no imágenes IA aleatorias como el canal del vídeo 3, que además cayó en picado justo al monetizar.</div>
+
+<h2 id="videos">Qué enseña cada vídeo</h2>
+<h3>Vídeo 1 · Historias reales animadas (estilo Zelva Studio, 1–3 M por short)</h3>
+<ul>
+<li><b>Receta:</b> frase imposible → empeora → giro → remate seco. Sin saludo ni despedida.</li>
+<li>Historias <b>reales</b>: ironías históricas, supervivencia, justicia poética, heroísmo. Verificar en fuente seria (la IA inventa detalles).</li>
+<li>Guion de unas 230 palabras ≈ 60 s: gancho, contexto, escalada, giro cómico, doble remate y final irónico.</li>
+<li><b>La voz manda:</b> primero la narración y después las imágenes, encajadas al segundo en cada frase.</li>
+<li>Voz IA expresiva (ElevenLabs) con [pausa], [risita], [sorpresa] donde la historia lo pide.</li>
+<li>Hoja de rodaje plano a plano antes de renderizar. Música por tramos según la emoción. Sello del canal en una esquina.</li>
+<li>El propio autor dice que a los personajes les faltan gestos: <b>la expresividad es donde podemos ganar</b>.</li>
+</ul>
+<h3>Vídeo 2 · Explicativos animados de 40 s (20.000 visitas en 24 h con una cuenta nueva)</h3>
+<ul>
+<li>Responde algo que todos se han preguntado → "¡ah, no lo sabía!" → se <b>guarda, comparte y vuelve a ver</b>.</li>
+<li>Plantilla: pregunta en 2ª persona → "Y no, no es X" → "La OMS/DGT lo explica" → metáfora visual → "¿La solución?" → frase corta.</li>
+<li>La actualidad funciona aún mejor. Siempre con subtítulos grandes.</li>
+</ul>
+<h3>Vídeo 3 · Monetizar en 8 días</h3>
+<ul>
+<li>Busca "joyas virales": vídeos con muchas más visitas que suscriptores, en inglés y <b>que aún no existen en español</b>.</li>
+<li>Canal preparado antes de publicar (nombre, logo, palabras clave). Subió 2 al día y repitió lo que funcionaba.</li>
+<li>Día 3: 600.000 visitas y 435 suscriptores. Día 8: requisitos cumplidos. Después: ingresos ridículos y el canal cayó.</li>
+<li>Su tesis: YouTube premia <b>idea + nicho + empaquetado</b>, no la edición perfecta.</li>
+</ul>
+
+<h2 id="diagnostico">Por qué tus shorts se quedan en 500–1.000</h2>
+<p>Aún no he visto tus shorts, así que esto son <b>hipótesis</b> que confirmaremos con tus métricas.</p>
+<table class="stack"><thead><tr><th>Causa probable</th><th>Cómo se nota en Studio</th><th>Solución</th></tr></thead><tbody>
+<tr><td>El primer segundo no engancha</td><td>"Vieron vs. deslizaron" &lt; 70 %</td><td>Abrir con la frase imposible, sin intro ni logo</td></tr>
+<tr><td>Historia sin giro</td><td>La retención cae a mitad</td><td>Gancho → empeora → giro → remate</td></tr>
+<tr><td>Final largo o con despedida</td><td>Se van antes del final, no hay bucle</td><td>Cortar en el remate</td></tr>
+<tr><td>Temas poco sorprendentes</td><td>Pocos compartidos</td><td>Historias reales "imposibles", verificadas</td></tr>
+<tr><td>Poco volumen o irregular</td><td>Pocas pruebas del algoritmo</td><td>2 al día durante 30 días</td></tr>
+<tr><td>Voz plana, imagen estática</td><td>Duración media baja</td><td>Voz con emoción y cambio de plano cada 1,5–3 s</td></tr>
+</tbody></table>
+
+<h2 id="formato">El formato 3 Vidas profesional</h2>
+<p><b>Concepto:</b> <i>historias reales tan imposibles que parecen inventadas</i>. Encaja con el nombre: gente que sobrevivió "varias vidas", destinos absurdos, ironías de la historia.</p>
+<p><b>Ficha:</b> 35–55 s · vertical 1080×1920 · animación 2D con un estilo fijo · subtítulos grandes palabra a palabra · sello "3 VIDAS" en una esquina · voz fija con emoción · música por tramos.</p>
+<table class="stack"><thead><tr><th>Tiempo</th><th>Bloque</th><th>Ejemplo (Liechtenstein, 1866)</th></tr></thead><tbody>
+<tr><td>0–2 s</td><td>Frase imposible</td><td>"En 1866 un país mandó 80 soldados a la guerra… y volvieron 81."</td></tr>
+<tr><td>2–10 s</td><td>Contexto mínimo</td><td>"Liechtenstein, un país diminuto, movilizó a todo su ejército."</td></tr>
+<tr><td>10–30 s</td><td>Empeora</td><td>"Misión suicida: frenar al ejército italiano en lo alto de los Alpes."</td></tr>
+<tr><td>30–42 s</td><td>Giro</td><td>"El enemigo nunca apareció. Así que bebieron vino y fumaron en pipa."</td></tr>
+<tr><td>42–50 s</td><td>Remate seco</td><td>"Volvieron con un austriaco de más. Y el príncipe disolvió el ejército para siempre."</td></tr>
+</tbody></table>
+<p>Reglas: frases cortas · un número concreto en el gancho · 2ª persona cuando encaje · cero relleno · nada de "suscríbete" ni "hasta la próxima" · hechos verificados.</p>
+
+<h2 id="ideas">10 historias reales para empezar</h2>
+<p>Todas están documentadas; antes de publicar confirmo fechas y cifras.</p>
+<ol>
+<li>Violet Jessop: sobrevivió al Titanic, al Olympic y al Britannic (la historia "3 vidas" perfecta).</li>
+<li>Tsutomu Yamaguchi: sobrevivió a Hiroshima… y viajó a Nagasaki.</li>
+<li>Liechtenstein, 1866: mandaron 80 soldados y volvieron 81.</li>
+<li>Hiroo Onoda: siguió luchando en la jungla 29 años después de acabar la guerra.</li>
+<li>La Guerra de los Emús (Australia, 1932): el ejército perdió contra unos pájaros.</li>
+<li>Roy Sullivan: el guardabosques al que le cayeron 7 rayos.</li>
+<li>Juan Pujol, "Garbo": el espía español que engañó a Hitler con agentes inventados.</li>
+<li>Dashrath Manjhi: 22 años abriendo una montaña a martillo.</li>
+<li>David Phillips: 12.150 pudines para volar gratis toda la vida.</li>
+<li>Boston, 1919: una ola de melaza arrasó un barrio.</li>
+</ol>
+
+<h2 id="produccion">Cómo lo producimos</h2>
+<table class="stack"><thead><tr><th>Paso</th><th>Quién o qué</th></tr></thead><tbody>
+<tr><td>Idea, investigación y guion</td><td>Yo, con verificación de fuentes</td></tr>
+<tr><td>Voz</td><td>ElevenLabs: hay un conector disponible aquí; hace falta que tu cuenta tenga créditos (Starter ≈ 6 $/mes ≈ 40 shorts)</td></tr>
+<tr><td>Personajes y escenarios</td><td>Generadores de imagen conectados, con un estilo fijo que elijas tú</td></tr>
+<tr><td>Animación, subtítulos y montaje</td><td>Yo, programando el vídeo con Remotion y sincronizándolo con la voz</td></tr>
+<tr><td>Subida</td><td>Tú, o un conector de YouTube si decides conectarlo</td></tr>
+</tbody></table>
+<div class="panel"><b>No hace falta</b> instalar Antigravity ni descargar las "skills" que regalan en esos vídeos: son archivos de desconocidos y aquí puedo hacer lo mismo sin ese riesgo.</div>
+
+<h2 id="plan">Plan de publicación y métricas</h2>
+<ul>
+<li><b>Semana 1:</b> 1 al día mientras afinamos el estilo.</li>
+<li><b>Desde la semana 2:</b> 2 al día, a mediodía y por la noche.</li>
+<li><b>Cada 3 días:</b> revisamos métricas y repetimos lo que funcione.</li>
+<li><b>Al llegar a unos 20 shorts:</b> un vídeo largo de 8–12 min con las mejores historias, porque el largo paga muchas veces más por visita.</li>
+</ul>
+<table class="stack"><thead><tr><th>Métrica</th><th>Objetivo</th><th>Si falla</th></tr></thead><tbody>
+<tr><td>Vieron vs. deslizaron</td><td>&gt; 70–75 %</td><td>Cambiar el gancho</td></tr>
+<tr><td>Duración media vista</td><td>&gt; 80–90 % (más del 100 % = bucle)</td><td>Acortar y quitar relleno</td></tr>
+<tr><td>Compartidos y suscriptores por vídeo</td><td>Crecer semana a semana</td><td>Historias más sorprendentes</td></tr>
+</tbody></table>
+<p><b>Monetización:</b> 1.000 suscriptores y además 10 M de visualizaciones de Shorts en 90 días, o 4.000 horas de vídeo largo en 12 meses.</p>
+
+<h2 id="no">Qué no hacer</h2>
+<ul>
+<li>Saludar, presentarse o despedirse.</li>
+<li>Subir imágenes IA aleatorias sin historia.</li>
+<li>Copiar vídeos literalmente: se adapta la idea con nuestro guion, nuestra voz y nuestro estilo.</li>
+<li>Publicar datos sin verificar.</li>
+<li>Obsesionarse con la edición antes que con la idea y el gancho.</li>
+</ul>
+
+<h2 id="hoy">Hoy, al levantarte</h2>
+<ol class="todo">
+<li>Mándame el enlace del canal 3 VIDAS, o capturas de YouTube Studio de 3–5 shorts.</li>
+<li>Elige una historia de la lista.</li>
+<li>Confirma si tu cuenta de ElevenLabs tiene créditos.</li>
+<li>Con eso hago el primer short completo: guion, voz, animación y MP4.</li>
+</ol>
+</div></body></html>
