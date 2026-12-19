@@ -1,0 +1,96 @@
+{
+  "serie": "El mapa del abuelo",
+  "canal": "3vidas",
+  "partes": [
+    {
+      "parte": 1,
+      "archivo": "parte-01.mp4",
+      "archivo_original": "el-mapa-del-abuelo-parte-01.mp4",
+      "duracion_s": 36.67,
+      "bytes": 11568162,
+      "sha256": "82a7b0a3795b5a27c43df5e2f87b8fdee07ab8904929805fc89d9669a0afdc26",
+      "resolucion": "1080x1920"
+    },
+    {
+      "parte": 2,
+      "archivo": "parte-02.mp4",
+      "archivo_original": "el-mapa-del-abuelo-parte-02.mp4",
+      "duracion_s": 35.17,
+      "bytes": 11365866,
+      "sha256": "1154f532f6a82242163693150532eebc582a7d3cd1021f3f4fb6e2bf872980bc",
+      "resolucion": "1080x1920"
+    },
+    {
+      "parte": 3,
+      "archivo": "parte-03.mp4",
+      "archivo_original": "el-mapa-del-abuelo-parte-03.mp4",
+      "duracion_s": 40.93,
+      "bytes": 14675982,
+      "sha256": "1c969e91d56901c9364c4994dc9fe752be794aa7464ca2db581ea2b748912fc2",
+      "resolucion": "1080x1920"
+    },
+    {
+      "parte": 4,
+      "archivo": "parte-04.mp4",
+      "archivo_original": "el-mapa-del-abuelo-parte-04.mp4",
+      "duracion_s": 35.8,
+      "bytes": 10380556,
+      "sha256": "b397c06337c83a7ea98c6cb2167d169d6d24f276dc4cd4ed70d95aeeda056c5f",
+      "resolucion": "1080x1920"
+    },
+    {
+      "parte": 5,
+      "archivo": "parte-05.mp4",
+      "archivo_original": "el-mapa-del-abuelo-parte-05.mp4",
+      "duracion_s": 30.9,
+      "bytes": 10327783,
+      "sha256": "5a2783b843e138525639d9413d58a24132d59e79bf2b157230e10b663e47af58",
+      "resolucion": "1080x1920"
+    },
+    {
+      "parte": 6,
+      "archivo": "parte-06.mp4",
+      "archivo_original": "el-mapa-del-abuelo-parte-06.mp4",
+      "duracion_s": 37.43,
+      "bytes": 13530684,
+      "sha256": "2ac722e5c157b33d1be6102b1962a7524bfe5eadcbd8dec1f948ffdf512ebda9",
+      "resolucion": "1080x1920"
+    },
+    {
+      "parte": 7,
+      "archivo": "parte-07.mp4",
+      "archivo_original": "el-mapa-del-abuelo-parte-07.mp4",
+      "duracion_s": 37.2,
+      "bytes": 24753585,
+      "sha256": "0c709031e361612836024bc8b399b7db8112070d8cfb3c059739bc3b88b0b11c",
+      "resolucion": "1080x1920"
+    },
+    {
+      "parte": 8,
+      "archivo": "parte-08.mp4",
+      "archivo_original": "el-mapa-del-abuelo-parte-08.mp4",
+      "duracion_s": 37.57,
+      "bytes": 19121427,
+      "sha256": "65f7cdc7b9f26c17bc3983d518640ffe1773682db1ce094433bfc4cad06c93fe",
+      "resolucion": "1080x1920"
+    },
+    {
+      "parte": 9,
+      "archivo": "parte-09.mp4",
+      "archivo_original": "el-mapa-del-abuelo-parte-09.mp4",
+      "duracion_s": 36.53,
+      "bytes": 13420590,
+      "sha256": "545c538f8faed3050b693cad8d2a5172ec3854b080dd92fdce225216abd89748",
+      "resolucion": "1080x1920"
+    },
+    {
+      "parte": 10,
+      "archivo": "parte-10.mp4",
+      "archivo_original": "el-mapa-del-abuelo-parte-10.mp4",
+      "duracion_s": 37.5,
+      "bytes": 14681570,
+      "sha256": "d02de802d6d7f3d8eb1a013187375c5d59ca5798fd6dc7193ea0c38c035ce0f6",
+      "resolucion": "1080x1920"
+    }
+  ]
+}
