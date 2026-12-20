@@ -86,7 +86,7 @@ El MP4 final (≈ 1 GB) supera el límite de GitHub. Se entrega aparte; para reg
 **Nota: 7,5/10.** Ya parece un documental animado de verdad y no una presentación.
 
 Lo que funciona:
-- Hay movimiento en todo momento: cada plano dura de media 4,2 s y ningún plano supera los 8 s.
+- Hay movimiento en todo momento: cada plano dura de media 4,2 s y ningún plano supera los 8 s (salvo la pantalla final).
 - El estilo es coherente de principio a fin ("grabado vivo / teatro de sombras").
 - Cada cifra tiene su propio apoyo visual.
 - El sonido está sincronizado con la imagen y los silencios están colocados con intención.
