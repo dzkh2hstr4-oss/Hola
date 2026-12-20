@@ -20,7 +20,8 @@ Presupuesto total: **0 €**. Todo el flujo usa herramientas gratuitas o de cód
 | 10 | `EPISODIO-01-PROMPTS.md` | Prompts de imagen y de animación, plano a plano |
 | 11 | `EPISODIO-01-MINIATURAS.md` | 3 conceptos de miniatura, título definitivo, descripción y etiquetas |
 | — | `assets/` | Logo, avatar y banner (SVG editables + PNG exportados) |
-| 12 | `PILOTO/` | **Piloto real de 77 s en MP4 1080p**, scripts de producción, subtítulos y evaluación de calidad |
+| 12 | `PILOTO/` | Piloto de 77 s (primera prueba, con imágenes fijas animadas) |
+| 13 | `EPISODIO-01/` | **Episodio 1 completo (20 min, 1080p) animado por código**: arquitectura, herramientas, sonido, subtítulos EN/ES y cómo regenerarlo |
 
 ## Reglas de oro del proyecto
 

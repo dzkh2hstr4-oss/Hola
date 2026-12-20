@@ -1,0 +1,1789 @@
+{
+"total": 1218.41,
+"sentences": [
+{
+"i": 0,
+"scene": "S01",
+"text": "November, 1215.",
+"start": 1.0,
+"end": 3.019
+},
+{
+"i": 1,
+"scene": "S01",
+"text": "Rochester, in the south-east of England.",
+"start": 3.769,
+"end": 6.631
+},
+{
+"i": 2,
+"scene": "S01",
+"text": "For more than six weeks, King John has been trying to break into one of the strongest stone towers in his kingdom.",
+"start": 7.381,
+"end": 14.562
+},
+{
+"i": 3,
+"scene": "S01",
+"text": "And on the twenty-fifth of November, he sends an urgent written order to his officials.",
+"start": 16.062,
+"end": 21.75
+},
+{
+"i": 4,
+"scene": "S01",
+"text": "Send me forty pigs.",
+"start": 22.5,
+"end": 24.12
+},
+{
+"i": 5,
+"scene": "S01",
+"text": "The fattest you can find.",
+"start": 24.87,
+"end": 26.915
+},
+{
+"i": 6,
+"scene": "S01",
+"text": "The kind least good for eating.",
+"start": 27.665,
+"end": 29.903
+},
+{
+"i": 7,
+"scene": "S01",
+"text": "Not to feed his army.",
+"start": 31.403,
+"end": 33.002
+},
+{
+"i": 8,
+"scene": "S01",
+"text": "To burn.",
+"start": 33.752,
+"end": 34.738
+},
+{
+"i": 9,
+"scene": "S01",
+"text": "Underneath the tower, his miners have dug a tunnel, held up with wooden props.",
+"start": 36.238,
+"end": 41.542
+},
+{
+"i": 10,
+"scene": "S01",
+"text": "The pig fat will set those props on fire \u2014 and bring a corner of the tower down.",
+"start": 42.292,
+"end": 47.622
+},
+{
+"i": 11,
+"scene": "S01",
+"text": "It works.",
+"start": 49.122,
+"end": 50.03
+},
+{
+"i": 12,
+"scene": "S01",
+"text": "Which raises a question nobody asks about castles.",
+"start": 50.78,
+"end": 54.697
+},
+{
+"i": 13,
+"scene": "S01",
+"text": "If a king had to spend this much to take one\u2026 how much did it cost to own one?",
+"start": 55.447,
+"end": 60.679
+},
+{
+"i": 14,
+"scene": "S01",
+"text": "And could owning a castle actually make you rich?",
+"start": 62.179,
+"end": 65.325
+},
+{
+"i": 15,
+"scene": "S02",
+"text": "To answer that, we're going to open the account books of the Middle Ages: the royal records that list, line by line, what kings paid for stone, timber, wages and soldiers.",
+"start": 71.025,
+"end": 83.236
+},
+{
+"i": 16,
+"scene": "S02",
+"text": "We'll build a castle.",
+"start": 84.736,
+"end": 86.281
+},
+{
+"i": 17,
+"scene": "S02",
+"text": "We'll staff it.",
+"start": 87.031,
+"end": 88.185
+},
+{
+"i": 18,
+"scene": "S02",
+"text": "We'll try to make it pay.",
+"start": 88.935,
+"end": 90.609
+},
+{
+"i": 19,
+"scene": "S02",
+"text": "And by the end, you'll know whether you'd want one.",
+"start": 92.109,
+"end": 95.238
+},
+{
+"i": 20,
+"scene": "S02",
+"text": "Open the ledger.",
+"start": 95.988,
+"end": 97.447
+},
+{
+"i": 21,
+"scene": "S03",
+"text": "First, a problem.",
+"start": 103.947,
+"end": 105.325
+},
+{
+"i": 22,
+"scene": "S03",
+"text": "Medieval money doesn't work the way ours does.",
+"start": 106.075,
+"end": 109.448
+},
+{
+"i": 23,
+"scene": "S03",
+"text": "In twelfth-century England, accounts were kept in pounds, shillings and pence.",
+"start": 110.948,
+"end": 116.122
+},
+{
+"i": 24,
+"scene": "S03",
+"text": "Twenty shillings to the pound.",
+"start": 116.872,
+"end": 119.157
+},
+{
+"i": 25,
+"scene": "S03",
+"text": "Twelve pence to the shilling.",
+"start": 119.907,
+"end": 121.883
+},
+{
+"i": 26,
+"scene": "S03",
+"text": "Two hundred and forty pence in every pound.",
+"start": 122.633,
+"end": 126.074
+},
+{
+"i": 27,
+"scene": "S03",
+"text": "But here's the strange part.",
+"start": 127.574,
+"end": 129.631
+},
+{
+"i": 28,
+"scene": "S03",
+"text": "For most people, the pound and the shilling weren't coins at all.",
+"start": 130.381,
+"end": 134.343
+},
+{
+"i": 29,
+"scene": "S03",
+"text": "They were units of account \u2014 numbers on parchment.",
+"start": 135.093,
+"end": 138.336
+},
+{
+"i": 30,
+"scene": "S03",
+"text": "The coin in your hand was almost always one thing: the silver penny.",
+"start": 139.836,
+"end": 144.588
+},
+{
+"i": 31,
+"scene": "S03",
+"text": "A small, thin disc, about the size of a fingernail.",
+"start": 145.338,
+"end": 149.186
+},
+{
+"i": 32,
+"scene": "S03",
+"text": "So when a royal clerk wrote \"one pound\", he meant two hundred and forty of these.",
+"start": 150.686,
+"end": 156.085
+},
+{
+"i": 33,
+"scene": "S03",
+"text": "And one more warning before we spend anything.",
+"start": 157.585,
+"end": 160.651
+},
+{
+"i": 34,
+"scene": "S03",
+"text": "You'll hear people say a medieval pound was worth so many dollars today.",
+"start": 161.401,
+"end": 166.707
+},
+{
+"i": 35,
+"scene": "S03",
+"text": "We won't do that.",
+"start": 167.457,
+"end": 168.734
+},
+{
+"i": 36,
+"scene": "S03",
+"text": "Modern conversions hide more than they reveal.",
+"start": 170.234,
+"end": 173.662
+},
+{
+"i": 37,
+"scene": "S03",
+"text": "Prices, wages and what money could buy were completely different.",
+"start": 174.412,
+"end": 178.984
+},
+{
+"i": 38,
+"scene": "S03",
+"text": "Instead, we'll compare medieval money with other medieval money: what a king earned, what a soldier was paid, what other buildings cost.",
+"start": 179.734,
+"end": 188.849
+},
+{
+"i": 39,
+"scene": "S03",
+"text": "That's the only honest way to feel how big these numbers really were.",
+"start": 190.349,
+"end": 194.815
+},
+{
+"i": 40,
+"scene": "S04",
+"text": "Suffolk, eastern England.",
+"start": 201.315,
+"end": 203.183
+},
+{
+"i": 41,
+"scene": "S04",
+"text": "The 1160s.",
+"start": 203.933,
+"end": 205.477
+},
+{
+"i": 42,
+"scene": "S04",
+"text": "This part of the country is dominated by one man: Hugh Bigod, Earl of Norfolk.",
+"start": 206.977,
+"end": 212.872
+},
+{
+"i": 43,
+"scene": "S04",
+"text": "Powerful, wealthy, and \u2014 from the king's point of view \u2014 far too independent.",
+"start": 213.622,
+"end": 218.601
+},
+{
+"i": 44,
+"scene": "S04",
+"text": "Bigod's family held castles in the region, including Framlingham.",
+"start": 220.101,
+"end": 224.502
+},
+{
+"i": 45,
+"scene": "S04",
+"text": "King Henry the Second held\u2026 not much.",
+"start": 225.252,
+"end": 228.088
+},
+{
+"i": 46,
+"scene": "S04",
+"text": "So Henry did what medieval kings did when they wanted to send a message.",
+"start": 229.588,
+"end": 234.678
+},
+{
+"i": 47,
+"scene": "S04",
+"text": "He built one.",
+"start": 235.428,
+"end": 236.507
+},
+{
+"i": 48,
+"scene": "S04",
+"text": "In 1165, work began on the coast at Orford.",
+"start": 238.007,
+"end": 242.286
+},
+{
+"i": 49,
+"scene": "S04",
+"text": "And here's what makes Orford special for us.",
+"start": 243.786,
+"end": 246.794
+},
+{
+"i": 50,
+"scene": "S04",
+"text": "Because it was paid for by the Crown, the money went through the royal treasury, the Exchequer.",
+"start": 247.544,
+"end": 253.268
+},
+{
+"i": 51,
+"scene": "S04",
+"text": "And the Exchequer wrote everything down \u2014 on long parchment rolls called the Pipe Rolls.",
+"start": 254.018,
+"end": 260.151
+},
+{
+"i": 52,
+"scene": "S04",
+"text": "Year after year, the clerks recorded the payments for Orford.",
+"start": 261.651,
+"end": 265.488
+},
+{
+"i": 53,
+"scene": "S04",
+"text": "When you add them up, the castle \u2014 with its ditch, its palisade and its bridge \u2014 cost about one thousand four hundred and thirteen pounds.",
+"start": 266.988,
+"end": 275.699
+},
+{
+"i": 54,
+"scene": "S04",
+"text": "Historic England's reckoning, to the penny: one thousand four hundred and fourteen pounds, nine shillings and twopence.",
+"start": 277.199,
+"end": 284.988
+},
+{
+"i": 55,
+"scene": "S04",
+"text": "That's roughly three hundred and forty thousand silver pennies.",
+"start": 286.488,
+"end": 290.59
+},
+{
+"i": 56,
+"scene": "S04",
+"text": "And what did Henry get for his money?",
+"start": 292.09,
+"end": 294.564
+},
+{
+"i": 57,
+"scene": "S04",
+"text": "A tower unlike anything else in England.",
+"start": 295.314,
+"end": 298.479
+},
+{
+"i": 58,
+"scene": "S04",
+"text": "Not square.",
+"start": 299.229,
+"end": 300.352
+},
+{
+"i": 59,
+"scene": "S04",
+"text": "Polygonal on the outside, circular inside, with three tall turrets.",
+"start": 301.102,
+"end": 305.916
+},
+{
+"i": 60,
+"scene": "S04",
+"text": "Kitchens, chapel, fine rooms with fireplaces.",
+"start": 306.666,
+"end": 310.282
+},
+{
+"i": 61,
+"scene": "S04",
+"text": "It was a fortress.",
+"start": 311.782,
+"end": 313.236
+},
+{
+"i": 62,
+"scene": "S04",
+"text": "But it was also a statement \u2014 made in stone, in plain sight of the Bigods.",
+"start": 313.986,
+"end": 319.05
+},
+{
+"i": 63,
+"scene": "S04",
+"text": "And we should be careful with that number.",
+"start": 320.55,
+"end": 323.225
+},
+{
+"i": 64,
+"scene": "S04",
+"text": "The Pipe Rolls only show what passed through the Exchequer.",
+"start": 323.975,
+"end": 327.717
+},
+{
+"i": 65,
+"scene": "S04",
+"text": "Materials the king already owned, or labour owed to him, might never appear.",
+"start": 328.467,
+"end": 333.956
+},
+{
+"i": 66,
+"scene": "S04",
+"text": "The true cost could have been higher.",
+"start": 334.706,
+"end": 337.004
+},
+{
+"i": 67,
+"scene": "S04",
+"text": "So \u2014 fourteen hundred pounds.",
+"start": 338.504,
+"end": 340.721
+},
+{
+"i": 68,
+"scene": "S04",
+"text": "Is that a lot?",
+"start": 341.471,
+"end": 342.689
+},
+{
+"i": 69,
+"scene": "S04",
+"text": "Compared with what the kings who came next would spend\u2026 it was a bargain.",
+"start": 343.439,
+"end": 348.295
+},
+{
+"i": 70,
+"scene": "S04B",
+"text": "Before we go further, it's worth seeing how that number was produced \u2014 because the way medieval kings counted money is a story in itself.",
+"start": 354.795,
+"end": 363.984
+},
+{
+"i": 71,
+"scene": "S04B",
+"text": "Twice a year, the sheriffs of every county came to the royal treasury to settle their accounts.",
+"start": 365.484,
+"end": 371.759
+},
+{
+"i": 72,
+"scene": "S04B",
+"text": "They sat around a large table covered with a cloth, marked out in squares like a chessboard.",
+"start": 373.259,
+"end": 379.322
+},
+{
+"i": 73,
+"scene": "S04B",
+"text": "That chequered cloth gave the institution its name: the Exchequer.",
+"start": 380.072,
+"end": 384.556
+},
+{
+"i": 74,
+"scene": "S04B",
+"text": "On the squares, officials moved counters \u2014 one column for pence, one for shillings, one for pounds, and so on.",
+"start": 386.056,
+"end": 393.573
+},
+{
+"i": 75,
+"scene": "S04B",
+"text": "An abacus the size of a table.",
+"start": 394.323,
+"end": 397.102
+},
+{
+"i": 76,
+"scene": "S04B",
+"text": "It meant that anyone in the room, even someone who couldn't read, could see the sum being worked out.",
+"start": 397.852,
+"end": 404.067
+},
+{
+"i": 77,
+"scene": "S04B",
+"text": "And when money was paid, the receipt wasn't always a piece of paper.",
+"start": 405.567,
+"end": 409.818
+},
+{
+"i": 78,
+"scene": "S04B",
+"text": "It was often a stick.",
+"start": 410.568,
+"end": 412.283
+},
+{
+"i": 79,
+"scene": "S04B",
+"text": "A tally stick: a piece of wood, notched to show the amount \u2014 bigger notches for bigger sums \u2014 and then split down the middle.",
+"start": 413.783,
+"end": 421.604
+},
+{
+"i": 80,
+"scene": "S04B",
+"text": "The treasury kept one half.",
+"start": 422.354,
+"end": 424.539
+},
+{
+"i": 81,
+"scene": "S04B",
+"text": "The sheriff kept the other.",
+"start": 425.289,
+"end": 426.984
+},
+{
+"i": 82,
+"scene": "S04B",
+"text": "Two halves that only fitted each other \u2014 a receipt that was almost impossible to forge.",
+"start": 427.734,
+"end": 433.757
+},
+{
+"i": 83,
+"scene": "S04B",
+"text": "The final results were written onto long sheets of parchment, sewn together and rolled up.",
+"start": 435.257,
+"end": 441.373
+},
+{
+"i": 84,
+"scene": "S04B",
+"text": "To the clerks, they looked like pipes.",
+"start": 442.123,
+"end": 444.577
+},
+{
+"i": 85,
+"scene": "S04B",
+"text": "The Pipe Rolls.",
+"start": 445.327,
+"end": 446.633
+},
+{
+"i": 86,
+"scene": "S04B",
+"text": "Many of them survive.",
+"start": 448.133,
+"end": 449.874
+},
+{
+"i": 87,
+"scene": "S04B",
+"text": "Which is why, more than eight hundred years later, we can still follow the money for Orford \u2014 year by year, payment by payment.",
+"start": 450.624,
+"end": 458.849
+},
+{
+"i": 88,
+"scene": "S05",
+"text": "Further south, on the Channel coast, the stakes were higher.",
+"start": 465.349,
+"end": 469.178
+},
+{
+"i": 89,
+"scene": "S05",
+"text": "At Dover \u2014 the gateway to England from the continent \u2014 Henry spent around six thousand pounds from the late 1170s onwards.",
+"start": 470.678,
+"end": 479.787
+},
+{
+"i": 90,
+"scene": "S05",
+"text": "It became the most expensive secular building project of his reign.",
+"start": 480.537,
+"end": 485.076
+},
+{
+"i": 91,
+"scene": "S05",
+"text": "More than half of it went on a single great tower.",
+"start": 485.826,
+"end": 489.308
+},
+{
+"i": 92,
+"scene": "S05",
+"text": "His son, Richard the Lionheart, went further.",
+"start": 490.808,
+"end": 493.942
+},
+{
+"i": 93,
+"scene": "S05",
+"text": "In Normandy, between 1196 and 1198, Richard raised Ch\u00e2teau Gaillard on a cliff above the Seine.",
+"start": 494.692,
+"end": 503.375
+},
+{
+"i": 94,
+"scene": "S05",
+"text": "Historians estimate it cost around twelve thousand pounds \u2014 in about two years.",
+"start": 504.125,
+"end": 509.741
+},
+{
+"i": 95,
+"scene": "S05",
+"text": "By one estimate, that's more than Richard spent on castles in England during his whole reign.",
+"start": 511.241,
+"end": 517.313
+},
+{
+"i": 96,
+"scene": "S05",
+"text": "And a century later, Edward the First built a ring of castles to hold north Wales.",
+"start": 518.813,
+"end": 524.714
+},
+{
+"i": 97,
+"scene": "S05",
+"text": "At Conwy alone, the castle and the town walls together cost around fifteen thousand pounds.",
+"start": 525.464,
+"end": 531.892
+},
+{
+"i": 98,
+"scene": "S05",
+"text": "The clerks didn't even separate the two.",
+"start": 532.642,
+"end": 535.234
+},
+{
+"i": 99,
+"scene": "S05",
+"text": "Look at the ledger.",
+"start": 536.734,
+"end": 538.083
+},
+{
+"i": 100,
+"scene": "S05",
+"text": "Orford: fourteen hundred.",
+"start": 538.833,
+"end": 540.687
+},
+{
+"i": 101,
+"scene": "S05",
+"text": "Dover: six thousand.",
+"start": 541.437,
+"end": 543.132
+},
+{
+"i": 102,
+"scene": "S05",
+"text": "Ch\u00e2teau Gaillard: twelve thousand.",
+"start": 543.882,
+"end": 546.525
+},
+{
+"i": 103,
+"scene": "S05",
+"text": "Conwy: fifteen thousand.",
+"start": 547.275,
+"end": 549.106
+},
+{
+"i": 104,
+"scene": "S05",
+"text": "One caution: these are different kings, different decades, and prices rose a lot in between.",
+"start": 550.606,
+"end": 557.184
+},
+{
+"i": 105,
+"scene": "S05",
+"text": "But the direction is clear.",
+"start": 557.934,
+"end": 560.058
+},
+{
+"i": 106,
+"scene": "S05",
+"text": "Castles were becoming more sophisticated \u2014 and more expensive \u2014 and only one kind of owner could keep up.",
+"start": 560.808,
+"end": 567.857
+},
+{
+"i": 107,
+"scene": "S05",
+"text": "Kings.",
+"start": 569.357,
+"end": 570.173
+},
+{
+"i": 108,
+"scene": "S05B",
+"text": "So where did all that silver actually go?",
+"start": 576.673,
+"end": 579.44
+},
+{
+"i": 109,
+"scene": "S05B",
+"text": "Into three things: materials, transport, and people.",
+"start": 580.94,
+"end": 584.719
+},
+{
+"i": 110,
+"scene": "S05B",
+"text": "Stone was the obvious one.",
+"start": 586.219,
+"end": 588.377
+},
+{
+"i": 111,
+"scene": "S05B",
+"text": "Local stone was used wherever possible.",
+"start": 589.127,
+"end": 592.381
+},
+{
+"i": 112,
+"scene": "S05B",
+"text": "But for the finest work \u2014 doorways, windows, carved details \u2014 builders often wanted better stone, and sometimes brought it from far away.",
+"start": 593.131,
+"end": 602.557
+},
+{
+"i": 113,
+"scene": "S05B",
+"text": "And that's where transport comes in.",
+"start": 604.057,
+"end": 606.415
+},
+{
+"i": 114,
+"scene": "S05B",
+"text": "Moving heavy loads overland by cart was slow and expensive.",
+"start": 607.165,
+"end": 611.964
+},
+{
+"i": 115,
+"scene": "S05B",
+"text": "Moving them by water was far cheaper.",
+"start": 612.714,
+"end": 615.725
+},
+{
+"i": 116,
+"scene": "S05B",
+"text": "It's no accident that so many great castles stand on coasts and rivers: Orford on its estuary, Dover by the Channel, Ch\u00e2teau Gaillard above the Seine, Conwy at the mouth of its river.",
+"start": 616.475,
+"end": 629.385
+},
+{
+"i": 117,
+"scene": "S05B",
+"text": "Then timber \u2014 for scaffolding, floors, roofs and the great machines that lifted stone.",
+"start": 630.885,
+"end": 636.78
+},
+{
+"i": 118,
+"scene": "S05B",
+"text": "Lead for roofs and gutters.",
+"start": 637.53,
+"end": 639.681
+},
+{
+"i": 119,
+"scene": "S05B",
+"text": "Iron for nails, hinges, bars and tools \u2014 and a forge on site to keep those tools sharp.",
+"start": 640.431,
+"end": 646.736
+},
+{
+"i": 120,
+"scene": "S05B",
+"text": "And above all, people.",
+"start": 648.236,
+"end": 650.028
+},
+{
+"i": 121,
+"scene": "S05B",
+"text": "Master masons, who designed and directed.",
+"start": 650.778,
+"end": 654.243
+},
+{
+"i": 122,
+"scene": "S05B",
+"text": "Hewers, who cut and shaped the stone.",
+"start": 654.993,
+"end": 657.673
+},
+{
+"i": 123,
+"scene": "S05B",
+"text": "Layers, who set it.",
+"start": 658.423,
+"end": 659.919
+},
+{
+"i": 124,
+"scene": "S05B",
+"text": "Carpenters.",
+"start": 660.669,
+"end": 661.73
+},
+{
+"i": 125,
+"scene": "S05B",
+"text": "Smiths.",
+"start": 662.48,
+"end": 663.256
+},
+{
+"i": 126,
+"scene": "S05B",
+"text": "Lime-burners.",
+"start": 664.006,
+"end": 665.203
+},
+{
+"i": 127,
+"scene": "S05B",
+"text": "And, in the greatest numbers, ordinary labourers, carrying, digging and hauling.",
+"start": 665.953,
+"end": 670.951
+},
+{
+"i": 128,
+"scene": "S05B",
+"text": "Most of this work followed the seasons.",
+"start": 672.451,
+"end": 675.267
+},
+{
+"i": 129,
+"scene": "S05B",
+"text": "Building slowed or stopped in the winter, when frost could ruin fresh mortar.",
+"start": 676.017,
+"end": 681.294
+},
+{
+"i": 130,
+"scene": "S05B",
+"text": "Spring came, the workers returned, and the wages began again.",
+"start": 682.044,
+"end": 686.456
+},
+{
+"i": 131,
+"scene": "S06",
+"text": "But here's the thing about a castle.",
+"start": 692.956,
+"end": 695.509
+},
+{
+"i": 132,
+"scene": "S06",
+"text": "Building it is a one-time cost.",
+"start": 696.259,
+"end": 698.971
+},
+{
+"i": 133,
+"scene": "S06",
+"text": "Owning it never stops.",
+"start": 699.721,
+"end": 701.428
+},
+{
+"i": 134,
+"scene": "S06",
+"text": "A castle without people is just an expensive pile of stone.",
+"start": 702.928,
+"end": 707.363
+},
+{
+"i": 135,
+"scene": "S06",
+"text": "It needs a constable to command it.",
+"start": 708.113,
+"end": 710.622
+},
+{
+"i": 136,
+"scene": "S06",
+"text": "A porter for the gate.",
+"start": 711.372,
+"end": 713.126
+},
+{
+"i": 137,
+"scene": "S06",
+"text": "Watchmen.",
+"start": 713.876,
+"end": 714.782
+},
+{
+"i": 138,
+"scene": "S06",
+"text": "Servants.",
+"start": 715.532,
+"end": 716.433
+},
+{
+"i": 139,
+"scene": "S06",
+"text": "And when danger comes \u2014 soldiers.",
+"start": 717.183,
+"end": 719.726
+},
+{
+"i": 140,
+"scene": "S06",
+"text": "In the early Middle Ages, many lords didn't pay for those soldiers in cash.",
+"start": 721.226,
+"end": 726.317
+},
+{
+"i": 141,
+"scene": "S06",
+"text": "They paid in land.",
+"start": 727.067,
+"end": 728.681
+},
+{
+"i": 142,
+"scene": "S06",
+"text": "Knights held land from a lord.",
+"start": 730.181,
+"end": 732.391
+},
+{
+"i": 143,
+"scene": "S06",
+"text": "In return, they owed service \u2014 and one kind of service was castle-guard: taking your turn on the walls, often for up to forty days.",
+"start": 733.141,
+"end": 742.27
+},
+{
+"i": 144,
+"scene": "S06",
+"text": "Free labour?",
+"start": 743.77,
+"end": 744.781
+},
+{
+"i": 145,
+"scene": "S06",
+"text": "Not quite.",
+"start": 745.531,
+"end": 746.522
+},
+{
+"i": 146,
+"scene": "S06",
+"text": "Many knights preferred to pay money instead of serving in person, and constables were happy to take it.",
+"start": 747.272,
+"end": 753.87
+},
+{
+"i": 147,
+"scene": "S06",
+"text": "So happy that Magna Carta, in 1215, had to forbid them from forcing a knight to pay if he was willing to come and guard the castle himself.",
+"start": 754.62,
+"end": 764.724
+},
+{
+"i": 148,
+"scene": "S06",
+"text": "That tells you something.",
+"start": 766.224,
+"end": 767.922
+},
+{
+"i": 149,
+"scene": "S06",
+"text": "Castle-guard had become a source of cash.",
+"start": 768.672,
+"end": 771.65
+},
+{
+"i": 150,
+"scene": "S06",
+"text": "And when a castle needed a full-time garrison, someone had to pay daily wages.",
+"start": 773.15,
+"end": 778.687
+},
+{
+"i": 151,
+"scene": "S06",
+"text": "At Kenilworth, in the Midlands, a royal record tells us that six tenants stayed in the castle as its garrison for a whole year.",
+"start": 780.187,
+"end": 789.059
+},
+{
+"i": 152,
+"scene": "S06",
+"text": "Each one was paid two pence a day.",
+"start": 789.809,
+"end": 792.265
+},
+{
+"i": 153,
+"scene": "S06",
+"text": "Let's do the maths the clerks did.",
+"start": 793.765,
+"end": 796.199
+},
+{
+"i": 154,
+"scene": "S06",
+"text": "Two pence, times three hundred and sixty-five days.",
+"start": 796.949,
+"end": 800.562
+},
+{
+"i": 155,
+"scene": "S06",
+"text": "That's seven hundred and thirty pence.",
+"start": 801.312,
+"end": 804.051
+},
+{
+"i": 156,
+"scene": "S06",
+"text": "About three pounds a year \u2014 for one man.",
+"start": 804.801,
+"end": 807.68
+},
+{
+"i": 157,
+"scene": "S06",
+"text": "Six men: just over eighteen pounds.",
+"start": 808.43,
+"end": 811.06
+},
+{
+"i": 158,
+"scene": "S06",
+"text": "That doesn't sound like much against fourteen hundred pounds.",
+"start": 812.56,
+"end": 816.515
+},
+{
+"i": 159,
+"scene": "S06",
+"text": "But it never ends.",
+"start": 817.265,
+"end": 818.67
+},
+{
+"i": 160,
+"scene": "S06",
+"text": "Every year.",
+"start": 819.42,
+"end": 820.502
+},
+{
+"i": 161,
+"scene": "S06",
+"text": "Plus food.",
+"start": 821.252,
+"end": 822.304
+},
+{
+"i": 162,
+"scene": "S06",
+"text": "Plus repairs to roofs, walls and gates.",
+"start": 823.054,
+"end": 826.078
+},
+{
+"i": 163,
+"scene": "S06",
+"text": "Plus weapons, horses, firewood.",
+"start": 826.828,
+"end": 829.475
+},
+{
+"i": 164,
+"scene": "S06",
+"text": "And in wartime, everything multiplied.",
+"start": 830.975,
+"end": 833.93
+},
+{
+"i": 165,
+"scene": "S06",
+"text": "More men.",
+"start": 834.68,
+"end": 835.621
+},
+{
+"i": 166,
+"scene": "S06",
+"text": "Higher wages.",
+"start": 836.371,
+"end": 837.656
+},
+{
+"i": 167,
+"scene": "S06",
+"text": "Crossbowmen, siege engineers, extra supplies.",
+"start": 838.406,
+"end": 841.883
+},
+{
+"i": 168,
+"scene": "S06",
+"text": "A castle was a machine that turned silver into security.",
+"start": 843.383,
+"end": 847.678
+},
+{
+"i": 169,
+"scene": "S06",
+"text": "And the machine was always running.",
+"start": 848.428,
+"end": 850.898
+},
+{
+"i": 170,
+"scene": "S07",
+"text": "So if a castle swallowed money every single day\u2026 how did anyone afford one?",
+"start": 853.598,
+"end": 858.989
+},
+{
+"i": 171,
+"scene": "S07",
+"text": "The answer isn't inside the walls.",
+"start": 860.489,
+"end": 863.27
+},
+{
+"i": 172,
+"scene": "S07",
+"text": "It's in the fields around them.",
+"start": 864.02,
+"end": 866.021
+},
+{
+"i": 173,
+"scene": "S08",
+"text": "Close the books on the castle for a moment.",
+"start": 872.521,
+"end": 875.448
+},
+{
+"i": 174,
+"scene": "S08",
+"text": "Open the books of the lordship.",
+"start": 876.198,
+"end": 878.457
+},
+{
+"i": 175,
+"scene": "S08",
+"text": "A medieval lord's wealth came from land and from rights.",
+"start": 879.957,
+"end": 883.929
+},
+{
+"i": 176,
+"scene": "S08",
+"text": "First, the demesne \u2014 the land the lord farmed directly, with the labour his peasants owed him.",
+"start": 885.429,
+"end": 891.822
+},
+{
+"i": 177,
+"scene": "S08",
+"text": "The grain, wool and animals were sold at market.",
+"start": 892.572,
+"end": 896.095
+},
+{
+"i": 178,
+"scene": "S08",
+"text": "Second, rents.",
+"start": 897.595,
+"end": 898.915
+},
+{
+"i": 179,
+"scene": "S08",
+"text": "Tenants paid in money, in produce, in days of work.",
+"start": 899.665,
+"end": 903.488
+},
+{
+"i": 180,
+"scene": "S08",
+"text": "Small sums \u2014 but from hundreds of households, every year.",
+"start": 904.238,
+"end": 908.282
+},
+{
+"i": 181,
+"scene": "S08",
+"text": "Third \u2014 and this is where it gets clever \u2014 monopolies.",
+"start": 909.782,
+"end": 913.412
+},
+{
+"i": 182,
+"scene": "S08",
+"text": "Take the mill.",
+"start": 914.912,
+"end": 916.008
+},
+{
+"i": 183,
+"scene": "S08",
+"text": "In many manors, tenants were obliged to grind their grain at the lord's mill.",
+"start": 916.758,
+"end": 921.75
+},
+{
+"i": 184,
+"scene": "S08",
+"text": "And the miller kept a share of the grain as a toll.",
+"start": 922.5,
+"end": 925.904
+},
+{
+"i": 185,
+"scene": "S08",
+"text": "Grinding at home with a hand-mill could be forbidden \u2014 and in some places, lords went as far as seizing them.",
+"start": 926.654,
+"end": 933.604
+},
+{
+"i": 186,
+"scene": "S08",
+"text": "Then there was justice.",
+"start": 935.104,
+"end": 936.776
+},
+{
+"i": 187,
+"scene": "S08",
+"text": "Lords held their own courts.",
+"start": 937.526,
+"end": 939.515
+},
+{
+"i": 188,
+"scene": "S08",
+"text": "Disputes over boundaries, debts, stray animals, bad ale.",
+"start": 940.265,
+"end": 944.312
+},
+{
+"i": 189,
+"scene": "S08",
+"text": "And almost every judgement came with a fine.",
+"start": 945.062,
+"end": 948.065
+},
+{
+"i": 190,
+"scene": "S08",
+"text": "Historians have a phrase for this: the profits of justice.",
+"start": 948.815,
+"end": 952.894
+},
+{
+"i": 191,
+"scene": "S08",
+"text": "And then trade.",
+"start": 954.394,
+"end": 955.673
+},
+{
+"i": 192,
+"scene": "S08",
+"text": "A lord with a royal charter could hold a market or a fair \u2014 and charge tolls on everything sold there.",
+"start": 956.423,
+"end": 963.788
+},
+{
+"i": 193,
+"scene": "S08",
+"text": "Now put the castle back into the picture.",
+"start": 965.288,
+"end": 968.0
+},
+{
+"i": 194,
+"scene": "S08",
+"text": "The castle protected the granaries.",
+"start": 969.5,
+"end": 972.141
+},
+{
+"i": 195,
+"scene": "S08",
+"text": "It overawed the tenants.",
+"start": 972.891,
+"end": 974.692
+},
+{
+"i": 196,
+"scene": "S08",
+"text": "It controlled the road, the river crossing, the market.",
+"start": 975.442,
+"end": 979.172
+},
+{
+"i": 197,
+"scene": "S08",
+"text": "It was where the lord's court sat and where the rents were brought.",
+"start": 979.922,
+"end": 983.656
+},
+{
+"i": 198,
+"scene": "S08",
+"text": "The castle didn't make the money.",
+"start": 985.156,
+"end": 987.299
+},
+{
+"i": 199,
+"scene": "S08",
+"text": "It made sure nobody else took it.",
+"start": 988.049,
+"end": 990.531
+},
+{
+"i": 200,
+"scene": "S09",
+"text": "But a castle could also do the opposite.",
+"start": 997.031,
+"end": 999.873
+},
+{
+"i": 201,
+"scene": "S09",
+"text": "Back to Suffolk.",
+"start": 1001.373,
+"end": 1002.723
+},
+{
+"i": 202,
+"scene": "S09",
+"text": "In 1173, Henry the Second's own sons rebelled against him \u2014 and Hugh Bigod joined the rebellion.",
+"start": 1003.473,
+"end": 1011.206
+},
+{
+"i": 203,
+"scene": "S09",
+"text": "The rebels lost.",
+"start": 1012.706,
+"end": 1014.125
+},
+{
+"i": 204,
+"scene": "S09",
+"text": "And Henry made sure Hugh Bigod paid.",
+"start": 1014.875,
+"end": 1017.501
+},
+{
+"i": 205,
+"scene": "S09",
+"text": "Royal records and later accounts tell us Framlingham was ordered to be demolished.",
+"start": 1018.251,
+"end": 1024.0
+},
+{
+"i": 206,
+"scene": "S09",
+"text": "Think about that from Bigod's side of the ledger.",
+"start": 1025.5,
+"end": 1028.895
+},
+{
+"i": 207,
+"scene": "S09",
+"text": "Years of building.",
+"start": 1029.645,
+"end": 1031.134
+},
+{
+"i": 208,
+"scene": "S09",
+"text": "Years of wages.",
+"start": 1031.884,
+"end": 1033.557
+},
+{
+"i": 209,
+"scene": "S09",
+"text": "And a castle that, in the end, became a liability \u2014 the first thing a victorious king would take or tear down.",
+"start": 1034.307,
+"end": 1041.818
+},
+{
+"i": 210,
+"scene": "S09",
+"text": "Now go back to where we started.",
+"start": 1043.318,
+"end": 1045.56
+},
+{
+"i": 211,
+"scene": "S09",
+"text": "Rochester, 1215.",
+"start": 1046.31,
+"end": 1048.457
+},
+{
+"i": 212,
+"scene": "S09",
+"text": "Rochester was held by rebels against King John.",
+"start": 1049.957,
+"end": 1053.865
+},
+{
+"i": 213,
+"scene": "S09",
+"text": "John brought siege engines.",
+"start": 1054.615,
+"end": 1056.578
+},
+{
+"i": 214,
+"scene": "S09",
+"text": "He brought miners.",
+"start": 1057.328,
+"end": 1058.721
+},
+{
+"i": 215,
+"scene": "S09",
+"text": "He brought forty pigs.",
+"start": 1059.471,
+"end": 1061.129
+},
+{
+"i": 216,
+"scene": "S09",
+"text": "The tower's corner fell.",
+"start": 1061.879,
+"end": 1063.724
+},
+{
+"i": 217,
+"scene": "S09",
+"text": "Starving, the defenders surrendered.",
+"start": 1064.474,
+"end": 1066.797
+},
+{
+"i": 218,
+"scene": "S09",
+"text": "Every one of those siege costs was paid by the king.",
+"start": 1068.297,
+"end": 1071.748
+},
+{
+"i": 219,
+"scene": "S09",
+"text": "And then, after the war, someone had to pay to rebuild what the war had broken.",
+"start": 1072.498,
+"end": 1077.67
+},
+{
+"i": 220,
+"scene": "S09",
+"text": "This is the hidden economics of castles.",
+"start": 1079.17,
+"end": 1082.513
+},
+{
+"i": 221,
+"scene": "S09",
+"text": "For a king, a castle was an investment in control \u2014 expensive, but paid for by an entire kingdom's revenue.",
+"start": 1084.013,
+"end": 1091.787
+},
+{
+"i": 222,
+"scene": "S09",
+"text": "For a baron, it was a gamble.",
+"start": 1093.287,
+"end": 1095.52
+},
+{
+"i": 223,
+"scene": "S09",
+"text": "In peace, it protected his income.",
+"start": 1096.27,
+"end": 1098.945
+},
+{
+"i": 224,
+"scene": "S09",
+"text": "In war, it could cost him everything.",
+"start": 1099.695,
+"end": 1102.278
+},
+{
+"i": 225,
+"scene": "S10",
+"text": "So.",
+"start": 1108.778,
+"end": 1109.465
+},
+{
+"i": 226,
+"scene": "S10",
+"text": "Let's close the books.",
+"start": 1110.215,
+"end": 1111.649
+},
+{
+"i": 227,
+"scene": "S10",
+"text": "Could you get rich owning a medieval castle?",
+"start": 1113.149,
+"end": 1116.288
+},
+{
+"i": 228,
+"scene": "S10",
+"text": "No.",
+"start": 1117.788,
+"end": 1118.485
+},
+{
+"i": 229,
+"scene": "S10",
+"text": "Not from the castle.",
+"start": 1119.235,
+"end": 1120.642
+},
+{
+"i": 230,
+"scene": "S10",
+"text": "The castle was the most expensive item in a medieval lord's ledger.",
+"start": 1122.142,
+"end": 1127.236
+},
+{
+"i": 231,
+"scene": "S10",
+"text": "Fourteen hundred pounds to build a royal castle like Orford.",
+"start": 1127.986,
+"end": 1132.436
+},
+{
+"i": 232,
+"scene": "S10",
+"text": "Thousands more for the great ones.",
+"start": 1133.186,
+"end": 1135.735
+},
+{
+"i": 233,
+"scene": "S10",
+"text": "And then a bill that arrived every single day: wages, food, repairs.",
+"start": 1136.485,
+"end": 1141.808
+},
+{
+"i": 234,
+"scene": "S10",
+"text": "But \u2014 if you already owned the land, the mills, the courts and the markets around it\u2026 the castle was how you kept them.",
+"start": 1143.308,
+"end": 1150.461
+},
+{
+"i": 235,
+"scene": "S10",
+"text": "The rich didn't get rich by owning castles.",
+"start": 1151.961,
+"end": 1154.996
+},
+{
+"i": 236,
+"scene": "S10",
+"text": "They owned castles because they were rich \u2014 and because they wanted to stay that way.",
+"start": 1155.746,
+"end": 1161.226
+},
+{
+"i": 237,
+"scene": "S10",
+"text": "And sometimes, the castle was the thing that ruined them.",
+"start": 1162.726,
+"end": 1166.496
+},
+{
+"i": 238,
+"scene": "S10",
+"text": "Every era had a price.",
+"start": 1167.996,
+"end": 1170.057
+},
+{
+"i": 239,
+"scene": "S10",
+"text": "This one was paid in silver pennies \u2014 and, once, in forty pigs.",
+"start": 1170.807,
+"end": 1175.412
+},
+{
+"i": 240,
+"scene": "S11",
+"text": "But who actually built these castles?",
+"start": 1178.412,
+"end": 1180.867
+},
+{
+"i": 241,
+"scene": "S11",
+"text": "The masons, the carpenters \u2014 and the blacksmiths who made every nail, hinge and tool.",
+"start": 1181.617,
+"end": 1187.386
+},
+{
+"i": 242,
+"scene": "S11",
+"text": "How much did they take home?",
+"start": 1188.886,
+"end": 1190.804
+},
+{
+"i": 243,
+"scene": "S11",
+"text": "That's the next ledger we'll open.",
+"start": 1192.304,
+"end": 1194.702
+},
+{
+"i": 244,
+"scene": "S11",
+"text": "Every era had a price.",
+"start": 1196.202,
+"end": 1198.263
+},
+{
+"i": 245,
+"scene": "S11",
+"text": "See you in the next one.",
+"start": 1199.013,
+"end": 1200.908
+}
+],
+"cards": [
+{
+"scene": "S02",
+"start": 66.825,
+"dur": 4.2
+},
+{
+"scene": "S03",
+"start": 98.947,
+"dur": 5.0
+},
+{
+"scene": "S04",
+"start": 196.315,
+"dur": 5.0
+},
+{
+"scene": "S04B",
+"start": 349.795,
+"dur": 5.0
+},
+{
+"scene": "S05",
+"start": 460.349,
+"dur": 5.0
+},
+{
+"scene": "S05B",
+"start": 571.673,
+"dur": 5.0
+},
+{
+"scene": "S06",
+"start": 687.956,
+"dur": 5.0
+},
+{
+"scene": "S07",
+"start": 852.398,
+"dur": 1.2
+},
+{
+"scene": "S08",
+"start": 867.521,
+"dur": 5.0
+},
+{
+"scene": "S09",
+"start": 992.031,
+"dur": 5.0
+},
+{
+"scene": "S10",
+"start": 1103.778,
+"dur": 5.0
+},
+{
+"scene": "S11",
+"start": 1176.912,
+"dur": 1.5
+}
+]
+}
