@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 1440" width="2560" height="1440">
+  <defs><radialGradient id="bg" cx="50%" cy="50%" r="70%"><stop offset="0" stop-color="#2A241A"/><stop offset="1" stop-color="#0E0D0B"/></radialGradient></defs>
+  <rect width="2560" height="1440" fill="url(#bg)"/>
+  <!-- zona segura 1546x423 centrada: x 507-2053, y 508-931 -->
+  <g opacity="0.10" stroke="#E8DCC0" stroke-width="2" fill="none">
+    <line x1="0" y1="560" x2="2560" y2="560"/><line x1="0" y1="608" x2="2560" y2="608"/><line x1="0" y1="656" x2="2560" y2="656"/><line x1="0" y1="704" x2="2560" y2="704"/><line x1="0" y1="752" x2="2560" y2="752"/><line x1="0" y1="800" x2="2560" y2="800"/><line x1="0" y1="848" x2="2560" y2="848"/><line x1="0" y1="896" x2="2560" y2="896"/>
+  </g>
+  
+  <g transform="translate(680 720) scale(0.85) translate(-760 -720)"><defs>
+    <radialGradient id="g3" cx="40%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#F3D98A"/><stop offset="0.45" stop-color="#C9A24A"/><stop offset="1" stop-color="#7A5A1E"/>
+    </radialGradient>
+  </defs>
+  <circle cx="760" cy="720" r="170" fill="url(#g3)"/>
+  <circle cx="760" cy="720" r="161.5" fill="none" stroke="#7A5A1E" stroke-width="5.1"/>
+  <circle cx="906.2" cy="720.0" r="4.8" fill="#7A5A1E"/><circle cx="905.3" cy="736.4" r="4.8" fill="#7A5A1E"/><circle cx="902.5" cy="752.5" r="4.8" fill="#7A5A1E"/><circle cx="898.0" cy="768.3" r="4.8" fill="#7A5A1E"/><circle cx="891.7" cy="783.4" r="4.8" fill="#7A5A1E"/><circle cx="883.8" cy="797.8" r="4.8" fill="#7A5A1E"/><circle cx="874.3" cy="811.2" r="4.8" fill="#7A5A1E"/><circle cx="863.4" cy="823.4" r="4.8" fill="#7A5A1E"/><circle cx="851.2" cy="834.3" r="4.8" fill="#7A5A1E"/><circle cx="837.8" cy="843.8" r="4.8" fill="#7A5A1E"/><circle cx="823.4" cy="851.7" r="4.8" fill="#7A5A1E"/><circle cx="808.3" cy="858.0" r="4.8" fill="#7A5A1E"/><circle cx="792.5" cy="862.5" r="4.8" fill="#7A5A1E"/><circle cx="776.4" cy="865.3" r="4.8" fill="#7A5A1E"/><circle cx="760.0" cy="866.2" r="4.8" fill="#7A5A1E"/><circle cx="743.6" cy="865.3" r="4.8" fill="#7A5A1E"/><circle cx="727.5" cy="862.5" r="4.8" fill="#7A5A1E"/><circle cx="711.7" cy="858.0" r="4.8" fill="#7A5A1E"/><circle cx="696.6" cy="851.7" r="4.8" fill="#7A5A1E"/><circle cx="682.2" cy="843.8" r="4.8" fill="#7A5A1E"/><circle cx="668.8" cy="834.3" r="4.8" fill="#7A5A1E"/><circle cx="656.6" cy="823.4" r="4.8" fill="#7A5A1E"/><circle cx="645.7" cy="811.2" r="4.8" fill="#7A5A1E"/><circle cx="636.2" cy="797.8" r="4.8" fill="#7A5A1E"/><circle cx="628.3" cy="783.4" r="4.8" fill="#7A5A1E"/><circle cx="622.0" cy="768.3" r="4.8" fill="#7A5A1E"/><circle cx="617.5" cy="752.5" r="4.8" fill="#7A5A1E"/><circle cx="614.7" cy="736.4" r="4.8" fill="#7A5A1E"/><circle cx="613.8" cy="720.0" r="4.8" fill="#7A5A1E"/><circle cx="614.7" cy="703.6" r="4.8" fill="#7A5A1E"/><circle cx="617.5" cy="687.5" r="4.8" fill="#7A5A1E"/><circle cx="622.0" cy="671.7" r="4.8" fill="#7A5A1E"/><circle cx="628.3" cy="656.6" r="4.8" fill="#7A5A1E"/><circle cx="636.2" cy="642.2" r="4.8" fill="#7A5A1E"/><circle cx="645.7" cy="628.8" r="4.8" fill="#7A5A1E"/><circle cx="656.6" cy="616.6" r="4.8" fill="#7A5A1E"/><circle cx="668.8" cy="605.7" r="4.8" fill="#7A5A1E"/><circle cx="682.2" cy="596.2" r="4.8" fill="#7A5A1E"/><circle cx="696.6" cy="588.3" r="4.8" fill="#7A5A1E"/><circle cx="711.7" cy="582.0" r="4.8" fill="#7A5A1E"/><circle cx="727.5" cy="577.5" r="4.8" fill="#7A5A1E"/><circle cx="743.6" cy="574.7" r="4.8" fill="#7A5A1E"/><circle cx="760.0" cy="573.8" r="4.8" fill="#7A5A1E"/><circle cx="776.4" cy="574.7" r="4.8" fill="#7A5A1E"/><circle cx="792.5" cy="577.5" r="4.8" fill="#7A5A1E"/><circle cx="808.3" cy="582.0" r="4.8" fill="#7A5A1E"/><circle cx="823.4" cy="588.3" r="4.8" fill="#7A5A1E"/><circle cx="837.8" cy="596.2" r="4.8" fill="#7A5A1E"/><circle cx="851.2" cy="605.7" r="4.8" fill="#7A5A1E"/><circle cx="863.4" cy="616.6" r="4.8" fill="#7A5A1E"/><circle cx="874.3" cy="628.8" r="4.8" fill="#7A5A1E"/><circle cx="883.8" cy="642.2" r="4.8" fill="#7A5A1E"/><circle cx="891.7" cy="656.6" r="4.8" fill="#7A5A1E"/><circle cx="898.0" cy="671.7" r="4.8" fill="#7A5A1E"/><circle cx="902.5" cy="687.5" r="4.8" fill="#7A5A1E"/><circle cx="905.3" cy="703.6" r="4.8" fill="#7A5A1E"/>
+  <circle cx="760" cy="720" r="129.2" fill="none" stroke="#8C6A2A" stroke-width="3.4"/>
+  <path d="M666.5,720 Q760,648.6 853.5,720 Q760,791.4 666.5,720 Z" fill="#0E0D0B" opacity="0.88"/>
+  <circle cx="760" cy="720" r="28.900000000000002" fill="#C9A24A"/>
+  <circle cx="760" cy="720" r="11.9" fill="#0E0D0B"/>
+  <path d="M760,601.0 L760,669.0 M760,771.0 L760,839.0" stroke="#7A5A1E" stroke-width="8.5" stroke-linecap="round"/>
+  <path d="M641.0,720 L661.4,720 M858.6,720 L879.0,720" stroke="#7A5A1E" stroke-width="8.5" stroke-linecap="round"/>
+  </g>
+  <text x="860" y="705" font-family="Cinzel, 'Trajan Pro', serif" font-weight="700" font-size="78" letter-spacing="9" fill="#E8DCC0">THE HIDDEN <tspan fill="#C9A24A">ECONOMY</tspan></text>
+  <text x="864" y="772" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-size="44" fill="#E8DCC0" opacity="0.9">Every era had a price. We find the receipt.</text>
+  <text x="866" y="835" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="26" letter-spacing="6" fill="#C9A24A">NEW DOCUMENTARY EVERY WEEK</text>
+</svg>
