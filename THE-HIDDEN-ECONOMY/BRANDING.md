@@ -12,7 +12,7 @@
 | The Price of Empire | Épico | Suena a historia militar |
 | Old Money Explained | Juego de palabras | "Old money" se asocia a moda/estilo de vida |
 
-**Handle:** `@TheHiddenEconomy` → alternativas si está ocupado: `@HiddenEconomyDocs`, `@TheHiddenEconomyTV`.
+**Handle:** `@HiddenEconomyOfHistory`. Comprobado el 20-12-2026: `@TheHiddenEconomy`, `@HiddenEconomyDocs` y `@TheHiddenEconomyTV` ya están ocupados por otros canales; ver `PUBLICAR-EP01.md`.
 Antes de crear el canal comprueba también el dominio y redes (Instagram/TikTok/X) para tener el mismo nombre en todas.
 
 ## 2. Concepto de marca
@@ -63,7 +63,7 @@ Antes de crear el canal comprueba también el dominio y redes (Instagram/TikTok/
 > • We never invent modern conversions. We compare money in days of work and in prices of the time.
 > • When historians disagree, we tell you.
 >
-> Visual recreations are made with AI-assisted tools and are illustrative, not photographs of the past.
+> All animation, music and sound design are original works made for this channel. Reconstructions are illustrative, not photographs of the past. Narration uses a synthetic voice.
 
 (La última línea cumple la transparencia sobre contenido sintético; ver ESTRATEGIA-YOUTUBE.md.)
 

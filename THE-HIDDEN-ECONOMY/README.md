@@ -21,6 +21,7 @@ Presupuesto total: **0 €**. Todo el flujo usa herramientas gratuitas o de cód
 | 11 | `EPISODIO-01-MINIATURAS.md` | 3 conceptos de miniatura, título definitivo, descripción y etiquetas |
 | — | `assets/` | Logo, avatar y banner (SVG editables + PNG exportados) |
 | 12 | `PILOTO/` | Piloto de 77 s (primera prueba, con imágenes fijas animadas) |
+| 14 | `PUBLICAR-EP01.md` | **Todo lo que hay que copiar y pegar** para crear el canal y subir el episodio 1 |
 | 13 | `EPISODIO-01/` | **Episodio 1 completo (20 min, 1080p) animado por código**: arquitectura, herramientas, sonido, subtítulos EN/ES y cómo regenerarlo |
 
 ## Reglas de oro del proyecto

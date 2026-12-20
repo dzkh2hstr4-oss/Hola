@@ -7,6 +7,7 @@ import { DURATION, FPS, H, W } from "./Lumora/common";
 import { Video1 } from "./Lumora/Video1";
 import { Video2 } from "./Lumora/Video2";
 import { HiddenEconomyPilot, PILOT_DURATION, PILOT_FPS } from "./HiddenEconomy/Pilot";
+import { HiddenEconomyEP01Thumb } from "./HiddenEconomy/doc/Thumbnail";
 import { HiddenEconomyEP01, DOC_DURATION, DOC_FPS } from "./HiddenEconomy/doc/Documentary";
 
 export const RemotionRoot: React.FC = () => {
@@ -58,6 +59,7 @@ export const RemotionRoot: React.FC = () => {
         width={W}
         height={H}
       />
+      <Composition id="HiddenEconomy-EP01-Thumb" component={HiddenEconomyEP01Thumb} durationInFrames={1} fps={24} width={1920} height={1080} />
       <Composition
         id="Video2-RegaloNavidad"
         component={Video2}
