@@ -78,3 +78,24 @@ Previsualizar o retocar un plano: `npx remotion studio` → composición `Hidden
 ## Archivos que no están en Git
 
 El MP4 final (≈ 1 GB) supera el límite de GitHub. Se entrega aparte; para regenerarlo, sigue los pasos de arriba.
+
+## Revisión de calidad (QA) y evaluación honesta
+
+**Revisado:** las 290 imágenes centrales de cada plano (10 hojas de contactos antes del render), un fotograma cada 10 s del vídeo final, los primeros 30 s fotograma a fotograma y la sincronía de los dos derrumbes con la voz. Corregido antes del render: un sol que tapaba el título, un rótulo ilegible sobre los acantilados de Dover, un barco fuera de cuadro, un primer plano de la Carta Magna que cortaba la cláusula, un contador cortado, cerdos invisibles de noche, polvo con aspecto de globos, libros de cuentas vacíos y una balanza sin castillo.
+
+**Nota: 7,5/10.** Ya parece un documental animado de verdad y no una presentación.
+
+Lo que funciona:
+- Hay movimiento en todo momento: cada plano dura de media 4,2 s y ningún plano supera los 8 s.
+- El estilo es coherente de principio a fin ("grabado vivo / teatro de sombras").
+- Cada cifra tiene su propio apoyo visual.
+- El sonido está sincronizado con la imagen y los silencios están colocados con intención.
+- La sonoridad (−14 LUFS) es la estándar de YouTube.
+- No hay ningún riesgo de derechos.
+
+Lo que aún lo separa de una productora de primer nivel:
+1. **Personajes simples.** Las siluetas se mueven bien, pero no tienen rostro ni ropa detallada. Es una elección de estilo (como Kurzgesagt u OverSimplified, pero en tono histórico), no realismo.
+2. **Planos de explicación repetidos.** El libro de cuentas aparece en 33 planos. Es el hilo de marca del canal, pero en el episodio 2 conviene alternarlo con más reconstrucciones.
+3. **Música sintetizada.** Es correcta y adapta su carácter a cada capítulo, pero no suena a orquesta real. Mejora gratuita: pistas de la Biblioteca de audio de YouTube.
+4. **Voz de IA (Kokoro).** Es natural, pero tiene menos matices que un narrador humano. Si la grabas tú, este es el salto de calidad más grande.
+5. **Cifras `[VERIFICAR]` del guion.** Hay que confirmarlas antes de publicar (ver `EPISODIO-01-GUION.md`, A.3).
