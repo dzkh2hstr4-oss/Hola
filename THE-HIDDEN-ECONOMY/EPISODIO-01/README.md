@@ -49,8 +49,8 @@ npm install
 python3 THE-HIDDEN-ECONOMY/EPISODIO-01/tools/shots.py .
 # 2. Vídeo (≈ 45 min en 4 núcleos)
 npx remotion render src/index.ts HiddenEconomy-EP01-Full out/video_muted.mp4 --muted --concurrency=4 --crf=17
-# 3. Audio (≈ 1,5 min): voz Kokoro (Apache-2.0) ya ensamblada en voice.wav
-python3 THE-HIDDEN-ECONOMY/EPISODIO-01/tools/audio_ep01.py . voice.wav out/audio
+# 3. Audio (≈ 1,5 min): la voz Kokoro (Apache-2.0) ya ensamblada está en EP01_voz_kokoro.flac
+python3 THE-HIDDEN-ECONOMY/EPISODIO-01/tools/audio_ep01.py . THE-HIDDEN-ECONOMY/EPISODIO-01/EP01_voz_kokoro.flac out/audio
 ffmpeg -i out/audio/mix.wav -af "volume=10.8dB,alimiter=limit=0.78:attack=3:release=60:level=disabled" out/audio/final.wav
 # 4. Unión final
 ffmpeg -i out/video_muted.mp4 -i out/audio/final.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 320k -movflags +faststart out/EP01_1080p.mp4
