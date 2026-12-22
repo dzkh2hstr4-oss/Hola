@@ -8,3 +8,7 @@ out
 
 # daily build intermediates
 public/daily
+
+# Impeccable (estado local del hook)
+.impeccable/hook.cache.json
+.impeccable/config.local.json
