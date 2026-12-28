@@ -17,13 +17,20 @@ def edge(i,t):
             elif x['type']=='WordBoundary': ws.append([x['text'],x['offset']/1e7,(x['offset']+x['duration'])/1e7])
         f.close();return ws
     return asyncio.run(go())
-def fish(i,t):
-    p=D+f'{i}.mp3'
-    if not os.path.exists(p):
-        b=json.dumps({'text':t,'reference_id':'a335d470fff248e8890dce6550a2874b','format':'mp3','latency':'normal'}).encode()
-        r=urllib.request.Request('https://api.fish.audio/v1/tts',data=b,headers={'Authorization':'Bearer dummy','model':'s2.1-pro-free','Content-Type':'application/json'})
-        x=urllib.request.urlopen(r,timeout=180,context=CTX).read();open(p,'wb').write(x)
-    return None
+LEO='/home/user/Hola/prototipos/atraco-herramientas/leo/'  # tomas de grabar_leo.py
+import unicodedata
+norm=lambda t:''.join(c for c in unicodedata.normalize('NFD',t.lower()) if c.isalnum())
+OIDO={}
+if M=='fish':
+    for q in range(4):OIDO.update(json.load(open(S+f'voz/oido{q}.json')))  # transcripciones de oir.py
+ELEGIDA={}
+def fish(i,t):  # la toma que mejor se entiende; a igualdad, la más corta
+    import difflib,shutil
+    c=[]
+    for k in(1,2):
+        p=f'{LEO}{i}_t{k}.mp3';x=pcm(p);h=''.join(w[0]for w in OIDO[f'{i}_t{k}']);h=h.replace('50','cincuenta').replace('1,2,3,4','unodostrescuatro').replace('1234','unodostrescuatro').replace('5','cinco')
+        c.append((-round(difflib.SequenceMatcher(None,norm(t),norm(h)).ratio(),2),len(x),p,h))
+    c.sort();ELEGIDA[i]=c[0][2].split('/')[-1][:-4];shutil.copy(c[0][2],D+f'{i}.mp3');print(i,-c[0][0],t,'|',c[0][3],flush=True)
 EQ="highpass=f=70,equalizer=f=140:t=q:w=1:g=2.5,equalizer=f=4500:t=q:w=1.5:g=2,acompressor=threshold=0.1:ratio=3:attack=5:release=80:makeup=1.6,"
 import numpy as np
 def pcm(p):return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
@@ -32,13 +39,9 @@ def one(a):
     hop=160;r=np.array([np.sqrt((x[j:j+hop]**2).mean()) for j in range(0,len(x)-hop,hop)]);on=np.where(r>max(.004,r.max()*.02))[0];st=max(0,on[0]/100-.02);en=min(len(x)/16000,on[-1]/100+.08)
     subprocess.run(['ffmpeg','-v','error','-y','-ss',str(st),'-t',str(en-st),'-i',D+f'{i}.mp3','-af',EQ+'loudnorm=I=-17:TP=-2:LRA=11','-ar','48000','-ac','1',D+f'{i}.wav'],check=True)
     return{'i':i,'sc':k,'plan':s,'text':t,'say':say,'dur':round(en-st,3),'st':st,'ws':ws}
-with cf.ThreadPoolExecutor(4 if M=='edge' else 2) as ex: R=list(ex.map(one,enumerate(L)))
+with cf.ThreadPoolExecutor(4 if M=='edge' else 1) as ex: R=list(ex.map(one,enumerate(L)))
 if M=='fish':
-    from faster_whisper import WhisperModel
-    m=WhisperModel('small',device='cpu',compute_type='int8',download_root=S+'wm')
-    for r in R:
-        r['ws']=[[w.word.strip(),w.start,w.end] for s in m.transcribe(pcm(D+f"{r['i']}.wav"),language='es',word_timestamps=True,beam_size=5)[0] for w in s.words];r['st']=0
-        print(r['say'],'|',' '.join(w[0] for w in r['ws']))
+    for r in R:r['ws']=OIDO[ELEGIDA[r['i']]]
 def wt(r):  # tiempos por palabra del subtítulo: directos si cuadran, si no proporcionales
     w=r['text'].replace('—','').split();n=len(w)
     if len(r['ws'])==n:return[[a,round(max(0,b[1]-r['st']),3)]for a,b in zip(w,r['ws'])]
