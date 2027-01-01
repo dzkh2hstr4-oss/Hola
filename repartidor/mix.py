@@ -93,13 +93,28 @@ n=norm(bp(noise(.75),500,2400)*np.sin(np.pi*t_(.75)/.75)**2);put(fx,n,o['12']+.0
 # --- voz
 import soxr
 v=soxr.resample(np.load('out/voz.npy').astype(float),44100,SR);N0=int(D0*SR);v=np.pad(v,(0,N0))[:N0];v=hp(v,80);ks=sorted(o)
+def nivela(z,q):   # cada trozo entre pausas al mismo volumen, para que un grito no hunda lo que se dice antes
+    h=SR//50;n=len(z)//h;r=np.sqrt((z[:n*h].reshape(n,h)**2).mean(1));on_=r>r.max()*.03;sg=[];k=0
+    while k<n:
+        if on_[k]:
+            j=k
+            while j<n and on_[j:j+8].any():j+=1
+            sg.append([k,j]);k=j
+        k+=1
+    sg=[x for x in sg if x[1]-x[0]>=6] or [[0,n]];g=[]
+    for c,d in sg:
+        y=r[c:d];g.append((.16*(1.2 if q=='06' and c*h/SR>3.3 else 1.35 if q=='06' and c*h/SR<.5 else 1))/np.sqrt((y[y>y.max()*.15]**2).mean()))
+    tot=.16/np.sqrt(np.mean(z[np.abs(z)>.03]**2));g=np.clip(g,tot*.6,tot*4);mid=[(sg[i][1]+sg[i+1][0])/2 for i in range(len(sg)-1)]
+    xs=[0];ys=[g[0]]
+    for i,c in enumerate(mid):xs+=[c-2,c+2];ys+=[g[i],g[i+1]]
+    xs.append(n);ys.append(g[-1]);return z*np.interp(np.arange(len(z))/h,xs,ys)
 for i,q in enumerate(ks):   # nivela frase a frase
-    a,b=int((o[q]-.03)*SR),int(((o[ks[i+1]]-.03) if i<11 else D0)*SR);z=v[a:b];m_=np.abs(z).max();z=compress(z/m_*.9);v[a:b]=z*(.16/np.sqrt(np.mean(z[np.abs(z)>.03]**2)))
+    a,b=int((o[q]-.03)*SR),int(((o[ks[i+1]]-.03) if i<11 else D0)*SR);z=v[a:b];m_=np.abs(z).max();z=compress(z/m_*.9);v[a:b]=nivela(z,q)
 v0=v;v=np.zeros(N)
 for i,q in enumerate(ks):
     a=int((o[q]-.03)*SR);b=int(((o[ks[i+1]]-.03) if i<11 else D0)*SR);p=int((mp(o[q])-.03)*SR);z=v0[a:b][:N-p];v[p:p+len(z)]+=z
 V=np.stack([v,v],1)*.72;V=rev(V,.9,.07)
-e=np.convolve(np.abs(v),np.ones(int(.12*SR))/int(.12*SR),'same');e=np.clip(e/.05,0,1);k=int(.1*SR);e=np.convolve(e,np.ones(k)/k,'same');bg=(rev(mus,1.2,.18)*.8+rev(fx,1.,.16)*.72)*(1-.5*e)[:,None]+rev(bed,1.3,.2)*(1-.28*e)[:,None]
+e=np.convolve(np.abs(v),np.ones(int(.12*SR))/int(.12*SR),'same');e=np.clip(e/.05,0,1);k=int(.1*SR);e=np.convolve(e,np.ones(k)/k,'same');corre=np.clip((T-mp(o['06'])+.3)/.3,0,1)*np.clip((mp(o['07'])-T)/.3,0,1);bg=(rev(mus,1.2,.18)*.8+rev(fx,1.,.16)*.72)*(1-.5*e)[:,None]+rev(bed,1.3,.2)*(1-.28*e*(1-corre))[:,None]
 x=V+bg*.95;x[-int(.06*SR):]*=np.linspace(1,0,int(.06*SR))[:,None]
 x=np.stack([limit(x[:,c]/max(1,np.abs(x).max()/1.2)) for c in(0,1)],1);sf.write('out/mix.wav',x,SR,subtype='PCM_24')
 w={q:[mp(x) for x in w[q]] for q in w}
