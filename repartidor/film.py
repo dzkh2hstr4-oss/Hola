@@ -3,7 +3,7 @@ import time,sys,os,json,math,random
 HERE=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,HERE)
 import bpy;bpy.ops.wm.read_factory_settings(use_empty=True)
 from kit import *
-TL=json.load(open(HERE+'/timeline.json'));FPS=24;ENV=TL['env'];W={k:v for k,v in TL['w'].items()};DUR=TL['dur']
+TL=json.load(open(HERE+os.environ.get('TLF','/timeline.json')));FPS=24;ENV=TL['env'];W={k:v for k,v in TL['w'].items()};DUR=TL['dur']
 sc=bpy.context.scene;r=sc.render;r.engine='CYCLES';sc.cycles.use_denoising=True;sc.cycles.samples=int(os.environ.get('SPP',7))
 sc.cycles.use_light_tree=False;sc.cycles.use_adaptive_sampling=False;r.use_simplify=True;sc.cycles.use_fast_gi=True;sc.cycles.ao_bounces_render=1;w_ao=.25;sc.cycles.max_bounces=3;sc.cycles.diffuse_bounces=2;sc.cycles.glossy_bounces=2;sc.cycles.transmission_bounces=1;sc.cycles.caustics_reflective=sc.cycles.caustics_refractive=False;sc.cycles.sample_clamp_indirect=4
 r.resolution_x,r.resolution_y=[int(v) for v in os.environ.get('SIZE','576x1024').split('x')];r.use_persistent_data=True;r.image_settings.file_format='JPEG';r.image_settings.quality=96
@@ -318,8 +318,29 @@ def ahora_c(t,u):
 def respira(t,u):
     lights(all=1);a=TL['o']['12'];br=sm(t,a,a+.55)-sm(t,a+.7,a+1.25);boxhold(repa,B0,-90,t,cap=True,salsa=True,lid=.15+.85*br,brow=8,browh=.0,torsoz=.018*br,head=(0,-7*br+3,0),mouth=.10*br,dz=.01*br);h=repa.H.translation
     put('key',(.05,2.1,2.2),h,8,(1,.8,.58));put('rim',(1.7,4.1,2.2),h,11,(.4,.7,1));cam(t,(.07,2.50,1.62),h+V((0,0,-.04)),26,f=2.2,foc=h+V((-.15,-.05,0)))
+# ---------- GANCHO: la mirilla
+GOLPES=(.03,.30,.57,1.02,1.34,1.66)
+def hit(t):return sum(math.exp(-(t-g)*16) for g in GOLPES if t>=g)
+def puno(t):
+    k=0
+    for g in GOLPES:
+        if t<g:k=max(k,sm(t,g-.13,g))
+        else:k=max(k,1-eo(t,g,g+.14))
+    return k
+def mirilla1(t,u):
+    lights(all=1.15);k=puno(t);j=hit(t)
+    repa.pose((.92,3.0,0),-90,lean=11+5*k,cap=True,salsa=True,lid=.0,brow=9,mouth=.25+.35*k,smile=.3,head=(3*nz(t*2,1),-7-5*k,7*nz(t*1.4,2)),hL=(.30-.05*k,-.22-.42*k,1.50),hR=(-.25,-.28,1.1));h=repa.H.translation
+    put('key',(.06,2.55,1.20),h,9,(1,.84,.66));put('rim',(1.8,4.0,2.2),h,10,(.35,.75,1));cam(t,(.035,3.0+.006*j*math.sin(t*90),1.62+.008*j*math.cos(t*80)),(1.2,3.0,1.60),15,f=8,foc=h+V((-.2,0,0)),shake=.2,roll=2.5*j*math.sin(t*70))
+def adentro(t,u):
+    j=hit(t);door(1.3*j*abs(math.sin(t*60)));lights(all=.8,lamp=1.1);b=sm(t,1.34,1.52);c=sm(t,1.62,1.82)
+    beto.pose((-.50-.20*b,3.0,0),90-28*c,lean=10-20*b,head=(-52*c+2*math.sin(t*50)*j,-3,5*c),mouth=.08+.40*b,lid=0,brow=13,browh=.022,hL=(.24,-.34+.10*b,1.42),hR=(-.24,-.34+.06*b,1.42),handrot=(0,0),gaze=(0,0));h=beto.H.translation
+    put('key',(-.55,2.0,2.2),h,8,(1,.78,.5));put('rim',(-1.9,4.2,2.0),h,13,(.35,.6,1));cam(t,(-.62-.10*u,1.72+.18*u,1.60),h+V((.08-.06*b,0,-.06)),33,f=2,foc=h+V((0,-.15,0)),shake=1.5,roll=-4+2*u+2*j*math.sin(t*70))
+def mirilla2(t,u):
+    lights(all=1.1);a=sm(t,2.18,2.50);z=back(t,2.56,2.74)
+    repa.pose((1.02-.20*z,3.0,0),-90,lean=8+6*z,cap=True,salsa=True,lid=.30*(1-a),low=.12*z,brow=-7*z,mouth=.03+.30*z,smile=.2+.8*z,head=(0,30*(1-a)-7*z,9*a*(1-z)-5*z),gaze=(0,0));h=repa.H.translation
+    put('key',(.06,2.55,1.20),h,9,(1,.80,.58));put('rim',(1.8,4.0,2.2),h,12,(.3,.75,1));cam(t,(.035,3.0,1.62),(1.2,3.0,mix(1.58,1.56,z)),mix(15,18.5,z),f=8,foc=h+V((-.2,0,0)),shake=.3,roll=-3*z)
 SH=[(a,b,globals()[n]) for a,b,n in TL['shots']]
-LIV={'reloj','sofa_wide','sofa_cu'};DOO={'abre','sosvos','reac','susurro','ehh','confiesa','gorra','agarra','mordisco'}
+LIV={'reloj','sofa_wide','sofa_cu'};DOO={'abre','sosvos','reac','susurro','ehh','confiesa','gorra','mirilla1','mirilla2','adentro','agarra','mordisco'}
 def frame(f):
     global NEAR;NEAR=None
     t=(f+.5)/FPS;reset()
