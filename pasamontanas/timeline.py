@@ -1,13 +1,13 @@
 # elige tomas, coloca las frases y saca tiempos de palabras, boca y planos -> timeline.json, out/voz.npy, voz/
 import json,re,difflib,unicodedata,sys,os,numpy as np,soundfile as sf
 S=os.environ.get('TK','/tmp/claude-0/s/898665057788/scratchpad');FPS=24;SR=44100
-PUNTO=.42;PICK={'01':1,'02':2,'03':1,'04':0,'05':1,'06':2,'07':3,'08':2,'09':1,'10':0,'11':3,'12':2,'13':1,'14':1}
+PUNTO=.42;PICK={'01':0,'02':2,'03':0,'04':3,'05':3,'06':0,'07':1,'08':3,'09':0,'10':0,'11':0,'12':1,'13':3,'14':1}
 GAP={'01':.42,'02':.38,'03':.36,'04':.36,'05':.32,'06':.55,'07':.45,'08':.42,'09':.45,'10':.38,'11':.42,'12':.42,'13':.45,'14':.85}
 L=json.load(open('lineas.json'))
-if os.path.exists(S+'/v1'):
-    J={**json.load(open(S+'/v1a/j_all.json')),**json.load(open(S+'/v1b/j_all.json'))};T={}
+if os.path.exists(S+'/v6'):
+    J={**json.load(open(S+'/v6a/j_all.json')),**json.load(open(S+'/v6b/j_all.json'))};T={}
     for k,n in PICK.items():
-        a,sr=sf.read(f'{S}/v1/{k}_{n}.wav');a=a if a.ndim==1 else a.mean(1);w_=[list(x) for x in J[f'{k}_{n}']['w']];g_=[list(x) for x in J[f'{k}_{n}']['g']]
+        a,sr=sf.read(f'{S}/v6/{k}_{n}.wav');a=a if a.ndim==1 else a.mean(1);w_=[list(x) for x in J[f'{k}_{n}']['w']];g_=[list(x) for x in J[f'{k}_{n}']['g']]
         tk=re.sub(r'\[.*?\]','',L[k]).split();pt=[w_[i][2] for i in range(min(len(tk),len(w_))-1) if tk[i][-1] in '.!?' and len(tk)==len(w_)]   # puntos: silencio real
         for q in range(len(g_)):
             c,d=g_[q]
@@ -17,6 +17,16 @@ if os.path.exists(S+'/v1'):
                     if z[1]>=c+d/2-.12:z[1]=round(z[1]+x,3)
                     if z[2]>c+d/2+.05:z[2]=round(z[2]+x,3)
                 for z in g_[q+1:]:z[0]=round(z[0]+x,2)
+        if len(tk)==len(w_):   # puntos sin silencio en la toma: se abre la pausa en el valle de energia
+            for i in range(len(tk)-1):
+                if tk[i][-1] not in '.!?' or any(w_[i][1]<c+d and c<w_[i+1][1]+.2 and c>w_[i][1]+.05 for c,d in g_):continue
+                p=w_[i+1][1];lo=int(max(w_[i][1]+.08,p-.14)*sr);hi=int((p+.10)*sr);z_=int(.012*sr)
+                cut=lo+min(range(0,max(1,hi-lo),z_//3),key=lambda q:(a[lo+q-z_:lo+q+z_]**2).mean());c=cut/sr;x=.36;fd=int(.012*sr)
+                a=a.copy();a[cut-fd:cut]*=np.linspace(1,0,fd);a[cut:cut+fd]*=np.linspace(0,1,fd);a=np.r_[a[:cut],np.zeros(int(x*sr)),a[cut:]]
+                w_[i][2]=min(w_[i][2],round(c,3))
+                for z in w_[i+1:]:z[1]=round(max(z[1],c)+x,3);z[2]=round(z[2]+x,3)
+                for z in g_:z[0]=round(z[0]+x,2) if z[0]>=c else z[0]
+                g_=sorted(g_+[[round(c,2),x]]);print('pausa abierta',k,tk[i])
         sf.write(f'voz/{k}.wav',a,sr,subtype='PCM_16');T[k]=dict(w=w_,g=g_,d=len(a)/sr)
     json.dump(T,open('tools/asr.json','w'),ensure_ascii=False)
 T=json.load(open('tools/asr.json'));nm=lambda s:re.sub(r'[^a-z0-9ñ]','',unicodedata.normalize('NFD',s.lower().replace('ñ','~')).encode('ascii','ignore').decode().replace('~','n')).replace('20','veinte')
