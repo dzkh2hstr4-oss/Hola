@@ -29,13 +29,13 @@ for f in range(F0,F1):
     t=(f+.5)/FPS;a=cv2.imread(f'{FD}/{SEQ[f]}.jpg');a=cv2.resize(a,(W,H),interpolation=cv2.INTER_LANCZOS4).astype(np.float32)
     if HK and (t<.95 or t>=2.15):a=np.stack([cv2.remap(a[...,c],*mp[c],cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT) for c in range(3)],-1)
     a=a+.45*(a-cv2.GaussianBlur(a,(0,0),1.6))
-    s=cv2.resize(a,(W//4,H//4),interpolation=cv2.INTER_AREA);b=cv2.GaussianBlur(np.clip(s-165,0,None),(0,0),14);a=a+.75*cv2.resize(b,(W,H))
+    s=cv2.resize(a,(W//4,H//4),interpolation=cv2.INTER_AREA);b=cv2.GaussianBlur(np.clip(s-195,0,None),(0,0),14);a=a+.45*cv2.resize(b,(W,H))
     for c,d in ((mp(c_),d_) for c_,d_ in WH.items()):
         dt=t-c
         if -.13<dt<.15:
             k=1-abs(dt)/(.13 if dt<0 else .15);n=int(420*k**1.4)|1;sh=int((-1 if dt<0 else 1)*d*-260*k**2)
             a=np.roll(a,sh,1);a=cv2.blur(cv2.copyMakeBorder(a,0,0,n,n,cv2.BORDER_REFLECT),(n,1))[:,n:-n]
-    g=np.clip(a/255,0,None);g=1.22*g**.90;g=np.where(g>.8,.8+.2*np.tanh((g-.8)/.2),g)*vig;L=g.mean(-1,keepdims=True);g=L+(g-L)*1.24;g=g+(np.array([.055,-.008,.030])*(1-np.clip(L*2.4,0,1))+np.array([-.030,.006,.030])*np.clip(L*1.8-.8,0,1))*(L>.02)
+    g=np.clip(a/255,0,None);g=1.0*g**.98;g=np.where(g>.74,.74+.25*np.tanh((g-.74)/.25),g)*vig;L=g.mean(-1,keepdims=True);g=L+(g-L)*1.24;g=g+(np.array([.055,-.008,.030])*(1-np.clip(L*2.4,0,1))+np.array([-.030,.006,.030])*np.clip(L*1.8-.8,0,1))*(L>.02)
     a=g*255+GR[f%6]*(.35+.65*(1-L))*(L>.004)
     if HK and (t<.95 or t>=2.15):a=a*EDG+RING
     if HK and t>3.12:a=a*0
