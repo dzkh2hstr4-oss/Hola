@@ -18,7 +18,7 @@ for f_ in range(round(TL['dur']*FPS)):
     SEQ.append(f'{f_:05d}')
 F1=min(F1,len(SEQ));SUB=[(mp(x),mp(x)+min([y]+[c for c,_ in EX if c>x])-x,q) for x,y,q in TL['sub']]
 WH={} if HK else {2.0:1,5.75:-1,7.05:1,10.4:1,14.5:-1,18.2:1,21.05:-1,26.4:1}
-yy,xx=np.mgrid[:H,:W];vig=(1-.30*np.clip(np.hypot((xx-W/2)/W,(yy-H/2)/H)*1.35-.35,0,1)**1.5)[...,None].astype(np.float32);rng=np.random.default_rng(1);GR=[cv2.GaussianBlur(rng.standard_normal((H,W,1)).astype(np.float32),(0,0),.8)[...,None]*3.4 for _ in range(6)]
+yy,xx=np.mgrid[:H,:W];vig=(1-.20*np.clip(np.hypot((xx-W/2)/W,(yy-H/2)/H)*1.35-.35,0,1)**1.5)[...,None].astype(np.float32);rng=np.random.default_rng(1);GR=[cv2.GaussianBlur(rng.standard_normal((H,W,1)).astype(np.float32),(0,0),.8)[...,None]*3.4 for _ in range(6)]
 if HK:   # lente de mirilla: abombado, aro y aberración de color
     R_=670;cx,cy=540,900;dx=(xx-cx)/R_;dy=(yy-cy)/R_;rr=np.hypot(dx,dy);mp=[]
     for ca in(1.012,1,.988):
@@ -35,7 +35,7 @@ for f in range(F0,F1):
         if -.13<dt<.15:
             k=1-abs(dt)/(.13 if dt<0 else .15);n=int(420*k**1.4)|1;sh=int((-1 if dt<0 else 1)*d*-260*k**2)
             a=np.roll(a,sh,1);a=cv2.blur(cv2.copyMakeBorder(a,0,0,n,n,cv2.BORDER_REFLECT),(n,1))[:,n:-n]
-    g=np.clip(a/255,0,None);g=1.22*g**.90;g=np.where(g>.8,.8+.2*np.tanh((g-.8)/.2),g)*vig;L=g.mean(-1,keepdims=True);g=L+(g-L)*1.06;g=g+np.array([.012,.004,-.004])*(1-np.clip(L*3,0,1))*(L>.004)
+    g=np.clip(a/255,0,None);g=1.22*g**.90;g=np.where(g>.8,.8+.2*np.tanh((g-.8)/.2),g)*vig;L=g.mean(-1,keepdims=True);g=L+(g-L)*1.24;g=g+(np.array([.055,-.008,.030])*(1-np.clip(L*2.4,0,1))+np.array([-.030,.006,.030])*np.clip(L*1.8-.8,0,1))*(L>.02)
     a=g*255+GR[f%6]*(.35+.65*(1-L))*(L>.004)
     if HK and (t<.95 or t>=2.15):a=a*EDG+RING
     if HK and t>3.12:a=a*0

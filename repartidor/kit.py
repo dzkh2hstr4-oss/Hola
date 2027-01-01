@@ -34,27 +34,47 @@ def mat(name,col,rough=.6,bump=0,scale=60,var=.0,vscale=3,metal=0,emit=0,stripes
         bp=nt.nodes.new('ShaderNodeBump');bp.inputs['Strength'].default_value=bump;bp.inputs['Distance'].default_value=.01
         L(tc.outputs['Object'],n.inputs['Vector']);L(n.outputs['Fac'],bp.inputs['Height']);L(bp.outputs['Normal'],b.inputs['Normal'])
     MATS[name]=m;return m
-def obj(name,prims,smooth=False):
+def pulir(rings,n):   # loft suave: más lados y curva entre anillos
+    Q=[tuple(q[:3])+((q[3] if len(q)>3 else 0),) for q in rings];out=[Q[0]]
+    for i in range(len(Q)-1):
+        a,b=Q[i],Q[i+1];p=Q[i-1] if i else a;c=Q[i+2] if i+2<len(Q) else b;m=4 if abs(b[0]-a[0])>.03 else 2
+        for j in range(1,m+1):
+            t=j/m;v=[]
+            for d in range(4):
+                if d==0:v.append(a[0]+(b[0]-a[0])*t);continue
+                x=.5*(2*a[d]+(b[d]-p[d])*t+(2*p[d]-5*a[d]+4*b[d]-c[d])*t*t+(3*a[d]-p[d]-3*b[d]+c[d])*t**3);lo,hi=min(a[d],b[d]),max(a[d],b[d]);e=(hi-lo)*.15;v.append(max(lo-e,min(hi+e,x)))
+            out.append(tuple(v))
+    return out
+def obj(name,prims,smooth=True):
     """prims: (tipo, matriz, material, params)"""
     bm=bmesh.new();ms=[]
     for k,mx,mt,p in prims:
         b=bmesh.new()
         if k=='box':
             bmesh.ops.create_cube(b,size=1);bmesh.ops.transform(b,matrix=S(*p['s']),verts=b.verts)
-            if p.get('b'):bmesh.ops.bevel(b,geom=b.edges[:],offset=p['b'],segments=p.get('seg',1),affect='EDGES')
-        elif k=='ico':bmesh.ops.create_icosphere(b,subdivisions=p.get('n',2),radius=p.get('r',1))
+            if p.get('b'):bmesh.ops.bevel(b,geom=b.edges[:],offset=p['b'],segments=max(3,p.get('seg',1)),profile=.5,affect='EDGES')
+        elif k=='ico':bmesh.ops.create_icosphere(b,subdivisions=min(4,p.get('n',2)+1),radius=p.get('r',1))
         elif k=='uv':bmesh.ops.create_uvsphere(b,u_segments=p.get('u',20),v_segments=p.get('v',12),radius=p.get('r',1))
-        elif k=='cyl':bmesh.ops.create_cone(b,cap_ends=True,segments=p.get('n',16),radius1=p['r'],radius2=p.get('r2',p['r']),depth=p['h'])
+        elif k=='cyl':
+            bmesh.ops.create_cone(b,cap_ends=True,segments=max(20,p.get('n',20)) if p['r']>.008 else 8,radius1=p['r'],radius2=p.get('r2',p['r']),depth=p['h'])
+            if p.get('b'):bmesh.ops.bevel(b,geom=[e for e in b.edges if abs(e.verts[0].co.z-e.verts[1].co.z)<1e-6],offset=p['b'],segments=3,profile=.5,affect='EDGES')
         elif k=='loft':
-            n=p.get('n',8);rings=[]
-            for q in p['rings']:
+            n=p.get('n',8);rings=[];RG=p['rings']
+            if n>=6:n=24;RG=pulir(RG,n)
+            for q in RG:
                 z,rx,ry=q[:3];oy=q[3] if len(q)>3 else 0
                 rings.append([b.verts.new((rx*math.cos((i+.5)*math.tau/n),ry*math.sin((i+.5)*math.tau/n)+oy,z)) for i in range(n)])
             for a,c in zip(rings,rings[1:]):
                 for i in range(n):b.faces.new((a[i],a[(i+1)%n],c[(i+1)%n],c[i]))
             b.faces.new(rings[0][::-1]);b.faces.new(rings[-1])
+        elif k=='hoja':   # hoja curva con nervio
+            l_,w_=p['l'],p['w'];vs=[]
+            for i in range(9):
+                u=i/8;x=w_*math.sin(math.pi*min(1,u*.93+.05))**.8*(1-.25*u);z=l_*u*(1-.18*u);y=-.34*l_*u**2.2;vs.append([b.verts.new((-x,y-x*.35,z)),b.verts.new((0,y,z)),b.verts.new((x,y-x*.35,z))])
+            for a,c in zip(vs,vs[1:]):
+                for i in(0,1):b.faces.new((a[i],a[i+1],c[i+1],c[i]))
         elif k=='torus':
-            n,mn,r,q=p.get('n',16),p.get('m',6),p['r'],p['q'];arc=p.get('arc',360);cl=arc==360;vs=[]
+            n,mn,r,q=max(24,p.get('n',16)),max(10,p.get('m',6)),p['r'],p['q'];arc=p.get('arc',360);cl=arc==360;vs=[]
             for i in range(n if cl else n+1):
                 a=math.radians(arc*i/n);vs.append([b.verts.new(((r+q*math.cos(j*math.tau/mn))*math.cos(a),(r+q*math.cos(j*math.tau/mn))*math.sin(a),q*math.sin(j*math.tau/mn))) for j in range(mn)])
             for i in range(n):
@@ -67,16 +87,17 @@ def obj(name,prims,smooth=False):
         if mt not in ms:ms.append(mt)
         for f in b.faces:f.material_index=ms.index(mt);f.smooth=p.get('smooth',smooth)
         me=bpy.data.meshes.new('t');b.to_mesh(me);b.free();bm.from_mesh(me);bpy.data.meshes.remove(me)
-    me=bpy.data.meshes.new(name);bm.to_mesh(me);bm.free()
+    me=bpy.data.meshes.new(name);bm.to_mesh(me);bm.free();me.set_sharp_from_angle(angle=math.radians(38))
     for m in ms:me.materials.append(m)
-    o=bpy.data.objects.new(name,me);bpy.context.scene.collection.objects.link(o);return o
+    o=bpy.data.objects.new(name,me);bpy.context.scene.collection.objects.link(o)
+    w=o.modifiers.new('w','WEIGHTED_NORMAL');w.keep_sharp=True;w.weight=80;dg=bpy.context.evaluated_depsgraph_get();m2=bpy.data.meshes.new_from_object(o.evaluated_get(dg),depsgraph=dg);o.modifiers.clear();o.data=m2;return o
 def text(s,size,mt,mx,ext=.002,font=None):
     c=bpy.data.curves.new(s,'FONT');c.body=s;c.size=size;c.extrude=ext;c.align_x='CENTER';c.align_y='CENTER'
     if font:c.font=font
     c.materials.append(mt);o=bpy.data.objects.new(s,c);bpy.context.scene.collection.objects.link(o);o.matrix_world=mx;return o
 def sh(o,v):
     if o.hide_render==v:o.hide_render=not v
-SKIN=lambda:mat('piel',(.93,.66,.50),.52,.12,90,.12,7)
+SKIN=lambda:mat('piel',(.98,.70,.52),.50,.05,90,.05,5)
 NOSE=lambda:mat('nariz',(.96,.49,.33),.42,.1,90)
 HAIR=lambda:mat('pelo',(.36,.15,.08),.6,.25,120,.35,9,sheen=.3)
 WH=lambda:mat('ojo',(.97,.96,.92),.12,coat=.6)
@@ -149,7 +170,7 @@ class Beto:
         # cabeza
         def hf(v):
             z=v.z;j=1-.20*max(0,-z)**1.3;f=V((v.x*.205*j,v.y*.20*(1-.12*max(0,-z)),z*.245));
-            if v.y<-.2 and z<-.45:f.y-=.02
+            q=min(1,max(0,(-v.y-.1)/.5))*min(1,max(0,(-z-.25)/.45));f.y-=.016*q*q*(3-2*q)
             return f
         H=[('ico',M(),skin,dict(n=3,f=hf))]
         H+=[('ico',T((x*.205,.015,-.01))@S(.4,.8,1),skin,dict(r=.055,n=1)) for x in(-1,1)]
@@ -171,7 +192,7 @@ class Beto:
         cap+=[('loft',T((0,-.233,.201))@R(68,'X')@R(90,'Z'),mat('queso',(.97,.72,.20),.5),dict(n=3,rings=[(-.008,.03,.03),(.012,.03,.03)]))]
         part('cap',cap,'all')
         ir=mat('iris',(.13,.42,.40),.15,coat=.8)
-        part('eye',[('uv',S(.052),WH(),dict(u=24,v=14,smooth=True)),('uv',T((0,-.0345,0))@S(.0265,.0195,.0265),ir,dict(u=20,v=10,smooth=True)),('uv',T((0,-.0435,0))@S(.0165,.0125,.0165),mat('pupila',(.01,.01,.015),.08,coat=1),dict(u=16,v=8,smooth=True)),('uv',T((.012,-.056,.014)),mat('brillo',(1,1,1),.1,emit=1.6),dict(r=.0048,u=8,v=6,smooth=True))],'all');s.P['eye2']=s.dup('eye')
+        part('eye',[('uv',S(.052),WH(),dict(u=36,v=24,smooth=True)),('uv',T((0,-.0345,0))@S(.0265,.0195,.0265),ir,dict(u=32,v=24,smooth=True)),('uv',T((0,-.0435,0))@S(.0165,.0125,.0165),mat('pupila',(.01,.01,.015),.08,coat=1),dict(u=32,v=20,smooth=True)),('uv',T((.012,-.056,.014)),mat('brillo',(1,1,1),.1,emit=1.6),dict(r=.0048,u=8,v=6,smooth=True))],'all');s.P['eye2']=s.dup('eye')
         lid=lambda v:V((v.x,v.y,max(v.z,0)))*.0575
         part('lid',[('uv',M(),mat('parpado',(.86,.55,.42),.55),dict(u=18,v=12,f=lid,smooth=True))],'all');s.P['lid2']=s.dup('lid');s.P['lod']=s.dup('lid');s.P['lod2']=s.dup('lid')
         part('brow',[('box',T((x,abs(x)*.25,-abs(x)*.28)),HAIR(),dict(s=(.030,.026,.026),b=.008)) for x in(-.04,-.02,0,.02,.04)],'all');s.P['brow2']=s.dup('brow')

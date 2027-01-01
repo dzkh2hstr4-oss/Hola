@@ -7,8 +7,8 @@ TL=json.load(open(HERE+os.environ.get('TLF','/timeline.json')));FPS=24;ENV=TL['e
 sc=bpy.context.scene;r=sc.render;r.engine='CYCLES';sc.cycles.use_denoising=True;sc.cycles.samples=int(os.environ.get('SPP',7))
 sc.cycles.use_light_tree=False;sc.cycles.use_adaptive_sampling=False;r.use_simplify=True;sc.cycles.use_fast_gi=True;sc.cycles.ao_bounces_render=1;w_ao=.25;sc.cycles.max_bounces=3;sc.cycles.diffuse_bounces=2;sc.cycles.glossy_bounces=2;sc.cycles.transmission_bounces=1;sc.cycles.caustics_reflective=sc.cycles.caustics_refractive=False;sc.cycles.sample_clamp_indirect=4
 r.resolution_x,r.resolution_y=[int(v) for v in os.environ.get('SIZE','576x1024').split('x')];r.use_persistent_data=True;r.image_settings.file_format='JPEG';r.image_settings.quality=96
-sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Medium High Contrast'
-w=bpy.data.worlds.new('w');sc.world=w;w.use_nodes=True;BG=w.node_tree.nodes['Background'];BG.inputs[0].default_value=(.25,.4,.7,1)
+sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Punchy';sc.view_settings.exposure=1.05
+w=bpy.data.worlds.new('w');sc.world=w;w.use_nodes=True;BG=w.node_tree.nodes['Background'];BG.inputs[0].default_value=(.50,.30,.80,1)
 def cl(x,a=0,b=1):return max(a,min(b,x))
 def sm(t,a,b):x=cl((t-a)/(b-a));return x*x*(3-2*x)
 def eo(t,a,b):x=cl((t-a)/(b-a));return 1-(1-x)**3
@@ -16,92 +16,176 @@ def back(t,a,b):x=cl((t-a)/(b-a));c=1.9;return 1+(c+1)*(x-1)**3+c*(x-1)**2
 def mix(a,b,k):return a+(b-a)*k
 def mv(a,b,k):return V(a).lerp(V(b),k)
 def nz(t,s):return noise.noise(V((t,s*7.3,1.7)))
-# ---------- materiales de decorado
-wall=mat('pared',(.24,.42,.47),.85,.25,30,.22,1.3);ceil=mat('techo',(.82,.80,.74),.9,.2,40,.12,2);wood=mat('madera',(.44,.26,.15),.42,.25,25,.45,2.2,coat=.15);woodD=mat('maderaO',(.24,.13,.08),.45,.3,40,.35,3,coat=.2)
-pap=mat('papel',(.80,.72,.56),.8,.12,120,stripes=((.72,.61,.44),'Y',2.6));wain=mat('zocalo',(.33,.12,.11),.5,.25,40,.3,2,coat=.2);carp=mat('alfombra',(.50,.10,.12),.95,.6,220,.35,6,sheen=.4);gold=mat('oro',(.86,.62,.28),.25,metal=1);steel=mat('acero',(.66,.68,.70),.28,.12,160,.2,4,metal=1)
-cream=mat('crema',(.90,.86,.76),.7,.2,60,.1,3);sofa=mat('sofa',(.64,.22,.20),.92,.5,240,.28,4,sheen=.5);cush=mat('cojin',(.92,.72,.28),.9,.5,240,stripes=((.20,.42,.50),'X',4));black=mat('negroP',(.03,.03,.035),.3);card=mat('carton',(.80,.62,.42),.85,.3,90,.18,5);leaf=mat('hoja',(.15,.42,.24),.5,.2,40,.3,5);terra=mat('terracota',(.72,.36,.22),.8,.3,60,.2,4)
-glowW=mat('luzC',(1,.80,.52),.5,emit=14);glowF=mat('luzF',(.86,.94,1),.5,emit=9);green=mat('led',(.3,1,.4),.5,emit=5);redL=mat('ledR',(1,.15,.1),.5,emit=6);screen=mat('tv',(.35,.62,1),.5,emit=3.2);phoneS=mat('telS',(.75,.88,1),.3,emit=3);whiteP=mat('blancoP',(.94,.93,.90),.5)
+# ---------- materiales de decorado (acabado pulido: madera con vetas, yeso, telas)
+def nodos(name,rough,coat=0):
+    m=bpy.data.materials.new(name);m.use_nodes=True;nt=m.node_tree;b=nt.nodes.get('Principled BSDF');b.inputs['Roughness'].default_value=rough;b.inputs['Coat Weight'].default_value=coat;b.inputs['Coat Roughness'].default_value=.25;return m,nt,b,nt.links.new
+LC=lambda c:tuple(x**2.2 for x in c)+(1,)
+def veta(name,c1,c2,eje='Z',rough=.42,coat=.25,tablas=None,junta=(.16,.07,.05)):
+    """madera: vetas estiradas por el eje; tablas=(largo,ancho) hace tarima en el plano xy"""
+    m,nt,b,L=nodos(name,rough,coat);N=nt.nodes.new;tc=N('ShaderNodeTexCoord');mp=N('ShaderNodeMapping');s={'X':(1.2,16,16),'Y':(16,1.2,16),'Z':(16,16,1.2)}[eje];mp.inputs['Scale'].default_value=s
+    L(tc.outputs['Object'],mp.inputs['Vector']);n=N('ShaderNodeTexNoise');n.inputs['Scale'].default_value=1.6;n.inputs['Detail'].default_value=5;n.inputs['Distortion'].default_value=.9;L(mp.outputs[0],n.inputs['Vector'])
+    r=N('ShaderNodeValToRGB');r.color_ramp.elements[0].position=.34;r.color_ramp.elements[1].position=.66;r.color_ramp.elements[0].color=LC(c2);r.color_ramp.elements[1].color=LC(c1);L(n.outputs['Fac'],r.inputs['Fac']);col=r.outputs[0];hgt=n.outputs['Fac']
+    if tablas:
+        m2=N('ShaderNodeMapping');m2.inputs['Rotation'].default_value=(0,0,math.pi/2 if eje=='Y' else 0);L(tc.outputs['Object'],m2.inputs['Vector']);k=N('ShaderNodeTexBrick');k.offset=.37;k.inputs['Scale'].default_value=1;k.inputs['Brick Width'].default_value=tablas[0];k.inputs['Row Height'].default_value=tablas[1];k.inputs['Mortar Size'].default_value=.005;k.inputs['Mortar Smooth'].default_value=.3
+        k.inputs['Color1'].default_value=(1.12,1.08,1.0,1);k.inputs['Color2'].default_value=(.58,.50,.50,1);k.inputs['Mortar'].default_value=LC(junta);L(m2.outputs[0],k.inputs['Vector'])
+        x=N('ShaderNodeMix');x.data_type='RGBA';x.blend_type='MULTIPLY';x.inputs[0].default_value=1;L(col,x.inputs[6]);L(k.outputs['Color'],x.inputs[7]);col=x.outputs[2]
+        a=N('ShaderNodeMath');a.operation='MULTIPLY_ADD';a.inputs[1].default_value=-2.2;L(k.outputs['Fac'],a.inputs[0]);L(n.outputs['Fac'],a.inputs[2]);hgt=a.outputs[0]
+    L(col,b.inputs['Base Color']);bp=N('ShaderNodeBump');bp.inputs['Strength'].default_value=.35;bp.inputs['Distance'].default_value=.008;L(hgt,bp.inputs['Height']);L(bp.outputs[0],b.inputs['Normal']);MATS[name]=m;return m
+wall=mat('pared',(.97,.68,.44),.85,.22,14,.10,1.1);wallT=mat('paredT',(.20,.50,.52),.85,.2,14,.12,1.1);ceil=mat('techo',(.97,.84,.68),.9,.15,20,.06,1.5)
+woodF=veta('tarimaY',(.80,.42,.22),(.56,.25,.13),'Y',.34,.45,(1.5,.16));woodX=veta('tarimaX',(.80,.42,.22),(.56,.25,.13),'X',.34,.45,(1.5,.16))
+wood=veta('madera',(.78,.42,.22),(.60,.28,.14));woodD=veta('maderaO',(.50,.24,.14),(.34,.14,.08));viga=veta('viga',(.58,.30,.17),(.40,.18,.10),'X',.55,.1)
+pap=mat('papel',(.98,.66,.45),.82,.22,14,.09,1.2);wain=mat('zocalo',(.97,.88,.74),.5,.05,20,.05,2,coat=.25);teal=mat('teal',(.05,.47,.47),.42,.08,20,.12,2,coat=.3);coral=mat('coral',(.93,.36,.28),.55,.1,60,.1,3)
+carp=mat('alfombra',(.98,.86,.74),.97,.9,260,.10,5,sheen=.5);carpT=mat('alfT',(.04,.42,.45),.97,.9,260,.12,5,sheen=.4);carpR=mat('alfR',(.90,.34,.30),.97,.9,260,.12,5,sheen=.4)
+gold=mat('oro',(.93,.66,.28),.22,metal=1);steel=mat('acero',(.74,.72,.74),.26,.08,160,.12,4,metal=1);cream=mat('crema',(.98,.92,.80),.5,.05,40,.04,3,coat=.2)
+sofa=mat('sofa',(.03,.40,.40),.9,.45,260,.16,4,sheen=.6);cush=mat('cojin',(.98,.66,.16),.9,.5,240,.1,4,sheen=.5);cush2=mat('cojin2',(.93,.34,.22),.9,.5,240,.1,4,sheen=.5);black=mat('negroP',(.05,.04,.06),.3,coat=.4);card=mat('carton',(.86,.64,.42),.85,.25,90,.14,5)
+leaf=mat('hoja',(.22,.55,.24),.42,.15,30,.35,5,coat=.25);leaf2=mat('hoja2',(.45,.66,.22),.42,.15,30,.3,5,coat=.25);terra=mat('terracota',(.90,.44,.27),.7,.2,60,.12,4);flor=mat('flor',(.98,.42,.46),.6)
+glowW=mat('luzC',(1,.80,.50),.5,emit=9);glowF=mat('luzF',(1,.93,.84),.5,emit=6);green=mat('led',(.3,1,.4),.5,emit=5);redL=mat('ledR',(1,.15,.1),.5,emit=6);screen=mat('tv',(.45,.55,1),.5,emit=3.2);phoneS=mat('telS',(.75,.88,1),.3,emit=3);whiteP=mat('blancoP',(.97,.95,.90),.35,coat=.5)
+LIB=[mat('lib%d'%i,c,.65,.1,80) for i,c in enumerate(((.90,.32,.24),(.05,.47,.47),(.98,.70,.22),(.97,.88,.72),(.36,.55,.30),(.62,.30,.48),(.95,.52,.26)))]
 fnt=bpy.data.fonts.load(HERE+'/fonts/Lilita.ttf') if os.path.exists(HERE+'/fonts/Lilita.ttf') else None
-def bx(x0,x1,y0,y1,z0,z1,m,b=0):return('box',T(((x0+x1)/2,(y0+y1)/2,(z0+z1)/2)),m,dict(s=(x1-x0,y1-y0,z1-z0),b=b))
-# ---------- pasillo: x 0..2.2, y -3..12 ; puerta del depto en x=0, y 2.55..3.45
-p=[bx(-.1,2.3,-3,14.4,-.1,0,wood),bx(-.1,2.3,-3,12,2.75,2.85,ceil),bx(.55,1.65,-3,11.9,0,.012,carp,.004)]
-p+=[bx(.50,.55,-3,11.9,0,.014,gold),bx(1.65,1.70,-3,11.9,0,.014,gold)]
-for y0,y1,z0,z1 in((-3,2.55,0,2.75),(3.45,12,0,2.75),(2.55,3.45,2.12,2.75)):p+=[bx(-.1,-.05,y0,y1,z0,z1,wall),bx(-.05,0,y0,y1,z0,z1,pap)]
-p+=[bx(2.2,2.3,-3,12,0,2.75,pap),bx(0,.02,-3,2.45,0,.95,wain,.004),bx(0,.02,3.55,12,0,.95,wain,.004),bx(2.18,2.2,-3,12,0,.95,wain,.004)]
-for a,b in((-3,2.45),(3.55,12)):p+=[bx(0,.045,a,b,.95,1.0,woodD,.008),bx(0,.03,a,b,0,.12,woodD,.006)]
-p+=[bx(2.155,2.2,-3,12,.95,1.0,woodD,.008),bx(2.17,2.2,-3,12,0,.12,woodD,.006)]
-for y in[i*.62-2.8 for i in range(24)]:
-    p+=[bx(2.172,2.185,y,y+.44,.22,.85,wain,.006)]
-    if not 2.0<y+.22<4.0:p+=[bx(.015,.028,y,y+.44,.22,.85,wain,.006)]
-def puerta(x,y,q,num):
-    a=x;P=[bx(min(a,a+q*.05),max(a,a+q*.05),y-.52,y-.45,0,2.12,woodD,.01),bx(min(a,a+q*.05),max(a,a+q*.05),y+.45,y+.52,0,2.12,woodD,.01),bx(min(a,a+q*.05),max(a,a+q*.05),y-.52,y+.52,2.12,2.2,woodD,.01)]
+def bx(x0,x1,y0,y1,z0,z1,m,b=0):return('box',T(((x0+x1)/2,(y0+y1)/2,(z0+z1)/2)),m,dict(s=(x1-x0,y1-y0,z1-z0),b=b,seg=3))
+# --- piezas de atrezo
+def planta(x,y,z,s=1,n=14,pot=terra,lf=leaf,sd=0,ancho=.085):
+    q=random.Random(sd);P=[('loft',T((x,y,z))@S(s),pot,dict(n=12,rings=[(0,.10,.10),(.02,.115,.115),(.24,.155,.155),(.25,.175,.175),(.30,.175,.175),(.305,.15,.15),(.27,.14,.14)]))]
+    for i in range(n):P.append(('hoja',T((x,y,z+.26*s))@R(i*137.5+q.uniform(-12,12),'Z')@R(16+40*((i*.618)%1),'X')@S(s*q.uniform(.8,1.15)),lf,dict(l=.62,w=ancho)))
     return P
-for y in(0,6,9):
-    p+=puerta(2.2,y,-1,0)+[bx(2.16,2.2,y-.45,y+.45,0,2.12,wood,.006)]+[bx(2.145,2.165,y-.33+k*.36,y-.03+k*.36,z,z+.75,woodD,.008) for k in(0,1) for z in(.25,1.15)]+[('ico',T((2.11,y+.36,1.02)),gold,dict(r=.035,n=2))]
-p+=puerta(2.2,3,-1,0)[:0]
-for y in(6.2,9.2,-.4):p+=puerta(0,y,1,0)+[bx(0,.035,y-.45,y+.45,0,2.12,wood,.006),('ico',T((.07,y-.36,1.02)),gold,dict(r=.035,n=2))]
-p+=puerta(0,3,1,0)
-# apliques y plafones
+def libros(x0,x1,y,z,prof=.17,hmax=.27,sd=0,eje='X'):
+    q=random.Random(sd);P=[];x=x0
+    while x<x1-.03:
+        w=q.uniform(.024,.050)
+        if q.random()<.07:x+=.07;continue
+        h=hmax*q.uniform(.68,.98);tl=q.choice((0,0,0,0,0,9));c=(x+w/2,y,z+h/2) if eje=='X' else (y,x+w/2,z+h/2);mm=LIB[q.randrange(7)]
+        P.append(('box',T(c)@R(tl,'Y' if eje=='X' else 'X'),mm,dict(s=(w*.94,prof,h) if eje=='X' else (prof,w*.94,h),b=.006,seg=2)))
+        if q.random()<.5:P.append(('box',T(c)@R(tl,'Y' if eje=='X' else 'X')@T((0,0,h*.25)),gold if q.random()<.4 else cream,dict(s=(w*.96,prof+.003,.016) if eje=='X' else (prof+.003,w*.96,.016))))
+        x+=w+(.02 if tl else 0)
+    return P
+def guirnalda(a,b,cae,n,sd=0,luz=False):
+    a,b=V(a),V(b);P=[];C=[LIB[0],LIB[1],LIB[2],LIB[3],LIB[6]];f=lambda u:a.lerp(b,u)+V((0,0,-cae*4*u*(1-u)));d=(b-a).normalized();an=math.degrees(math.atan2(d.y,d.x))
+    for i in range(n*2):
+        p,q=f(i/(2*n)),f((i+1)/(2*n));P.append(('cyl',aim((p+q)/2,q,V((0,0,1))),black if luz else cream,dict(r=.004,h=(q-p).length*1.05,n=6)))
+    for i in range(n):
+        p=f((i+.5)/n)
+        if luz:P+=[('cyl',T(p+V((0,0,-.018))),black,dict(r=.011,h=.03,n=10)),('ico',T(p+V((0,0,-.05)))@S(1,1,1.25),glowB,dict(r=.021,n=2))]
+        else:P.append(('box',T(p+V((0,0,-.075)))@R(an,'Z')@R(6*math.sin(i*2.1),'X'),C[i%5],dict(s=(.12,.004,.15),f=lambda v:V((v.x*(1 if v.z>0 else .06),v.y,v.z)))))
+    return P
+glowB=mat('bombita',(1,.74,.36),.4,emit=5)
+def cuadro(M0,w_,h_,fondo,figs,marco=wood):
+    return [('box',M0,marco,dict(s=(w_+.08,.035,h_+.08),b=.012,seg=3)),('box',M0@T((0,-.014,0)),cream,dict(s=(w_,.014,h_))),('box',M0@T((0,-.018,0)),fondo,dict(s=(w_*.80,.012,h_*.80)))]+[('uv',M0@T((x,-.025,z))@S(a,.006,b),m,dict(r=1)) for x,z,a,b,m in figs]
+# ---------- pasillo: x 0..2.2, y -3..12 ; puerta del depto en x=0, y 2.55..3.45
+p=[bx(-.1,2.3,-3,14.4,-.1,0,woodF),bx(-.1,2.3,-3,12,2.75,2.85,ceil),bx(.52,1.68,-3,11.7,0,.016,carpT,.006),bx(.58,1.62,-3,11.64,0,.019,carp,.005),bx(.63,.66,-3,11.6,0,.021,carpR),bx(1.54,1.57,-3,11.6,0,.021,carpR)]
+for y0,y1,z0,z1 in((-3,2.55,0,2.75),(3.45,12,0,2.75),(2.55,3.45,2.12,2.75)):p+=[bx(-.1,-.05,y0,y1,z0,z1,wall),bx(-.05,0,y0,y1,z0,z1,pap)]
+p+=[bx(2.2,2.3,-3,12,0,2.75,pap)]
+DR_=[0,6.2,9.2]  # puertas de la izquierda y derecha: huecos del friso
+def friso(x,q,huecos):
+    P=[];y=-3
+    while y<12:
+        if not any(a-.06<y+.06<b+.06 for a,b in huecos):P.append(bx(min(x,x+q*.022),max(x,x+q*.022),y+.003,y+.117,.10,.97,wain,.008))
+        y+=.12
+    ys=sorted(huecos);a=-3
+    for c,d in ys+[(12,12)]:
+        if c>a:P+=[bx(min(x,x+q*.05),max(x,x+q*.05),a,c,.96,1.02,cream,.014),bx(min(x,x+q*.036),max(x,x+q*.036),a,c,0,.15,cream,.012)]
+        a=d
+    return P
+IZ=[(y-.52,y+.52) for y in(-.4,3,6.2,9.2)];DE=[(y-.52,y+.52) for y in(0,6,9)]
+p+=friso(0,1,IZ)+friso(2.2,-1,DE)+[bx(0,.05,-3,12,2.66,2.75,cream,.02),bx(2.15,2.2,-3,12,2.66,2.75,cream,.02)]
+def puerta(x,y,q):
+    a=x;return [bx(min(a,a+q*.06),max(a,a+q*.06),y-.54,y-.45,0,2.12,cream,.014),bx(min(a,a+q*.06),max(a,a+q*.06),y+.45,y+.54,0,2.12,cream,.014),bx(min(a,a+q*.07),max(a,a+q*.07),y-.58,y+.58,2.12,2.24,cream,.018)]
+def hoja_(x,y,q,m):
+    f=lambda a,b:(min(x+q*a,x+q*b),max(x+q*a,x+q*b));P=[bx(*f(0,.035),y-.45,y+.45,0,2.12,m,.006)]
+    for z0,z1 in((.18,.92),(1.08,1.96)):
+        for k in(0,1):P+=[bx(*f(.03,.046),y-.36+k*.38,y-.02+k*.38,z0,z1,m,.014),bx(*f(.04,.054),y-.32+k*.38,y-.06+k*.38,z0+.04,z1-.04,m,.012)]
+    return P+[('uv',T((x+q*.10,y-.36*q,1.02)),gold,dict(r=.036)),('cyl',T((x+q*.05,y-.36*q,1.02))@R(90,'Y'),gold,dict(r=.045,h=.014)),bx(*f(0,.012),y-.44,y+.44,.02,.14,gold,.004)]
+for y,m in((0,teal),(6,wood),(9,coral)):p+=puerta(2.2,y,-1)+hoja_(2.2,y,-1,m)
+for y,m in((6.2,coral),(9.2,teal),(-.4,wood)):p+=puerta(0,y,1)+hoja_(0,y,1,m)
+p+=puerta(0,3,1)
+for y in[-2+1.45*i for i in range(10)]:p.append(bx(0,2.2,y-.07,y+.07,2.60,2.76,viga,.02))
+# apliques
 SC=[(0,1.35),(2.2,4.5),(0,4.6),(2.2,7.5),(0,7.7),(2.2,10.5),(2.2,1.5)]
 for x,y in SC:
-    q=1 if x==0 else -1;p+=[('cyl',T((x+q*.02,y,1.72))@R(90,'Y'),gold,dict(r=.05,h=.03)),('cyl',T((x+q*.10,y,1.72)),gold,dict(r=.012,h=.10)),('cyl',T((x+q*.10,y,1.84)),glowW,dict(r=.05,r2=.085,h=.15,n=12))]
-# cuadro frente a la puerta + extintor + planta
-p+=[bx(2.16,2.2,2.62,3.38,1.28,2.02,gold,.015),bx(2.15,2.165,2.68,3.32,1.34,1.96,cream),('ico',T((2.145,3,1.62))@S(.1,1,1),terra,dict(r=.2,n=2)),('ico',T((2.14,3.05,1.75))@S(.1,1,.6),leaf,dict(r=.14,n=1)),bx(2.14,2.15,2.68,3.32,1.34,1.46,wall)]
-p+=[('cyl',T((2.08,5.0,.42)),mat('ext',(.85,.12,.10),.25,coat=.8),dict(r=.075,h=.42)),('ico',T((2.08,5,.64)),black,dict(r=.05,n=1)),('cyl',T((.22,11.3,.2)),terra,dict(r=.12,r2=.17,h=.4,n=10))]
-for i in range(13):p+=[('ico',T((.24,11.3,.45))@R(i*67,'Z')@R(18+i*4,'X')@T((0,0,.3))@S(.05,.012,.34),leaf,dict(r=1,n=1))]
-# felpudo, timbre, numero
-p+=[bx(.03,.52,2.6,3.4,0,.022,mat('felpudo',(.45,.34,.20),.98,.9,260,.3,6),.008),bx(0,.03,2.20,2.30,1.16,1.34,gold,.008),('cyl',T((.032,2.25,1.25))@R(90,'Y'),whiteP,dict(r=.026,h=.012))]
+    q=1 if x==0 else -1;p+=[('cyl',T((x+q*.012,y,1.72))@R(90,'Y'),gold,dict(r=.055,h=.024)),('torus',T((x+q*.055,y,1.74))@R(90,'X'),gold,dict(r=.045,q=.009,n=20,m=8,arc=180)),('cyl',T((x+q*.10,y,1.77)),gold,dict(r=.03,h=.02)),('loft',T((x+q*.10,y,1.78)),glowW,dict(n=12,rings=[(0,.045,.045),(.06,.065,.065),(.15,.088,.088),(.155,.07,.07)]))]
+# cuadros
+p+=cuadro(T((2.18,3,1.72))@R(-90,'Z'),.66,.66,teal,[(0,-.02,.17,.17,cush),(.09,.11,.10,.05,cream),(-.1,-.17,.14,.05,coral)])
+p+=cuadro(T((2.18,2.25,1.62))@R(-90,'Z'),.30,.40,coral,[(0,0,.08,.11,cream)],cream)+cuadro(T((2.18,3.78,1.60))@R(-90,'Z'),.32,.42,cush,[(0,.03,.07,.07,coral),(0,-.1,.02,.06,leaf)],teal)
+for x,y,q,fo_,m in((.02,5.2,90,cush,teal),(.02,7.0+.05,90,teal,wood),(.02,8.2,90,coral,cream),(2.18,8.1,-90,cush,wood),(2.18,7.05,-90,coral,teal),(2.18,10.1,-90,teal,cream),(.02,10.3,90,cush,wood),(2.18,.95,-90,coral,wood),(.02,.72,90,teal,cream)):p+=cuadro(T((x,y,1.62))@R(q,'Z'),.34,.44,fo_,[(0,.02,.08,.09,cream),(.05,-.1,.06,.04,leaf)],m)
+# mesitas, plantas, paraguas, paquetes, zapatos
+def mesita(x,y,s=1):return [bx(x-.15,x+.15,y-.28,y+.28,.70,.74,wood,.014),bx(x-.13,x+.13,y-.25,y+.25,.58,.70,teal,.01)]+[('cyl',T((x+a*.11,y+b*.23,.29)),wood,dict(r=.016,r2=.022,h=.58)) for a in(-1,1) for b in(-1,1)]+[('uv',T((x-.14*(1 if x>1 else -1),y,.64)),gold,dict(r=.014))]
+p+=mesita(2.02,7.5)+planta(2.02,7.62,.74,.55,12,cush,leaf2,3)+[('loft',T((2.02,7.32,.74)),coral,dict(n=12,rings=[(0,.05,.05),(.06,.075,.075),(.14,.04,.04),(.17,.03,.03),(.19,.045,.045)]))]+mesita(.18,8.35)+planta(.17,8.45,.74,.5,12,coral,leaf,5)
+p+=planta(.24,11.35,0,1.25,18,terra,leaf,1)+planta(1.98,11.35,0,1.2,18,teal,leaf2,2)+planta(1.99,5.0,0,1.0,16,coral,leaf,4)+planta(.2,5.35,0,.85,14,cream,leaf2,6)+planta(2.0,2.1,0,1.0,16,teal,leaf,7)
+p+=[('cyl',T((2.09,4.32,.30)),mat('ext',(.92,.14,.10),.22,coat=.9),dict(r=.07,h=.38)),('uv',T((2.09,4.32,.49))@S(1,1,.6),mat('ext',(.9,.1,.1)),dict(r=.07)),('cyl',T((2.09,4.32,.55)),black,dict(r=.022,h=.06)),('cyl',T((2.09,4.32,.30)),cream,dict(r=.0715,h=.10))]
+p+=[bx(1.84,2.14,10.0,10.34,0,.26,card,.008),bx(1.87,2.11,10.03,10.28,.26,.46,card,.008),bx(1.97,2.01,10.0,10.34,.0,.264,coral),bx(.06,.34,7.35,7.6,0,.2,card,.008)]
+p+=guirnalda((.03,3.9,2.56),(2.17,5.3,2.56),.22,11)+guirnalda((2.17,5.3,2.56),(.03,6.9,2.56),.22,11)+guirnalda((.03,8.2,2.56),(2.17,9.8,2.56),.22,11)+guirnalda((2.12,-1,2.5),(2.12,2.6,2.5),.16,13,0,True)+guirnalda((2.12,2.6,2.5),(2.12,6.2,2.5),.16,13,0,True)+guirnalda((.08,3.7,2.5),(.08,8.2,2.5),.16,15,0,True)
+# felpudo, timbre
+p+=[bx(.03,.50,2.6,3.4,0,.022,mat('felpudo',(.62,.42,.24),.98,.9,260,.2,6),.008),bx(.07,.46,2.65,3.35,0,.024,carpT,.004),bx(.10,.43,2.69,3.31,0,.026,mat('felpudo',(.6,.4,.2)),.004)]
+p+=[bx(0,.022,2.185,2.315,1.14,1.36,gold,.012),bx(0,.027,2.197,2.303,1.155,1.345,teal,.012),('cyl',T((.030,2.25,1.25))@R(90,'Y'),gold,dict(r=.036,h=.010)),('uv',T((.034,2.25,1.25))@S(.45,1,1),whiteP,dict(r=.027))]
 # ascensor en y=12
-p+=[bx(-.1,.35,12,12.12,0,2.85,pap),bx(1.85,2.3,12,12.12,0,2.85,pap),bx(.35,1.85,12,12.12,2.15,2.85,pap),bx(.27,.37,11.95,12.14,0,2.12,steel,.01),bx(1.83,1.93,11.95,12.14,0,2.12,steel,.01),bx(.27,1.93,11.95,12.14,2.12,2.22,steel,.01),bx(.82,1.38,11.95,12,2.32,2.52,black,.01),bx(1.98,2.08,11.97,12,1.1,1.3,steel,.006),('ico',T((2.03,11.97,1.2)),glowW,dict(r=.02,n=2))]
-p+=[bx(.0,.05,12.1,14.4,0,2.5,steel),bx(2.15,2.2,12.1,14.4,0,2.5,steel),bx(0,2.2,14.35,14.4,0,2.5,steel),bx(0,2.2,12.1,14.4,2.45,2.5,ceil),bx(.5,1.7,12.6,14,2.43,2.452,glowF)]
+p+=[bx(-.1,.35,12,12.12,0,2.85,pap),bx(1.85,2.3,12,12.12,0,2.85,pap),bx(.35,1.85,12,12.12,2.15,2.85,pap),bx(.25,.37,11.93,12.14,0,2.12,gold,.016),bx(1.83,1.95,11.93,12.14,0,2.12,gold,.016),bx(.25,1.95,11.93,12.14,2.12,2.24,gold,.016),bx(.80,1.40,11.94,12,2.31,2.53,gold,.02),bx(.82,1.38,11.93,12,2.33,2.51,black,.01),bx(1.99,2.09,11.97,12,1.08,1.32,gold,.01),('uv',T((2.04,11.965,1.24))@S(1,.4,1),glowW,dict(r=.02)),('uv',T((2.04,11.965,1.16))@S(1,.4,1),whiteP,dict(r=.02))]
+p+=[bx(.0,.05,12.1,14.4,0,2.5,teal),bx(2.15,2.2,12.1,14.4,0,2.5,teal),bx(0,2.2,14.35,14.4,0,2.5,teal),bx(0,2.2,12.1,14.4,2.45,2.5,cream),bx(.5,1.7,12.6,14,2.43,2.452,glowF)]
 p+=[bx(-.1,2.3,-3.1,-3,0,2.75,pap)]
 obj('pasillo',p)
-for y,n in((0,'4C'),(6,'4E'),(9,'4F')):text(n,.13,gold,T((2.14,y,1.62+.43))@R(-90,'Z')@R(90,'X')@T((0,-.02,0)),.006,fnt)
-NUM=text('4',.20,redL,T((1.1,11.94,2.42))@R(90,'X'),.003,fnt)
-DL,DR=[obj('pa',[bx(0,.75,-.02,.02,0,2.13,steel,.006),bx(.04,.71,-.03,-.018,.2,1.95,mat('acero2',(.52,.54,.57),.35,.1,160,metal=1),.004)]) for _ in(0,1)]
+for y,n in((0,'4C'),(6,'4E'),(9,'4F')):text(n,.13,gold,T((2.135,y,2.02))@R(-90,'Z')@R(90,'X')@T((0,-.02,0)),.006,fnt)
+NUM=text('4',.18,redL,T((1.1,11.92,2.42))@R(90,'X'),.003,fnt)
+DL,DR=[obj('pa',[bx(0,.75,-.02,.02,0,2.13,steel,.006)]+[bx(.05,.70,-.032,-.018,z0,z1,mat('acero2',(.62,.60,.64),.30,.06,160,metal=1),.012) for z0,z1 in((.12,.95),(1.05,2.0))]) for _ in(0,1)]
 # puerta protagonista: bisagra en y=3.45
-DOOR=obj('puertaH',[bx(-.045,0,-.9,0,0,2.12,wood,.008)]+[bx(x,x+.012,-.9+a,-.9+a+.3,z,z+.75,woodD,.006) for x in(-.053,-.004) for a in(.12,.48) for z in(.25,1.15)]+[('ico',T((x,-.82,1.02)),gold,dict(r=.036,n=2)) for x in(-.10,.055)]+[('cyl',T((.004,-.45,1.5))@R(90,'Y'),gold,dict(r=.016,h=.02))])
-NUMD=text('4B',.14,gold,M(),.006,fnt);NUMD.parent=DOOR;NUMD.matrix_local=T((.016,-.45,1.72))@R(90,'Z')@R(90,'X')
+DOOR=obj('puertaH',[bx(-.045,0,-.9,0,0,2.12,teal,.006)]+[bx(x0,x1,-.9+a,-.9+a+.34,z0,z1,teal,.012) for x0,x1 in((-.058,-.044),(-.002,.012)) for a in(.08,.47) for z0,z1 in((.18,.92),(1.08,1.40))]+[bx(x0,x1,-.9+a+.04,-.9+a+.30,z0+.04,z1-.04,teal,.010) for x0,x1 in((-.066,-.050),(.004,.020)) for a in(.08,.47) for z0,z1 in((.18,.92),(1.08,1.40))]+[('uv',T((x,-.82,1.02)),gold,dict(r=.037)) for x in(-.10,.055)]+[('cyl',T((x,-.82,1.02))@R(90,'Y'),gold,dict(r=.046,h=.014)) for x in(-.05,.006)]+[('cyl',T((.004,-.45,1.5))@R(90,'Y'),gold,dict(r=.018,h=.02))])
+NUMD=text('4B',.16,gold,M(),.008,fnt);NUMD.parent=DOOR;NUMD.matrix_local=T((.014,-.45,1.74))@R(90,'Z')@R(90,'X')
 # ---------- living x -6..0, y 0..6
-l=[bx(-6,-.1,0,6,-.1,0,wood),bx(-6,-.1,0,6,2.75,2.85,ceil),bx(-6.1,-6,0,6,0,2.75,wall),bx(-6,-.1,-.1,0,0,2.75,wall)]
+l=[bx(-6,-.1,0,6,-.1,0,woodX),bx(-6,-.1,0,6,2.75,2.85,ceil),bx(-6.1,-6,0,6,0,2.75,wallT),bx(-6,-.1,-.1,0,0,2.75,wall)]
 for x0,x1,z0,z1 in((-6,-5,0,2.75),(-3.3,-.1,0,2.75),(-5,-3.3,0,1.15),(-5,-3.3,2.35,2.75)):l+=[bx(x0,x1,6,6.1,z0,z1,wall)]
-l+=[bx(-5.06,-3.24,5.95,6.02,1.09,1.16,cream,.01),bx(-5.06,-3.24,5.95,6.02,2.34,2.41,cream,.01),bx(-5.06,-4.99,5.95,6.02,1.1,2.4,cream,.01),bx(-3.31,-3.24,5.95,6.02,1.1,2.4,cream,.01),bx(-4.18,-4.12,5.96,6.02,1.1,2.4,cream,.01)]
-l+=[bx(-6,-.1,5.97,6,0,.12,cream,.006)]
-cur=mat('cortina',(.85,.55,.28),.9,.4,200,.2,4,sheen=.4)
-for x0 in(-5.5,-3.28):l+=[('loft',T((x0+i*.085,5.9,0)),cur,dict(n=6,rings=[(.15,.055,.05),(2.5,.05,.035)])) for i in range(6)]
-l+=[('cyl',T((-4.15,5.9,2.53))@R(90,'Y'),gold,dict(r=.016,h=2.9))]
+l+=[bx(-5.08,-3.22,5.92,6.02,1.07,1.16,cream,.016),bx(-5.08,-3.22,5.93,6.02,2.34,2.43,cream,.016)]+[bx(x-.045,x+.045,5.94,6.02,1.1,2.4,cream,.012) for x in(-5.03,-3.27)]+[bx(x-.018,x+.018,5.96,6.02,1.1,2.4,cream,.006) for x in(-4.59,-4.15,-3.71)]+[bx(-5,-3.3,5.96,6.02,1.74,1.776,cream,.006)]
+l+=[bx(-6,-.1,5.955,6,0,.16,cream,.014),bx(-6,-.1,5.95,6,2.66,2.75,cream,.02),bx(-6,-5.95,0,6,2.66,2.75,cream,.02),bx(-.14,-.1,0,6,2.66,2.75,cream,.02)]
+for y in(.7,1.9,3.1,4.3,5.5):l.append(bx(-6,-.1,y-.08,y+.08,2.58,2.76,viga,.022))
+cur=mat('cortina',(.03,.42,.43),.9,.3,200,.14,4,sheen=.5)
+for x0 in(-5.56,-3.28):l+=[('loft',T((x0+i*.085,5.9,0)),cur,dict(n=8,rings=[(.15,.06,.055),(1.2,.05,.05),(2.5,.05,.035)])) for i in range(6)]
+l+=[('cyl',T((-4.15,5.9,2.53))@R(90,'Y'),gold,dict(r=.018,h=3.0))]+[('uv',T((-4.15+a*1.52,5.9,2.53)),gold,dict(r=.04)) for a in(-1,1)]
 # sofa (centro -4.1, 5.2, mira a -y)
 sx=-4.1
-l+=[bx(sx-1.05,sx+1.05,4.72,5.62,.12,.40,sofa,.05),bx(sx-.98,sx-.01,4.66,5.35,.38,.54,sofa,.055),bx(sx+.01,sx+.98,4.66,5.35,.38,.54,sofa,.055),bx(sx-1.05,sx+1.05,5.35,5.68,.3,1.0,sofa,.08),bx(sx-1.28,sx-1.0,4.68,5.66,.12,.72,sofa,.07),bx(sx+1.0,sx+1.28,4.68,5.66,.12,.72,sofa,.07)]
-l+=[('box',T((sx-.72,5.2,.76))@R(-16,'X')@R(12,'Y'),cush,dict(s=(.42,.14,.42),b=.06)),('box',T((sx+.76,5.2,.76))@R(-18,'X')@R(-14,'Y'),cush,dict(s=(.40,.14,.40),b=.06))]
-l+=[('cyl',T((sx+a,y,.06)),woodD,dict(r=.03,r2=.04,h=.12,n=8)) for a in(-1.15,1.15) for y in(4.78,5.55)]
-# mesa ratona con caos, alfombra, tele, lampara, planta, posters, estante
-l+=[bx(-5.6,-2.4,2.5,4.75,0,.018,mat('alfo2',(.86,.78,.62),.97,.8,240,stripes=((.20,.45,.50),'X',1.6)),.006),bx(-4.75,-3.45,3.35,4.0,.36,.41,wood,.012)]+[('cyl',T((x,y,.18)),woodD,dict(r=.022,h=.36,n=8)) for x in(-4.65,-3.55) for y in(3.43,3.92)]
+l+=[bx(sx-1.05,sx+1.05,4.72,5.62,.14,.40,sofa,.05),bx(sx-.99,sx-.005,4.64,5.35,.37,.55,sofa,.07),bx(sx+.005,sx+.99,4.64,5.35,.37,.55,sofa,.07),bx(sx-1.05,sx-.005,5.33,5.66,.45,1.02,sofa,.10),bx(sx+.005,sx+1.05,5.33,5.66,.45,1.02,sofa,.10),bx(sx-1.05,sx+1.05,5.45,5.70,.2,.96,sofa,.06)]
+for a in(-1,1):l+=[bx(sx+a*1.14-.12,sx+a*1.14+.12,4.68,5.66,.14,.62,sofa,.05),('cyl',T((sx+a*1.15,5.17,.66))@R(90,'X'),sofa,dict(r=.155,h=.98,n=28,b=.03)),('torus',T((sx+a*1.15,4.675,.66))@R(90,'X'),gold,dict(r=.125,q=.009,n=28,m=8)),('uv',T((sx+a*1.15,4.672,.66))@S(1,.4,1),gold,dict(r=.03))]
+l+=[('box',T((sx-.72,5.2,.78))@R(-16,'X')@R(12,'Y'),cush,dict(s=(.44,.17,.44),b=.08,seg=4)),('box',T((sx+.76,5.2,.78))@R(-18,'X')@R(-14,'Y'),cush2,dict(s=(.42,.17,.42),b=.08,seg=4)),('box',T((sx+.50,5.08,.74))@R(-22,'X')@R(10,'Y'),cream,dict(s=(.32,.14,.32),b=.065,seg=4))]
+l+=[('cyl',T((sx+a,y,.07)),wood,dict(r=.026,r2=.04,h=.14)) for a in(-1.12,1.12) for y in(4.78,5.55)]
+# alfombra con borde, mesa ratona redonda con caos
+l+=[bx(-5.65,-2.45,1.9,4.80,0,.016,carpT,.03),bx(-5.55,-2.55,2.0,4.70,0,.020,carp,.02),bx(-5.46,-2.64,2.09,4.61,0,.022,carpR,.02),bx(-5.42,-2.68,2.13,4.57,0,.024,carp,.02)]
+l+=[('cyl',T((-4.1,3.68,.385))@S(1.25,.72,1),wood,dict(r=.55,h=.05,n=48,b=.015))]+[('cyl',T((x,y,.18)),woodD,dict(r=.02,r2=.03,h=.36)) for x in(-4.55,-3.65) for y in(3.45,3.91)]
 rn=random.Random(3)
-for i,(x,y) in enumerate(((-4.55,3.6),(-4.42,3.75),(-3.7,3.55))):l+=[('cyl',T((x,y,.47)),mat('lata%d'%i,[(.85,.2,.2),(.2,.6,.3),(.9,.7,.2)][i],.3,metal=.7),dict(r=.033,h=.12,n=14))]
-l+=[('box',T((-4.0,3.62,.425))@R(12,'Z'),card,dict(s=(.36,.36,.03),b=.004)),('box',T((-3.72,3.82,.43))@R(-25,'Z'),black,dict(s=(.17,.05,.022),b=.006)),('loft',T((-4.25,3.85,.41)),cream,dict(n=10,rings=[(0,.05,.05),(.07,.09,.09)]))]
-l+=[('ico',T((-4.25+rn.uniform(-.06,.06),3.85+rn.uniform(-.06,.06),.49)),mat('pochoclo',(.97,.90,.68),.8),dict(r=.022,n=1)) for _ in range(16)]
-l+=[bx(-5.1,-3.1,.05,.45,0,.5,woodD,.01),bx(-4.9,-3.3,.18,.24,.6,1.5,black,.01),bx(-4.86,-3.34,.24,.245,.64,1.46,screen)]
-l+=[('cyl',T((-2.55,5.45,.02)),gold,dict(r=.16,h=.04)),('cyl',T((-2.55,5.45,.8)),gold,dict(r=.014,h=1.55)),('cyl',T((-2.55,5.45,1.62)),mat('pantalla',(1,.72,.42),.8,emit=3.2),dict(r=.22,r2=.13,h=.3,n=16))]
-l+=[('cyl',T((-5.6,5.45,.22)),terra,dict(r=.14,r2=.2,h=.44,n=10))]+[('ico',T((-5.6,5.45,.5))@R(i*71,'Z')@R(14+i*3.4,'X')@T((0,0,.42))@S(.075,.014,.46),leaf,dict(r=1,n=1)) for i in range(15)]
-for x,z,w_,h_,c in((-1.8,1.75,.42,.42,(.95,.78,.35)),(-1.15,1.98,.5,.62,(.16,.34,.44))):
-    l+=[bx(x-w_/2-.03,x+w_/2+.03,5.96,6,z-h_/2-.03,z+h_/2+.03,woodD,.008),bx(x-w_/2,x+w_/2,5.95,5.965,z-h_/2,z+h_/2,mat('post%d'%int(-x*10),c,.6)),('ico',T((x,5.948,z))@S(1,.05,1),cream,dict(r=w_*.3,n=2))]
-l+=[bx(-1.95,-.55,5.6,5.96,0,.85,wood,.012)]+[bx(-1.9+i*.46,-1.48+i*.46,5.585,5.61,.1,.75,woodD,.01) for i in range(3)]+[('box',T((-1.7+i*.075,5.8,.99)),mat('lib%d'%(i%5),[(.8,.3,.25),(.25,.5,.55),(.9,.7,.3),(.85,.82,.75),(.3,.35,.25)][i%5],.7),dict(s=(.055,.2,.24+.05*((i*7)%3)),b=.004)) for i in range(9)]
-# perchero junto a la puerta
-l+=[('cyl',T((-.35,4.1,.9)),woodD,dict(r=.022,h=1.8,n=8)),('cyl',T((-.35,4.1,.02)),woodD,dict(r=.17,h=.04)),('loft',T((-.38,4.02,.75)),mat('abrigo',(.30,.33,.24),.9,.3,220),dict(n=8,rings=[(0,.19,.13),(.5,.16,.11),(.85,.08,.06)]))]
-l+=[bx(-.12,-.09,2.45,2.55,0,2.12,cream,.008),bx(-.12,-.09,3.45,3.55,0,2.12,cream,.008),bx(-.12,-.09,2.45,3.55,2.12,2.22,cream,.008)]
+for i,(x,y) in enumerate(((-4.55,3.6),(-4.42,3.75),(-3.7,3.55))):l+=[('cyl',T((x,y,.47)),mat('lata%d'%i,[(.90,.25,.2),(.05,.5,.5),(.98,.7,.2)][i],.25,coat=.6),dict(r=.033,h=.11)),('cyl',T((x,y,.528)),steel,dict(r=.029,h=.01))]
+l+=[('box',T((-4.0,3.62,.425))@R(12,'Z'),card,dict(s=(.36,.36,.03),b=.004)),('box',T((-3.72,3.82,.43))@R(-25,'Z'),black,dict(s=(.17,.05,.022),b=.006,seg=3)),('loft',T((-4.25,3.85,.41)),coral,dict(n=12,rings=[(0,.05,.05),(.03,.075,.075),(.07,.095,.095),(.072,.08,.08)]))]
+l+=[('ico',T((-4.25+rn.uniform(-.06,.06),3.85+rn.uniform(-.06,.06),.49)),mat('pochoclo',(.99,.90,.62),.8),dict(r=.022,n=2)) for _ in range(20)]
+# tele
+l+=[bx(-5.1,-3.1,.05,.45,.08,.5,teal,.016)]+[bx(-5.06+i*.49,-4.60+i*.49,.44,.462,.12,.46,teal,.012) for i in range(4)]+[bx(-4.9,-3.3,.18,.24,.6,1.5,black,.014),bx(-4.86,-3.34,.24,.245,.64,1.46,screen)]
+# lampara de pie, plantas
+pan=mat('pantalla',(1,.72,.42),.8,emit=3.);l+=[('cyl',T((-2.55,5.45,.02)),gold,dict(r=.16,h=.035)),('cyl',T((-2.55,5.45,.8)),gold,dict(r=.014,h=1.55)),('loft',T((-2.55,5.45,1.47)),pan,dict(n=12,rings=[(0,.22,.22),(.15,.175,.175),(.3,.13,.13)])),('torus',T((-2.55,5.45,1.47)),gold,dict(r=.22,q=.006,n=32,m=6))]
+l+=planta(-5.62,5.45,0,1.35,20,terra,leaf,1)+planta(-5.0+.55,5.86,1.16,.42,11,coral,leaf2,8)+planta(-3.62,5.86,1.16,.38,11,cream,leaf,9)
+# lampara colgante
+l+=[('cyl',T((-4.1,3.68,2.45)),black,dict(r=.007,h=.6)),('loft',T((-4.1,3.68,2.02)),teal,dict(n=12,rings=[(0,.25,.25),(.02,.245,.245),(.10,.17,.17),(.16,.06,.06),(.2,.035,.035)])),('uv',T((-4.1,3.68,2.02)),glowB,dict(r=.07))]
+# cuadros y comoda pared fondo
+for x,z,w_,h_,fo_,fg in((-1.95,1.72,.44,.44,cush,[(0,0,.11,.11,coral),(0,-.14,.16,.03,teal)]),(-1.28,1.90,.52,.66,teal,[(0,.05,.14,.14,cush),(.05,-.16,.2,.05,leaf),(-.08,.18,.07,.03,cream)]),(-.62,1.66,.34,.44,coral,[(0,0,.07,.11,cream)])):l+=cuadro(T((x,5.98,z)),w_,h_,fo_,fg,wood if x<-1.5 else cream)
+l+=[bx(-2.0,-.55,5.58,5.96,.10,.86,teal,.016),bx(-2.04,-.51,5.55,5.97,.85,.90,wood,.014)]+[bx(-1.95+i*.47,-1.52+i*.47,5.565,5.59,.15,.80,teal,.016) for i in range(3)]+[('uv',T((-1.58+i*.47,5.555,.48)),gold,dict(r=.018)) for i in range(3)]+libros(-1.93,-1.25,5.78,.90,.18,.28,4)+[('loft',T((-.85,5.76,.90)),cush2,dict(n=12,rings=[(0,.05,.05),(.08,.095,.095),(.17,.05,.05),(.2,.06,.06)]))]+[('hoja',T((-.85,5.76,1.08))@R(i*72,'Z')@R(18+i*5,'X')@S(.55),leaf2,dict(l=.6,w=.07)) for i in range(6)]
+# BIBLIOTECA en la pared x=-6 (se ve detrás de Beto)
+l+=[bx(-6,-5.64,.55,4.75,0,.80,teal,.016),bx(-6,-5.61,.50,4.80,.79,.85,wood,.014),bx(-6,-5.97,.55,4.75,.85,2.45,woodD),bx(-6,-5.66,.50,4.80,2.40,2.50,wood,.02)]
+for i in range(5):l.append(bx(-6,-5.67,.55+i*1.03,.62+i*1.03,.85,2.42,wood,.008))
+for j,z in enumerate((1.34,1.84)):l.append(bx(-6,-5.67,.55,4.75,z,z+.045,wood,.008))
+for i in range(4):
+    a,b=.64+i*1.03,1.56+i*1.03
+    for j,z in enumerate((.85,1.385,1.885)):
+        if (i*3+j)%5==3:l+=libros(a,a+.45,-5.80,z,.2,.40,i*9+j,'Y')+[('loft',T((-5.80,b-.2,z)),[coral,cush,cream][j],dict(n=12,rings=[(0,.05,.05),(.09,.10,.10),(.2,.045,.045),(.25,.06,.06)]))]
+        else:l+=libros(a,b,-5.80,z,.2,.42,i*9+j,'Y')
+    l+=[bx(-5.65,-5.615,a-.01,a+.45,.08,.74,teal,.016),bx(-5.65,-5.615,a+.47,b+.02,.08,.74,teal,.016),('uv',T((-5.605,a+.40,.44)),gold,dict(r=.018)),('uv',T((-5.605,a+.53,.44)),gold,dict(r=.018))]
+# guirnaldas de luz
+l+=guirnalda((-5.9,5.86,2.56),(-2.9,5.86,2.60),.12,13,0,True)+guirnalda((-2.9,5.86,2.60),(-.2,5.86,2.56),.16,11,0,True)+guirnalda((-5.6,.6,2.55),(-5.6,3.0,2.55),.16,10,0,True)+guirnalda((-5.6,3.0,2.55),(-5.6,5.6,2.55),.16,10,0,True)
+# perchero y marco de la puerta
+l+=[('cyl',T((-.35,4.1,.9)),wood,dict(r=.022,h=1.8)),('cyl',T((-.35,4.1,.02)),wood,dict(r=.17,h=.04)),('uv',T((-.35,4.1,1.82)),gold,dict(r=.035)),('loft',T((-.38,4.02,.75)),coral,dict(n=10,rings=[(0,.19,.13),(.5,.16,.11),(.85,.08,.06)]))]
+l+=[bx(-.13,-.09,2.45,2.55,0,2.12,cream,.014),bx(-.13,-.09,3.45,3.55,0,2.12,cream,.014),bx(-.14,-.09,2.42,3.58,2.12,2.23,cream,.016)]
 obj('living',l)
 # ciudad por la ventana (textura propia)
 import numpy as np
 def city():
     H,Wd=400,560;a=np.zeros((H,Wd,4),np.float32);a[...,3]=1;g=np.linspace(0,1,H)[:,None]
-    a[...,0]=.02+.10*(1-g)**2;a[...,1]=.05+.08*(1-g)**2;a[...,2]=.16+.14*(1-g)**2
+    a[...,0]=.10+.55*(1-g)**2;a[...,1]=.07+.22*(1-g)**2;a[...,2]=.34+.30*(1-g)**2
     q=random.Random(8);yy,xx=np.mgrid[:H,:Wd];m=np.hypot(xx-400,yy-320)<24;a[m,:3]=(1.0,.95,.8)
     for _ in range(60):a[q.randrange(200,H),q.randrange(Wd),:3]=.7
     for layer,(mn,mxh,c) in enumerate(((120,250,.05),(60,180,.025))):
         x=0
         while x<Wd:
-            bw=q.randrange(38,80);h=q.randrange(mn,mxh);a[:h,x:x+bw,:3]=(c*.6,c*.8,c*1.6)
+            bw=q.randrange(38,80);h=q.randrange(mn,mxh);a[:h,x:x+bw,:3]=(c*1.5,c*.9,c*3.4)
             for wy in range(8,h-10,15):
                 for wx in range(x+6,min(x+bw-8,Wd-6),11):
                     if q.random()<.34:a[wy:wy+8,wx:wx+6,:3]=q.choice(((1,.72,.35),(1,.85,.55),(.6,.8,1)))
@@ -165,7 +249,7 @@ WARM=(1,.76,.52);COLD=(.38,.58,1)
 for i,(x,y) in enumerate(SC):light('ap%d'%i,'POINT',(x+(.24 if x==0 else -.24),y,1.95),9,WARM,.10)
 light('pcen','AREA',(1.1,3,2.7),26,(1,.82,.6),.9,(1.1,3,0));light('pcen2','AREA',(1.1,8,2.7),30,(1,.82,.6),.9,(1.1,8,0));light('asc','AREA',(1.1,12.9,2.4),55,(.80,.92,1),1.1,(1.1,12.9,0))
 light('lamp','POINT',(-2.55,5.3,1.6),34,WARM,.18);light('tv','AREA',(-4.1,.5,1.1),55,(.35,.6,1),1.3,(-4.1,5,1));light('luna','AREA',(-4.2,6.9,2.6),60,(.45,.62,1),1.5,(-3.6,3,0));light('rell','AREA',(-1.6,1.4,2.4),16,(.5,.68,1),1.4,(-1.6,4,.8));light('tel','AREA',(0,0,0),2.2,(.72,.86,1),.12)
-light('key','AREA',(0,0,0),0,(1,.85,.68),.7);light('rim','AREA',(0,0,0),0,(.4,.65,1),.5)
+light('fill','AREA',(0,0,0),0,(1,.80,.74),1.5);light('key','AREA',(0,0,0),0,(1,.85,.68),1.1);light('rim','AREA',(0,0,0),0,(.4,.65,1),.5)
 def put(n,loc,to,e=None,col=None):
     o,e0=LI[n];o.location=loc;o.rotation_euler=(V(to)-V(loc)).to_track_quat('-Z','Y').to_euler();o.data.energy=e0 if e is None else e
     o.hide_render=o.data.energy<=1e-4
@@ -180,6 +264,9 @@ cd=bpy.data.cameras.new('cam');CAM=bpy.data.objects.new('cam',cd);sc.collection.
 def cam(t,p,to,lens=32,foc=None,f=2.2,shake=1,roll=0):
     p=V(p)+V((nz(t*.9,1),nz(t*.9,2),nz(t*.9,3)))*.022*shake;to=V(to)+V((nz(t*.8,4),nz(t*.8,5),nz(t*.8,6)))*.022*shake
     CAM.matrix_world=T(p)@(to-p).to_track_quat('-Z','Y').to_matrix().to_4x4()@R(roll+nz(t*.7,7)*.8*shake,'Z');cd.lens=lens;cd.dof.focus_distance=(V(foc)-p).length if foc else (to-p).length;cd.dof.aperture_fstop=f
+    if BG.inputs[1].default_value>.01:
+        fp=V(foc) if foc else to;d_=min((fp-p).length,3.2);put('fill',p+V((0,0,.45)),fp,2.8*max(d_,.7)**2*FK[0])
+FK=[1]
 def wt(l,w_,d=0):  # instante de una palabra
     return W[l][w_]+d
 def blink(t,s=0):
@@ -198,7 +285,7 @@ def elev(k):DL.matrix_world=T((.35-.72*k,12.04,0));DR.matrix_world=T((1.1+.72*k,
 def reset():
     for c in ALL:c.hide()
     for o in PROPS:sh(o,False)
-    door(0);elev(0);lights();BG.inputs[1].default_value=.03
+    door(0);elev(0);lights();FK[0]=1;BG.inputs[1].default_value=.55
 B0=(.72,3.0,0);IN=(-.80,3.0,0)
 def boxhold(c,pos,yaw,t,open_=0,dz=0,pz=PZ,fwd=.43,**k):
     rt=T(pos)@R(yaw,'Z');z=1.02+dz;c.pose(pos,yaw,hL=(.20,-fwd,z-.02),hR=(-.20,-fwd,z-.02),handrot=(-70,70),**k);caja(rt@T((0,-fwd,z)),open_,pz)
@@ -239,7 +326,7 @@ def movil(t,u):     # subjetivo: el pedido
     c=m.translation;put('key',(-3.6,5.3,2.1),c,4,(1,.8,.6));nn=(m.to_3x3()@V((0,-1,0)));up_=m.to_3x3()@V((0,0,1))
     cam(t,c+nn*(.50-.10*u)+up_*-.03,c+V((0,0,-.005)),44,f=4,foc=c,shake=.5,roll=3-2*u)
 def sofa_cu(t,u):
-    lights(all=1,tv=1.1+.4*nz(t*7,9),tel=1.3);k=sm(t,wt('01',8),wt('01',8)+.3);sofa_b(t,.05+.1*k,.9*k,k*2)
+    lights(all=1,tv=1.1+.4*nz(t*7,9),tel=.45);FK[0]=.7;k=sm(t,wt('01',8),wt('01',8)+.3);sofa_b(t,.05+.1*k,.9*k,k*2)
     h=beto.H.translation;cam(t,h+V((.42-.14*u,-1.18+.22*u,.0)),h+V((.0,-.04,-.03)),42,f=1.8,foc=h+V((0,-.2,0)))
 def timbre(t,u,final=False):
     who=repa;t0=t;press=sm(t,TL['bell'] if final else TL['bell0'],(TL['bell'] if final else TL['bell0'])+.09);far=1-eo(t,(TL['bell'] if final else TL['bell0'])-.45,(TL['bell'] if final else TL['bell0'])-.02)
