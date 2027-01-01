@@ -177,7 +177,7 @@ class Beto:
         part('brow',[('box',T((x,abs(x)*.25,-abs(x)*.28)),HAIR(),dict(s=(.030,.026,.026),b=.008)) for x in(-.04,-.02,0,.02,.04)],'all');s.P['brow2']=s.dup('brow')
         part('mouth',[('uv',M(),mat('boca',(.25,.03,.05),.4),dict(u=18,v=10,smooth=True)),('torus',R(90,'X')@S(1,1,.9),mat('labio',(.80,.40,.34),.5),dict(r=1,q=.13,n=18,m=6)),],'all')
         part('teeth',[('box',M(),WH(),dict(s=(1.25,.5,.42),b=.1)),],'all')
-        part('salsa',[('ico',T((x,-.184+abs(x)*.42+(-.125-z)*.25,z))@S(1.5,.28,1),mat('salsa',(.66,.10,.04),.25,coat=.6),dict(r=r,n=2)) for x,z,r in((.075,-.125,.02),(.06,-.155,.013),(-.07,-.14,.017),(.09,-.10,.010))],'all')
+        part('salsa',[('ico',T((x,-.184+abs(x)*.42+(-.125-z)*.25,z))@S(1.5,.28,1),mat('salsa',(.93,.30,.08),.25,coat=.6),dict(r=r,n=2)) for x,z,r in((.075,-.125,.02),(.06,-.155,.013),(-.07,-.14,.017),(.09,-.10,.010))],'all')
         s.hide()
     def dup(s,n):o=bpy.data.objects.new(n+'2',s.P[n].data);bpy.context.scene.collection.objects.link(o);return o
     def hide(s):

@@ -10,7 +10,7 @@ def word(s,key,sz):
     if k not in cache:
         f=fo[sz];x0,y0,x1,y1=f.getbbox(s);P=40;im=Image.new('RGBA',(x1-x0+2*P,sz*2));d=ImageDraw.Draw(im);o=(P-x0,sz//3);d.text((o[0],o[1]+7),s,font=f,fill=(12,10,24,255),stroke_width=11,stroke_fill=(12,10,24,255));d.text(o,s,font=f,fill=(64,232,214) if key else (255,246,224),stroke_width=9,stroke_fill=(20,16,38));cache[k]=np.array(im).astype(np.float32)
     return cache[k]
-WH={} if HK else {2.0:1,5.75:-1,7.05:1,10.4:1,14.5:-1,18.33:1,21.05:-1,26.4:1}
+WH={} if HK else {2.0:1,5.75:-1,7.05:1,10.4:1,14.5:-1,18.2:1,21.05:-1,26.4:1}
 yy,xx=np.mgrid[:H,:W];vig=(1-.30*np.clip(np.hypot((xx-W/2)/W,(yy-H/2)/H)*1.35-.35,0,1)**1.5)[...,None].astype(np.float32);rng=np.random.default_rng(1);GR=[cv2.GaussianBlur(rng.standard_normal((H,W,1)).astype(np.float32),(0,0),.8)[...,None]*3.4 for _ in range(6)]
 if HK:   # lente de mirilla: abombado, aro y aberración de color
     R_=670;cx,cy=540,900;dx=(xx-cx)/R_;dy=(yy-cy)/R_;rr=np.hypot(dx,dy);mp=[]

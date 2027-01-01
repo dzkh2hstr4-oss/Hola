@@ -38,11 +38,27 @@ def drone(a,b,f=55,g=.05):
     for q,am in((1,1),(1.5,.5),(1.189,.45),(2.0,.25)):
         for c,dt in((0,-.3),(1,.3)):mus[:,c]+=g*am*e*(np.sin(2*np.pi*(f*q+dt)*t)+.3*np.sin(4*np.pi*(f*q+dt)*t+1))*(1+.3*np.sin(2*np.pi*.4*t+q))
 # --- música
-groove(0,4.05,104,.9);drone(7.75,10.35,55,.028);groove(10.4,12.3,104,1);groove(12.4,14.35,104,.8,False)
-groove(14.5,19.95,168,1.05,base=60);groove(26.4,28.7,140,1,base=59);groove(33.9,38.0,92,.75,False)
-drone(24.0,26.3,49,.035)
-for k,n in enumerate([72,76,79,76,74,77,81,77]):put(mus,bell(m(n),.7),w['07'][4]-.05+k*.2,.05,(-1)**k*.3)   # musiquita de ascensor
-for a in(5.84,):put(mus,boom(44,1.9),a,.5);[put(mus,np.sin(2*np.pi*m(n)*t_(1.1))*np.exp(-t_(1.1)*3),a,.05,p) for n,p in((57,-.5),(60,0),(63,.5),(66,.2))]
+off0=w['10'][4];BED=.022
+# cama de fondo: suave y continua (marimba + bajo + escobillas + colchón), nunca por encima de la voz
+bed=np.zeros((N,2))
+def bedput(x,at,g,pan=0):put(bed,x,at,g,pan)
+def mar(f,d=.9):
+    t=t_(d);return norm(np.sin(2*np.pi*f*t)*np.exp(-t*6)+.22*np.sin(2*np.pi*3.93*f*t)*np.exp(-t*22)+.06*noise(d)*np.exp(-t*220))
+CH=[(57,(60,64,69)),(57,(60,64,67)),(53,(60,65,69)),(52,(59,62,68))];MEL=[(0,76),(1.5,72),(2,71),(3,72),(4,69),(6,64),(6.5,67),(8,69),(9.5,72),(10,74),(11,72),(12,71),(13.5,68),(14,71),(15,64)]
+bt=60/96.;bar=4*bt;nb=int(D/bar)+1
+for b in range(nb):
+    a0=b*bar;ro,ch=CH[b%4]
+    for q,st in((0,0),(1.5,0),(2.5,7),(3.5,0)):t=t_(.55);bedput(norm(np.sin(2*np.pi*m(ro-12+st)*t)*np.exp(-t*4.5)+.25*np.sin(4*np.pi*m(ro-12+st)*t)*np.exp(-t*9)),a0+q*bt,.60)
+    for q in(.5,1.5,2.5,3.5):
+        for z,n_ in enumerate(ch):bedput(mar(m(n_),.5),a0+q*bt+z*.012,.15,(z-1)*.5)
+    for q in range(8):bedput(norm(bp(noise(.07),5000,11000)*np.exp(-t_(.07)*55)),a0+q*bt/2,.07 if q%2 else .035,.3)
+    for q in(1,3):bedput(norm(bp(noise(.16),1200,5200)*np.exp(-t_(.16)*26)),a0+q*bt,.11,-.1)
+    t=t_(bar+.3);pad=sum(np.sin(2*np.pi*m(n_)*t+n_)+.5*np.sin(2*np.pi*m(n_)*1.004*t) for n_ in ch)*np.minimum(1,t/.4)*np.clip((bar+.3-t)/.3,0,1);bedput(norm(lp(pad,1400)),a0,.11)
+for k in range(nb//4+1):
+    for q,n_ in MEL:bedput(mar(m(n_),1.),k*4*bar+q*bt,.26,.25*(-1)**int(q))
+bed=np.stack([lp(bed[:,c],6500) for c in(0,1)],1);ap=np.clip((T-off0)/.25,0,1)*np.clip((TL['on']+.25-T)/.25,0,1);bed*=(1-.75*ap)[:,None]   # en el apagón casi desaparece
+bed*=BED/np.sqrt(np.mean(bed**2))
+for a in(w['02'][7],):put(mus,boom(44,1.9),a,.26);[put(mus,np.sin(2*np.pi*m(n)*t_(1.1))*np.exp(-t_(1.1)*3),a,.05,p) for n,p in((57,-.5),(60,0),(63,.5),(66,.2))]
 # --- ambiente
 fx+=np.stack([lp(noise(D),300),lp(noise(D),300)],1)[:N]*.012*(1-((T>31.69)&(T<33.33)))[:,None]
 t=t_(.75);gr0=norm(lp(np.sign(np.sin(2*np.pi*np.cumsum(70+26*np.sin(2*np.pi*3.1*t)+9*rng.standard_normal(len(t)).cumsum()/900)/SR)),300)*np.sin(np.pi*t/.75)**1.1);put(fx,gr0,.46,.30)   # tripas
@@ -50,17 +66,16 @@ put(fx,pop(),1.14,.14);put(fx,whoosh(.22),1.30,.12);put(fx,click(1.5),1.76,.35);
 tt=t_(.13);put(fx,np.sin(2*np.pi*1320*tt)*np.hanning(len(tt)),2.55,.10);put(fx,np.sin(2*np.pi*1760*tt)*np.hanning(len(tt)),2.66,.10)
 timbre(TL['bell0']);timbre(TL['bell'])
 a=w['02'][3];put(fx,clack(.8),a-.12,.28);put(fx,creak(),a,.16)
-for c in(1.98,5.72,7.02,7.72,10.36,14.46,18.3,21.0,26.36):put(fx,whoosh(.3),c-.13,.16,(-1)**int(c)*.3)
+for c in(1.98,5.72,7.02,7.72,10.36,14.46,18.17,21.0,26.36):put(fx,whoosh(.3),c-.13,.16,(-1)**int(c)*.3)
 put(fx,boom(60,.5),7.1,.4);put(fx,pop(),7.1,.2)
 put(fx,norm(bp(noise(.5),400,2200)*np.sin(np.pi*t_(.5)/.5)**2),7.15,.06)
 tt=t_(.3);put(fx,np.sin(2*np.pi*(380*tt+500*tt**2))*np.sin(np.pi*tt/.3),w['04'][2]-.02,.09)
 put(fx,clack(.5),w['05'][3]-.12,.25);put(fx,thump(),w['05'][3]-.05,.22)
-for v in range(8):put(mus,pz(m(64-v)),13.55+v*.085,.07)
 i=0;t=14.52
 while t<18.4:put(fx,step(),t,.07+.18*(t-14.5)/3.9,(-1)**i*.2);t+=1/5.4;i+=1
-put(fx,boom(64,.5),18.36,.4);put(fx,pop(),w['06'][16],.25);put(fx,bell(1568,.8),w['06'][17],.08)
+put(fx,boom(64,.5),18.24,.3);put(fx,pop(),w['06'][16],.25);put(fx,bell(1568,.8),w['06'][17],.08)
 put(fx,bell(1046,1.6),w['07'][1]-.1,.22);n=norm(bp(noise(1.0),120,900)*np.sin(np.pi*t_(1.)/1.)**.6);put(fx,n,w['07'][2]-.05,.09);put(fx,thump(),w['07'][2]+.95,.3)
-put(mus,boom(40,2.),w['07'][7]-.05,.5)
+put(mus,boom(40,2.),w['07'][7]-.05,.25)
 t=t_(1.1);gr=norm(lp(np.sign(np.sin(2*np.pi*np.cumsum(62+22*np.sin(2*np.pi*2.3*t)+9*rng.standard_normal(len(t)).cumsum()/900)/SR)),260)*np.sin(np.pi*t/1.1)**1.2)   # tripas
 put(fx,gr,w['08'][5]+.35,.24);put(fx,gr[::-1],w['08'][3]-.1,.12,.4)
 for c in(.0,.13,.26):put(fx,pop(),w['09'][7]-.55+c*.5,.08)
@@ -80,7 +95,7 @@ v=soxr.resample(np.load('out/voz.npy').astype(float),44100,SR);v=np.pad(v,(0,N))
 for i,q in enumerate(ks):   # nivela frase a frase
     a,b=int((o[q]-.03)*SR),int(((o[ks[i+1]]-.03) if i<11 else D)*SR);z=v[a:b];m_=np.abs(z).max();z=compress(z/m_*.9);v[a:b]=z*(.16/np.sqrt(np.mean(z[np.abs(z)>.03]**2)))
 V=np.stack([v,v],1)*.72;V=rev(V,.9,.07)
-e=np.convolve(np.abs(v),np.ones(int(.12*SR))/int(.12*SR),'same');e=np.clip(e/.05,0,1);k=int(.1*SR);e=np.convolve(e,np.ones(k)/k,'same');bg=rev(mus,1.2,.18)*(1-.45*e)[:,None]+rev(fx,1.,.16)*(1-.35*e)[:,None]
+e=np.convolve(np.abs(v),np.ones(int(.12*SR))/int(.12*SR),'same');e=np.clip(e/.05,0,1);k=int(.1*SR);e=np.convolve(e,np.ones(k)/k,'same');bg=(rev(mus,1.2,.18)*.8+rev(fx,1.,.16)*.72)*(1-.5*e)[:,None]+rev(bed,1.3,.2)*(1-.28*e)[:,None]
 x=V+bg*.95;x[-int(.06*SR):]*=np.linspace(1,0,int(.06*SR))[:,None]
 x=np.stack([limit(x[:,c]/max(1,np.abs(x).max()/1.2)) for c in(0,1)],1);sf.write('out/mix.wav',x,SR,subtype='PCM_24')
 print('voz/fondo dB',{q:round(20*np.log10(np.sqrt(np.mean(V[int(w[q][0]*SR):int((w[q][-1]+.3)*SR)]**2))/np.sqrt(np.mean(bg[int(w[q][0]*SR):int((w[q][-1]+.3)*SR)]**2))),1) for q in w})
