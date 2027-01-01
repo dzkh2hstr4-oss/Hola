@@ -1,0 +1,5 @@
+Voz: Fish Audio (s2.1-pro-free), voz 3fd30eb913954065b646080b329e9a08. El plan gratuito puede no permitir uso comercial: revisar antes de monetizar.
+Dibujos base: generados con FLUX.1 [schnell] (Apache 2.0), prompts en tools/a.json y tools/b.json; retocados y pasados a dibujo con tools/plates.py.
+Profundidad: Depth Anything V2 Small (Apache 2.0).
+Tipografías: Rajdhani y Share Tech Mono (SIL OFL 1.1).
+Música y efectos: sintetizados en mix.py con la biblioteca Lemo-Opuscar (MIT).
