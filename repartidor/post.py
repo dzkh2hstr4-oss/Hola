@@ -21,7 +21,7 @@ for f in range(F0,F1):
         if -.13<dt<.15:
             k=1-abs(dt)/(.13 if dt<0 else .15);n=int(420*k**1.4)|1;sh=int((-1 if dt<0 else 1)*d*-260*k**2)
             a=np.roll(a,sh,1);a=cv2.blur(cv2.copyMakeBorder(a,0,0,n,n,cv2.BORDER_REFLECT),(n,1))[:,n:-n]
-    g=a/255;g=g*vig;L=g.mean(-1,keepdims=True);g=L+(g-L)*1.06;g=g+np.array([.012,.004,-.004])*(1-np.clip(L*3,0,1))*(L>.004)
+    g=np.clip(a/255,0,None);g=1.22*g**.90;g=np.where(g>.8,.8+.2*np.tanh((g-.8)/.2),g)*vig;L=g.mean(-1,keepdims=True);g=L+(g-L)*1.06;g=g+np.array([.012,.004,-.004])*(1-np.clip(L*3,0,1))*(L>.004)
     a=g*255+GR[f%6]*(.35+.65*(1-L))*(L>.004)
     for x,y,wd in TL['sub']:
         if x-.02<=t<y:
