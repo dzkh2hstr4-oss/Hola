@@ -38,29 +38,29 @@ def drone(a,b,f=55,g=.05):
     t=T;e=np.clip((t-a)/.6,0,1)*np.clip((b-t)/.12,0,1)
     for q,am in((1,1),(1.5,.5),(1.189,.45),(2.0,.25)):
         for c,dt in((0,-.3),(1,.3)):mus[:,c]+=g*am*e*(np.sin(2*np.pi*(f*q+dt)*t)+.3*np.sin(4*np.pi*(f*q+dt)*t+1))*(1+.3*np.sin(2*np.pi*.4*t+q))
-# --- música: marimba pícara y bajita, continua
-BED=.024;bed=np.zeros((N,2))
+# --- música propia: sintetizador soñador lo-fi, misteriosa y bajita (SINMUS=1 la quita)
+BED=.026;bed=np.zeros((N,2));BPM=float(os.environ.get('BPM','92'))
 def bedput(x,at,g,pan=0):put0(bed,x,at,g,pan)
-def mar(f,d=.9):
-    t=t_(d);return norm(np.sin(2*np.pi*f*t)*np.exp(-t*6)+.22*np.sin(2*np.pi*3.93*f*t)*np.exp(-t*22)+.06*noise(d)*np.exp(-t*220))
-bt=60/104.;bar=4*bt;nb=int(D/bar)+1;CU0=o['11']-.15;CU1=o['12']-.1
-CH=[(50,(62,65,69)),(50,(62,65,69)),(55,(62,65,70)),(57,(61,64,67))];MEL=[(0,74),(.5,77),(1,76),(2,74),(3,69),(4,74),(4.5,77),(5,81),(6.5,79),(7,77),(8,79),(8.5,82),(9,81),(10,79),(11,77),(12,76),(13,73),(14,76),(15,69)]
+def mar(f,d=.9):   # tecla suave con vibrato de casete
+    t=t_(d);v=.0035*np.sin(2*np.pi*5.1*t);ph=2*np.pi*f*(t+np.cumsum(v)/SR);return norm((np.sin(ph)+.35*np.sin(2*ph)*np.exp(-t*7)+.18*np.sin(3*ph)*np.exp(-t*12))*np.exp(-t*3.6)*np.minimum(1,t/.006))
+def colch(f,d):
+    t=t_(d);return sum(2*((f*q*t+p)%1)-1 for q,p in((1,0),(1.006,.3),(.994,.6)))*np.minimum(1,t/.25)*np.clip((d-t)/.25,0,1)
+bt=60/BPM;bar=4*bt;nb=int(D/bar)+1;CU0=o['11']-.15;CU1=o['12']-.1
+CH=[(45,(57,60,64,67)),(41,(57,60,65,69)),(48,(55,60,64,71)),(43,(55,59,62,66))]
+MEL=[(0,76),(1.5,79),(2,76),(3,71),(4,72),(5.5,69),(7,71),(8,76),(9.5,79),(10,83),(11,79),(12,78),(13.5,74),(15,71)]
 def voz_(a0):return CU0-.05<a0<CU1
 for b_ in range(nb):
     A0=b_*bar;ro,ch=CH[b_%4]
-    for q,st in((0,0),(1,7),(2,0),(3,7)):
-        if voz_(A0+q*bt):continue
-        t=t_(.5);f=m(ro-12+st);bedput(norm(np.sin(2*np.pi*f*t)*np.exp(-t*5)+.3*np.sin(4*np.pi*f*t)*np.exp(-t*9)),A0+q*bt,.55)
-    for q in(.5,1.5,2.5,3.5):
-        if voz_(A0+q*bt):continue
-        for z,n_ in enumerate(ch):bedput(mar(m(n_),.4),A0+q*bt+z*.008,.15,(z-1)*.5)
-    for q in range(8):bedput(norm(bp(noise(.07),5000,11000)*np.exp(-t_(.07)*55)),A0+q*bt/2,.08 if q%2 else .035,.3)
-    for q in(1,3):bedput(norm(bp(noise(.12),1200,5200)*np.exp(-t_(.12)*30)),A0+q*bt,.10,-.1)
-    t=t_(bar+.3);pad=sum(np.sin(2*np.pi*m(n_)*t+n_) for n_ in ch)*np.minimum(1,t/.4)*np.clip((bar+.3-t)/.3,0,1)
-    if not voz_(A0) and not voz_(A0+bar):bedput(norm(lp(pad,1400)),A0,.08)
+    for q,st,l in((0,0,.6),(.75,0,.3),(1.5,12,.3),(2,0,.5),(3,7,.4)):
+        if not voz_(A0+q*bt):t=t_(l);bedput(norm(np.tanh(1.8*np.sin(2*np.pi*m(ro+st)*t))*np.exp(-t*3)*np.clip((l-t)/.03,0,1)),A0+q*bt,.55)
+    for q in range(4):bedput(norm(np.sin(2*np.pi*(52*t_(.2)+60*(1-np.exp(-t_(.2)*40))/40))*np.exp(-t_(.2)*16)),A0+q*bt,.55 if q%2==0 else 0)
+    for q in(1,3):bedput(norm(bp(noise(.14),900,6000)*np.exp(-t_(.14)*24)),A0+q*bt,.20)
+    for q in range(8):bedput(norm(hp(noise(.05),6500)*np.exp(-t_(.05)*70)),A0+q*bt/2,.07 if q%2 else .04,.25)
+    if not voz_(A0) and not voz_(A0+bar*.9):
+        for z,n_ in enumerate(ch):bedput(norm(lp(colch(m(n_),bar+.2),1100)),A0,.10,(z-1.5)*.45)
 for k in range(nb//4+1):
     for q,n_ in MEL:
-        if not voz_(k*4*bar+q*bt):bedput(mar(m(n_),.9),k*4*bar+q*bt,.28,.25*(-1)**int(q))
+        if not voz_(k*4*bar+q*bt):bedput(mar(m(n_),1.2),k*4*bar+q*bt,.30,.2*(-1)**int(q));bedput(mar(m(n_),1.),k*4*bar+(q+.75)*bt,.08,-.5)
 # cumpleaños feliz (melodía de dominio público) debajo del canto
 HB=[(0,.75,67),(.75,.25,67),(1,1,69),(2,1,67),(3,1,72),(4,2,71),(6,.75,67),(6.75,.25,67),(7,1,69),(8,1,67),(9,1,74),(10,2,72)];ub=(CU1-CU0)/12.2
 for q,d_,n_ in HB:bedput(mar(m(n_+2),1.1),CU0+q*ub,.50);bedput(mar(m(n_-10),1.1),CU0+q*ub,.22,.4)
@@ -70,7 +70,7 @@ for k in range(int((o['13']-w['12'][4])/(bt/2))):   # conga del trencito
     bedput(norm(np.sin(2*np.pi*(170 if k%4==3 else 110)*t_(.16))*np.exp(-t_(.16)*22)),w['12'][4]+k*bt/2,.5 if k%4==3 else .25,.2)
 bed=np.stack([lp(bed[:,c],7000) for c in(0,1)],1)
 sil=np.clip((T-w['07'][0])/.1,0,1)*np.clip((w['07'][1]+.1-T)/.2,0,1);bed*=(1-.9*sil)[:,None]   # «Silencio.»
-bed*=BED/np.sqrt(np.mean(bed**2))
+bed*=(0 if os.environ.get('SINMUS') else BED/np.sqrt(np.mean(bed**2)))
 # --- ambiente y efectos
 S_={n:(a,b) for a,b,n in TL['shots']};st=lambda n:S_[n][0]
 def en(ns):
@@ -100,7 +100,7 @@ def papel(a,g=.12):put(fx,norm(hp(noise(.25),1800)*np.exp(-t_(.25)*9)*(.5+.5*np.
 papel(w['02'][10],.15);papel(w['02'][10]+.3,.1);festejo(w['02'][10]+.5,1.4,.05)
 put(fx,bell(2093,.9),st('moneda')+.1,.10);put(fx,bell(2637,.7),st('moneda')+.2,.06);put(fx,pop(),w['03'][10],.12)
 papel(st('plano_mesa')+.05,.2);put(fx,thump(),st('plano_mesa')+.5,.3)
-tt=t_(.35);put(fx,np.sin(2*np.pi*(500*tt-380*tt**2))*np.sin(np.pi*tt/.35),w['04'][-1]-.05,.10)
+tt=t_(.35);put(fx,np.sin(2*np.pi*(500*tt-380*tt**2))*np.sin(np.pi*tt/.35),w['04'][10]-.05,.10)
 for k in range(3):put(fx,thump(1.,55),st('pulga')+k*.42,.42)
 for k in range(6):put(fx,click(.9),st('ocurre')+k*.36,.22)
 for k in range(3):papel(w['06'][13]+.1+k*.18,.10)
@@ -110,7 +110,7 @@ for k in range(5):put(fx,np.sin(2*np.pi*4300*t)*np.hanning(len(t))*(np.sin(2*np.
 a,b=S_['policia'];ts=T-a;ph=2*np.pi*np.cumsum(np.where((ts*1.9)%1<.5,760,580))/SR;sir=lp(np.tanh(2*np.sin(ph)),2400)
 put0(fx,sir[int(a*SR):int((b+.0)*SR)]*np.linspace(.5,1,int((b)*SR)-int(a*SR)),a,.045)
 for d_ in(0,.25):t=t_(.5);put(fx,norm(bp(noise(.5),1400,3200)*np.exp(-t*5)+.6*np.sin(2*np.pi*(1500-500*t)*t)*np.exp(-t*6)),a+d_,.08,d_*3-.4)
-for k in range(5):t=t_(.28);put(fx,norm(np.sin(2*np.pi*(420-240*t)*t)*np.sin(np.pi*t/.28)*(1+.5*np.sin(2*np.pi*28*t))),w['08'][10]+.1+k*.42,.07)
+for k in range(5):t=t_(.28);put(fx,norm(np.sin(2*np.pi*(420-240*t)*t)*np.sin(np.pi*t/.28)*(1+.5*np.sin(2*np.pi*28*t))),w['08'][12]+.1+k*.42,.07)
 put(fx,pop(),st('cumple')+.05,.14)
 t=t_(.4);put(fx,norm(np.sin(2*np.pi*2400*t)*np.sin(np.pi*t/.4)),st('torta_grito')-.25,.05)   # acople del megáfono
 put(fx,thump(),w['09'][-1]+.4,.12)
@@ -147,6 +147,6 @@ for i,q in enumerate(ks):
 V=np.stack([v,v],1)*.72;V=rev(V,.9,.07)
 e=np.convolve(np.abs(v),np.ones(int(.12*SR))/int(.12*SR),'same');e=np.clip(e/.05,0,1);k=int(.1*SR);e=np.convolve(e,np.ones(k)/k,'same');bg=(rev(mus,1.2,.18)*.8+rev(fx,1.,.16)*.72)*(1-.5*e)[:,None]+rev(bed,1.3,.2)*(1-.12*e)[:,None]
 x=V+bg*.95;x[-int(.06*SR):]*=np.linspace(1,0,int(.06*SR))[:,None]
-x=np.stack([limit(x[:,c]/max(1,np.abs(x).max()/1.2)) for c in(0,1)],1);sf.write('out/mix.wav',x,SR,subtype='PCM_24')
+x=np.stack([limit(x[:,c]/max(1,np.abs(x).max()/1.2)) for c in(0,1)],1);sf.write('out/mix_sinmusica.wav' if os.environ.get('SINMUS') else 'out/mix.wav',x,SR,subtype='PCM_24')
 w={q:[mp(x) for x in w[q]] for q in w}
 print('voz/fondo dB',{q:round(20*np.log10(np.sqrt(np.mean(V[int(w[q][0]*SR):int((w[q][-1]+.3)*SR)]**2))/np.sqrt(np.mean(bg[int(w[q][0]*SR):int((w[q][-1]+.3)*SR)]**2))),1) for q in w})

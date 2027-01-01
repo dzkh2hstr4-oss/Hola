@@ -3,7 +3,7 @@ import sys,json,subprocess,numpy as np,cv2,os
 from PIL import Image,ImageDraw,ImageFont
 FD=os.environ.get('FD','out/f');HK=False
 TL=json.load(open(os.environ.get('TLF','timeline.json')));F0,F1=int(sys.argv[1]),int(sys.argv[2]);W,H=1080,1920;FPS=24
-KEY={'pasamontañas,','banco.','Mala','idea.','cuatro','¡Llegó','jefe!','yo.','revés.','Pulga,','plan?','plata.','genio.','policía.','¡Veinte','cumpleaños,','¡Queremos','torta!','torta.','chocolate!','Canta','comisario.','trencito.','¡Muy','rica!','moneda.','frío.'}
+KEY={'pasamontañas,','banco.','¡Mala','idea,','cuatro','llegado','jefe!','yo.','revés,','Pulga,','plan?','pasta.','genio.','policía.','¡Veinte','cumpleaños,','¡Queremos','tarta!','tarta.','chocolate!','Canta','comisario.','conga.','¡Está','buenísima!','moneda.','frío.'}
 fo={s:ImageFont.truetype('fonts/Lilita.ttf',s) for s in range(70,151,2)};cache={}
 def word(s,key,sz):
     k=(s,key,sz)

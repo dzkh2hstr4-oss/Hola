@@ -1,6 +1,6 @@
 # varias tomas por frase, mismas palabras que lineas.json con puntuación marcada
 import json,urllib.request,concurrent.futures as c,sys
-V='3fd30eb913954065b646080b329e9a08';O=sys.argv[1]
+V='d59daa592daa499f8e2664e18429e328';O=sys.argv[1]
 L=json.load(open('lineas.json'))
 def go(a):
     k,n=a

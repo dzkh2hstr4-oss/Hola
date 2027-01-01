@@ -353,7 +353,7 @@ def pulga_(t,u):
     dentro(t);_par(t,lid=.18,brow=-14,hL=(.42,-.05,.80),hR=(-.42,-.05,.80),head=(0,6,0),h=.83+.006*math.sin(t*3));h=H3(pulga);beto.pose((-.42,42.35,0),150,buf=True,masc=True,lid=.0,head=(0,-22*sm(u,.35,.8),0),gaze=(0,12))
     put('key',(-.9,41.5,2.6),h,16,(1,.82,.62));put('rim',(1.2,44.2,2.6),h,16);z=eo(u,.05,.85);cam(t,(.55,40.75,mix(.45,.95,z)),(.05,43.0,mix(.62,1.62,z)),30,f=3,foc=(.1,43,1.5))
 def pregunta(t,u):
-    dentro(t);k=sm(t,wt('05',7),wt('05',9));m=talk(t,1.1)*(t>wt('05',9)-.05);lk=24*math.sin(t*4)*(1-k)
+    dentro(t);k=sm(t,wt('05',8),wt('05',10));m=talk(t,1.1)*(t>wt('05',10)-.05);lk=24*math.sin(t*4)*(1-k)
     pulga.pose((.52,42.55,0),-35,scale=1.25,masc=True,lean=18*k,lid=.1+blink(t,1),brow=8,browh=.012,gaze=(-10,-6),mouth=m,head=(-14,4,-8*k),hR=(-.16,-.38,1.18),hL=(.3,-.1,.8));beto.pose((-.28,42.25,0),12,buf=True,masc=True,lid=.0+blink(t,3),gaze=(18,8),brow=12,browh=.02,mouth=.05,head=(14,-6,0),hL=(.25,-.1,.8),hR=(-.25,-.1,.8));h=(H3(beto)+H3(pulga))/2
     put('key',(-.9,41.1,2.2),h,13,(1,.82,.62));put('rim',(1.3,43.6,2.4),h,13);cam(t,(.05,40.55+.3*u,1.52),h+V((0,0,-.06)),36,f=3,foc=H3(beto)+V((.1,-.1,0)))
 def ocurre(t,u):
@@ -388,25 +388,25 @@ def _llanto(t,c,n=8):
     for i,o in enumerate(LAG[:n]):
         p=(t*1.7+i/n)%1;q=(-1)**i;sh(o,True);o.matrix_world=c.H@T((q*(.10+.16*p),-.225-.10*p,.03+.14*p-.50*p*p))@S(1.05)
 def llora(t,u):
-    dentro(t);a=wt('08',10)-.1;k=sm(t,a-.3,a);s_=abs(math.sin(t*13));pulga.pose((0,42.6,0),0,scale=1.3,masc=True,lid=.2+.45*k,low=.35*k,brow=16,browh=.01,mouth=.15+k*(.55+.25*s_),head=(0,-10*k+3*s_,4*math.sin(t*7)),hL=(.20,-.28,1.28),hR=(-.20,-.28,1.28),torsoz=.012*s_)
+    dentro(t);a=wt('08',12)-.1;k=sm(t,a-.3,a);s_=abs(math.sin(t*13));pulga.pose((0,42.6,0),0,scale=1.3,masc=True,lid=.2+.45*k,low=.35*k,brow=16,browh=.01,mouth=.15+k*(.55+.25*s_),head=(0,-10*k+3*s_,4*math.sin(t*7)),hL=(.20,-.28,1.28),hR=(-.20,-.28,1.28),torsoz=.012*s_)
     if k>.5:_llanto(t,pulga)
     ret(pulga,t,1.45-.15*u,.05,-.04,0,37,dz=-.08,shake=1.5)
 def cumple(t,u):
     dentro(t);s_=abs(math.sin(t*9));pulga.pose((.0,43.0,0),0,scale=1.25,h=.30,masc=True,gorro=True,lid=.45,low=.25,brow=16,mouth=.20+.12*s_,head=(4*math.sin(t*3),12,5),hL=(.12,-.36,.50),hR=(-.12,-.36,.50),fL=(.24,-.62,.08),fR=(-.24,-.62,.08),torsoz=.01*s_,knee=(0,-.4,1));_llanto(t,pulga,6)
-    pt=.05*abs(math.sin(t*7));k=sm(t,wt('08',16),wt('08',16)+.35);beto.pose((-.78,43.15,0),42,buf=True,masc=True,lean=10,lid=.15+blink(t,2),brow=12,gaze=(0,-16),head=(8,12,0),hL=(.42,-.52,mix(.95,1.02,k)+pt),hR=(-.3,-.05,.8))
+    pt=.05*abs(math.sin(t*7));k=sm(t,wt('08',18),wt('08',18)+.35);beto.pose((-.78,43.15,0),42,buf=True,masc=True,lean=10,lid=.15+blink(t,2),brow=12,gaze=(0,-16),head=(8,12,0),hL=(.42,-.52,mix(.95,1.02,k)+pt),hR=(-.3,-.05,.8))
     flaco.pose((.95,43.9,0),-30,masc=True,lid=.1,brow=14,head=(0,10,8),hL=(.1,-.3,1.1),hR=(-.1,-.3,1.1));mora.pose((.25,44.6,0),-5,masc=True,lid=.1,brow=14,head=(0,10,-8))
     put('key',(-.9,41.1,2.3),(0,43,.9),15,(1,.82,.62));cam(t,(.25,40.35+.45*u,1.0),(-.12,43,.94),31,f=3,foc=(0,42.7,1.0))
 def _megaf(c,t,yaw,up=0):
     sh(MEG,True);h=c.H;MEG.matrix_world=h@T((0,-.34,-.13))@R(-4-up,'X')@S(1.05)
 def megafono(t,u):
-    dentro(t);k=back(t,wt('09',1)-.1,wt('09',3)+.1);beto.pose((0,42.3,0),25*(1-sm(u,.3,.7)),buf=True,masc=True,lid=.05,brow=-14*k,hR=(-.14,-.42,mix(.9,1.22,k)),hL=(.30,-.10,.85),head=(0,0,0),mouth=.05);h=beto.HR.translation.copy();sh(MEG,True);yw=math.radians(25*(1-sm(u,.3,.7)));MEG.matrix_world=T(h+V((0,0,.14)))@R(math.degrees(yw)-35,'Z')@R(-10,'X')
+    dentro(t);k=back(t,wt('09',2)-.1,wt('09',4)+.1);beto.pose((0,42.3,0),25*(1-sm(u,.3,.7)),buf=True,masc=True,lid=.05,brow=-14*k,hR=(-.14,-.42,mix(.9,1.22,k)),hL=(.30,-.10,.85),head=(0,0,0),mouth=.05);h=beto.HR.translation.copy();sh(MEG,True);yw=math.radians(25*(1-sm(u,.3,.7)));MEG.matrix_world=T(h+V((0,0,.14)))@R(math.degrees(yw)-35,'Z')@R(-10,'X')
     for c,p,y in((pulga,(-.72,43.3,0),15),(flaco,(.74,43.2,0),-15),(mora,(.25,44.0,0),0)):c.pose(p,y,scale=1.25 if c is pulga else 1,masc=True,gorro=c is pulga,lid=.05,brow=8,browh=.01,head=(0,0,0))
     put('key',(-1,40.8,2.3),(0,42.3,1.3),14,(1,.82,.62));cam(t,(.35-.2*u,40.0+.35*u,1.30),(0,42.6,1.38),31,f=3,foc=(0,42.1,1.4))
 def torta_grito(t,u):
     afuera(t);puertaB(78);m=talk(t,1.2);j=.02*m;beto.pose((0,-1.25,.1),0,buf=True,masc=True,lean=10,lid=.0+.3*m,brow=-14,mouth=m,head=(0,-8,4*math.sin(t*8)),hR=(-.07,-.44,1.22),hL=(.42,-.25,1.55+.06*math.sin(t*15)));_megaf(beto,t,0,0);h=H3(beto);pulga.pose((.62,-.45,.2),0,scale=1.2,masc=True,gorro=True,lid=.1,brow=12,head=(0,0,8));put('key',h+V((-1,-1.3,.7)),h,12,(1,.8,.58))
     cam(t,h+V((.42,-1.85+.35*eo(u,0,1),-.28)),h+V((.05,0,-.10)),31,f=2.6,foc=h+V((0,-.2,0)),shake=2.5,roll=4*math.sin(t*4))
 def polis_miran(t,u):
-    afuera(t,True);k=sm(t,wt('09',10),wt('09',10)+.25);comi.pose((0,-5.0,0),180,cap=True,lid=.0,brow=6,browh=.02,mouth=.18,head=(30*k,0,8*k),gaze=(18*k,0),hL=(.3,-.05,.8),hR=(-.3,-.05,.8));POL[0].pose((-.80,-5.2,0),180,cap=True,lid=.05,browh=.02,brow=8,mouth=.1,head=(28*k,0,0));POL[1].pose((.80,-5.2,0),180,cap=True,lid=.05,browh=.02,brow=8,mouth=.1,head=(-28*k,0,0))
+    afuera(t,True);k=sm(t,wt('09',11),wt('09',11)+.25);comi.pose((0,-5.0,0),180,cap=True,lid=.0,brow=6,browh=.02,mouth=.18,head=(30*k,0,8*k),gaze=(18*k,0),hL=(.3,-.05,.8),hR=(-.3,-.05,.8));POL[0].pose((-.80,-5.2,0),180,cap=True,lid=.05,browh=.02,brow=8,mouth=.1,head=(28*k,0,0));POL[1].pose((.80,-5.2,0),180,cap=True,lid=.05,browh=.02,brow=8,mouth=.1,head=(-28*k,0,0))
     h=H3(comi);put('key',h+V((.9,1.3,.7)),h,13,(1,.82,.62));cam(t,(.0,-2.55-.2*u,1.45),h+V((0,0,-.12)),33,f=3,foc=h)
 def torta_va(t,u):
     afuera(t,True);y=mix(-4.6,-2.6,u);sh(TOR,True)
