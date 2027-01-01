@@ -45,8 +45,8 @@ for k,n in enumerate([72,76,79,76,74,77,81,77]):put(mus,bell(m(n),.7),w['07'][4]
 for a in(5.84,):put(mus,boom(44,1.9),a,.5);[put(mus,np.sin(2*np.pi*m(n)*t_(1.1))*np.exp(-t_(1.1)*3),a,.05,p) for n,p in((57,-.5),(60,0),(63,.5),(66,.2))]
 # --- ambiente
 fx+=np.stack([lp(noise(D),300),lp(noise(D),300)],1)[:N]*.012*(1-((T>31.69)&(T<33.33)))[:,None]
-for i in range(8):put(fx,click(.7 if i%2 else .9),.04+i*.25,.20,.3)          # segundero
-for c in(1.2,1.33,1.47,1.66,1.84,2.05,2.2):put(fx,click(1.7),c,.06,-.2)
+t=t_(.75);gr0=norm(lp(np.sign(np.sin(2*np.pi*np.cumsum(70+26*np.sin(2*np.pi*3.1*t)+9*rng.standard_normal(len(t)).cumsum()/900)/SR)),300)*np.sin(np.pi*t/.75)**1.1);put(fx,gr0,.46,.30)   # tripas
+put(fx,pop(),1.14,.14);put(fx,whoosh(.22),1.30,.12);put(fx,click(1.5),1.76,.35);put(fx,pop(),1.77,.16)
 tt=t_(.13);put(fx,np.sin(2*np.pi*1320*tt)*np.hanning(len(tt)),2.55,.10);put(fx,np.sin(2*np.pi*1760*tt)*np.hanning(len(tt)),2.66,.10)
 timbre(TL['bell0']);timbre(TL['bell'])
 a=w['02'][3];put(fx,clack(.8),a-.12,.28);put(fx,creak(),a,.16)

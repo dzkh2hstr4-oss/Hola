@@ -16,6 +16,6 @@ for k,t in L.items():
     i=int(o[k]*SR);mixv[i:i+len(v)]+=v
 n=int(DUR*FPS);h=SR//FPS;e=np.array([np.sqrt((mixv[i*h:(i+1)*h]**2).mean()) for i in range(n)]);e=np.clip((e/np.percentile(e[e>.01],85)-.12)/.9,0,1);e=(np.r_[e[0],e[:-1]]*.25+e*.75)
 np.save('out/voz.npy',mixv[:int(DUR*SR)].astype(np.float32))
-shots=[(0,1.0,'reloj'),(1.0,2.0,'sofa_wide'),(2.0,2.85,'sofa_cu'),(2.85,4.1,'timbre'),(4.1,5.75,'abre'),(5.75,7.05,'sosvos'),(7.05,7.75,'reac'),(7.75,10.4,'susurro'),(10.4,12.35,'ehh'),(12.35,14.5,'confiesa'),(14.5,16.45,'corre'),(16.45,18.33,'corre2'),(18.33,19.95,'nolecreas'),(19.95,21.05,'gorra'),(21.05,24.0,'ascensor'),(24.0,26.4,'miran'),(26.4,28.75,'agarra'),(28.75,30.1,'mordisco'),(30.1,33.3,'apagon'),(33.3,34.9,'ahora_w'),(34.9,37.1,'ahora_c'),(37.1,38.4,'respira'),(38.4,DUR,'timbre')]
+shots=[(0,1.42,'sentado'),(1.42,2.0,'movil'),(2.0,2.85,'sofa_cu'),(2.85,4.1,'timbre'),(4.1,5.75,'abre'),(5.75,7.05,'sosvos'),(7.05,7.75,'reac'),(7.75,10.4,'susurro'),(10.4,12.35,'ehh'),(12.35,14.5,'confiesa'),(14.5,16.45,'corre'),(16.45,18.33,'corre2'),(18.33,19.95,'nolecreas'),(19.95,21.05,'gorra'),(21.05,24.0,'ascensor'),(24.0,26.4,'miran'),(26.4,28.75,'agarra'),(28.75,30.1,'mordisco'),(30.1,33.3,'apagon'),(33.3,34.9,'ahora_w'),(34.9,37.1,'ahora_c'),(37.1,38.4,'respira'),(38.4,DUR,'timbre')]
 json.dump(dict(dur=DUR,o=o,w=w,sub=sub,env=[round(float(x),3) for x in e],shots=shots,bell0=3.05,bell=39.1,reac=7.08,on=33.35),open('timeline.json','w'),ensure_ascii=False)
 print(n,'fotogramas')

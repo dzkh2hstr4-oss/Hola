@@ -142,11 +142,15 @@ def pizza_mesh(nm,slices):
 PZ=pizza_mesh('pizza',[1,2,3,4,5,6,7]);PZ1=pizza_mesh('pizza1',[1,2,3,4,5,6]);SL=pizza_mesh('porcion',[0])
 bme=SL[0].data;SB=SL
 PHONE=obj('tel',[('box',M(),black,dict(s=(.078,.012,.16),b=.008)),('box',T((0,-.0065,0)),phoneS,dict(s=(.068,.002,.145)))])
+E=lambda n,c,e=1.:mat(n,c,.5,emit=e)
+UI=[obj('ui',[('box',T((0,-.0076,0)),E('uibg',(.98,.95,.86),.9),dict(s=(.068,.001,.145))),('box',T((0,-.0082,.058)),E('uitq',(.05,.60,.62),1.1),dict(s=(.068,.001,.030))),('box',T((0,-.0084,-.050)),E('uibt',(.90,.16,.12),1.3),dict(s=(.056,.0016,.022),b=.0006))]+[('cyl',T((0,-.0084,.012))@R(90,'X'),E('uic',(.80,.48,.18),.9),dict(r=.0245,h=.001,n=28)),('cyl',T((0,-.009,.012))@R(90,'X'),E('uiq',(1,.78,.30),1.),dict(r=.021,h=.001,n=28))]+[('cyl',T((a,-.0096,.012+b))@R(90,'X'),E('uip',(.78,.12,.08),1.),dict(r=.0036,h=.001,n=12)) for a,b in((0,.011),(.011,.002),(-.011,.003),(.006,-.010),(-.007,-.010),(0,0))])]
+for tx,sz,z,cl_ in(('3:00',.019,.058,(1,1,1)),('PEDIR PIZZA',.0088,-.050,(1,1,1))):
+    o=text(tx,sz,E('uiw',(1,1,1),1.3),M(),.0002,fnt);o.parent=UI[0];o.matrix_local=T((0,-.0096,z))@R(90,'X');UI.append(o)
 # ---------- reparto
 beto=Beto('buzo');repa=Beto('repa');calz=Beto('calzon')
 CROWD=[Beto(['bata','buzo','traje','repa','calzon','buzov'][i%6]) for i in range(15)]
 ALL=[beto,repa,calz]+CROWD
-PROPS=RL+[BOX,LIDB,LT,PHONE,*PZ,*PZ1,*SL]
+PROPS=UI+RL+[BOX,LIDB,LT,PHONE,*PZ,*PZ1,*SL]
 # ---------- luces
 LI={}
 def light(n,kind,loc,e,col,size=.5,to=None,spot=60):
@@ -212,6 +216,27 @@ def sofa_b(t,mouth=0,smile=.6,exc=0):
     br=.006*math.sin(t*2.4);tap=.012*max(0,math.sin(t*16));x=-4.1;y=5.02
     beto.pose((x,y,0),8,h=.60+br*.3,lean=-9,head=(-4+3*nz(t,3),15+2*nz(t*1.3,5),3*nz(t*.8,8)),hL=(.10,-.33,1.02+br),hR=(-.085-tap*.4,-.345,1.00+br+tap),fL=(.15,-.62,.085),fR=(-.20,-.56,.085),fpL=3*math.sin(t*5),lid=.42+blink(t)*.6,gaze=(0,-16),mouth=mouth,smile=smile,brow=3,browh=.012*exc,handrot=(-40,40))
     sh(PHONE,True);rt=T((x,y,0))@R(8,'Z');PHONE.matrix_world=rt@T((.012,-.40,1.09+br))@R(180,'Z')@R(22,'X');pp=rt@V((.01,-.37,1.12));o,e=LI['tel'];o.location=pp;o.rotation_euler=((rt@V((0,-.15,1.3)))-pp).to_track_quat('-Z','Y').to_euler()
+def reloj_pared():
+    c=V((-2.72,5.95,2.05));m=T(c)
+    for o in RL:sh(o,True)
+    RL[0].matrix_world=m;RL[1].matrix_world=m@R(90,'Y');RL[2].matrix_world=m@R(1,'Y');RL[3].matrix_world=m@R(200,'Y')
+def sentado(t,u):   # arranque: hundido en el sofá, le rugen las tripas
+    lights(all=1,tv=1.25+.5*nz(t*9,9));reloj_pared();g=sm(t,.48,.60);w_=math.sin((t-.48)*34)*math.exp(-max(0,t-.48)*3.2)*(t>.48);up=back(t,1.12,1.38)
+    x,y=-4.1,5.02
+    beto.pose((x,y,0),8,h=.60+.012*w_,lean=-15+7*g,twist=2*w_,head=(4*(1-g),4+20*g-24*up,-9*(1-g)+4*w_),hL=(.045,-.185-.01*w_,.80+.012*w_),hR=mv((-.50,-.20,.86),(-.20,-.36,1.02),up),fL=(.16,-.66,.085),fR=(-.20,-.60,.085),fpL=10*max(0,math.sin(t*13)),lid=.52-.50*g+.9*(1 if .20<t<.27 else 0),brow=10*g,browh=.022*g,gaze=(0,-20*g*(1-up)),mouth=.04+.22*up,smile=1.0*up,handrot=(-60,0))
+    k=eo(t,-.05,.62);h=beto.H.translation;put('key',(-3.45,3.5,1.75),h,9+2*nz(t*9,9),(.62,.80,1));put('rim',(-2.7,5.5,2.1),h,9,(1,.7,.42));q=sm(t,1.10,1.42)
+    cam(t,mv(mv((-3.42,2.45,1.20),(-3.68,3.15,1.22),k),(-3.76,3.62,1.30),q),mv(mv((-3.86,5.2,1.20),(-4.0,5.2,1.14),k),(-4.07,5.2,1.22),q),27,f=3,foc=(-4.1,4.9,1.3),shake=1,roll=-3*(1-k))
+def movil(t,u):     # subjetivo: el pedido
+    lights(all=1,tv=1+.3*nz(t*7,9),tel=.5);sofa_b(t)
+    for k in('head','hair','hairc','eye','eye2','lid','lid2','lod','lod2','brow','brow2','mouth','teeth','neck'):sh(beto.P[k],False)
+    for o in UI:sh(o,True)
+    tp=sm(t,1.66,1.76)-sm(t,1.80,1.92);m=T((-4.10,4.50,1.22))@R(180+4,'Z')@R(40,'X');PHONE.matrix_world=m@S(1.25)
+    UI[0].matrix_world=m@S(1.25);n=UI[2].matrix_basis
+    rt=(T((-4.1,5.02,0))@R(8,'Z')).inverted();th=m@V((-.026+.016*tp,-.035+.020*tp,-.105+.05*tp));a=(m@V((.060,.014,-.055)));b=m@V((-.088+.022*tp,.02-.03*tp,-.095+.02*tp))
+    beto.pose((-4.1,5.02,0),8,h=.60,lean=-9,hL=tuple(rt@b),hR=tuple(rt@a),fL=(.15,-.62,.085),fR=(-.20,-.56,.085),handrot=(20,-20))
+    for k in('head','hair','hairc','eye','eye2','lid','lid2','lod','lod2','brow','brow2','mouth','teeth','neck'):sh(beto.P[k],False)
+    c=m.translation;put('key',(-3.6,5.3,2.1),c,4,(1,.8,.6));nn=(m.to_3x3()@V((0,-1,0)));up_=m.to_3x3()@V((0,0,1))
+    cam(t,c+nn*(.50-.10*u)+up_*-.03,c+V((0,0,-.005)),44,f=4,foc=c,shake=.5,roll=3-2*u)
 def sofa_cu(t,u):
     lights(all=1,tv=1.1+.4*nz(t*7,9),tel=1.3);k=sm(t,wt('01',8),wt('01',8)+.3);sofa_b(t,.05+.1*k,.9*k,k*2)
     h=beto.H.translation;cam(t,h+V((.42-.14*u,-1.18+.22*u,.0)),h+V((.0,-.04,-.03)),42,f=1.8,foc=h+V((0,-.2,0)))
@@ -340,7 +365,7 @@ def mirilla2(t,u):
     repa.pose((1.02-.20*z,3.0,0),-90,lean=8+6*z,cap=True,salsa=True,lid=.30*(1-a),low=.12*z,brow=-7*z,mouth=.03+.30*z,smile=.2+.8*z,head=(0,30*(1-a)-7*z,9*a*(1-z)-5*z),gaze=(0,0));h=repa.H.translation
     put('key',(.06,2.55,1.20),h,9,(1,.80,.58));put('rim',(1.8,4.0,2.2),h,12,(.3,.75,1));cam(t,(.035,3.0,1.62),(1.2,3.0,mix(1.58,1.56,z)),mix(15,18.5,z),f=8,foc=h+V((-.2,0,0)),shake=.3,roll=-3*z)
 SH=[(a,b,globals()[n]) for a,b,n in TL['shots']]
-LIV={'reloj','sofa_wide','sofa_cu'};DOO={'abre','sosvos','reac','susurro','ehh','confiesa','gorra','mirilla1','mirilla2','adentro','agarra','mordisco'}
+LIV={'sentado','movil','reloj','sofa_wide','sofa_cu'};DOO={'abre','sosvos','reac','susurro','ehh','confiesa','gorra','mirilla1','mirilla2','adentro','agarra','mordisco'}
 def frame(f):
     global NEAR;NEAR=None
     t=(f+.5)/FPS;reset()
