@@ -184,7 +184,8 @@ def wt(l,w_,d=0):  # instante de una palabra
     return W[l][w_]+d
 def blink(t,s=0):
     k=(t+s*1.7)%2.9;return 1 if k<.07 else .6 if k<.13 else 0
-def talk(t,g=1.0):return cl(ENV[min(int(t*FPS),len(ENV)-1)]*g)
+EXTRA=False
+def talk(t,g=1.0):return 0 if EXTRA else cl(ENV[min(int(t*FPS),len(ENV)-1)]*g)
 def caja(M0,open_=0,pz=PZ,show=True):
     sh(BOX,True);sh(LIDB,True);sh(LT,True);BOX.matrix_world=M0;LIDB.matrix_world=M0@T((0,.19,.047))@R(-open_,'X')
     for o in pz:sh(o,show and open_>4)
@@ -366,11 +367,11 @@ def mirilla2(t,u):
     put('key',(.06,2.55,1.20),h,9,(1,.80,.58));put('rim',(1.8,4.0,2.2),h,12,(.3,.75,1));cam(t,(.035,3.0,1.62),(1.2,3.0,mix(1.58,1.56,z)),mix(15,18.5,z),f=8,foc=h+V((-.2,0,0)),shake=.3,roll=-3*z)
 SH=[(a,b,globals()[n]) for a,b,n in TL['shots']]
 LIV={'sentado','movil','reloj','sofa_wide','sofa_cu'};DOO={'abre','sosvos','reac','susurro','ehh','confiesa','gorra','mirilla1','mirilla2','adentro','agarra','mordisco'}
-def frame(f):
+def frame(f,cut=None):
     global NEAR;NEAR=None
     t=(f+.5)/FPS;reset()
     for a,b,fn in SH:
-        if a<=t<b:break
+        if (abs(b-cut)<1e-6 if cut else a<=t<b):break
     NEAR='liv' if fn.__name__ in LIV else 'door' if fn.__name__ in DOO else None
     (fn(t,(t-a)/(b-a),True) if (fn is timbre and a>20) else fn(t,(t-a)/(b-a)))
 if __name__=='__main__':
@@ -379,6 +380,15 @@ if __name__=='__main__':
     else:
         a,b,st=map(int,sys.argv[2].split(':'));fr=list(range(a,b,st));out=sys.argv[3]
     os.makedirs(out,exist_ok=True)
+    if mode=='ext':
+        EXTRA=True
+        for i in fr:
+            c,e=TL['ext'][i];ci=math.ceil(c*FPS-.5)
+            for j in range(round(e*FPS)):
+                fp=f'{out}/x{i}_{j:02d}.jpg'
+                if os.path.exists(fp):continue
+                sc.cycles.seed=ci+j+5000;frame(ci+j,c);r.filepath=fp+'.tmp.jpg';bpy.ops.render.render(write_still=True);os.rename(fp+'.tmp.jpg',fp);print('X',i,j,flush=True)
+        sys.exit()
     for f in fr:
         fp=f'{out}/{f:05d}.jpg'
         if os.path.exists(fp) and mode!='frames':continue

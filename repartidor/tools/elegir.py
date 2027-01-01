@@ -1,6 +1,6 @@
 # copia las tomas elegidas, ajusta pausas y guarda los tiempos de cada palabra
 import sys,json,numpy as np,soundfile as sf
-S=sys.argv[1];J=json.load(open(S+'/j_all.json'));PICK={'01':1,'02':0,'03':3,'04':3,'05':3,'06':3,'07':1,'08':3,'09':1,'10':0,'11':4,'12':4};MAX={'05':.28,'07':.36};out={}
+S=sys.argv[1];J=json.load(open(S+'/j_all.json'));PICK={'01':9,'02':0,'03':3,'04':3,'05':3,'06':3,'07':1,'08':3,'09':1,'10':0,'11':4,'12':4};MAX={'05':.28,'07':.36};out={}
 for k,n in PICK.items():
     q=J[f'{k}_{n}'];a,sr=sf.read(f'{S}/{k}_{n}.wav');a=a if a.ndim==1 else a.mean(1);w=[list(x) for x in q['w']]
     for g,d in q['g']:

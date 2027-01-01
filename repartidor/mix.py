@@ -3,8 +3,9 @@ import sys,json,numpy as np,soundfile as sf,os
 sys.path.insert(0,os.environ['LIB']+'/core/audio')
 from sfx import *
 from scipy.signal import fftconvolve
-TL=json.load(open('timeline.json'));D=TL['dur'];N=int(D*SR);w=TL['w'];o=TL['o'];rng=np.random.default_rng(4);mus=np.zeros((N,2));fx=np.zeros((N,2));T=np.arange(N)/SR
-def put(b,s,at,g=1.,pan=0.):
+TL=json.load(open('timeline.json'));FR=24;EX=[(c,round(e*FR)/FR) for c,e in TL['ext']];mp=lambda a:a+sum(e for c,e in EX if c<=a+1e-6);D0=TL['dur'];D=D0+sum(e for _,e in EX);N=int(D*SR);w=TL['w'];o=TL['o'];rng=np.random.default_rng(4);mus=np.zeros((N,2));fx=np.zeros((N,2));T=np.arange(N)/SR
+def put(b,s,at,g=1.,pan=0.):put0(b,s,mp(at),g,pan)
+def put0(b,s,at,g=1.,pan=0.):
     i=int(at*SR)
     if i>=N:return
     s=s[:N-i];b[i:i+len(s),0]+=s*g*np.cos((pan+1)*np.pi/4);b[i:i+len(s),1]+=s*g*np.sin((pan+1)*np.pi/4)
@@ -41,7 +42,7 @@ def drone(a,b,f=55,g=.05):
 off0=w['10'][4];BED=.022
 # cama de fondo: suave y continua (marimba + bajo + escobillas + colchón), nunca por encima de la voz
 bed=np.zeros((N,2))
-def bedput(x,at,g,pan=0):put(bed,x,at,g,pan)
+def bedput(x,at,g,pan=0):put0(bed,x,at,g,pan)
 def mar(f,d=.9):
     t=t_(d);return norm(np.sin(2*np.pi*f*t)*np.exp(-t*6)+.22*np.sin(2*np.pi*3.93*f*t)*np.exp(-t*22)+.06*noise(d)*np.exp(-t*220))
 CH=[(57,(60,64,69)),(57,(60,64,67)),(53,(60,65,69)),(52,(59,62,68))];MEL=[(0,76),(1.5,72),(2,71),(3,72),(4,69),(6,64),(6.5,67),(8,69),(9.5,72),(10,74),(11,72),(12,71),(13.5,68),(14,71),(15,64)]
@@ -56,17 +57,17 @@ for b in range(nb):
     t=t_(bar+.3);pad=sum(np.sin(2*np.pi*m(n_)*t+n_)+.5*np.sin(2*np.pi*m(n_)*1.004*t) for n_ in ch)*np.minimum(1,t/.4)*np.clip((bar+.3-t)/.3,0,1);bedput(norm(lp(pad,1400)),a0,.11)
 for k in range(nb//4+1):
     for q,n_ in MEL:bedput(mar(m(n_),1.),k*4*bar+q*bt,.26,.25*(-1)**int(q))
-bed=np.stack([lp(bed[:,c],6500) for c in(0,1)],1);ap=np.clip((T-off0)/.25,0,1)*np.clip((TL['on']+.25-T)/.25,0,1);bed*=(1-.75*ap)[:,None]   # en el apagón casi desaparece
+bed=np.stack([lp(bed[:,c],6500) for c in(0,1)],1);ap=np.clip((T-mp(off0))/.25,0,1)*np.clip((mp(TL['on'])+.25-T)/.25,0,1);bed*=(1-.75*ap)[:,None]   # en el apagón casi desaparece
 bed*=BED/np.sqrt(np.mean(bed**2))
 for a in(w['02'][7],):put(mus,boom(44,1.9),a,.26);[put(mus,np.sin(2*np.pi*m(n)*t_(1.1))*np.exp(-t_(1.1)*3),a,.05,p) for n,p in((57,-.5),(60,0),(63,.5),(66,.2))]
 # --- ambiente
-fx+=np.stack([lp(noise(D),300),lp(noise(D),300)],1)[:N]*.012*(1-((T>31.69)&(T<33.33)))[:,None]
+fx+=np.stack([lp(noise(D),300),lp(noise(D),300)],1)[:N]*.012*(1-((T>mp(31.69))&(T<mp(33.33))))[:,None]
 t=t_(.75);gr0=norm(lp(np.sign(np.sin(2*np.pi*np.cumsum(70+26*np.sin(2*np.pi*3.1*t)+9*rng.standard_normal(len(t)).cumsum()/900)/SR)),300)*np.sin(np.pi*t/.75)**1.1);put(fx,gr0,.46,.30)   # tripas
 put(fx,pop(),1.14,.14);put(fx,whoosh(.22),1.30,.12);put(fx,click(1.5),1.76,.35);put(fx,pop(),1.77,.16)
 tt=t_(.13);put(fx,np.sin(2*np.pi*1320*tt)*np.hanning(len(tt)),2.55,.10);put(fx,np.sin(2*np.pi*1760*tt)*np.hanning(len(tt)),2.66,.10)
 timbre(TL['bell0']);timbre(TL['bell'])
 a=w['02'][3];put(fx,clack(.8),a-.12,.28);put(fx,creak(),a,.16)
-for c in(1.98,5.72,7.02,7.72,10.36,14.46,18.17,21.0,26.36):put(fx,whoosh(.3),c-.13,.16,(-1)**int(c)*.3)
+for c in(1.98,5.72,7.02,7.72,10.36,14.46,18.17,21.0,26.36):put0(fx,whoosh(.3),mp(c+.06)-.16,.16,(-1)**int(c)*.3)
 put(fx,boom(60,.5),7.1,.4);put(fx,pop(),7.1,.2)
 put(fx,norm(bp(noise(.5),400,2200)*np.sin(np.pi*t_(.5)/.5)**2),7.15,.06)
 tt=t_(.3);put(fx,np.sin(2*np.pi*(380*tt+500*tt**2))*np.sin(np.pi*tt/.3),w['04'][2]-.02,.09)
@@ -91,11 +92,15 @@ put(fx,bell(523,1.2),on+.2,.08);put(fx,pop(),w['11'][9],.16);put(fx,pop(),w['11'
 n=norm(bp(noise(.75),500,2400)*np.sin(np.pi*t_(.75)/.75)**2);put(fx,n,o['12']+.0,.05)
 # --- voz
 import soxr
-v=soxr.resample(np.load('out/voz.npy').astype(float),44100,SR);v=np.pad(v,(0,N))[:N];v=hp(v,80);ks=sorted(o)
+v=soxr.resample(np.load('out/voz.npy').astype(float),44100,SR);N0=int(D0*SR);v=np.pad(v,(0,N0))[:N0];v=hp(v,80);ks=sorted(o)
 for i,q in enumerate(ks):   # nivela frase a frase
-    a,b=int((o[q]-.03)*SR),int(((o[ks[i+1]]-.03) if i<11 else D)*SR);z=v[a:b];m_=np.abs(z).max();z=compress(z/m_*.9);v[a:b]=z*(.16/np.sqrt(np.mean(z[np.abs(z)>.03]**2)))
+    a,b=int((o[q]-.03)*SR),int(((o[ks[i+1]]-.03) if i<11 else D0)*SR);z=v[a:b];m_=np.abs(z).max();z=compress(z/m_*.9);v[a:b]=z*(.16/np.sqrt(np.mean(z[np.abs(z)>.03]**2)))
+v0=v;v=np.zeros(N)
+for i,q in enumerate(ks):
+    a=int((o[q]-.03)*SR);b=int(((o[ks[i+1]]-.03) if i<11 else D0)*SR);p=int((mp(o[q])-.03)*SR);z=v0[a:b][:N-p];v[p:p+len(z)]+=z
 V=np.stack([v,v],1)*.72;V=rev(V,.9,.07)
 e=np.convolve(np.abs(v),np.ones(int(.12*SR))/int(.12*SR),'same');e=np.clip(e/.05,0,1);k=int(.1*SR);e=np.convolve(e,np.ones(k)/k,'same');bg=(rev(mus,1.2,.18)*.8+rev(fx,1.,.16)*.72)*(1-.5*e)[:,None]+rev(bed,1.3,.2)*(1-.28*e)[:,None]
 x=V+bg*.95;x[-int(.06*SR):]*=np.linspace(1,0,int(.06*SR))[:,None]
 x=np.stack([limit(x[:,c]/max(1,np.abs(x).max()/1.2)) for c in(0,1)],1);sf.write('out/mix.wav',x,SR,subtype='PCM_24')
+w={q:[mp(x) for x in w[q]] for q in w}
 print('voz/fondo dB',{q:round(20*np.log10(np.sqrt(np.mean(V[int(w[q][0]*SR):int((w[q][-1]+.3)*SR)]**2))/np.sqrt(np.mean(bg[int(w[q][0]*SR):int((w[q][-1]+.3)*SR)]**2))),1) for q in w})

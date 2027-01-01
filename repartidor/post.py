@@ -10,6 +10,13 @@ def word(s,key,sz):
     if k not in cache:
         f=fo[sz];x0,y0,x1,y1=f.getbbox(s);P=40;im=Image.new('RGBA',(x1-x0+2*P,sz*2));d=ImageDraw.Draw(im);o=(P-x0,sz//3);d.text((o[0],o[1]+7),s,font=f,fill=(12,10,24,255),stroke_width=11,stroke_fill=(12,10,24,255));d.text(o,s,font=f,fill=(64,232,214) if key else (255,246,224),stroke_width=9,stroke_fill=(20,16,38));cache[k]=np.array(im).astype(np.float32)
     return cache[k]
+EX=[] if HK else TL['ext'];mp=lambda a:a+sum(round(e*FPS)/FPS for c,e in EX if c<=a+1e-6)
+SEQ=[]
+for f_ in range(round(TL['dur']*FPS)):
+    for i_,(c_,e_) in enumerate(EX):
+        if f_==int(np.ceil(c_*FPS-.5)):SEQ+=[f'x{i_}_{j:02d}' for j in range(round(e_*FPS))]
+    SEQ.append(f'{f_:05d}')
+F1=min(F1,len(SEQ));SUB=[(mp(x),mp(x)+min([y]+[c for c,_ in EX if c>x])-x,q) for x,y,q in TL['sub']]
 WH={} if HK else {2.0:1,5.75:-1,7.05:1,10.4:1,14.5:-1,18.2:1,21.05:-1,26.4:1}
 yy,xx=np.mgrid[:H,:W];vig=(1-.30*np.clip(np.hypot((xx-W/2)/W,(yy-H/2)/H)*1.35-.35,0,1)**1.5)[...,None].astype(np.float32);rng=np.random.default_rng(1);GR=[cv2.GaussianBlur(rng.standard_normal((H,W,1)).astype(np.float32),(0,0),.8)[...,None]*3.4 for _ in range(6)]
 if HK:   # lente de mirilla: abombado, aro y aberración de color
@@ -19,11 +26,11 @@ if HK:   # lente de mirilla: abombado, aro y aberración de color
     EDG=np.clip((1-rr)/.035,0,1)[...,None]*(1-.75*np.clip((rr-.62)/.38,0,1)**1.6)[...,None];ANG=np.arctan2(dy,dx);RING=(np.exp(-((rr-1.022)/.014)**2)*(.35+.65*np.clip(np.cos(ANG+2.2),0,1)**2))[...,None]*np.array([40,120,190])
 pr=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','24','-i','-','-c:v','libx264','-crf','15','-preset','medium','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-vf','scale=out_color_matrix=bt709',sys.argv[3]],stdin=subprocess.PIPE)
 for f in range(F0,F1):
-    t=(f+.5)/FPS;a=cv2.imread(f'{FD}/{f:05d}.jpg');a=cv2.resize(a,(W,H),interpolation=cv2.INTER_LANCZOS4).astype(np.float32)
+    t=(f+.5)/FPS;a=cv2.imread(f'{FD}/{SEQ[f]}.jpg');a=cv2.resize(a,(W,H),interpolation=cv2.INTER_LANCZOS4).astype(np.float32)
     if HK and (t<.95 or t>=2.15):a=np.stack([cv2.remap(a[...,c],*mp[c],cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT) for c in range(3)],-1)
     a=a+.45*(a-cv2.GaussianBlur(a,(0,0),1.6))
     s=cv2.resize(a,(W//4,H//4),interpolation=cv2.INTER_AREA);b=cv2.GaussianBlur(np.clip(s-165,0,None),(0,0),14);a=a+.75*cv2.resize(b,(W,H))
-    for c,d in WH.items():
+    for c,d in ((mp(c_),d_) for c_,d_ in WH.items()):
         dt=t-c
         if -.13<dt<.15:
             k=1-abs(dt)/(.13 if dt<0 else .15);n=int(420*k**1.4)|1;sh=int((-1 if dt<0 else 1)*d*-260*k**2)
@@ -32,7 +39,7 @@ for f in range(F0,F1):
     a=g*255+GR[f%6]*(.35+.65*(1-L))*(L>.004)
     if HK and (t<.95 or t>=2.15):a=a*EDG+RING
     if HK and t>3.12:a=a*0
-    for x,y,wd in TL['sub']:
+    for x,y,wd in SUB:
         if x-.02<=t<y:
             p=min(1,(t-x+.02)/.13);sc=.72+.28*(1+2.2*(p-1)**3+1.2*(p-1)**2);key=wd in KEY;sz=int((118 if key else 100)*sc/2)*2;sz=max(70,min(150,sz))
             while sz>72 and fo[sz].getlength(wd.upper())>880:sz-=2
