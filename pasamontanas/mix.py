@@ -38,49 +38,32 @@ def drone(a,b,f=55,g=.05):
     t=T;e=np.clip((t-a)/.6,0,1)*np.clip((b-t)/.12,0,1)
     for q,am in((1,1),(1.5,.5),(1.189,.45),(2.0,.25)):
         for c,dt in((0,-.3),(1,.3)):mus[:,c]+=g*am*e*(np.sin(2*np.pi*(f*q+dt)*t)+.3*np.sin(4*np.pi*(f*q+dt)*t+1))*(1+.3*np.sin(2*np.pi*.4*t+q))
-# --- música propia: indie soñador (guitarra con coro y eco, bajo redondo, batería con swing). SINMUS=1 la quita
-BED=.030;bed=np.zeros((N,2));BPM=92.
+# --- música propia de suspense: zumbido grave, tictac, latido, cuerdas pellizcadas sigilosas y campanita. SINMUS=1 la quita
+BED=.021;bed=np.zeros((N,2));BPM=96.
 def bedput(x,at,g,pan=0):put0(bed,x,at,g,pan)
-from scipy.signal import lfilter
-def gui(f,d=1.1,br=.5,mute=1.):   # cuerda pulsada (Karplus-Strong) 
-    n=int(d*SR);P_=SR/f;L_=int(P_-.5);fr=P_-.5-L_;e=np.zeros(n);x=rng.uniform(-1,1,L_);x=lp(np.r_[x,x,x],1200+5200*br)[L_:2*L_];x-=np.roll(x,L_//5)*.8;e[:L_]=x
-    c=.9965*mute;A_=np.zeros(L_+3);A_[0]=1;A_[L_]-=c*.5*(1-fr);A_[L_+1]-=c*.5;A_[L_+2]-=c*.5*fr
-    return norm(lfilter([1.],A_,e)*np.clip((d-t_(d)[:n])/.05,0,1))
-def coro(x,pr=.9,dep=.0022):   # dos voces desafinadas, izquierda y derecha
-    n=np.arange(len(x));return [np.interp(n-SR*(.011+dep*np.sin(2*np.pi*pr*n/SR+ph)),n,x) for ph in(0,2.1)]
-def mar(f,d=.9):return norm(gui(f,d,.35))
+def mar(f,d=.9):t=t_(d);return norm((np.sin(2*np.pi*f*t)+.4*np.sin(4*np.pi*f*t)*np.exp(-t*9)+.2*np.sin(8*np.pi*f*t)*np.exp(-t*25))*np.exp(-t*5)*np.minimum(1,t/.003))
+def piz(f,d=.45):t=t_(d);return norm(sum(np.sin(2*np.pi*f*h*t)/h**1.3*np.exp(-t*(7+4*h)) for h in range(1,7))*np.minimum(1,t/.002))
+def camp(f,d=2.2):t=t_(d);return norm((np.sin(2*np.pi*f*t)+.5*np.sin(2*np.pi*f*2.76*t)*np.exp(-t*4)+.2*np.sin(2*np.pi*f*5.4*t)*np.exp(-t*9))*np.exp(-t*2.2)*np.minimum(1,t/.003))
 bt=60/BPM;bar=4*bt;nb=int(D/bar)+2;CU0=o['11']-.15;CU1=o['12']-.1
 def voz_(a0):return CU0-.05<a0<CU1
-CH=[(38,(57,61,64,66)),(37,(56,59,64,68)),(42,(57,61,64,69)),(40,(56,59,64,66))]   # Re7M · Do#m7 · Fa#m7 · Mi6
-ARP=[(0,0),(.5,2),(1,3),(1.75,2),(2.25,1),(2.75,3),(3.5,2)];NG=int(nb*bar*SR)+SR*3;G=np.zeros((NG,2))
-def gput(x,at,g,pan=0):
-    i=int(at*SR);e=min(NG,i+len(x));G[i:e,0]+=x[:e-i]*g*np.cos((pan+1)*np.pi/4);G[i:e,1]+=x[:e-i]*g*np.sin((pan+1)*np.pi/4)
-CU={}
-def cu(n_,d,br,mu=1.):
-    k=(n_,d,br,mu)
-    if k not in CU:CU[k]=gui(m(n_),d,br,mu)
-    return CU[k]
-kick=norm(np.sin(2*np.pi*(50*t_(.26)+85*(1-np.exp(-t_(.26)*45))/45))*np.exp(-t_(.26)*13));caja_=norm(.7*bp(noise(.2),1100,7000)*np.exp(-t_(.2)*21)+.5*np.sin(2*np.pi*185*t_(.2))*np.exp(-t_(.2)*28));hh=[norm(hp(noise(.06),7000)*np.exp(-t_(.06)*q)) for q in(90,60,110,75)]
-LD=[(4,1.5,73),(4,2.5,76),(4,3,78),(5,1,76),(5,2.5,71),(6,0,73),(6,1.5,69),(6,2.5,71),(7,0,68),(7,2,71)]
+RO=[38,38,34,33];TR=[(62,65,69),(62,65,68),(62,65,70),(61,64,69)]   # Re m · Re dis · Si b · La
+tk_=norm(bp(noise(.03),2200,5200)*np.exp(-t_(.03)*170));tk2=norm(bp(noise(.03),1400,3200)*np.exp(-t_(.03)*150))
+lat=norm(np.sin(2*np.pi*(46*t_(.3)+30*(1-np.exp(-t_(.3)*30))/30))*np.exp(-t_(.3)*12))
 for b_ in range(nb):
-    A0=b_*bar;ro,ch=CH[b_%4]
-    for q,st_,l,g in((0,0,.55,1),(.75,0,.22,.7),(1.5,7,.3,.8),(2,12,.25,.7),(2.5,0,.45,.95),(3.5,10 if b_%2 else 7,.28,.75)):
-        if voz_(A0+q*bt):continue
-        t=t_(l);f=m(ro+st_);gput(norm(np.tanh(1.5*np.sin(2*np.pi*f*t)+.35*np.sin(4*np.pi*f*t))*np.exp(-t*2.6)*np.minimum(1,t/.004)*np.clip((l-t)/.04,0,1)),A0+q*bt,.50*g)
-    for q,i in ARP:
-        if voz_(A0+q*bt):continue
-        for x,p in zip(coro(cu(ch[i],1.5,.45)),(-.65,.65)):gput(x,A0+q*bt,.22,p);gput(x,A0+(q+.75)*bt,.085,-p);gput(x,A0+(q+1.5)*bt,.035,p)
-    for q in(1,3):
-        if not voz_(A0+q*bt):[gput(cu(n_+12,.16,.8,.97),A0+q*bt+z*.006,.06,.35) for z,n_ in enumerate(ch)]
-    for q,g in((0,1),(1.66,.55),(2.5,.9)):gput(kick,A0+q*bt,.55*g)
-    for q in(1,3):gput(caja_,A0+q*bt,.26,.05)
-    for q in range(8):gput(hh[q%4],A0+(q//2+(.58 if q%2 else 0))*bt,(.05,.09)[q%2],.3)
-for k in range(nb//8+1):
-    for b_,q,n_ in LD:
-        a0=(k*8+b_)*bar+q*bt
-        if a0<D and not voz_(a0):
-            for x,p in zip(coro(cu(n_,1.6,.7),1.3,.0028),(-.4,.4)):gput(x,a0,.20,p);gput(x,a0+.75*bt,.09,-p);gput(x,a0+1.5*bt,.04,p)
-bed+=G[:N]
+    A0=b_*bar;r=RO[b_%4];q_=TR[b_%4]
+    if not voz_(A0) and not voz_(A0+bar*.9):   # cuerdas tremoladas muy suaves + grave
+        d=bar+.5;t=t_(d);en=np.minimum(1,t/.5)*np.clip((d-t)/.5,0,1);tr=.7+.3*np.sin(2*np.pi*7*t)
+        for z,n_ in enumerate(q_):bedput(norm(lp(sum(2*((m(n_)*q*t+p)%1)-1 for q,p in((1,0),(1.005,.4))),1300)*en*tr),A0,.055,(z-1)*.6)
+        bedput(norm((np.sin(2*np.pi*m(r)*t)+.5*np.sin(4*np.pi*m(r)*t)+.25*np.sin(6*np.pi*m(r)*t))*en),A0,.20)
+    for q in range(8):
+        if not voz_(A0+q*bt/2):bedput(tk_ if q%2==0 else tk2,A0+q*bt/2,.10,.3*(-1)**q)
+    for q,g in((0,1),(.45,.6),(2,1),(2.45,.6)):
+        if not voz_(A0+q*bt):bedput(lat,A0+q*bt,.34*g)
+    for q,n_ in zip((0,1,1.5,2.5,3,3.5),(r+24,q_[0],q_[1],q_[2],q_[1],q_[0]-1)):   # pasitos de puntillas
+        if not voz_(A0+q*bt):bedput(piz(m(n_)),A0+q*bt,.30,.25*(-1)**int(q*2));bedput(piz(m(n_)),A0+(q+.75)*bt,.07,-.5)
+    if b_%2==1:
+        for q,n_ in((2,q_[2]+12),(3,q_[1]+11)):
+            if not voz_(A0+q*bt):bedput(camp(m(n_)),A0+q*bt,.13,.35)
 # cumpleaños feliz (melodía de dominio público) debajo del canto
 HB=[(0,.75,67),(.75,.25,67),(1,1,69),(2,1,67),(3,1,72),(4,2,71),(6,.75,67),(6.75,.25,67),(7,1,69),(8,1,67),(9,1,74),(10,2,72)];ub=(CU1-CU0)/12.2
 for q,d_,n_ in HB:bedput(mar(m(n_+2),1.1),CU0+q*ub,.50);bedput(mar(m(n_-10),1.1),CU0+q*ub,.22,.4)
