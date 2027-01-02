@@ -8,6 +8,7 @@ from personajes import *
 ap = argparse.ArgumentParser(); ap.add_argument('out'); ap.add_argument('--f'); ap.add_argument('--parte', default='0/1'); ap.add_argument('--w', type=int, default=720); ap.add_argument('--spp', type=int, default=24); ap.add_argument('--hilos', type=int, default=4)
 A = ap.parse_args()
 ROLL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ep01_tirada.json')))['resultado']; CRACK = ROLL == 1
+from corte import CORTE
 # cortes (fotogramas a 12 fps)
 S1, S2, S3, S4, S5, S6, S7, END = 0, 50, 92, 126, 182, 210, 244, 324
 sin, cos, pi = math.sin, math.cos, math.pi
@@ -71,7 +72,22 @@ def beat(f, per=9.): x = (f % per) / per; return math.exp(-((x - .12) / .07) ** 
 
 def pose(f):
     breath = .07 * sin(f / 30 * 2 * pi); glow = 1 + .28 * beat(f, 9 if f < S2 else 6); pip.crack(0)
-    if f < S3:
+    if f >= 900:  # gancho: Pip ya se cae en el fotograma 0 y el ratón se lanza
+        h = f - 900; show('g', 'pip', 'mouse'); G.pose(z=.07 * sin(h / 30 * 2 * pi), jaw=.03)
+        M.bpy.context.view_layer.update(); W = G.root.matrix_world.copy(); up = V((.13, MY - .12, MZ + 2.72)); tz = nose_z(1.15, -6.5)
+        p = K(h, (0, REST + V((.12, 0, 0))), (3, REST + V((.75, 0, -.12)))) if h < 3 else {3: REST + V((.75, 0, -.12)), 4: REST + V((1.25, -.02, -.40)), 5: REST + V((1.75, -.06, -.85)), 6: REST + V((2.2, -.1, -1.5)), 7: REST + V((2.5, -.12, -2.3)), 8: REST + V((2.65, -.12, -2.95))}.get(h)
+        hang = REST + V((2.6, -.1, -2.75))
+        if p is None: p = K(h, (9, hang + V((0, 0, -.3))), (11, hang + V((0, 0, .12))), (13, hang), (16, hang + V((.1, 0, .9))), (20, up + V((0, 0, .15))), (22, up))
+        ang = K(h, (0, .22), (3, .75), (8, 2.3), (9, 2.5), (11, 2.2), (14, 2.3), (20, -.1), (22, 0))
+        ml = K(h, (1, (.2, MY + .9, MZ - 1.9)), (4, (.4, MY - .1, MZ + .75)), (8, (1.15, -6.5, tz + .02)), (14, (1.1, -6.45, tz + .02)), (20, (.05, MY, MZ + .12)), (22, (.13, MY, MZ)))
+        ly = K(h, (3, .1), (8, 1.55), (14, 1.45), (20, 0)); pull = K(h, (14, 0), (20, 1))
+        mr = Matrix.Translation(ml) @ Euler((0, ly, 0)).to_matrix().to_4x4()
+        free = [mr @ V((x * .8, -.5, 1.7)) for x in (-1, 1)]; hold = [p + V((x * .47, .05, -.12 - .25 * pull)) if pull > .5 else p + V((-.25, .1 * x, .5)) for x in (-1, 1)]
+        g = K(h, (5, 0), (8, 1)); hd = [a.lerp(b, g) for a, b in zip(free, hold)]
+        mouse.pose(W @ ml, (0, ly, 0), [W @ q for q in hd], eyes=K(h, (0, 1.4), (14, 1.4), (20, 1)), ears=K(h, (2, 1), (14, 1), (22, 0)), head=(K(h, (14, 0), (22, -.2)), 0, K(h, (4, 0), (8, .45), (14, .45), (20, 0))), wind=(-.4, .2, .3), t=h)
+        pip.pose(W @ p, (0, ang, 0), sq=1.06 if 5 <= h <= 8 else 1, glow=glow * 1.1)
+        d = K(h, (0, 12), (8, 15), (14, 12), (23, 13)); shot(W @ p, V((K(h, (0, 2.), (9, .8), (23, -.3)) * d / 20, -d, d * K(h, (0, .2), (9, .08), (23, .05)))), f, fstop=3, shake=.02)
+    elif f < S3:
         show('g', 'pip', 'mouse'); inh = K(f, (S2 + 10, 0), (S2 + 18, .35), (S2 + 21, .25), (S2 + 29, .7), (S2 + 32, .6), (S3 - 1, 1.))
         G.pose(tilt=-.14 * inh, z=breath, jaw=.03 + .55 * inh + .05 * sin(f / 30 * 2 * pi), brows=(.55 * inh,) * 2, squint=.5 * K(f, (S2 + 26, 0), (S3 - 2, 1)))
         M.bpy.context.view_layer.update(); W = G.root.matrix_world.copy()
@@ -144,14 +160,14 @@ def pose(f):
         wob = K(u, (57, .28), (62, -.22), (67, .2), (74, .14), (79, .16)) if u >= 57 else .12 * sin(u * .25); endang = .16 * sin(.9)
         an = wob if u < 74 else K(u, (74, .14), (79, endang)); q = p + V((an * .62, 0, 0)) if u >= 57 else p
         pip.pose(q, (0, an, 0), sq=1 - .16 * max(0, catch), glow=glow * (1 + (.5 * K(u, (5, 1), (14, 0)) if u >= 5 else 0)))
-        d = K(u, (0, 12), (10, 13), (26, 20), (50, 21), (79, 9.5)); shot(q, V((K(u, (0, -1.), (79, 2.)) * d / 20, -d, d * K(u, (0, .3), (26, .16), (79, .22)))), f, fstop=K(u, (0, 2.5), (26, 5), (60, 4), (79, 1.6)))
+        d = K(u, (0, 12), (10, 13), (26, 20), (50, 20), (79, 12)); shot(q, V((K(u, (0, -1.), (79, 2.)) * d / 20, -d, d * K(u, (0, .3), (26, .16), (79, .22)))), f, fstop=K(u, (0, 2.5), (26, 5), (60, 4), (79, 1.6)))
 
 r = M.sc.render; r.engine = 'CYCLES'; c = M.sc.cycles; c.device = 'CPU'; c.samples = A.spp; c.use_adaptive_sampling = True; c.adaptive_threshold = .08; c.adaptive_min_samples = 6; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.denoising_quality = 'BALANCED'; c.max_bounces = 2; c.diffuse_bounces = 2; c.glossy_bounces = 2; c.transmission_bounces = 1; c.caustics_reflective = c.caustics_refractive = False; c.sample_clamp_indirect = 3
 r.use_persistent_data = True; r.resolution_x = A.w; r.resolution_y = A.w * 16 // 9; r.image_settings.file_format = 'PNG'; r.threads_mode = 'FIXED'; r.threads = A.hilos
 M.sc.view_settings.view_transform = 'AgX'; M.sc.view_settings.look = 'AgX - Medium High Contrast'; M.sc.view_settings.exposure = .35
 if __name__ == '__main__':
     import time
-    i, n = map(int, A.parte.split('/')); fs = [int(x) for x in A.f.split(',')] if A.f else [f for f in range(END) if f % n == i]
+    i, n = map(int, A.parte.split('/')); fs = [int(x) for x in A.f.split(',')] if A.f else [f for k, f in enumerate(CORTE) if k % n == i]
     os.makedirs(A.out, exist_ok=True); print('objetos', len(bpy.data.objects), flush=True)
     for f in fs:
         p = os.path.join(A.out, f'{f:04d}.png')
