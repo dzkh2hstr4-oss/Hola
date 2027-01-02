@@ -81,6 +81,7 @@ class Giant:
         for i, x in enumerate((-1, 1)):
             s.lid[i].rotation_euler = (-1.25 * lids[i] , 0, 0)
             for q in s.eye[i].children: q.hide_render = lids[i] < .06
+            s.iris[i].hide_render = lids[i] < .22
             s.brow[i].location = (x * (2.8 - .25 * squint), -4.75, 3.75 + brows[i] - .45 * squint); s.brow[i].rotation_euler = (0, x * (.10 - .32 * squint + .2 * brows[i]), 0)
             s.eye[i].rotation_euler = (look[1], 0, look[0])
 

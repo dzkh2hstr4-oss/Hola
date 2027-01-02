@@ -73,7 +73,7 @@ def beat(f, per=9.): x = (f % per) / per; return math.exp(-((x - .12) / .07) ** 
 def pose(f):
     breath = .07 * sin(f / 30 * 2 * pi); glow = 1 + .28 * beat(f, 9 if f < S2 else 6); pip.crack(0)
     if f >= 900:  # gancho: Pip ya se cae en el fotograma 0 y el ratón se lanza
-        h = f - 900; show('g', 'pip', 'mouse'); G.pose(z=.07 * sin(h / 30 * 2 * pi), jaw=.03)
+        h = f - 900; show('g', 'pip', *(['mouse'] if h > 1 else [])); G.pose(z=.07 * sin(h / 30 * 2 * pi), jaw=.03)
         M.bpy.context.view_layer.update(); W = G.root.matrix_world.copy(); up = V((.13, MY - .12, MZ + 2.72)); tz = nose_z(1.15, -6.5)
         p = K(h, (0, REST + V((.12, 0, 0))), (3, REST + V((.75, 0, -.12)))) if h < 3 else {3: REST + V((.75, 0, -.12)), 4: REST + V((1.25, -.02, -.40)), 5: REST + V((1.75, -.06, -.85)), 6: REST + V((2.2, -.1, -1.5)), 7: REST + V((2.5, -.12, -2.3)), 8: REST + V((2.65, -.12, -2.95))}.get(h)
         hang = REST + V((2.6, -.1, -2.75))
