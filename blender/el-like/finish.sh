@@ -1,0 +1,2 @@
+# grade + upscale the rendered frames into the base clip   usage: finish.sh [outfile]
+cd /root/work; ffmpeg -v error -y -framerate 24 -i fr/%05d.jpg -vf "scale=1080:1920:flags=lanczos,eq=contrast=1.10:brightness=0.035:saturation=1.22:gamma=1.10,unsharp=5:5:0.45:3:3:0,vignette=PI/7,format=yuv420p" -c:v libx264 -preset medium -crf 15 -movflags +faststart ${1:-/home/user/Hola/public/el-like/base.mp4}

@@ -8,3 +8,6 @@ out
 
 # daily build intermediates
 public/daily
+
+# El Like: clip base renderizado en Blender y mezcla
+public/el-like

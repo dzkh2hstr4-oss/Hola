@@ -1,0 +1,1269 @@
+[
+{
+"text": "SON LAS DOS DE",
+"from": 0.25,
+"to": 1.03,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "LA MAÑANA",
+"from": 1.03,
+"to": 1.79,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "DEBERÍAS",
+"from": 1.79,
+"to": 2.23,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "ESTAR",
+"from": 2.23,
+"to": 2.49,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "DURMIENDO",
+"from": 2.49,
+"to": 3.2199999999999998,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "PERO",
+"from": 3.356,
+"to": 3.516,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "NO",
+"from": 3.516,
+"to": 3.996,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "ESTÁS",
+"from": 3.996,
+"to": 4.296,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "COTILLEANDO EL",
+"from": 4.296,
+"to": 4.916,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "PERFIL DE TU",
+"from": 4.916,
+"to": 5.596,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "EX",
+"from": 5.596,
+"to": 6.026000000000001,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "FOTO EN LA",
+"from": 6.227,
+"to": 6.71,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "MONTAÑA",
+"from": 6.71,
+"to": 7.47,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "FOTO EN LA",
+"from": 7.47,
+"to": 7.97,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "PLAYA",
+"from": 7.97,
+"to": 8.66,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "ESPERA",
+"from": 9.01,
+"to": 9.59,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "¡ESA ES DE",
+"from": 9.59,
+"to": 10.09,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "HACE",
+"from": 10.09,
+"to": 10.27,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "SEIS",
+"from": 10.27,
+"to": 10.47,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "AÑOS!",
+"from": 10.47,
+"to": 10.96,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "Y ENTONCES",
+"from": 11.248,
+"to": 11.748,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "TU DEDO TE",
+"from": 11.748,
+"to": 12.388,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "TRAICIONA",
+"from": 12.388,
+"to": 13.208,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "LE HAS DADO",
+"from": 13.208,
+"to": 13.728,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "LIKE",
+"from": 13.728,
+"to": 14.198,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "¡NO",
+"from": 14.446,
+"to": 14.926,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "NO",
+"from": 14.926,
+"to": 15.226,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "NO",
+"from": 15.226,
+"to": 15.426,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "NO",
+"from": 15.426,
+"to": 15.606,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "NO!",
+"from": 15.606,
+"to": 15.916,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "LO QUITAS EN",
+"from": 16.032,
+"to": 16.812,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "MEDIO",
+"from": 16.812,
+"to": 17.052,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "SEGUNDO",
+"from": 17.052,
+"to": 17.772,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "PERO",
+"from": 17.772,
+"to": 18.012,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "LA",
+"from": 18.012,
+"to": 18.192,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "NOTIFICACIÓN",
+"from": 18.192,
+"to": 18.992,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "YA LE HA",
+"from": 18.992,
+"to": 19.792,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "LLEGADO",
+"from": 19.792,
+"to": 20.381999999999998,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "ASÍ QUE HACES",
+"from": 20.648,
+"to": 21.308,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "LO QUE HARÍA",
+"from": 21.308,
+"to": 21.768,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "CUALQUIER",
+"from": 21.768,
+"to": 22.148,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "PERSONA",
+"from": 22.148,
+"to": 22.668,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "MADURA",
+"from": 22.668,
+"to": 23.238,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "TE PONES UN",
+"from": 23.364,
+"to": 23.823,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "PASAMONTAÑAS",
+"from": 23.823,
+"to": 24.643,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "Y TREPAS",
+"from": 24.643,
+"to": 25.183,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "POR SU",
+"from": 25.183,
+"to": 25.523,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "FACHADA",
+"from": 25.523,
+"to": 26.072999999999997,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "EL PLAN ES",
+"from": 26.276,
+"to": 26.8,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "PERFECTO",
+"from": 26.8,
+"to": 27.46,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "ENTRAR POR LA",
+"from": 27.46,
+"to": 28.04,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "VENTANA",
+"from": 28.04,
+"to": 28.6,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "COGER",
+"from": 28.6,
+"to": 28.82,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "SU MÓVIL",
+"from": 28.82,
+"to": 29.36,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "Y BORRAR",
+"from": 29.36,
+"to": 29.94,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "LAS PRUEBAS",
+"from": 29.94,
+"to": 30.689999999999998,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "ELLA",
+"from": 30.868,
+"to": 31.068,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "DUERME",
+"from": 31.068,
+"to": 31.688,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "EL MÓVIL",
+"from": 31.688,
+"to": 32.168,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "BRILLA",
+"from": 32.168,
+"to": 32.788,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "ESTIRAS",
+"from": 32.788,
+"to": 33.208,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "LA MANO",
+"from": 33.208,
+"to": 33.818,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "¡Y DE DEBAJO",
+"from": 34.049,
+"to": 34.589,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "DE LA CAMA",
+"from": 34.589,
+"to": 35.129,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "SALE",
+"from": 35.129,
+"to": 35.589,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "OTRO!",
+"from": 35.589,
+"to": 36.079,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "¿Y TÚ QUIÉN",
+"from": 36.432,
+"to": 36.932,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "ERES?",
+"from": 36.932,
+"to": 37.422,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "TRANQUI",
+"from": 37.581,
+"to": 38.291,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "YO SOLO",
+"from": 38.521,
+"to": 38.901,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "VENGO A BORRAR",
+"from": 38.901,
+"to": 39.641,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "UN LIKE",
+"from": 39.641,
+"to": 40.251,
+"hot": true,
+"speaker": "C"
+},
+{
+"text": "¿TÚ TAMBIÉN?",
+"from": 40.396,
+"to": 41.026,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "YO",
+"from": 41.156,
+"to": 41.596,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "EL DE LA FOTO",
+"from": 41.596,
+"to": 42.176,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "DE LA PLAYA",
+"from": 42.176,
+"to": 42.776,
+"hot": true,
+"speaker": "P"
+},
+{
+"text": "NOVATO",
+"from": 42.958,
+"to": 43.638,
+"hot": true,
+"speaker": "C"
+},
+{
+"text": "YO",
+"from": 43.638,
+"to": 44.378,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "EL DE SU",
+"from": 44.378,
+"to": 45.278,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "CUMPLEAÑOS",
+"from": 45.278,
+"to": 46.058,
+"hot": true,
+"speaker": "C"
+},
+{
+"text": "DE HACE",
+"from": 46.058,
+"to": 46.758,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "NUEVE",
+"from": 46.758,
+"to": 47.118,
+"hot": true,
+"speaker": "C"
+},
+{
+"text": "AÑOS",
+"from": 47.118,
+"to": 47.528,
+"hot": true,
+"speaker": "C"
+},
+{
+"text": "MADRE",
+"from": 47.851,
+"to": 48.271,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "MÍA",
+"from": 48.271,
+"to": 48.691,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "ESO ES CAER",
+"from": 48.691,
+"to": 49.291,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "MUY BAJO",
+"from": 49.291,
+"to": 49.881,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "HOMBRE",
+"from": 50.06,
+"to": 50.8,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "ESTOY",
+"from": 50.8,
+"to": 51.2,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "DEBAJO DE UNA",
+"from": 51.2,
+"to": 51.92,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "CAMA",
+"from": 51.92,
+"to": 52.39,
+"hot": true,
+"speaker": "C"
+},
+{
+"text": "¿HOLA?",
+"from": 52.749,
+"to": 53.309,
+"hot": false,
+"speaker": "E"
+},
+{
+"text": "¿HAY ALGUIEN",
+"from": 53.309,
+"to": 53.929,
+"hot": false,
+"speaker": "E"
+},
+{
+"text": "AHÍ?",
+"from": 53.929,
+"to": 54.299,
+"hot": false,
+"speaker": "E"
+},
+{
+"text": "SE DESPIERTA",
+"from": 54.506,
+"to": 55.506,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "MIRA A UN",
+"from": 55.506,
+"to": 55.886,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "LADO",
+"from": 55.886,
+"to": 56.396,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "MIRA",
+"from": 56.546,
+"to": 56.706,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "AL OTRO",
+"from": 56.706,
+"to": 57.146,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "Y LLAMA A LA",
+"from": 57.146,
+"to": 58.026,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "POLICÍA",
+"from": 58.026,
+"to": 58.736,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "¿POLICÍA?",
+"from": 58.848,
+"to": 59.568,
+"hot": true,
+"speaker": "E"
+},
+{
+"text": "¡HAY ALGUIEN",
+"from": 59.568,
+"to": 60.328,
+"hot": false,
+"speaker": "E"
+},
+{
+"text": "EN MI CUARTO!",
+"from": 60.328,
+"to": 61.098,
+"hot": false,
+"speaker": "E"
+},
+{
+"text": "OS ESCONDÉIS",
+"from": 61.396,
+"to": 62.056,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "EN EL ARMARIO",
+"from": 62.056,
+"to": 63.106,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "A OSCURAS",
+"from": 63.296,
+"to": 64.376,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "APRETADOS",
+"from": 64.376,
+"to": 65.386,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "MUERTOS",
+"from": 65.536,
+"to": 66.036,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "DE MIEDO",
+"from": 66.036,
+"to": 66.706,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "NO LLORES",
+"from": 66.981,
+"to": 67.941,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "TRANQUILO",
+"from": 67.941,
+"to": 68.79100000000001,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "GRACIAS",
+"from": 68.904,
+"to": 69.224,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "POR PONERME LA",
+"from": 69.224,
+"to": 70.104,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "MANO EN EL",
+"from": 70.104,
+"to": 70.524,
+"hot": true,
+"speaker": "P"
+},
+{
+"text": "HOMBRO",
+"from": 70.524,
+"to": 70.95400000000001,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "PERO",
+"from": 71.191,
+"to": 71.431,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "SI YO NO TE",
+"from": 71.431,
+"to": 72.491,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "ESTOY",
+"from": 72.491,
+"to": 72.751,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "TOCANDO",
+"from": 72.751,
+"to": 73.381,
+"hot": true,
+"speaker": "C"
+},
+{
+"text": "¡ESTE",
+"from": 74.172,
+"to": 74.532,
+"hot": false,
+"speaker": "M"
+},
+{
+"text": "ARMARIO",
+"from": 74.532,
+"to": 75.052,
+"hot": true,
+"speaker": "M"
+},
+{
+"text": "ES MÍO!",
+"from": 75.052,
+"to": 76.44200000000001,
+"hot": true,
+"speaker": "M"
+},
+{
+"text": "ES EL MONSTRUO",
+"from": 76.562,
+"to": 77.402,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "DEL ARMARIO",
+"from": 77.402,
+"to": 78.022,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "Y ESTÁ",
+"from": 78.022,
+"to": 78.562,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "HARTO DE",
+"from": 78.562,
+"to": 79.022,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "INTRUSOS",
+"from": 79.022,
+"to": 79.682,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "BUENO",
+"from": 79.928,
+"to": 80.508,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "BUENO",
+"from": 80.508,
+"to": 80.998,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "ESTO LO",
+"from": 81.108,
+"to": 81.568,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "HABLAMOS",
+"from": 81.568,
+"to": 82.238,
+"hot": false,
+"speaker": "C"
+},
+{
+"text": "SE LO TRAGA",
+"from": 82.775,
+"to": 83.475,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "ENTERO",
+"from": 83.475,
+"to": 84.055,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "CON POMPÓN Y",
+"from": 84.055,
+"to": 84.895,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "TODO",
+"from": 84.895,
+"to": 85.28500000000001,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "¡AAAAAAH!",
+"from": 85.495,
+"to": 86.191,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "¿PERO",
+"from": 86.241,
+"to": 86.481,
+"hot": false,
+"speaker": "E"
+},
+{
+"text": "TÚ QUÉ HACES",
+"from": 86.481,
+"to": 87.181,
+"hot": false,
+"speaker": "E"
+},
+{
+"text": "EN MI ARMARIO?",
+"from": 87.181,
+"to": 87.911,
+"hot": true,
+"speaker": "E"
+},
+{
+"text": "¡PUEDO",
+"from": 88.011,
+"to": 88.271,
+"hot": false,
+"speaker": "P"
+},
+{
+"text": "EXPLICARLO!",
+"from": 88.271,
+"to": 88.871,
+"hot": true,
+"speaker": "P"
+},
+{
+"text": "NO",
+"from": 89.097,
+"to": 89.497,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "NO PUEDES",
+"from": 89.497,
+"to": 90.297,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "PORQUE",
+"from": 90.297,
+"to": 90.597,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "EL MONSTRUO",
+"from": 90.597,
+"to": 91.277,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "SALTA",
+"from": 91.277,
+"to": 91.657,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "¡Y SE LA TRAGA",
+"from": 91.657,
+"to": 92.457,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "A ELLA",
+"from": 92.457,
+"to": 92.797,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "TAMBIÉN!",
+"from": 92.797,
+"to": 93.227,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "Y TÚ HACES LO",
+"from": 93.639,
+"to": 94.359,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "QUE MEJOR",
+"from": 94.359,
+"to": 94.739,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "SE TE DA",
+"from": 94.739,
+"to": 95.399,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "HUIR DE TUS",
+"from": 95.399,
+"to": 96.039,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "PROBLEMAS",
+"from": 96.039,
+"to": 96.499,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "POR LA",
+"from": 96.499,
+"to": 97.059,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "VENTANA",
+"from": 97.059,
+"to": 97.789,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "¡ALTO!",
+"from": 99.012,
+"to": 99.772,
+"hot": false,
+"speaker": "K"
+},
+{
+"text": "¡POLICÍA!",
+"from": 99.772,
+"to": 100.762,
+"hot": true,
+"speaker": "K"
+},
+{
+"text": "VEINTINUEVE",
+"from": 101.75,
+"to": 102.33,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "TIROS",
+"from": 102.33,
+"to": 103.01,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "Y EL MONSTRUO",
+"from": 103.01,
+"to": 103.79,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "EXPLOTA EN MIL",
+"from": 103.79,
+"to": 104.55,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "CUBITOS",
+"from": 104.55,
+"to": 105.24000000000001,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "EL AGENTE",
+"from": 105.606,
+"to": 106.086,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "COGE EL MÓVIL",
+"from": 106.086,
+"to": 107.026,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "MIRA A UN",
+"from": 107.026,
+"to": 107.606,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "LADO",
+"from": 107.606,
+"to": 108.096,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "MIRA AL OTRO",
+"from": 108.246,
+"to": 108.976,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "Y BORRA",
+"from": 109.218,
+"to": 109.898,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "SU PROPIO",
+"from": 109.898,
+"to": 110.698,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "LIKE",
+"from": 110.698,
+"to": 111.168,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "AQUÍ",
+"from": 111.608,
+"to": 111.988,
+"hot": false,
+"speaker": "K"
+},
+{
+"text": "NO HA PASADO",
+"from": 111.988,
+"to": 112.708,
+"hot": false,
+"speaker": "K"
+},
+{
+"text": "NADA",
+"from": 112.708,
+"to": 113.19800000000001,
+"hot": true,
+"speaker": "K"
+},
+{
+"text": "MORALEJA",
+"from": 114.122,
+"to": 114.702,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "SI VAS A",
+"from": 114.702,
+"to": 115.062,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "COTILLEAR A TU",
+"from": 115.062,
+"to": 115.742,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "EX",
+"from": 115.742,
+"to": 116.202,
+"hot": true,
+"speaker": "N"
+},
+{
+"text": "HAZLO EN MODO",
+"from": 116.202,
+"to": 116.822,
+"hot": false,
+"speaker": "N"
+},
+{
+"text": "AVIÓN",
+"from": 116.822,
+"to": 117.222,
+"hot": true,
+"speaker": "N"
+}
+]

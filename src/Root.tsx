@@ -3,6 +3,7 @@ import { Anuncio, ANUNCIO_DURATION } from "./Anuncio/Anuncio";
 import { QP_DURATION, QuePrefieres } from "./QuePrefieres/QuePrefieres";
 import { defaultReelProps, Reel, ReelProps } from "./Reel/Reel";
 import { defaultReel2Props, Reel2, Reel2Props, reel2Duration } from "./Reel2/Reel2";
+import { EL_LIKE_DURATION, EL_LIKE_FPS, ElLike } from "./ElLike/ElLike";
 import { DURATION, FPS, H, W } from "./Lumora/common";
 import { Video1 } from "./Lumora/Video1";
 import { Video2 } from "./Lumora/Video2";
@@ -10,6 +11,7 @@ import { Video2 } from "./Lumora/Video2";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="El-Like" component={ElLike} durationInFrames={EL_LIKE_DURATION} fps={EL_LIKE_FPS} width={W} height={H} />
       <Composition
         id="Reel2"
         component={Reel2}
