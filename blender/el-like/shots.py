@@ -226,10 +226,10 @@ def s64():
     SET('R','P','M');rlight(150,40,40);doors(1.8,1.8);q=sm(st.u,.1,.8);M.pose(loc=(2.45,2.05,.1+.75*q),scale=.9,open=.1+.25*q,look=(0,-.3),lh=(-.55,-.5,1.0),rh=(.55,-.5,1.0));act('P',loc=(2.45,1.25,.05),lh=(-.33,-.32,.05),rh=(.33,-.32,.05),lhr=PALML,rhr=PALMR,lcurl=.05,rcurl=.05,head=(0,0,.5*math.sin(st.s*5)),look=(0,.5*q),brow=1.4,eyek=1.1+.15*q)
     CAM((2.3,-.4,1.35),(2.15,-1.3,1.2),(2.45,1.4,1.7),(2.45,1.5,1.65),31,27,(-4,6),foc=(2.45,1.1,1.75))
 def s65():
-    SET('R','E','M');rlight(190,45,60);doors(1.9,1.9);a=sm(st.u,.0,.85);z=.1+1.25*math.sin(math.pi*min(1,a*.9));M.pose(loc=(mix(2.45,.55,a),mix(1.2,-.85,a),z),rot=(.25,0,D(-45)),scale=.95,open=.4+.7*a,lh=(-.9,-.5,1.3),rh=(.9,-.5,1.3),stretch=1.1);act('E',loc=(-.68,-1.1,0),rot=(0,0,D(115)),lh=(-.35,-.1,.4),rh=(.35,-.1,.4),lcurl=.1,rcurl=.1,spine=(-.25,0,0),eyek=1.2,brow=1.6,mouth=.7)
+    SET('R','E','M');rlight(190,45,60);doors(1.9,1.9);a=sm(st.u,.0,.85);z=.1+1.25*math.sin(math.pi*min(1,a*.9));M.pose(loc=(mix(2.45,.55,a),mix(1.2,-.85,a),z),rot=(.25,0,D(-45)),scale=.95,open=.4+.6*a,jaw=.2,lift=.07*a,lh=(-.9,-.5,1.3),rh=(.9,-.5,1.3),stretch=1.1);act('E',loc=(-.68,-1.1,0),rot=(0,0,D(115)),lh=(-.35,-.1,.4),rh=(.35,-.1,.4),lcurl=.1,rcurl=.1,spine=(-.25,0,0),eyek=1.2,brow=1.6,mouth=.7)
     CAM((-.9,-3.0,.5),(-1.1,-3.1,.75),(.9,0,1.4),(-.1,-.9,1.35),25,24,(8,-6),foc=(.4,-.1,1.4))
 def s66():
-    SET('R','E','M','maskE');rlight(210,45,40);doors(1.9,1.9);b=sm(st.s,.62,.76);M.pose(loc=(MX,MY,0),open=1.15*(1-b),headx=.3*(1-b),stretch=1+.1*(1-b)-.15*b*math.exp(-max(0,st.s-.76)*5),lh=(-.8,-.45,.9),rh=(.8,-.45,.9))
+    SET('R','E','M','maskE');rlight(210,45,40);doors(1.9,1.9);b=sm(st.s,.62,.76);M.pose(loc=(MX,MY,0),open=1.15*(1-b),jaw=.2,lift=.07*(1-b),headx=.15*(1-b),stretch=1+.1*(1-b)-.15*b*math.exp(-max(0,st.s-.76)*5),lh=(-.8,-.45,.9),rh=(.8,-.45,.9))
     a=sm(st.s,0,.3)
     if b<.95: act('E',loc=(MX,mix(-1.9,MY+.08,a),mix(.1,2.9,a)-1.4*b),rot=(mix(.3,math.pi*.98,a),0,0),lh=(-.4,0,.3),rh=(.4,0,.3),eyek=1.2,mouth=.9,lf=(-.2,.25*shk(t(),25),.1),rf=(.2,-.25*shk(t(),25),.1))
     else: show(E.root,False)
@@ -277,11 +277,14 @@ def Kphone(pz=1.18,**k):
     b=dict(loc=(-.6,-.1,0),rot=(0,0,0),head=(.1,0,0));pp=V((-.6,-.58,pz));phone(pp,(-.3,0,math.pi));b.update(k);grip(K,b,pp,(-.3,0,math.pi),'l');b['lcurl']=.12;b.setdefault('rh',(.3,-.15,-.15));return b
 def s77():
     SET('R','K','ph','cu');cubesat();rlight(200,44,hall=120);siren(.35);show(K.gun,False);q=-.75*back(st.s,.1,.3)+1.5*back(st.s,.85,1.1);act('K',**Kphone(head=(.05,0,q),look=(.9*q,0),lidlow=.3,browin=.2,mouth=.05));CAM((-.3,-1.5,1.5),(-.75,-1.25,1.65),(-.6,-.2,1.75),(-.6,-.2,1.78),36,40,(5,-4),foc=(-.6,-.3,1.8))
+from kit import *
+import sets as _sets
+R.scr=_sets.point(R,(-.85,.15,2.0),0,(1,.9,.84),.15)
 def s78():
-    SET('R','K','ph');rlight(200,44,hall=0);show(K.gun,False);x=st.s-.75;b=Kphone(1.42);pp=V((-.6,-.58,1.42));tl=Matrix.Translation(pp)@Euler((-.3,0,math.pi)).to_matrix().to_4x4();tip=tl@V(((42/ui.W-.5)*.184,-.012-.07*min(1,abs(x)*2.2),(.5-560/ui.H)*.404));d=V((-.25,-.75,.35)).normalized();taps(K,b,tip)
+    SET('R','K','ph');rlight(200,44,hall=0);show(K.gun,False);R.scr.data.energy=24;x=st.s-.75;b=Kphone(1.42);pp=V((-.6,-.58,1.42));tl=Matrix.Translation(pp)@Euler((-.3,0,math.pi)).to_matrix().to_4x4();tip=tl@V(((42/ui.W-.5)*.184,-.012-.07*min(1,abs(x)*2.2),(.5-560/ui.H)*.404));d=V((-.25,-.75,.35)).normalized();taps(K,b,tip)
     act('K',**b);show(K.neck,False);front(R);screen(ui.cop(x<0,0 if x<0 else .5*math.exp(-x*6)));CAM((-.52,-.0,1.62),(-.62,-.2,1.5),(-.6,-.58,1.42),(-.6,-.58,1.41),30,31,(6,-5),fs=4)
 def s79():
-    SET('R','K','ph','cu');cubesat();rlight(210,46,hall=120);siren(.3);show(K.gun,False);q=sm(st.u,.0,.5);act('K',**Kphone(blink=q,brow=.8*q,head=(-.2*q,0,.05),mouth=.3*math.sin(math.pi*lin(st.u,.2,.9)),rh=(.3,-.2,-.05)));CAM((-.9,-1.2,1.55),(-.4,-1.9,1.75),(-.6,-.2,1.75),(-.6,-.2,1.5),38,32,(-5,3),foc=(-.6,-.3,1.8))
+    SET('R','K','ph','cu');R.scr.data.energy=0;cubesat();rlight(210,46,hall=120);siren(.3);show(K.gun,False);q=sm(st.u,.0,.5);act('K',**Kphone(blink=q,brow=.8*q,head=(-.2*q,0,.05),mouth=.3*math.sin(math.pi*lin(st.u,.2,.9)),rh=(.3,-.2,-.05)));CAM((-.9,-1.2,1.55),(-.4,-1.9,1.75),(-.6,-.2,1.75),(-.6,-.2,1.5),38,32,(-5,3),foc=(-.6,-.3,1.8))
 def s80():
     SET('R','K','cu');cubesat();rlight(200,46,hall=200);siren(.5);show(K.gun,False);R.door.rotation_euler=(0,0,D(95));doors(1.9,1.9);act('K',loc=(-.9,-.75,0),rot=(0,0,D(-10)),lidlow=.45,look=(.2,0),lh=(-.34,-.3,.12),rh=(.34,-.3,.12),lhr=PALML,rhr=PALMR,lcurl=.05,rcurl=.05,brow=.6)
     CAM((-.6,-2.0,1.6),(-.3,-2.6,1.6),(-.85,-.8,1.7),(-.8,-.7,1.45),36,31,(4,-3),foc=(-.9,-1.0,1.75))

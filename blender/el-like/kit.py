@@ -643,13 +643,13 @@ class Monster:
         s.head = empty(s.body, (0, 0, 1.0))
         R = .5
         s.jaw = empty(s.head, (0, .3, .14)); s.top = empty(s.head, (0, .3, .14))
-        def bowl(up, m, k, parent):
+        def bowl(up, m, k, parent, zk=None):
             bm = bmesh.new()
             bmesh.ops.create_uvsphere(bm, u_segments=40, v_segments=24, radius=1)
             bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.co.z * up < -.02], context="VERTS")
             o = from_bm("bowl", bm, m)
-            return link(o, parent, (0, -.3, 0), scale=(R * k, R * k * .95, R * k * (.95 if up > 0 else .62)))
-        bowl(1, pu, 1, s.top); bowl(1, ins, .93, s.top); bowl(-1, pu, 1, s.jaw); bowl(-1, ins, .93, s.jaw)
+            return link(o, parent, (0, -.3, 0), scale=(R * k, R * k * .95, R * k * (zk or (.95 if up > 0 else .62))))
+        bowl(1, pu, 1, s.top); bowl(1, ins, .93, s.top, .6); bowl(-1, pu, 1, s.jaw); bowl(-1, ins, .93, s.jaw)
         torus(pu, R * .965, .035, s.top, (0, -.3, 0), scale=(1, .95, 1)); torus(pu, R * .965, .035, s.jaw, (0, -.3, 0), scale=(1, .95, 1))
         for up, par, n in ((1, s.top, 13), (-1, s.jaw, 11)):
             for k in range(n):
@@ -684,13 +684,14 @@ class Monster:
             h = Hand(pu, s.body, sd, 1.75, claw=tt)
             s.arms.append((up, lo, h, sd))
 
-    def pose(s, loc=(0, 0, 0), rot=(0, 0, 0), open=0, lh=(-.62, -.2, .35), rh=(.62, -.2, .35), look=(0, 0), stretch=1, squash=1, lean=0, scale=1, curl=.35, lhr=None, rhr=None, spread=.6, headx=0):
+    def pose(s, loc=(0, 0, 0), rot=(0, 0, 0), open=0, lh=(-.62, -.2, .35), rh=(.62, -.2, .35), look=(0, 0), stretch=1, squash=1, lean=0, scale=1, curl=.35, lhr=None, rhr=None, spread=.6, headx=0, jaw=9, lift=0):
+        s.head.location = (0, 0, 1.0 + lift)
         s.root.location = loc; s.root.rotation_euler = rot
         q = math.sqrt(stretch) / squash
         s.root.scale = (scale / q, scale / q, scale * stretch)
         s.body.rotation_euler = (lean, 0, 0)
         s.head.rotation_euler = (headx, 0, 0)
-        s.top.rotation_euler = (-open * .85, 0, 0); s.jaw.rotation_euler = (open * .5, 0, 0)
+        s.top.rotation_euler = (-open * .85, 0, 0); s.jaw.rotation_euler = (min(jaw, open * .5), 0, 0)
         for g in s.eyes:
             g.rotation_euler = (-look[1] * .5, 0, look[0] * .5)
         for (up, lo, h, sd), t, hr in zip(s.arms, (lh, rh), (lhr, rhr)):
