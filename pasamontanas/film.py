@@ -485,6 +485,7 @@ def frame(f):
     for a,b_,fn in SH:
         if a<=t<b_:break
     fn(t,(t-a)/(b_-a))
+    sc.camera.data.clip_start=1.1 if fn.__name__=='policia' else .45 if not COPOS[0].hide_render and fn.__name__ not in('torta_grito','megafono') else .02
 if __name__=='__main__':
     mode=sys.argv[1];out=sys.argv[3]
     if mode=='frames':fr=[round(float(x)*FPS) for x in sys.argv[2].split(',')]
