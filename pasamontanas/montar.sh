@@ -1,6 +1,6 @@
 #!/bin/bash
 # acabado + sonido de un tramo ya renderizado · bash montar.sh f0 f1 nombre  -> nombre.mp4 y nombre-sin-musica.mp4
-export LIB=~/lemo-opuscar FD=out/f; P=$LIB/.venv/bin/python; A=$PWD/out; T=out/m_$3; mkdir -p $T
+export LIB=~/lemo-opuscar FD=${FD:-out/f}; P=$LIB/.venv/bin/python; A=$PWD/out; T=out/m_$3; mkdir -p $T
 $P mix.py & SINMUS=1 $P mix.py & wait
 for k in 0 1 2; do $P post.py $(($1+($2-$1)*k/3)) $(($1+($2-$1)*(k+1)/3)) $T/$k.mp4 & done; wait
 printf "file 0.mp4\nfile 1.mp4\nfile 2.mp4\n" > $T/l.txt; ffmpeg -v error -y -f concat -i $T/l.txt -c copy $T/v.mp4

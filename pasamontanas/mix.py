@@ -104,7 +104,7 @@ def papel(a,g=.12):put(fx,norm(hp(noise(.25),1800)*np.exp(-t_(.25)*9)*(.5+.5*np.
 papel(w['02'][10],.15);papel(w['02'][10]+.3,.1);festejo(w['02'][10]+.5,1.4,.05)
 put(fx,bell(2093,.9),st('moneda')+.1,.10);put(fx,bell(2637,.7),st('moneda')+.2,.06);put(fx,pop(),w['03'][10],.12)
 papel(st('plano_mesa')+.05,.2);put(fx,thump(),st('plano_mesa')+.5,.3)
-tt=t_(.35);put(fx,np.sin(2*np.pi*(500*tt-380*tt**2))*np.sin(np.pi*tt/.35),w['04'][10]-.05,.10)
+tt=t_(.35);put(fx,np.sin(2*np.pi*(500*tt-380*tt**2))*np.sin(np.pi*tt/.35),w['04'][-1]-.05,.10)
 for k in range(3):put(fx,thump(1.,55),st('pulga')+k*.42,.42)
 for k in range(6):put(fx,click(.9),st('ocurre')+k*.36,.22)
 for k in range(3):papel(w['06'][13]+.1+k*.18,.10)
@@ -114,7 +114,7 @@ for k in range(5):put(fx,np.sin(2*np.pi*4300*t)*np.hanning(len(t))*(np.sin(2*np.
 a,b=S_['policia'];ts=T-a;ph=2*np.pi*np.cumsum(np.where((ts*1.9)%1<.5,760,580))/SR;sir=lp(np.tanh(2*np.sin(ph)),2400)
 put0(fx,sir[int(a*SR):int((b+.0)*SR)]*np.linspace(.5,1,int((b)*SR)-int(a*SR)),a,.045)
 for d_ in(0,.25):t=t_(.5);put(fx,norm(bp(noise(.5),1400,3200)*np.exp(-t*5)+.6*np.sin(2*np.pi*(1500-500*t)*t)*np.exp(-t*6)),a+d_,.08,d_*3-.4)
-for k in range(5):t=t_(.28);put(fx,norm(np.sin(2*np.pi*(420-240*t)*t)*np.sin(np.pi*t/.28)*(1+.5*np.sin(2*np.pi*28*t))),w['08'][12]+.1+k*.42,.07)
+for k in range(5):t=t_(.28);put(fx,norm(np.sin(2*np.pi*(420-240*t)*t)*np.sin(np.pi*t/.28)*(1+.5*np.sin(2*np.pi*28*t))),w['08'][10]+.1+k*.42,.07)
 put(fx,pop(),st('cumple')+.05,.14)
 t=t_(.4);put(fx,norm(np.sin(2*np.pi*2400*t)*np.sin(np.pi*t/.4)),st('torta_grito')-.25,.05)   # acople del megáfono
 put(fx,thump(),w['09'][-1]+.4,.12)

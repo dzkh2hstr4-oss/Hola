@@ -260,7 +260,8 @@ def cam(t,p,to,lens=32,foc=None,f=2.2,shake=1,roll=0):
     p=V(p)+V((nz(t*.9,1),nz(t*.9,2),nz(t*.9,3)))*.022*shake;to=V(to)+V((nz(t*.8,4),nz(t*.8,5),nz(t*.8,6)))*.022*shake
     CAM.matrix_world=T(p)@(to-p).to_track_quat('-Z','Y').to_matrix().to_4x4()@R(roll+nz(t*.7,7)*.8*shake,'Z');cd.lens=lens;cd.dof.focus_distance=(V(foc)-p).length if foc else (to-p).length;cd.dof.aperture_fstop=f
     fp=V(foc) if foc else to;d_=min((fp-p).length,3.4);put('fill',p+V((0,0,.45)),fp,2.6*max(d_,.7)**2*FK[0])
-def wt(l,w_,d=0):return W[l][w_]+d
+ARG={'05':1,'08':2,'09':1} if len(W['05'])==14 else {}   # guion argentino: esas frases llevan menos palabras delante
+def wt(l,w_,d=0):return W[l][w_-ARG.get(l,0)]+d
 def blink(t,s=0):
     k=(t+s*1.7)%2.9;return 1 if k<.07 else .6 if k<.13 else 0
 def talk(t,g=1.0):return cl(ENV[min(int(t*FPS),len(ENV)-1)]*g)
@@ -480,20 +481,29 @@ def otra_vez(t,u):
     h=H3(beto);put('key',h+V((-1,-1.2,.6)),h,10,(1,.78,.55));cam(t,(.32-.15*u,-5.1+.35*u,1.15),(.0,-2.6,1.24),34,f=2.6,foc=h)
 NOM={'pulga':pulga_,'bolsa':bolsa_}
 SH=[(a,b_,NOM.get(n,globals().get(n))) for a,b_,n in TL['shots']]
+def plano(fn,t,a,b_):
+    reset();fn(t,(t-a)/(b_-a))
+    sc.camera.data.clip_start=1.1 if fn.__name__=='policia' else .45 if not COPOS[0].hide_render and fn.__name__ not in('torta_grito','megafono') else .02
 def frame(f):
-    t=(f+.5)/FPS;reset()
+    t=(f+.5)/FPS
     for a,b_,fn in SH:
         if a<=t<b_:break
-    fn(t,(t-a)/(b_-a))
-    sc.camera.data.clip_start=1.1 if fn.__name__=='policia' else .45 if not COPOS[0].hide_render and fn.__name__ not in('torta_grito','megafono') else .02
+    plano(fn,t,a,b_)
 if __name__=='__main__':
     mode=sys.argv[1];out=sys.argv[3]
     if mode=='frames':fr=[round(float(x)*FPS) for x in sys.argv[2].split(',')]
+    elif mode=='plan':   # solo lo que no se puede reutilizar: [fotograma, modo, fotograma_viejo, plano]
+        PL=[p for p in json.load(open(sys.argv[2])) if p[1]!='copia'];fr=[p[0] for p in PL]
     elif mode=='planos':
         u_,sel=(sys.argv[2].split(':')+[''])[:2];fr=[int((a+(b_-a)*float(u_))*FPS) for i,(a,b_,_) in enumerate(SH) if not sel or i in[int(x) for x in sel.split(',')]]
     else:a,b_,st=map(int,sys.argv[2].split(':'));fr=range(a,b_,st)
     os.makedirs(out,exist_ok=True)
-    for f in fr:
+    OTRO=json.load(open(HERE+'/tl_es.json')) if mode=='plan' else None;ARG0=dict(ARG)
+    for iq,f in enumerate(fr):
         fp=f'{out}/{f:05d}.jpg'
-        if os.path.exists(fp) and mode=='range':continue
-        sc.cycles.seed=f;T0=time.time();frame(f);r.filepath=fp+'.tmp.jpg';bpy.ops.render.render(write_still=True);os.rename(fp+'.tmp.jpg',fp);print('T',f,round(time.time()-T0,1),flush=True)
+        if os.path.exists(fp) and mode in('range','plan'):continue
+        sc.cycles.seed=f;T0=time.time()
+        if mode=='plan' and PL[iq][1]=='alarga':   # sigue el plano viejo mas alla de su corte
+            ENV_,W_,AR_=ENV,W,ARG;ENV,W,ARG=OTRO['env'],OTRO['w'],{};a,b_=[(x,y) for x,y,n in OTRO['shots'] if n==PL[iq][3]][0];plano(NOM.get(PL[iq][3],globals().get(PL[iq][3])),(PL[iq][2]+.5)/FPS,a,b_);ENV,W,ARG=ENV_,W_,AR_
+        else:frame(f)
+        r.filepath=fp+'.tmp.jpg';bpy.ops.render.render(write_still=True);os.rename(fp+'.tmp.jpg',fp);print('T',f,round(time.time()-T0,1),flush=True)
