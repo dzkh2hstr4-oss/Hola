@@ -1,11 +1,11 @@
-V={"N":"a335d470fff248e8890dce6550a2874b","K":"541dad35db004c03a11e33c439fad693"}
+V={"N":"a335d470fff248e8890dce6550a2874b","K":"a335d470fff248e8890dce6550a2874b"}
 L=[("01","N","Cada noche, este niño tira medio bocadillo por un agujero de su cuarto.","[mysterious] Cada noche, este niño tira medio bocadillo... por un agujero de su cuarto.",.12),
 ("02","N","Nadie sabe qué hay abajo. Él tampoco.","[storytelling tone] Nadie sabe qué hay abajo. Él tampoco.",.15),
 ("03","N","Pero el plato siempre vuelve limpio.","[intrigued] Pero el plato... siempre vuelve limpio.",.25),
 ("04","N","Hasta que una noche, el plato vuelve con una nota.","[dramatic] Hasta que una noche, ¡el plato vuelve con una nota!",.15),
-("05","K","Sin pepinillo, por favor.","Sin pepinillo, por favor.",.3),
+("05","K","Sin pepinillo, por favor.","[amused] Sin pepinillo... por favor.",.3),
 ("06","N","El niño escribe: ¿quién eres?","[curious] El niño escribe: ¿quién eres?",.15),
-("07","K","Tengo ocho años. ¿Y tú?","Tengo ocho años. ¿Y tú?",.12),
+("07","K","Tengo ocho años. ¿Y tú?","[intrigued] Tengo ocho años. ¿Y tú?",.12),
 ("08","N","Él también tiene ocho.","[surprised] Él también tiene ocho.",.15),
 ("09","N","¿De qué color es tu cuarto?","[curious] ¿De qué color es tu cuarto?",.1),
 ("10","K","Es amarillo.","[friendly] Es... amarillo.",.12),
@@ -19,4 +19,4 @@ L=[("01","N","Cada noche, este niño tira medio bocadillo por un agujero de su c
 ("18","N","Entonces se hace una pregunta que nunca se había hecho: ¿quién le deja a él su bocadillo cada noche?","[dramatic] Entonces se hace una pregunta que nunca se había hecho: ¿quién le deja a él, su bocadillo cada noche?",.3),
 ("19","N","Levanta la cabeza, muy despacio.","[whispering] Levanta la cabeza. Muy despacio.",.35),
 ("20","N","En el techo hay un agujero. Y alguien lo está mirando.","[ominous] En el techo hay un agujero. Y alguien lo está mirando.",.4),
-("21","K","Perdona… ¿el tuyo era sin pepinillo?","[friendly] Perdona... ¿el tuyo era sin pepinillo?",.9)]
+("21","K","Perdona… ¿el tuyo era sin pepinillo?","[amused] Perdona... ¿el tuyo era sin pepinillo?",.9)]

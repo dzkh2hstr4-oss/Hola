@@ -1,4 +1,4 @@
-V={"N":"a335d470fff248e8890dce6550a2874b","B":"35929683c49c4ec0bf779dc07d22620b","P":"8d2c17a9b26d4d83888ea67a1ee565b2"}
+V={"N":"a335d470fff248e8890dce6550a2874b","B":"a335d470fff248e8890dce6550a2874b","P":"a335d470fff248e8890dce6550a2874b"}
 L=[("01","N","Cada noche, a las tres, este hombre recibe un céntimo.","[mysterious] Cada noche, a las tres, este hombre recibe... un céntimo.",.12),
 ("02","N","Y cada céntimo trae una palabra.","[intrigued] Y cada céntimo, trae una palabra.",.25),
 ("03","N","Primera noche: «Sé».","[low voice] Primera noche: Sé.",.15),

@@ -58,7 +58,7 @@ vo=np.load('voice.npy')[:N];vo=np.r_[vo,np.zeros(N-len(vo))]
 # kid voice from above: a bit of room
 ir=np.exp(-T(.35)*14)*nz(.35)*.05
 for l in TL['lines']:
-  if l['s']=='K':i,j=int(l['a']*SR),min(N,int((l['b']+.35)*SR));seg=vo[i:j].copy();vo[i:j]+=fftconvolve(seg,ir)[:j-i]*.35
+  if False:i,j=int(l['a']*SR),min(N,int((l['b']+.35)*SR));seg=vo[i:j].copy();vo[i:j]+=fftconvolve(seg,ir)[:j-i]*.35
 env=sosfilt(butter(1,5,'lp',fs=SR,output='sos'),np.abs(vo));dk=1/(1+6*np.clip(env,0,.3)/.1*.35)
 mx=vo[:,None]*1.25+fx[:,None]*.75+mu*.62*dk[:,None];mx=np.tanh(mx*1.1);f=int(.25*SR);mx[-f:]*=np.linspace(1,0,f)[:,None];mx=mx/np.abs(mx).max()*.93
 subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-af','loudnorm=I=-14:TP=-1.2:LRA=9','-ar','48000','mix.wav'],input=mx.astype(np.float32).tobytes());print('ok',TOT,[(n,round(a,2)) for n,a in SH][:8])

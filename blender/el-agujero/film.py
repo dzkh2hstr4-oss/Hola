@@ -118,7 +118,7 @@ def pose(f):
   elif nm=='h':
     stand(boy,-.18,.50,0);face(boy,'open',.024);k=min(1.05,spring(d*2,6,9));arm(boy,'L',-2.5*k,0,.2,-.3);boy['head'].rotation_euler=(-.05,0,.55*sm(d,.35,.7));at(N3,(-.42,.06,.86),(-.2,0,-.2),.8);arm(boy,'R',-1.35,0,.1,-.1);L((-.35,-1.25,.85),(-.15,-.95,1.0),(-.1,.5,1.0),(.08,.9,1.18),23,(1.75,1.55),u,2.8,(6,-2))
   elif nm=='k':
-    stand(boy,0,.45,0);an=ls(-.9,.75,sm(u));boy['root'].rotation_euler[2]=an*.6;boy['head'].rotation_euler=(-.08,0,.7*math.sin(d*5));face(boy,'open',.022);look((1.95*math.sin(an),.45-1.95*math.cos(an),.55),(0,.45,1.05),18,1.9,3.5,ls(-6,6,u))
+    stand(boy,0,.45,0);an=ls(-.30,.72,sm(u));boy['root'].rotation_euler[2]=an*.6;boy['head'].rotation_euler=(-.08,0,.7*math.sin(d*5));face(boy,'open',.022);look((1.95*math.sin(an),.45-1.95*math.cos(an),.55),(0,.45,1.05),18,1.9,3.5,ls(-6,6,u))
   elif nm=='n1':
     stand(boy,0,.40,0);face(boy,'sad',.024,.4);sleep(boy,0);tr=.006*math.sin(t*55);at(N7,(0+tr,-.02,.80+tr),(-.35,0,0),.8);arm(boy,'L',-1.15,0,-.3,-.35);arm(boy,'R',-1.15,0,.3,-.35);boy['head'].rotation_euler=(.10*(1-sm(u,.3,.6)),tr*2,0);mood(.35,1,.3);L((.25,-1.2,1.02),(.06,-.55,1.14),(0,.4,1.05),(0,.4,1.17),27,(1.6,.85),u,2.4,(-3,1));kl((-.5,-1.2,.5),(0,.4,1.15),7,(.6,.75,1),.6)
   elif nm=='n2': # seen from the ceiling
