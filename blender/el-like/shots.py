@@ -11,7 +11,7 @@ def s2():
     SET('A','P','ph');lampA(.5,20);act('P',**Phold(pz=1.3,lidlow=.3-.3*sm(st.u),look=(0,-.45),brow=-.2,head=(.1,0,0)))
     CAM((BX+.18,.28,1.62),(BX-.35,-1.5,1.75),(BX,1.4,1.72),(BX,1.4,1.45),38,30,(5,-2),foc=(BX,1.25,1.72))
 def pov(y=1.5,**k):
-    b=Phold(y,**k);act('P',**b);show(P.neck,False);front(A);A.scr.data.energy=9;A.scr.location=(BX-.15,1.75,2.05);A.key.data.energy=130
+    b=Phold(y,**k);act('P',**b);show(P.neck,False);show(P.ring,False);show(P.tail,False);front(A);A.scr.data.energy=9;A.scr.location=(BX-.15,1.75,2.05);A.key.data.energy=130
 def s3():
     SET('A','P','ph');pov(look=(0,0));screen(ui.profile(st.s))
     CAM((BX+.05,1.56,1.64),(BX-.01,1.39,1.55),(BX,1.02,1.46),(BX,1.02,1.45),30,30,(4,-2),fs=3)
@@ -19,10 +19,10 @@ def s4():
     SET('A','P','ph');lampA(1,12);act('P',**Phold(lidlow=.35,look=(.1,-.5),browin=-.3,brow=.6,head=(.12,0,.1)))
     CAM((BX+1.1,1.0,1.75),(BX+1.9,-.9,2.0),(BX-.05,1.3,1.62),(BX-.1,1.3,1.35),34,28,(-5,2),foc=(BX,1.3,1.65))
 def s5():
-    SET('A','P','ph');z=sm(st.s,.0,.25);pov(tap=scr(300,500-60*math.sin(st.s*3)),pz=1.47);screen(ui.feed(0))
+    SET('A','P','ph');z=sm(st.s,.0,.25);pov();screen(ui.feed(0))
     CAM((BX-.1,1.6,1.62),(BX+.02,1.38,1.52),(BX,1.02,1.47),(BX,1.02,1.49),30,31,(-4,2),fs=3)
 def s6():
-    SET('A','P','ph');q=sm(st.s,.02,.38);pov(tap=scr(290,640-380*q));screen(ui.feed(q))
+    SET('A','P','ph');q=sm(st.s,.02,.38);r=sm(st.s,.3,.55);pov(tap=scr(290,640-380*q+620*r)+V((0,.05*r,0)));screen(ui.feed(q))
     CAM((BX+.08,1.37,1.5),(BX-.05,1.5,1.6),(BX,1.02,1.49),(BX,1.02,1.47),30,30,(3,-3),fs=3)
 def s7():
     q=back(st.s,.35,.6);SET('A','P','ph');lampA(.5,26);act('P',**Phold(pz=1.25,lidlow=.6*(1-q),eyek=1+.17*q,brow=-.3+1.5*q,look=(0,-.35),head=(.2-.2*q,0,0),mouth=.3*q,pupil=1-.35*q))
@@ -111,7 +111,7 @@ def s29():
     SET('R','P','C');rlight(190,34);act('C',**Ccrawl());act('P',**Pcr(hrot=(.35,0,0),brow=1,eyek=1.08,lh=(-.05,-.35,.0),rh=(.15,-.36,.05),lcurl=.1,rcurl=.8,rpoint=1,rhr=(-.9,.5,0)))
     CAM((1.2,-1.5,1.3),(1.5,-2.1,1.45),(-.05,-.6,1.5),(-.05,-.6,1.35),38,33,(5,-3),foc=(.0,-.7,1.6))
 def insert(kind,liked):
-    SET('A','P','ph');pov(tap=scr(300,690));front(A);screen(ui.feed(kind,liked))
+    SET('A','P','ph');pov();front(A);screen(ui.feed(kind,liked))
 def s30():
     insert(1,True);CAM((BX-.08,1.3,1.5),(BX+.1,1.62,1.66),(BX,1.02,1.5),(BX,1.02,1.46),32,29,(-7,4),fs=4)
 def s31():

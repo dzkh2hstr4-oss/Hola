@@ -20,27 +20,30 @@ const Word: React.FC<{ c: Caption }> = ({ c }) => {
   const pop = spring({ frame: local + 1, fps, config: { damping: 13, stiffness: 260, mass: 0.5 } });
   const scale = interpolate(pop, [0, 1], [0.72, c.hot ? 1.12 : 1]);
   const size = Math.min(118, 900 / (c.text.length * 0.7));
+  // SVG text, because CSS text strokes ignore round joins and spike on accents.
   return (
-    <div
-      style={{
-        position: "absolute",
-        top: 1270,
-        width: "100%",
-        textAlign: "center",
-        fontFamily: "Montserrat Black",
-        fontWeight: 900,
-        fontSize: size,
-        lineHeight: 1,
-        color: c.hot ? "#FFD23F" : COLORS[c.speaker],
-        WebkitTextStroke: "26px #1B1A33",
-        paintOrder: "stroke fill",
-        strokeLinejoin: "round",
-        filter: "drop-shadow(0 9px 0 #1B1A33)",
-        transform: `scale(${scale}) rotate(${c.hot ? -2.5 : 0}deg)`,
-      }}
-    >
-      {c.text}
-    </div>
+    <svg width={1080} height={320} style={{ position: "absolute", top: 1170, overflow: "visible" }}>
+      <g transform={`translate(540 160) rotate(${c.hot ? -2.5 : 0}) scale(${scale})`}>
+        {[9, 0].map((dy) => (
+          <text
+            key={dy}
+            y={dy}
+            textAnchor="middle"
+            dominantBaseline="central"
+            fontFamily="Montserrat Black"
+            fontWeight={900}
+            fontSize={size}
+            fill={dy ? "#1B1A33" : c.hot ? "#FFD23F" : COLORS[c.speaker]}
+            stroke="#1B1A33"
+            strokeWidth={28}
+            strokeLinejoin="round"
+            paintOrder="stroke fill"
+          >
+            {c.text}
+          </text>
+        ))}
+      </g>
+    </svg>
   );
 };
 

@@ -106,6 +106,7 @@ def phone(loc,rot=(0,0,math.pi),g=0): ph.root.location=loc;ph.root.rotation_eule
 # ---- recurring staging
 BX=-.2
 def Psit(y=1.5,**k):
+    [show(x,False) for l in P.legs for x in l[:3]]  # under the blanket
     b=dict(loc=(BX,y,0),hips=(0,0,.1),spine=(-.12,0,0),lf=(-.11,-.66,.86),rf=(.11,-.66,.86),lfr=(-.7,0,0),rfr=(-.7,0,0),knee=(0,-.2,1));b.update(k);return b
 def Phold(y=1.5,pz=1.47,tilt=-.25,tap=None,**k):
     """P sits with the phone in front; tap=world fingertip for the right hand"""

@@ -539,7 +539,7 @@ def protagonist():
     p.nape = p.bubbles([(x, .2 - abs(x) * .35, .0 + abs(x) * .1, .75) for x in (-.15, -.075, 0, .075, .15)], .062)
     moustache(p); freckles(p)
     sc = stripes("#E4574E", "#F7E6D8", 13, 3)
-    torus(sc, .108, .055, p.spine, (0, 0, .56), scale=(1, .95, 1.05))
+    p.ring = torus(sc, .108, .055, p.spine, (0, 0, .56), scale=(1, .95, 1.05))
     st2 = stripes("#E4574E", "#F7E6D8", 22, 0)
     t = empty(p.spine, (.085, -.165, .5), (math.radians(-9), math.radians(-5), 0)); p.tail = t
     box(st2, t, (0, 0, -.14), (.1, .03, .3), bevel=.014)
