@@ -32,9 +32,11 @@ def inside(G,t):
 boy=kid('boy')
 if MODE=='home':
   room();F=freezer((.95,.5,0),0);fr=kid('friend');VN=vines(F['root']);fl=F['root']
-  w=bpy.data.worlds.new('w');sc.world=w;w.use_nodes=True;BG=w.node_tree.nodes['Background'];BG.inputs[0].default_value=lin('#a9c0d6');BG.inputs[1].default_value=.35
+  build_sky();BG=lib.bg;bpy.data.objects.remove(lib.so);bpy.data.objects.remove(lib.ao)
   su=bpy.data.lights.new('sun','SUN');su.angle=.02;so=bpy.data.objects.new('sun',su);col.objects.link(so)
-  ar=bpy.data.lights.new('a','AREA');ar.size=3;ao=bpy.data.objects.new('a',ar);col.objects.link(ao);ao.location=(.8,-3.4,2.7);ao.rotation_euler=(math.radians(52),0,math.radians(10));ar.color=(1,.9,.76)
+  ar=bpy.data.lights.new('a','AREA');ar.size=3;ao=bpy.data.objects.new('a',ar);col.objects.link(ao);ao.location=(.8,-3.4,2.7);ao.rotation_euler=(math.radians(52),0,math.radians(10));ar.color=(1,.96,.9)
+  RG=bpy.data.lights.new('rg','AREA');RG.size=.9;RG.color=(1,.9,.74);RO=bpy.data.objects.new('rg',RG);col.objects.link(RO);RO.location=(-.4,-.9,2.5)
+  PL=bpy.data.lights.new('pl','AREA');PL.size=.6;PL.color=(.86,.95,1);PO=bpy.data.objects.new('pl',PL);col.objects.link(PO);PO.location=(.95,.5,1.85);PO.rotation_euler=(math.radians(-62),0,0)
   notes=[]
   yn=mat('note','#d9bd4e',.8);pp=mat('pap','#ddd2b8',.85,0,.1,40)
   for i,(x,z,r) in enumerate([(-.3,.66,.1),(.24,.69,-.12),(.1,.33,.07)]):
@@ -44,8 +46,8 @@ if MODE=='home':
     c=bpy.data.curves.new('t','FONT');c.body=s;c.size=size;c.align_x='CENTER';c.extrude=.0008;c.materials.append(black);o=bpy.data.objects.new('t',c);col.objects.link(o);o.parent=e;o.location=(0,-.005,z);o.rotation_euler=(math.pi/2,0,0)
   txt('SE BUSCA',.10,.048);box('pf',(.1,.004,.1),(0,-.003,.02),skin,.01,p=e);box('pf',(.11,.004,.035),(0,-.005,.075),hair,.005,p=e);txt('NIÑO DE 8 AÑOS',-.085,.02);txt('visto por última vez',-.12,.016);poster=e
   def day(ph,lvl=1):  # ph 0..1: sun crossing the window
-    a=math.sin(math.pi*min(1,max(0,ph)));su.energy=7*a*lvl;su.color=(1,.62+.24*a,.34+.36*a);so.rotation_euler=(math.radians(58),0,math.radians(-96+46*ph+1.2*math.sin(NOW[0]*2)));BG.inputs[1].default_value=.12+.55*a;ar.energy=(40+150*a)*(.5+.5*lvl)
-    BG.inputs[0].default_value=[ls(p,q,a) for p,q in zip(lin('#3b5280'),lin('#a9c0d6'))]
+    a=math.sin(math.pi*min(1,max(0,ph)));su.energy=5.5*a*lvl;su.color=(1,.72+.22*a,.45+.4*a);so.rotation_euler=(math.radians(58),0,math.radians(-96+46*ph+1.2*math.sin(NOW[0]*2)));BG.inputs[1].default_value=.05+.95*a;RG.energy=ls(70,45,a)*(.4+.6*lvl);ar.energy=(26+150*a)*(.5+.5*lvl)
+    ar.color=(.55+.45*a,.68+.28*a,1)
 def pose(f):
   t=f/FPS;NOW[0]=t;face(boy,'smile')
   if MODE=='home':
@@ -56,41 +58,42 @@ def pose(f):
       if c.name.startswith('st'):c.hide_render=t<6.5
     for o,tt in notes:o.hide_render=t<tt
     for o in poster.children:o.hide_render=t<6.35
-    day(.55);door=0;snow(boy,t>3.9 or t<1.2);sleep(boy,0);frost(F,.5)
+    day(.55);door=0;PL.energy=0;snow(boy,t>3.9 or t<1.2);sleep(boy,0);frost(F,.5)
     for o in [fr['root']]+list(fr['root'].children_recursive):o.hide_render=not(1.2<=t<2.6)
     if t<2.6: # tiptoe past the friend who is counting
-      u=(t-1.2)/1.4;boy['root'].location=(ls(-.95,.02,u),-.55,0);boy['root'].rotation_euler[2]=math.radians(78);walk(boy,u*9.5+.5,.5,.03)
+      u=(t-1.2)/1.4;boy['root'].location=(ls(-.30,.52,u),ls(-.30,-.80,u),0);boy['root'].rotation_euler[2]=math.radians(69);walk(boy,u*9.5+.5,.5,.03)
       for s,n in((1,'armL'),(1,'armR')):boy[n].rotation_euler=(-1.05+.12*math.sin(u*9.5+(n=='armL')*3),0,0);boy[n+'e'].rotation_euler=(-.9,0,0)
-      boy['head'].rotation_euler=(.05,0,ls(-1.0,.1,sm(u,.25,.6)))
+      boy['head'].rotation_euler=(.05,0,ls(-.9,-.25,sm(u,.3,.6)))
       boy['body'].rotation_euler[0]=.16
-      fr['root'].location=(-1.2,.55,0);fr['root'].rotation_euler[2]=math.pi
+      fr['root'].location=(-1.28,.55,0);fr['root'].rotation_euler[2]=math.pi
       snow(fr,False);fr['armL'].rotation_euler=(-2.45,0,-.25);fr['armR'].rotation_euler=(-2.45,0,.25)
       for n in('armL','armR'):fr[n+'e'].rotation_euler=(-.75,0,0)
       fr['head'].rotation_euler=(.18+.05*math.sin(t*9),0,0);fr['body'].location[2]=.012*abs(math.sin(t*9))
-      door=.0;look(v3((-1.35,-4.1,1.15),(-.62,-3.55,1.02),sm(u)),v3((-.75,0,1.0),(-.05,.1,.98),sm(u)),34,ls(3.55,3.05,u),2.2,ls(2.2,0,u))
+      door=.0;look(v3((.55,-2.55,.62),(1.25,-2.15,.80),sm(u)),v3((-.62,.0,1.05),(-.08,-.2,1.02),sm(u)),21,ls(2.7,1.5,u),2.8,ls(-5,-2,u))
       F['light'].energy=2;frost(F,.3)
     elif t<3.84:
-      u=(t-2.6)/1.24;k=sm(u,0,.62);boy['root'].location=(ls(.52,.95,k),ls(-1.5,.5,k),0);boy['root'].rotation_euler[2]=ls(math.radians(155),math.radians(360) if 0 else math.radians(0),sm(u,.45,.72)) if u>.45 else math.radians(155)
-      if u<.5:walk(boy,u*15,.6,.03)
-      else:inside(boy,t)
-      boy['body'].location[2]=.25*sm(u,.28,.42)+(.03*abs(math.sin(u*15)) if u<.5 else 0)
-      door=ls(1.75,0,sm(u,.66,.9));look(v3((.15,-3.4,1.25),(.85,-2.75,1.18),sm(u)),(.95,.2,ls(1.02,1.12,sm(u))),31,ls(3.3,3.1,u),2.5,ls(-2,.5,sm(u)))
-      if u>.9:co.location.x+=.02*math.sin(u*90)*(1-u)*10
-      F['light'].energy=14;frost(F,.35)
+      if t<3.28: # seen from inside the freezer
+        u=(t-2.6)/.68;boy['root'].location=(.95,ls(-2.0,-.62,u),0);boy['root'].rotation_euler[2]=math.pi;walk(boy,u*9,.6,.03);door=1.9;PL.energy=26
+        for n in('armL','armR'):boy[n].rotation_euler=(-1.15,0,0);boy[n+'e'].rotation_euler=(-.7,0,0)
+        face(boy,'open',.012,0);boy['head'].rotation_euler=(.02,0,.35*math.sin(u*5));look(v3((.78,.70,1.12),(.98,.72,1.24),sm(u)),(.95,-1.5,ls(1.02,1.12,u)),17,ls(2.6,1.35,u),3.2,ls(4,0,u))
+      else:
+        u=(t-3.28)/.56;boy['root'].location=(.95,.42,0);boy['root'].rotation_euler[2]=0;inside(boy,t);face(boy,'smile');door=1.75*(1-sm(u,.1,.62)**1.6)
+        sh=.05*math.exp(-max(0,u-.6)*12)*math.sin(u*70) if u>.6 else 0;look(v3((.05,-1.95,.75),(.42,-1.55,.95),sm(u)),(.95,.2,ls(1.08,1.2,sm(u))+sh),20,ls(2.3,1.9,u),3.2,ls(-5,-2,sm(u))+sh*40)
+      F['light'].energy=9;frost(F,.35)
     elif t<5.47:
       u=(t-3.84)/1.63;boy['root'].location=(.95,.42,0);boy['root'].rotation_euler[2]=0;inside(boy,t);sleep(boy,sm(u,.28,.55)+(.5*math.exp(-((u-.14)/.03)**2)))
-      boy['head'].rotation_euler=(.10*sm(u,.4,.75)+.02*math.sin(t*3),.13*sm(u,.5,.9),0);frost(F,ls(.45,1,sm(u,.1,.9)));F['light'].energy=20
-      look(v3((.95,-1.75,1.36),(.97,-1.18,1.38),sm(u)),(.95,.3,1.35),35,ls(1.95,1.38,sm(u)),2.2,ls(1.2,-1.5,u));day(.3,.6)
+      boy['head'].rotation_euler=(.10*sm(u,.4,.75)+.02*math.sin(t*3),.13*sm(u,.5,.9),0);frost(F,ls(.45,1,sm(u,.1,.9)));F['light'].energy=9
+      look(v3((.45,-1.35,1.12),(.80,-.92,1.30),sm(u)),(.95,.3,ls(1.33,1.42,u)),27,ls(1.75,1.25,sm(u)),2.6,ls(-4,1.5,u));day(.3,.6)
     else:
-      u=(t-5.47)/2.36;boy['root'].location=(.95,.42,0);boy['root'].rotation_euler[2]=0;inside(boy,t);sleep(boy,1);boy['head'].rotation_euler=(.1,.13,0);frost(F,1);F['light'].energy=ls(16,9,age)
+      u=(t-5.47)/2.36;boy['root'].location=(.95,.42,0);boy['root'].rotation_euler[2]=0;inside(boy,t);sleep(boy,1);boy['head'].rotation_euler=(.1,.13,0);frost(F,1);F['light'].energy=ls(8,5,age)
       cyc=(t-5.47)*ls(.95,1.55,u)+.35;day((cyc%1)*1.25-.12,ls(1,.8,u))
-      look(v3((.15,-3.9,1.3),(.93,-2.75,1.12),sm(u)),v3((.75,.3,1.08),(.95,.3,1.08),sm(u)),31,ls(4.2,3.0,sm(u)),3,ls(-1,1,u));boy['snow'].scale=(1,1,1)
+      look(v3((-.35,-2.5,.55),(.35,-1.75,.85),sm(u)),v3((.72,.3,1.22),(.85,.3,1.2),sm(u)),20,ls(2.9,2.1,sm(u)),3.5,ls(-4,-1,u));boy['snow'].scale=(1,1,1)
     F['door'].rotation_euler[2]=-door;F['f2'].energy=0 if door>.1 else 3.5 if t>3.5 else 2
     pl=bpy.data.objects['plant'];pl.rotation_euler=(.025*math.sin(t*2.1),.03*math.sin(t*1.7+1),.04*math.sin(t*1.1))
     if t>3.3:boy['body'].scale=(1,1+.02*math.sin(t*3.2),1+.006*math.sin(t*3.2));boy['head'].rotation_euler[0]+=.018*math.sin(t*3.2)
   else:
     boy['root'].location=(0,-.08,0);inside(boy,t);snow(boy,True);frost(F,1);F['door'].rotation_euler[2]=0
-    sleep(boy,1);boy['head'].rotation_euler=(.1,.13,0);F['light'].energy=12
+    sleep(boy,1);boy['head'].rotation_euler=(.1,.13,0);F['light'].energy=6
     for g,x,y,r,i in lib.PEOPLE:
       d=t*.9;walk(g,t*6+i,.5,.02);g['root'].location=(x+math.sin(r)*d,y-math.cos(r)*d,0);g['armL'].rotation_euler[0]=-.45*math.sin(t*6+i);g['armR'].rotation_euler[0]=.45*math.sin(t*6+i);snow(g,False);sleep(g,0)
     for o,(x,y,z,vx,vy) in CARS:o.location=(x+vx*t,y+vy*t,z+.12*math.sin(t*2+x))
@@ -98,19 +101,19 @@ def pose(f):
     for m_ in lib.SKYM:m_.inputs['Location'].default_value=(t*.05,0,t*.01)
     for i,o in enumerate(VN):o.rotation_euler[1]=.02*math.sin(t*2.2+i)
     if t<.63:
-      u=t/.63;k=sm(u);look(v3((1.9,-10.5,4.4),(.45,-4.2,1.75),k),v3((0,2,2.6),(0,0,1.25),k),27,ls(10.5,4.3,k),2.8,ls(-4,0,k))
+      u=t/.63;k=sm(u);look(v3((-2.6,-6.0,3.6),(-.75,-1.95,.85),k),v3((.3,2,2.2),(.12,0,1.38),k),20,ls(6.5,1.9,k),3.5,ls(7,-3,k))
     elif t<1.2:
-      u=(t-.63)/.57;look(v3((.05,-2.2,1.36),(.0,-1.72,1.38),sm(u)),(0,-.1,1.34),35,ls(2.0,1.53,sm(u)),2.2,ls(-1.5,1,u));boy['head'].rotation_euler=(.1,.13+.02*math.sin(t*6),0)
+      u=(t-.63)/.57;look(v3((.55,-1.75,1.15),(.22,-1.38,1.32),sm(u)),(0,-.1,1.38),27,ls(1.6,1.2,sm(u)),2.6,ls(4,-1,u));boy['head'].rotation_euler=(.1,.13+.02*math.sin(t*6),0)
     elif t<9.13:
-      u=(t-7.83)/1.3;k=sm(u);look(v3((0,-3.25,1.12),(1.5,-10.2,3.9),k),v3((0,-.2,1.08),(0,3,3.6),k),ls(31,26,k),ls(3.0,10,k),3,ls(1,-3,k));c=(t-7.83)*1.5+.25;sunset((c%1)*1.2-.1)
+      u=(t-7.83)/1.3;k=sm(u);look(v3((-.5,-2.0,.7),(1.9,-7.2,2.6),k),v3((.05,-.2,1.25),(0,3,3.3),k),20,ls(2.0,7,k),3.5,ls(-4,4,k));c=(t-7.83)*1.5+.25;sunset((c%1)*1.2-.1)
       for o,(x,y,z,vx,vy) in CARS:o.location=(x+vx*t*3,(y+vy*t*3.2+10)%70-10,z+.12*math.sin(t*2+x))
     else:
-      u=(t-9.13)/1.7;look(v3((.06,-1.95,1.38),(0,-1.28,1.38),sm(u)),(0,-.1,1.35),35,ls(1.76,1.1,sm(u)),2.2,ls(1.5,-1,u));w=sm(t,9.95,10.12);sleep(boy,1-w*(.55 if t<10.3 else 1)-.0);
+      u=(t-9.13)/1.7;look(v3((-.5,-1.65,1.18),(-.12,-1.22,1.36),sm(u)),(0,-.1,1.4),27,ls(1.5,1.05,sm(u)),2.6,ls(-4,1.5,u));w=sm(t,9.95,10.12);sleep(boy,1-w*(.55 if t<10.3 else 1)-.0);
       face(boy,'open' if w>.5 else 'smile',.02*w,-.25*w)
       if 10.3<t<10.42:sleep(boy,.9)
       boy['head'].rotation_euler=(.1*(1-w),.13*(1-w)-.03*w,.12*math.sin((t-10.2)*5)*sm(t,10.3,10.5))
 if MODE=='city':
-  rl=bpy.data.lights.new('rim','AREA');rl.size=1.6;rl.energy=90;rl.color=(.75,.45,1);ro=bpy.data.objects.new('rim',rl);col.objects.link(ro);ro.location=(-2.4,1.4,2.6);ro.rotation_euler=(Vector((0,0,1.2))-ro.location).to_track_quat('-Z','Y').to_euler()
+  rl=bpy.data.lights.new('rim','AREA');rl.size=1.6;rl.energy=45;rl.color=(.8,.92,1);ro=bpy.data.objects.new('rim',rl);col.objects.link(ro);ro.location=(-2.4,1.4,2.6);ro.rotation_euler=(Vector((0,0,1.2))-ro.location).to_track_quat('-Z','Y').to_euler()
   build_city();build_sky();F=freezer((0,0,0),0,old=True)
   VN=vines(F['root'],9,75)
   CARS=[]
@@ -119,8 +122,8 @@ if MODE=='city':
   haze();HZ=[m.node_tree.nodes['HZ'] for m in MAT.values()]
   def sunset(ph):
     a=max(0,math.sin(math.pi*min(1,max(0,ph))))
-    lib.su.energy=.15+5.1*a;lib.su.color=(1,.52+.16*a,.34+.2*a);lib.so.rotation_euler=(math.radians(60-10*a),0,math.radians(70-74*ph));lib.bg.inputs[1].default_value=.25+.75*a;lib.ar.energy=12+40*a
-    for h in HZ:h.inputs[1].default_value=.08+.64*a;h.inputs[0].default_value=[ls(p,q,a) for p,q in zip(lin('#2c2560'),lin('#a779c4'))]
+    lib.su.energy=.1+3.9*a;lib.su.color=(1,.70+.24*a,.5+.36*a);lib.so.rotation_euler=(math.radians(60-10*a),0,math.radians(70-74*ph));lib.bg.inputs[1].default_value=.24+.66*a;lib.ar.energy=8+30*a
+    for h in HZ:h.inputs[1].default_value=.2+.7*a;h.inputs[0].default_value=[ls(p,q,a) for p,q in zip(lin('#2c2560'),lin('#a779c4'))]
 t0=time.time()
 for f in FR:
   p=f'{OUT}/{f:04d}.png'

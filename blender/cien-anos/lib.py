@@ -53,10 +53,10 @@ def tube(n,pts,r,m,p=None):
   for q,t in zip(s.bezier_points,pts):q.co=t;q.handle_left_type=q.handle_right_type='AUTO'
   o=bpy.data.objects.new(n,c);c.materials.append(m);col.objects.link(o);o.parent=p;return o
 # ---------- materials
-glass=mat('glass','#3f6480',.07,.0,coat=.6);glass2=mat('glass2','#6f7fc0',.1,.0,coat=.5);lit=mat('lit','#ffb454',.4,emit=2.6);curt=mat('curt','#ffd58a',.5,emit=1.2)
+glass=mat('glass','#1f5fa8',.07,.0,coat=.6);glass2=mat('glass2','#5fa9ea',.1,.0,coat=.5);lit=mat('lit','#fff3d6',.4,emit=.25);curt=mat('curt','#e8f2fa',.5)
 frame=mat('frame','#2b2c30',.4,.5);conc=mat('conc','#a9a39a',.85,0,.25,18,.14,1.3);steel=mat('steel','#8c9196',.32,.9,0);dark=mat('dark','#232529',.5,.3)
-wood=mat('wood','#7a4a2c',.5,0,.15,30,.35,5,wave=(1,1,9));leaf=mat('leaf','#45692f',.7,0,0,0,.35,6);leaf2=mat('leaf2','#5d7d35',.7,0,0,0,.3,6);bark=mat('bark','#5b4434',.9,0,.6,20,.2,6)
-WALL=[mat('w1','#b9785a',.85,0,.25,22,.12,1.1),mat('w2','#d6c6a8',.85,0,.2,22,.10,1.1),mat('w3','#8fa0a5',.7,0,.15,22,.1,1),mat('w4','#c9c8c4',.75,0,.15,22,.08,1),mat('w5','#8c5344',.88,0,.3,22,.14,1.4),mat('w6','#5f7178',.6,.1,.1,22,.1,1)]
+wood=mat('wood','#7a4a2c',.5,0,.15,30,.35,5,wave=(1,1,9));leaf=mat('leaf','#2f8a2c',.7,0,0,0,.35,6);leaf2=mat('leaf2','#58b038',.7,0,0,0,.3,6);bark=mat('bark','#5b4434',.9,0,.6,20,.2,6)
+WALL=[mat('w1','#d06a38',.85,0,.25,22,.12,1.1),mat('w2','#edc88e',.85,0,.2,22,.10,1.1),mat('w3','#6fa5c9',.7,0,.15,22,.1,1),mat('w4','#e6e0d2',.75,0,.15,22,.08,1),mat('w5','#b5452f',.88,0,.3,22,.14,1.4),mat('w6','#35679a',.6,.1,.1,22,.1,1)]
 def building(x,y,w,d,h,mi,rot=0,style=0,base=True):
   A=Acc();fh=3.1;nf=int(h/fh);bw=R.choice([1.7,2.0,2.3]);A.b(0,0,h/2,w-.5,d-.5,h,1)
   def face(n,wd,put):
@@ -241,7 +241,7 @@ def cloth(n,c,kind):
   weave=math_('MULTIPLY',math_('SINE',math_('MULTIPLY',math_('ADD',X,Y),900)),math_('SINE',math_('MULTIPLY',Z,900)))
   mp=n_.new('ShaderNodeMapping');mp.inputs['Scale'].default_value=(26,26,3.2) if kind=='den' else (9,9,16);l.new(P,mp.inputs[0]);ns=n_.new('ShaderNodeTexNoise');ns.inputs['Scale'].default_value=1;ns.inputs['Detail'].default_value=3;l.new(mp.outputs[0],ns.inputs['Vector'])
   h=math_('ADD',math_('MULTIPLY',ns.outputs[0],1.0),math_('MULTIPLY',weave,.05));u=n_.new('ShaderNodeBump');u.inputs['Strength'].default_value=.75 if kind=='den' else .45;u.inputs['Distance'].default_value=.014;l.new(h,u.inputs['Height']);l.new(u.outputs[0],b.inputs['Normal'])
-  C=lin(c);mx=n_.new('ShaderNodeMixRGB');mx.inputs[1].default_value=[v*.68 for v in C[:3]]+[1];mx.inputs[2].default_value=[min(1,v*1.35) for v in C[:3]]+[1];r=n_.new('ShaderNodeValToRGB');r.color_ramp.elements[0].position=.34;r.color_ramp.elements[1].position=.66;l.new(ns.outputs[0],r.inputs[0]);l.new(r.outputs[0],mx.inputs[0]);out=mx.outputs[0]
+  C=lin(c);mx=n_.new('ShaderNodeMixRGB');mx.inputs[1].default_value=[v*(.66 if kind=='den' else .9) for v in C[:3]]+[1];mx.inputs[2].default_value=[min(1,v*(1.3 if kind=='den' else 1.08)) for v in C[:3]]+[1];r=n_.new('ShaderNodeValToRGB');r.color_ramp.elements[0].position=.34;r.color_ramp.elements[1].position=.66;l.new(ns.outputs[0],r.inputs[0]);l.new(r.outputs[0],mx.inputs[0]);out=mx.outputs[0]
   if kind in('stripe','check'):
     f=math_('FRACT',math_('ADD',math_('MULTIPLY',Z,12 if kind=='stripe' else 13),.25));k=math_('GREATER_THAN',f,.52)
     if kind=='check':k=math_('MULTIPLY',k,math_('LESS_THAN',math_('MINIMUM',math_('ABSOLUTE',X),math_('ABSOLUTE',Y)),.058))
@@ -318,7 +318,7 @@ def kid(kind='boy',loc=(0,0,0),rot=0,simple=None):
 def face(G,m='smile',bz=0,br=0):
   for k_,e in G['mouths'].items():
     for o in e.children:o.hide_render=k_!=m
-  for s,n in((1,'browL'),(-1,'browR')):G[n].rotation_euler[1]=s*br;G[n].location[2]=.243+bz
+  for s,n in((1,'browL'),(-1,'browR')):G[n].rotation_euler[1]=-s*br;G[n].location[2]=.243+bz
 def build_city():
   global L,A,PV
   # ---------- ground: real paving with joints
@@ -326,7 +326,7 @@ def build_city():
   for i in range(-14,15):
     for j in range(-8,48):
       if abs(j)<48:A.b(i*S,j*S,-.06+R.uniform(-.004,.004),S-.022,S-.022,.12,R.choice([0,0,0,1,1,2]))
-  PV=[mat('pv%d'%k,c,.55+.05*k,0,.35,14,.22,1.6) for k,c in enumerate(['#7d7a78','#726f6f','#888380'])]
+  PV=[mat('pv%d'%k,c,.55+.05*k,0,.35,14,.22,1.6) for k,c in enumerate(['#b9b2ad','#a8a19e','#c6c0ba'])]
   obj('pave',A.v,A.f,PV,A.m,bev=.008,seg=2);box('grd',(400,400,.1),(0,150,-.13),mat('grout','#3b3a3b',.95),0)
   for sx in(-3.45,3.45):
     for j in range(30):box('gut',(.28,1.18,.03),(sx,-2+j*1.2,.0),steel if j%5==0 else dark,.004)
@@ -350,10 +350,10 @@ def build_sky():
   global su,so,bg,ao,ar
   # ---------- sky, sun, haze
   w=bpy.data.worlds.new('w');sc.world=w;w.use_nodes=True;n=w.node_tree.nodes;l=w.node_tree.links;bg=n['Background']
-  tc=n.new('ShaderNodeTexCoord');sx=n.new('ShaderNodeSeparateXYZ');l.new(tc.outputs['Generated'],sx.inputs[0]);r=n.new('ShaderNodeValToRGB');E=r.color_ramp.elements;E[0].color=lin('#ff9f6b');E[0].position=.0;E[1].color=lin('#1f1c5c');E[1].position=.75
-  e=E.new(.16);e.color=lin('#d9709a');e=E.new(.38);e.color=lin('#5b3f9e');l.new(sx.outputs[2],r.inputs[0])
+  tc=n.new('ShaderNodeTexCoord');sx=n.new('ShaderNodeSeparateXYZ');l.new(tc.outputs['Generated'],sx.inputs[0]);r=n.new('ShaderNodeValToRGB');E=r.color_ramp.elements;E[0].color=lin('#d4eefc');E[0].position=.0;E[1].color=lin('#1560cf');E[1].position=.75
+  e=E.new(.16);e.color=lin('#9fd2f7');e=E.new(.38);e.color=lin('#3d8fe8');l.new(sx.outputs[2],r.inputs[0])
   mp=n.new('ShaderNodeMapping');SKYM.append(mp);mp.inputs['Scale'].default_value=(1.5,1.5,4.2);l.new(tc.outputs['Generated'],mp.inputs[0]);ns=n.new('ShaderNodeTexNoise');ns.inputs['Scale'].default_value=1.9;ns.inputs['Detail'].default_value=9;ns.inputs['Roughness'].default_value=.56;l.new(mp.outputs[0],ns.inputs['Vector'])
-  cr=n.new('ShaderNodeValToRGB');cr.color_ramp.elements[0].position=.50;cr.color_ramp.elements[1].position=.68;l.new(ns.outputs[0],cr.inputs[0]);mx=n.new('ShaderNodeMixRGB');mx.inputs[2].default_value=lin('#f29fb0');l.new(cr.outputs[0],mx.inputs[0]);l.new(r.outputs[0],mx.inputs[1]);l.new(mx.outputs[0],bg.inputs[0]);bg.inputs[1].default_value=.85
+  cr=n.new('ShaderNodeValToRGB');cr.color_ramp.elements[0].position=.50;cr.color_ramp.elements[1].position=.68;l.new(ns.outputs[0],cr.inputs[0]);mx=n.new('ShaderNodeMixRGB');mx.inputs[2].default_value=lin('#ffffff');l.new(cr.outputs[0],mx.inputs[0]);l.new(r.outputs[0],mx.inputs[1]);l.new(mx.outputs[0],bg.inputs[0]);bg.inputs[1].default_value=.85
   su=bpy.data.lights.new('sun','SUN');su.energy=5.2;su.angle=.012;su.color=(1,.84,.64);so=bpy.data.objects.new('sun',su);col.objects.link(so);so.rotation_euler=(math.radians(52),0,math.radians(33))
   ar=bpy.data.lights.new('fill','AREA');ar.energy=45;ar.size=3;ar.color=(.9,.94,1);ao=bpy.data.objects.new('fill',ar);col.objects.link(ao);ao.location=(1.6,-3.5,2.4);ao.rotation_euler=(math.radians(62),0,math.radians(22))
 def snowmat():
@@ -411,20 +411,50 @@ def vines(F,n=9,per=60):
 def room():
   global wallm,sunw
   wallm=mat('wall','#b98d43',.85,0,.25,45,.10,2);nt=wallm.node_tree;n=nt.nodes;l=nt.links;b=n['Principled BSDF']
-  tc=n.new('ShaderNodeTexCoord');s=n.new('ShaderNodeSeparateXYZ');m1=n.new('ShaderNodeMath');m1.operation='MULTIPLY';m1.inputs[1].default_value=2.4;fr=n.new('ShaderNodeMath');fr.operation='FRACT';r=n.new('ShaderNodeValToRGB');r.color_ramp.interpolation='CONSTANT';r.color_ramp.elements[0].color=lin('#cf9a55');r.color_ramp.elements[1].position=.5;r.color_ramp.elements[1].color=lin('#e2b877')
+  tc=n.new('ShaderNodeTexCoord');s=n.new('ShaderNodeSeparateXYZ');m1=n.new('ShaderNodeMath');m1.operation='MULTIPLY';m1.inputs[1].default_value=2.4;fr=n.new('ShaderNodeMath');fr.operation='FRACT';r=n.new('ShaderNodeValToRGB');r.color_ramp.interpolation='CONSTANT';r.color_ramp.elements[0].color=lin('#f0a81f');r.color_ramp.elements[1].position=.5;r.color_ramp.elements[1].color=lin('#f7bd45')
   l.new(tc.outputs['Object'],s.inputs[0]);l.new(s.outputs[0],m1.inputs[0]);l.new(m1.outputs[0],fr.inputs[0]);l.new(fr.outputs[0],r.inputs[0])
   ag=n.new('ShaderNodeMixRGB');ag.name='AGE';ag.inputs[0].default_value=0;ag.inputs[2].default_value=lin('#6f685a');ns=n.new('ShaderNodeTexNoise');ns.inputs['Scale'].default_value=2.5;mm=n.new('ShaderNodeMath');mm.operation='MULTIPLY';v=n.new('ShaderNodeValue');v.name='AGEV';v.outputs[0].default_value=0
   l.new(tc.outputs['Object'],ns.inputs[0]);l.new(ns.outputs[0],mm.inputs[0]);l.new(v.outputs[0],mm.inputs[1]);l.new(mm.outputs[0],ag.inputs[0]);l.new(r.outputs[0],ag.inputs[1]);l.new(ag.outputs[0],b.inputs['Base Color'])
-  box('wl',(8,.12,3.3),(0,1.06,1.65),wallm,0);cream=mat('cream','#ddd3bf',.5,0,.06,12,.05,2)
-  box('wn',(8,.04,.85),(0,.98,.42),cream,0);box('bb',(8,.07,.16),(0,.965,.08),cream,.015);box('cr',(8,.07,.06),(0,.965,.87),cream,.015);box('mo',(8,.16,.14),(0,.94,3.2),cream,.04)
+  cream=mat('navyw','#1d4a86',.45,0,.05,12,.05,2,coat=.3);wh=mat('whw','#f4efe4',.45,coat=.3)
+  WX=[(-4,-.72),(.28,1.72),(2.75,4)]
+  for a,b in WX:box('wl',(b-a,.12,3.3),((a+b)/2,1.06,1.65),wallm,0)
+  for a,b in((-.72,.28),(1.72,2.75)):
+    m_=(a+b)/2;w_=b-a;box('wl',(w_,.12,.98),(m_,1.06,.49),wallm,0);box('wl',(w_,.12,.62),(m_,1.06,2.99),wallm,0)
+    for x in(a,b,m_):box('wf',(.06 if x!=m_ else .035,.16,1.72),(x,1.04,1.83),wh,.012)
+    for z in(.98,2.68,1.9):box('wf',(w_+.1,.16 if z!=.98 else .3,.06 if z!=1.9 else .035),(m_,1.04 if z!=.98 else .97,z),wh,.012)
+  box('wn',(8,.04,.85),(0,.98,.42),cream,0);box('bb',(8,.07,.16),(0,.965,.08),wh,.015);box('cr',(8,.07,.06),(0,.965,.87),wh,.015);box('mo',(8,.16,.14),(0,.94,3.2),wh,.04)
   for i in range(14):box('pn',(.44,.03,.52),(-3.7+i*.57,.95,.48),cream,.02)
-  W_=[mat('fl%d'%i,c,.38,0,.12,24,.38,3,coat=.25,wave=(1.2,14,14)) for i,c in enumerate(['#8a5a36','#7b4d2d','#966640','#6f4528'])];q=random.Random(2)
-  for j in range(30):
+  W_=[mat('fl%d'%i,c,.32,0,.12,24,.3,3,coat=.35,wave=(1.2,14,14)) for i,c in enumerate(['#9c4f26','#8a4320','#ad5c2e','#7c3b1c'])];q=random.Random(2)
+  for j in range(38):
     x=-4-q.random()
     while x<4:
-      w=q.uniform(1,1.9);box('fb',(w-.006,.174,.04),(x+w/2,1.0-j*.18,-.02),q.choice(W_),.004,seg=1);x+=w
-  box('sub',(9,8,.02),(0,-2,-.05),dark,0)
-  for i,(r_,c) in enumerate([(1.0,'#3d5a6b'),(.86,'#c9b78f'),(.76,'#7d3b35')]):cyl('rug',r_,.014+.004*i,(-1.1,-.75,.008),mat('rug%d'%i,c,.98,0,.7,160,.2,20),v=64)
+      w=q.uniform(1,1.9);box('fb',(w-.008,.174,.04),(x+w/2,1.0-j*.18,-.02),q.choice(W_),.005,seg=1);x+=w
+  box('sub',(9,9,.02),(0,-2,-.05),dark,0)
+  gold=mat('goldr','#f0b92e',.8,0,.4,160);nav=mat('navr','#1b3f9a',.95,0,.7,160,.12,20)
+  for r_,m_,h_ in((1.28,gold,.012),(1.22,nav,.016),(1.05,gold,.0175),(1.01,nav,.020)):cyl('rug',r_,h_,(-.45,-.85,h_/2),m_,v=72)
+  for i in range(-4,5):
+    for j in range(-4,5):
+      x,y=i*.24+(.12 if j%2 else 0),j*.2
+      if x*x+y*y<.8:box('dm',(.075,.075,.004),(-.45+x,-.85+y,.021),gold,0,(0,0,.785))
+  # dark beamed ceiling with a ring lamp
+  bm=mat('beam','#4a2616',.5,0,.15,30,.3,5,wave=(1,9,9));box('ce',(8.2,7.6,.1),(0,-2.6,3.34),mat('ceil','#6b3a22',.6,0,.1,20,.2,3),0)
+  for i in range(8):box('bm',(8,.16,.17),(0,.7-i*.85,3.2),bm,.015)
+  bpy.ops.mesh.primitive_torus_add(major_radius=.42,minor_radius=.03,location=(-.5,-.55,2.62),major_segments=64);o=bpy.context.object;o.data.materials.append(mat('ringg','#e9a92a',.25,.8));bpy.ops.object.shade_smooth()
+  bpy.ops.mesh.primitive_torus_add(major_radius=.42,minor_radius=.018,location=(-.5,-.55,2.595),major_segments=64);o=bpy.context.object;o.data.materials.append(mat('ringl','#fff1c9',.3,emit=5));bpy.ops.object.shade_smooth()
+  for a in(0,2.09,4.19):tube('wr',[(-.5+.42*math.cos(a),-.55+.42*math.sin(a),2.63),(-.5,-.55,3.15)],.006,mat('ringg','#e9a92a'))
+  # front wall behind the camera, seen from inside the freezer
+  box('fw',(8,.12,3.3),(0,-4.3,1.65),wallm,0);box('fwn',(8,.05,.9),(0,-4.22,.45),cream,0);box('fwc',(8,.08,.06),(0,-4.2,.9),wh,.01);box('rw',(.12,8,3.3),(3.3,-2,1.65),wallm,0);box('rwn',(.05,8,.9),(3.22,-2,.45),cream,0);box('door',(.95,.08,2.15),(2.35,-4.2,1.07),wood,.02);box('doorf',(1.1,.06,2.25),(2.35,-4.22,1.12),wh,.02);sph('kn',.05,(1.98,-4.13,1.05),brass)
+  for x,z,c in((.1,1.85,'#2f8fd8'),(-.75,1.75,'#e2543a'),(.95,1.75,'#35a35c')):box('fr',(.62,.05,.5),(x,-4.2,z),wh,.02);box('ph',(.52,.06,.4),(x,-4.19,z),mat('ph'+c,c,.5,0,0,0,.4,5),0)
+  # sofa
+  sg=mat('sofa','#1f8a5a',.85,0,.3,120,.08,6);e=empty('sf',(.25,-3.65,0),None,(0,0,math.pi))
+  box('s',(1.5,.8,.3),(0,0,.32),sg,.08,p=e,seg=5);box('s',(1.5,.24,.62),(0,.36,.62),sg,.1,p=e,seg=5)
+  for x in(-.72,.72):box('s',(.22,.82,.42),(x,0,.42),sg,.09,p=e,seg=5)
+  box('cu',(.38,.16,.36),(-.35,.16,.62),mat('cu','#f2b02e',.9,0,.3,160),.07,(.3,.1,0),e,5);box('cu',(.38,.16,.36),(.3,.16,.62),mat('cu2','#e2543a',.9,0,.3,160),.07,(.3,-.1,0),e,5)
+  # toys
+  for x,y,z,c,r in((-.15,.35,.08,'#e2372f',.3),(.06,.42,.08,'#2f7fe0',-.2),(-.04,.38,.235,'#f2c12e',.5),(.33,-.25,.08,'#35a35c',.9)):box('cb',(.15,.15,.15),(x,y,z),mat('cb'+c,c,.35,coat=.6),.015,(0,0,r))
+  sph('ball',.13,(-1.75,-.1,.13),mat('balr','#e2372f',.3,coat=.8))
+  # street outside
+  for x,y,w,d,h,m_,st in((-5.5,17,7,7,9,0,0),(1.4,22,7,7,13,1,0),(8,17,6,7,8,4,0),(-1.8,38,9,8,20,2,1),(14,34,9,8,19,5,1),(-13,30,9,8,16,3,1)):building(x,y,w,d,h,m_,0,st).location[2]=-4
   # bookcase
   for x in(-3.05,-2.05):box('bc',(.05,.34,2.0),(x,.78,1.0),wood,.008)
   for i in range(6):box('bs',(1.02,.34,.04),(-2.55,.78,.06+i*.385),wood,.006)
@@ -434,17 +464,18 @@ def room():
     while x<-2.2:
       w=q.uniform(.03,.06);h=q.uniform(.2,.3);box('bo',(w-.003,.22,h),(x+w/2,.76,.08+i*.385+h/2),mat('bo'+str(q.randrange(7)),C[q.randrange(7)],.7,0,.1,60),.004,(0,q.uniform(-.03,.03),0),seg=1);x+=w
       if q.random()<.06:x+=.12
-  sph('ball',.11,(-2.0,.45,.11),red);sph('globe',.1,(-2.35,.72,2.17),mat('globe','#4b7f94',.3,0,0,0,.5,9,coat=.6))
-  for x,z,w,h,c in((-1.35,1.95,.42,.55,'#6f8f8a'),(-.95,2.2,.26,.32,'#a8744b'),(1.75,1.95,.5,.4,'#7f90a8')):box('fr',(w,.03,h),(x,.98,z),wood,.01);box('ph',(w-.08,.01,h-.08),(x,.96,z),mat('ph'+c,c,.5,0,0,0,.5,6),0)
-  cyl('pot',.16,.3,(1.75,.55,.15),mat('terra','#a5603f',.85,0,.2,30),r2=.2,bev=.01)
+  sph('globe',.1,(-2.35,.72,2.17),mat('globe','#4b7f94',.3,0,0,0,.5,9,coat=.6))
+  for x,z,w,h,c in((-1.5,1.95,.42,.55,'#2f8fd8'),(-1.05,2.2,.26,.32,'#e2543a'),(.50,2.45,.26,.3,'#35a35c')):box('fr',(w,.03,h),(x,.98,z),wood,.01);box('ph',(w-.08,.01,h-.08),(x,.96,z),mat('ph'+c,c,.5,0,0,0,.5,6),0)
+  cyl('pot',.16,.3,(1.78,.45,.15),mat('terra','#a5603f',.85,0,.2,30),r2=.2,bev=.01)
   V=[];Fc=[]
   for i in range(26):
     a=q.uniform(0,6.28);L_=q.uniform(.5,1.0);up=q.uniform(.6,1.2);w=.07;k=len(V);pts=[Vector((math.cos(a)*L_*t*.6,math.sin(a)*L_*t*.45,.28+up*t-.5*t*t)) for t in(0,.25,.5,.75,1)];sd=Vector((-math.sin(a),math.cos(a),0))
     for j,p in enumerate(pts):ww=w*[.25,.9,1,.7,.05][j];V+=[p-sd*ww,p+sd*ww]
     Fc+=[(k+2*j,k+2*j+1,k+2*j+3,k+2*j+2) for j in range(4)]
-  obj('plant',V,Fc,leaf,None,(1.75,.55,0),smooth=False)
+  obj('plant',V,Fc,leaf,None,(1.78,.45,0),smooth=False)
+  cyl('pot2',.2,.36,(-3.0,-.2,.18),mat('terra','#a5603f'),r2=.25,bev=.01);o=bpy.data.objects.new('plant2',bpy.data.objects['plant'].data);col.objects.link(o);o.location=(-3.0,-.2,.05);o.scale=(1.3,1.3,1.35)
   # left wall with a window the sun comes through
-  box('lw',(.12,1.3,3.3),(-3.6,.4,1.65),wallm,0);box('lw',(.12,2.6,.9),(-3.6,-1.5,.45),wallm,0);box('lw',(.12,2.6,.6),(-3.6,-1.5,3.0),wallm,0);box('lw',(.12,2.5,3.3),(-3.6,-4.0,1.65),wallm,0);box('ce',(8,7,.1),(0,-2.3,3.32),cream,0)
+  box('lw',(.12,1.3,3.3),(-3.6,.4,1.65),wallm,0);box('lw',(.12,2.6,.9),(-3.6,-1.5,.45),wallm,0);box('lw',(.12,2.6,.6),(-3.6,-1.5,3.0),wallm,0);box('lw',(.12,2.5,3.3),(-3.6,-4.0,1.65),wallm,0);pass
   for y in(-2.75,-1.5,-.28):box('wf',(.09,.06,1.8),(-3.6,y,1.8),cream,.01)
   for z in(.9,1.8,2.68):box('wf',(.09,2.5,.06),(-3.6,-1.5,z),cream,.01)
 def camset(fov=33):
@@ -455,10 +486,10 @@ def look(p,t,lens,foc,f=2.0,roll=0):
   q=(Vector(t)-Vector(p)).to_track_quat('-Z','Y');co.location=p;co.rotation_mode='QUATERNION';co.rotation_quaternion=q@Quaternion((0,0,1),math.radians(roll));cam.lens=lens;cam.dof.focus_distance=foc;cam.dof.aperture_fstop=f
 def haze():
   for m in MAT.values():
-    nt=m.node_tree;out=nt.nodes['Material Output'];b=nt.nodes['Principled BSDF'];cd=nt.nodes.new('ShaderNodeCameraData');mr=nt.nodes.new('ShaderNodeMapRange');mr.inputs[1].default_value=14;mr.inputs[2].default_value=190;mr.inputs[4].default_value=.88
-    e=nt.nodes.new('ShaderNodeEmission');e.name='HZ';e.inputs[0].default_value=lin('#a779c4');e.inputs[1].default_value=.72;mx=nt.nodes.new('ShaderNodeMixShader');l=nt.links;l.new(cd.outputs['View Distance'],mr.inputs[0]);l.new(mr.outputs[0],mx.inputs[0]);l.new(b.outputs[0],mx.inputs[1]);l.new(e.outputs[0],mx.inputs[2]);l.new(mx.outputs[0],out.inputs[0])
-def setup(spp,pct,thr=0,exp=.42):
-  sc.render.engine='CYCLES';cy=sc.cycles;cy.device='CPU';cy.samples=spp;cy.use_adaptive_sampling=True;cy.adaptive_threshold=.06;cy.use_denoising=True;cy.denoiser='OPENIMAGEDENOISE';cy.max_bounces=4;cy.diffuse_bounces=2;cy.glossy_bounces=2;cy.sample_clamp_indirect=4;cy.caustics_reflective=False
+    nt=m.node_tree;out=nt.nodes['Material Output'];b=nt.nodes['Principled BSDF'];cd=nt.nodes.new('ShaderNodeCameraData');mr=nt.nodes.new('ShaderNodeMapRange');mr.inputs[1].default_value=14;mr.inputs[2].default_value=330;mr.inputs[4].default_value=.88
+    e=nt.nodes.new('ShaderNodeEmission');e.name='HZ';e.inputs[0].default_value=lin('#a8d2f4');e.inputs[1].default_value=.72;mx=nt.nodes.new('ShaderNodeMixShader');l=nt.links;l.new(cd.outputs['View Distance'],mr.inputs[0]);l.new(mr.outputs[0],mx.inputs[0]);l.new(b.outputs[0],mx.inputs[1]);l.new(e.outputs[0],mx.inputs[2]);l.new(mx.outputs[0],out.inputs[0])
+def setup(spp,pct,thr=0,exp=0):
+  sc.render.engine='CYCLES';cy=sc.cycles;cy.device='CPU';cy.samples=spp;cy.use_adaptive_sampling=True;cy.adaptive_threshold=.06;cy.use_denoising=True;cy.denoiser='OPENIMAGEDENOISE';cy.max_bounces=3;cy.diffuse_bounces=2;cy.glossy_bounces=2;cy.sample_clamp_indirect=4;cy.caustics_reflective=False
   sc.render.resolution_x=720;sc.render.resolution_y=1280;sc.render.resolution_percentage=pct;sc.render.use_persistent_data=True
   if thr:sc.render.threads_mode='FIXED';sc.render.threads=thr
-  sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Medium High Contrast';sc.view_settings.exposure=exp
+  sc.view_settings.view_transform='Standard';sc.view_settings.look='None';sc.view_settings.exposure=exp
