@@ -80,7 +80,7 @@ class Giant:
         s.jaw.location = (0, .25 * jaw, -3.3 - 1.9 * jaw); s.jaw.rotation_euler = (.16 * jaw, 0, 0)
         for i, x in enumerate((-1, 1)):
             s.lid[i].rotation_euler = (-1.25 * lids[i] , 0, 0)
-            s.iris[i].hide_render = lids[i] < .12
+            for q in s.eye[i].children: q.hide_render = lids[i] < .06
             s.brow[i].location = (x * (2.8 - .25 * squint), -4.75, 3.75 + brows[i] - .45 * squint); s.brow[i].rotation_euler = (0, x * (.10 - .32 * squint + .2 * brows[i]), 0)
             s.eye[i].rotation_euler = (look[1], 0, look[0])
 
@@ -110,7 +110,7 @@ class Mouse:
         q = Euler(rot).to_quaternion(); s.root.location = loc; s.root.rotation_quaternion = q; s.root.scale = (1 / math.sqrt(sq), 1 / math.sqrt(sq), sq)
         inv = Matrix.LocRotScale(V(loc), q, s.root.scale).inverted(); s.head.rotation_euler = head
         for i, x in enumerate((-1, 1)):
-            s.ears[i].rotation_euler = (-.5 * ears, x * (.25 + .5 * ears), 0); s.eyes[i].scale = (eyes, eyes, eyes); s.eyes[i].rotation_euler = (look[1], 0, look[0])
+            s.ears[i].rotation_euler = (-.5 * ears, x * (.25 + .5 * ears), 0); s.eyes[i].scale = (eyes,) * 3 if eyes > .6 else (1.1, 1.15, eyes + .06); s.eyes[i].rotation_euler = (look[1], 0, look[0])
             a = V((x * .42, -.10, 1.02)); h = inv @ V(hands[i]) if hands else V((x * .62, -.25, .6))
             if (h - a).length > 1.75: h = a + (h - a).normalized() * 1.75
             mid = (a + h) / 2 + V((x * .22, .05, -.16)); s.arms[i].set((a, mid, h)); s.mano[i].location = h

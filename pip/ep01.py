@@ -58,6 +58,7 @@ def show(k, *on):
     for o, v in ((mouse.root, 'mouse' in on), (pip.o, 'pip' in on)):
         for q in [o, *o.children_recursive]: q.hide_render = not v
     for m in motes: m.hide_render = True
+    for tb, _ in pip.cracks: tb.o.hide_render = not (CRACK and 'pip' in on)
     sp.energy = 5200 if k == 'd' else 0; key.hide_render = rim.hide_render = k == 'd'; bg.inputs[1].default_value = .12 if k == 'd' else .7
 
 def shot(target, off, f, lens=50, fstop=2.8, shake=.012, roll=0):

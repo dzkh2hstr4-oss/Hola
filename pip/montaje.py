@@ -10,7 +10,7 @@ def grade(p):
     a = np.asarray(im).astype('f') / 255
     r, g, b = a[..., 0], a[..., 1], a[..., 2]; k = np.clip((r - np.maximum(g, b) - .16) / .22, 0, 1)[..., None]  # solo lo coral
     lum = a @ np.array([.3, .59, .11], 'f'); lum = lum[..., None]
-    a = lum + (a - lum) * (1.16 + .42 * k); a[..., 2] -= .05 * k[..., 0]
+    a = lum + (a - lum) * (1.14 + .16 * k); a[..., 2] += .03 * k[..., 0]
     a = np.clip(a, 0, 1); a = a * .55 + .45 * (a * a * (3 - 2 * a))                 # contraste suave
     a = a * 1.05 * (1 + np.array([.035, .0, -.035], 'f') * (lum - .35) * 2)       # luces cálidas, sombras frías
     glow = np.asarray(Image.fromarray((np.clip(a * k, 0, 1) * 255).astype('u1')).resize((W // 6, H // 6)).filter(ImageFilter.GaussianBlur(11)).resize((W, H), Image.BICUBIC)).astype('f') / 255
