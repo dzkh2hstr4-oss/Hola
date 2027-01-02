@@ -54,11 +54,13 @@ def riser(a,z,g):
   d=z-a;tt=T(d);x=filt(nz(d),400,4000)*(tt/d)**2.5;i=int(a*SR);mu[i:i+len(x)]+=(x*g)[:,None]
 riser(CT['t'],CT['u'],.10);riser(CT['o'],CT['p'],.06)
 mu[int((CT['u']-.12)*SR):int(CT['u']*SR)]*=.05
+import sys;sys.path.insert(0,'..');from music import score
+mu=score(TOT,quiet=[(CT['m'],CT['n1'])],stops=[(CT['u']-.30,CT['u'])],build=(CT['r'],CT['u']-.3),end=CT['v']-.05,mode='wink',hit=(CT['n1'],CT['q'],CT['u']))
 vo=np.load('voice.npy')[:N];vo=np.r_[vo,np.zeros(N-len(vo))]
 # kid voice from above: a bit of room
 ir=np.exp(-T(.35)*14)*nz(.35)*.05
 for l in TL['lines']:
   if False:i,j=int(l['a']*SR),min(N,int((l['b']+.35)*SR));seg=vo[i:j].copy();vo[i:j]+=fftconvolve(seg,ir)[:j-i]*.35
 env=sosfilt(butter(1,5,'lp',fs=SR,output='sos'),np.abs(vo));dk=1/(1+6*np.clip(env,0,.3)/.1*.35)
-mx=vo[:,None]*1.25+fx[:,None]*.75+mu*.62*dk[:,None];mx=np.tanh(mx*1.1);f=int(.25*SR);mx[-f:]*=np.linspace(1,0,f)[:,None];mx=mx/np.abs(mx).max()*.93
-subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-af','loudnorm=I=-14:TP=-1.2:LRA=9','-ar','48000','mix.wav'],input=mx.astype(np.float32).tobytes());print('ok',TOT,[(n,round(a,2)) for n,a in SH][:8])
+mx=vo[:,None]*1.25+fx[:,None]*.75+mu*.55*dk[:,None];mx=np.tanh(mx*1.1);f=int(.25*SR);mx[-f:]*=np.linspace(1,0,f)[:,None];mx=mx/np.abs(mx).max()*.93
+subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-af','loudnorm=I=-14:TP=-1.2:LRA=9','-ar','48000','mix.wav'],input=mx.astype(np.float32).tobytes());np.save('mu.npy',(mu*.55*dk[:,None]).astype(np.float32));print('ok',TOT,[(n,round(a,2)) for n,a in SH][:8])
