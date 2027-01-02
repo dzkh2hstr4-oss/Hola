@@ -25,7 +25,7 @@ def phone_(names):
   for n in names:P[n]=tex('s'+n,n,.162,.324,1.05,e,(0,-.0102,0))
   return e,P
 def house():
-  q=random.Random(5);wall=mat('wT','#2f6f78',.85,0,.16,45,.06,1.5);pan=mat('wP','#e9dfcb',.5,0,.05,10,coat=.25);ce=mat('ceT','#b9b6ac',.9,0,.15,20);brk=mat('brT','#a5492f',.9,0,.5,20,.3,9);mor=mat('mor','#9a8f84',.95,0,.5,30);oak=[mat('ok%d'%i,c,.38,0,.1,24,.28,3,coat=.3,wave=(1.2,14,14)) for i,c in enumerate(['#8a5a34','#7b4e2c','#98663d'])]
+  q=random.Random(5);wall=mat('wT','#dc9a34',.85,0,.16,45,.06,1.5);pan=mat('wP','#e9dfcb',.5,0,.05,10,coat=.25);ce=mat('ceT','#b9b6ac',.9,0,.15,20);brk=mat('brT','#a5492f',.9,0,.5,20,.3,9);mor=mat('mor','#9a8f84',.95,0,.5,30);oak=[mat('ok%d'%i,c,.38,0,.1,24,.28,3,coat=.3,wave=(1.2,14,14)) for i,c in enumerate(['#8a5a34','#7b4e2c','#98663d'])]
   for j in range(28):
     y=1.6-j*.18;x=-2.5-q.random()
     while x<2.5:w=q.uniform(.9,1.7);a,b=x,min(x+w,2.5);x+=w;box('fb',(b-a-.005,.175,.045),((a+b)/2,y,-.022),q.choice(oak),.005,seg=1)
@@ -49,10 +49,10 @@ def house():
   RAIN=[(cyl('r',.0022,.10,(0,0,-50),mat('rn','#a9c9f5',.1,emit=.8),(0,.08,0),None,5),q.uniform(-.02,.68),q.random(),q.uniform(2.2,3.2),q.uniform(1.66,2.1)) for i in range(46)]
   DRP=[(sph('dr',.007,(0,0,-50),mat('dr','#cfe2ff',.05,coat=1,emit=.15),(1,.4,1.6),sub=1),q.uniform(.02,.64),q.random(),q.uniform(.05,.3)) for i in range(26)]
   for s in(-1,1):
-    for k in range(3):loft('cu',[(.85,.05,.035),(1.4,.05,.045),(2.15,.04,.03),(2.24,.045,.04)],mat('cuT','#c9772b',.9,0,.3,150),None,2,k=14,loc=(.33+s*(.42+k*.07),Y-.14,0))
+    for k in range(3):loft('cu',[(.85,.05,.035),(1.4,.05,.045),(2.15,.04,.03),(2.24,.045,.04)],mat('cuT','#c93a2c',.9,0,.3,150),None,2,k=14,loc=(.33+s*(.42+k*.07),Y-.14,0))
   cyl('rod',.014,1.3,(.33,Y-.14,2.26),brass,(0,math.pi/2,0))
   # bed
-  X=-1.45;wd=mat('wdT','#5b3520',.4,0,.12,26,.3,4,wave=(1,8,8),coat=.3);du=mat('duT','#b8452f',.9,0,.45,14,.08,3);sh=mat('shT','#f1ece0',.9,0,.3,40)
+  X=-1.45;wd=mat('wdT','#5b3520',.4,0,.12,26,.3,4,wave=(1,8,8),coat=.3);du=mat('duT','#2b62c4',.9,0,.45,14,.08,3);sh=mat('shT','#f1ece0',.9,0,.3,40)
   box('bd',(1.34,.1,1.1),(X,1.44,.55),wd,.04,seg=4);box('bd',(1.34,.1,.5),(X,-.72,.30),wd,.04,seg=4)
   bars=[box('bd',(.07,2.1,.13),(X+s*.63,.36,.38),wd,.02) for s in(-1,1)]
   box('mt',(1.2,2.04,.22),(X,.36,.48),white,.08,seg=5)
@@ -76,7 +76,7 @@ def house():
   cyl('pot',.06,.10,(-1.12,1.40,1.79),mat('potT','#d9cbb0',.6),r2=.075)
   for i in range(9):sph('lf',.05,(-1.12+.07*math.cos(i*2.4),1.38+.05*math.sin(i*2.4),1.88+.016*i),leaf2,(.5,.3,1.4),None,1,(.3*math.sin(i),.6*math.cos(i*2.4),0))
   for r_,m_,h_ in((.85,mat('ruA','#d8a24a',.95,0,.6,160),.012),(.76,mat('ruB','#8f2f2a',.95,0,.7,160,.1,20),.016),(.5,mat('ruA','#d8a24a'),.018),(.44,mat('ruB','#8f2f2a'),.020)):cyl('rug',r_,h_,(.55,-.55,h_/2),m_,v=56)
-  box('ar',(.7,.7,.3),(2.0,.55,.28),mat('soT','#4b6b3f',.9,0,.4,120),.08,seg=5);box('ar',(.2,.7,.75),(2.3,.55,.5),mat('soT','#4b6b3f'),.08,seg=5)
+  box('ar',(.7,.7,.3),(2.0,.55,.28),mat('soT','#3a5f9a',.9,0,.4,120),.08,seg=5);box('ar',(.2,.7,.75),(2.3,.55,.5),mat('soT','#3a5f9a'),.08,seg=5)
   # lights
   def al(n,t,e,c,loc,rot=(0,0,0),size=1):
     l=bpy.data.lights.new(n,t);l.energy=e;l.color=c
@@ -85,15 +85,18 @@ def house():
     o=bpy.data.objects.new(n,l);col.objects.link(o);o.location=loc;o.rotation_euler=rot;return l
   R_=math.radians;LI={'lamp':al('lamp','POINT',26,(1,.62,.3),(NX-.13,1.22,1.06),size=.1),'moon':al('moon','AREA',55,(.42,.62,1),(.33,1.42,1.58),(R_(-62),0,R_(10)),.7),'fill':al('fill','AREA',26,(.45,.62,1),(.6,-2.7,2.45),(R_(42),0,R_(10)),2.2),'niche':al('niche','POINT',2.2,(1,.75,.45),(HX,1.80,1.42),size=.05)}
   return dict(intact=intact,broken=broken,DU=DU,DL=DL,LS=LS,C1=C1,C2=C2,pic=pic,LK=LK,RAIN=RAIN,DRP=DRP,LI=LI,X=X,NX=NX,bars=bars,brk=brk,wall=wall)
-def adult():
-  G=kid('boy',simple=('#8f3b2e','#27344f','#2b1a12','#dc9a70'));B=G['body'];H=G['head'];hr=bpy.data.materials['hs#2b1a12'];cr=mat('crT','#f1ebdd',.8,0,.3,200);kn=mat('knT','#74291f',.9,0,.5,120)
-  for s in(-1,1):box('co',(.13,.05,.055),(s*.07,-.105,1.005),cr,.012,(0,s*.35,0),B)
-  box('hm',(.475,.262,.05),(0,0,.545),kn,.016,p=B)
-  for s,n in((-1,'armR'),(1,'armL')):box('cf',(.207,.222,.05),(0,0,-.14),kn,.016,p=G[n+'e'])
-  for n in('legL','legR'):box('sh',(.25,.35,.07),(0,-.045,-.49),mat('snT','#8a5630',.5,0,.1,60),.025,p=G[n],seg=4)
-  q=random.Random(8)
-  for i in range(16):cyl('sp',.035,.075,(q.uniform(-.15,.15),q.uniform(-.14,.13),.398),hr,(q.uniform(-.5,.3),q.uniform(-.5,.5),0),H,6,0,.006)
-  bd=mat('bdT','#4a3022',.9,0,.8,90,.3,30)
-  for i in range(9):x=-.15+i*.0375;box('bd',(.041,.03,.052+.03*abs(i-4)/4),(x,-(.172*math.sqrt(max(.05,1-(x/.20)**2)))+.006,.040+.018*abs(i-4)/4),bd,.012,(.05,0,x*2.2),H)
-  for s in(-1,1):box('bs',(.022,.11,.11),(s*.172,-.02,.10),bd,.010,p=H)
+def clean(G):
+  for o in G['snow'].children:o.hide_render=True
+  for o in list(G['root'].children_recursive):
+    if o.name.split('.')[0] in('bag','bg2','bs'):bpy.data.objects.remove(o)
+  return G
+def adult(): # the boy of the first film, grown up
+  G=clean(kid('boy'));H=G['head'];bd=mat('bdT','#a8501a',.8,0,.6,40,.25,12)
+  for i in range(9):x=-.15+i*.0375;box('bd',(.041,.03,.050+.03*abs(i-4)/4),(x,-(.172*math.sqrt(max(.05,1-(x/.20)**2)))+.006,.038+.018*abs(i-4)/4),bd,.012,(.05,0,x*2.2),H)
+  sl=mat('sole','#8a5632',.8,0,.3,60)
+  for n in('legL','legR'):
+    for o in G[n].children:
+      if o.name.split('.')[0]=='so':o.data.materials[0]=sl
+    for k in range(5):box('trd',(.19,.03,.010),(0,-.17+.065*k,-.530),mat('sole2','#6d4124',.85),.004,p=G[n],seg=1)
+  for s in(-1,1):box('bds',(.022,.11,.11),(s*.172,-.02,.10),bd,.010,p=H)
   return G

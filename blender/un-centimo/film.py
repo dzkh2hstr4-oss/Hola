@@ -49,7 +49,7 @@ def bank():
   e=empty('mon',(.40,BY+.52,1.22),None,(0,0,.5));box('m',(.50,.035,.33),(0,0,0),mat('bkM','#1d2026',.35,.3),.014,p=e);box('m2',(.47,.004,.30),(0,.02,0),mat('bkS','#cfe2ff',.4,emit=1.6),0,p=e);box('m3',(.06,.04,.2),(0,-.01,-.2),steel,.01,p=e)
   for x in(-2.5,2.5):cyl('pt',.2,.4,(x,BY+1.5,.2),white,r2=.25);[sph('lf',.17,(x+.18*math.cos(i*2.4),BY+1.5+.15*math.sin(i*2.4),.55+.1*i),leaf,(.5,.35,1.4),None,2,(.4*math.sin(i),.6*math.cos(i*2.4),0)) for i in range(8)]
   l=bpy.data.lights.new('bkl','AREA');l.energy=90;l.size=3;l.color=(.92,.96,1);o=bpy.data.objects.new('bkl',l);col.objects.link(o);o.location=(0,BY-1,3.0);return l
-BKL=bank();gi=kid('boy',(0,BY+1.05,0),0,('#23406e','#23406e','#8a3d1e','#f0c09c'));gh=bpy.data.materials['hs#8a3d1e']
+BKL=bank();gi=kid('boy',(0,BY+1.05,0),0,('#23406e','#23406e','#3f2418','#f0c09c'));gh=bpy.data.materials['hs#3f2418']
 for s in(-1,1):box('lh',(.06,.24,.40),(s*.195,.06,.13),gh,.025,p=gi['head'],seg=4);box('gc',(.12,.05,.05),(s*.065,-.11,1.0),white,.012,(0,s*.4,0),gi['body'])
 box('lb',(.38,.08,.42),(0,.19,.13),gh,.03,p=gi['head']);box('sc',(.06,.02,.16),(0,-.131,.92),mat('bkR','#b3202c'),.01,p=gi['body']);box('bdg',(.10,.01,.035),(.13,-.13,.86),white,.004,p=gi['body']);GH=gi
 def sleep(G,x):
