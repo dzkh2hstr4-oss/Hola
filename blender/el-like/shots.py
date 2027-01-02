@@ -146,7 +146,7 @@ def s41():
     taps(E,b,pp+V((-.02,.02+.05*k,.0)));act('E',**b);show(E.neck,False);front(R);screen(ui.call(st.s))
     CAM((EBX+.1,1.35,1.58),(EBX-.06,1.62,1.68),(EBX,1.0,1.5),(EBX,1.0,1.47),30,29,(5,-5),fs=3)
 def Ecall(**k):
-    b=Esit(lh=(-.1,-.3,-.1),brow=1,eyek=1.07,pupil=.75);pp=V((EBX+.3,1.42,1.72));phone(pp,(.1,.25,R90+.2));b['rh']=chest(E,b,(EBX+.33,1.34,1.52));b['rhr']=dirE((-.1,.2,1),(-1,0,0));b['rcurl']=.35;b.update(k);return b
+    b=Esit(lh=(-.1,-.3,-.1),brow=1,eyek=1.07,pupil=.75);pp=V((EBX+.3,1.42,1.72));phone(pp,(.1,.25,R90+.2));b['rh']=chest(E,b,(EBX+.385,1.36,1.52));b['rhr']=dirE((-.1,.2,1),(-1,0,0));b['rcurl']=.06;b.update(k);return b
 def s42():
     SET('R','E','ph');rlight(220,40);act('E',**Ecall(look=(.7*math.sin(t()*5),0)));CAM((EBX-.3,.2,1.6),(EBX-.1,.0,1.66),(EBX+.05,1.4,1.7),(EBX+.05,1.4,1.66),40,37,(-5,2),foc=(EBX,1.25,1.75))
 def s43():

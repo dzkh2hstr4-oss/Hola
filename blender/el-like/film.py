@@ -96,7 +96,7 @@ def RX(e,w='r'):
 def grip(p,b,pp,rot,side,z=-.15):
     """hand behind the phone, fingers up the back, peeking at the edge"""
     m=Euler(rot).to_matrix();L=-1 if side=='l' else 1;wx=L*-1  # phone local x is mirrored for its holder
-    b[side+'h']=chest(p,b,V(pp)+m@V((wx*.105,.062,z)));f=m@V((-wx*.12,0,1));u=m@V((0,-1,0));r=Euler(b.get('rot',(0,0,0))).to_matrix().inverted()
+    b[side+'h']=chest(p,b,V(pp)+m@V((wx*.112,.078,z)));f=m@V((-wx*.12,0,1));u=m@V((0,-1,0));r=Euler(b.get('rot',(0,0,0))).to_matrix().inverted()
     b[side+'hr']=dirE(tuple(r@f),tuple(r@u));b[side+'curl']=.1
 def taps(p,b,tip,d=(-.5,-.5,.72)):
     """right hand: index fingertip at world tip"""
